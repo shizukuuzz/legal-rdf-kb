@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:teks xml:lang="id">Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">ayat (1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-5"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan"/>
+    <rdfs:label xml:lang="id">MEMUTUSKAN:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:teks xml:lang="id">MEMUTUSKAN:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penjelasan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">bahwa dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan tentang Referendum;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JudulPenjelasan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:teks xml:lang="id">PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penutup">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Persetujuan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:teks xml:lang="id">Dengan Persetujuan
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-viii-1998"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">bahwa Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Republik Indonesia Nomor IV/MPR/1983 tentang Referendum, sehingga Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:teks xml:lang="id">Mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum (Lembaran Negara Tahun 1985 Nomor 29, Tambahan Lembaran Negara Nomor 3288).</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/tapmpr-viii-1998">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KetetapanMPR"/>
+    <rdfs:label xml:lang="id">Ketetapan MPR Nomor VIII Tahun 1998</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VIII</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum"/>
+    <rdfs:label xml:lang="id">Mengingat:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:teks xml:lang="id">Undang-undang ini mulai berlaku pada tanggal diundangkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/tapmpr-iv-1983">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KetetapanMPR"/>
+    <rdfs:label xml:lang="id">Ketetapan MPR Nomor IV Tahun 1983</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IV</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1983</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-37">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 37</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">37</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUmum"/>
+    <rdfs:label xml:lang="id">I. UMUM</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-37"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-iv-1983"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-viii-1998"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:teks xml:lang="id">Dalam Pasal 37 Undang-Undang Dasar 1945 telah ditentukan secara jelas prosedur untuk mengubah Undang-Undang Dasar 1945, sedangkan dalam Undang-undang Nomor 5 Tahun 1985 tentang Referendum, ketentuan mengenai perubahan Undang-Undang Dasar tidak sesuai dengan jiwa dan semangat serta prinsip perwakilan sebagaimana diamanatkan Undang-Undang Dasar 1945. Selain itu hal yang sangat mendasar bahwa di dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan mengenai Referendum.
+Selanjutnya, ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.
+Berdasarkan berbagai pertimbangan tersebut, maka sebagai tindak lanjut yang konkret, Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan"/>
+    <rdfs:label xml:lang="id">Disahkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PRESIDEN REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BACHARUDDIN JUSUF HABIBIE</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1999-03-23</odh:tanggal>
+    <odh:teks xml:lang="id">Disahkan di Jakarta
+pada tanggal 23 Maret 1999
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+BACHARUDDIN JUSUF HABIBIE</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-20">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 20</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">ayat (1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-20"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">DENGAN RAHMAT TUHAN YANG MAHA ESA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-iv-1983"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-viii-1998"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 tentang Pencabutan Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, perlu membentuk Undang-undang yang mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 5</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-5-1985">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 5 Tahun 1985</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1985</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-37"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 37 Undang-Undang Dasar 1945;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 6 Tahun 1999</rdfs:label>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-iv-1983"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/tapmpr-viii-1998"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara"/>
+    <odh:idSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UU_6_Tahun_1999</odh:idSumber>
+    <odh:judul xml:lang="id">UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM</odh:judul>
+    <odh:ketentuanPencabutan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan"/>
+    <odh:mencabut rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</odh:tahun>
+    <odh:tentang xml:lang="id">PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM</odh:tentang>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-37"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bahwa Pasal 37 Undang-Undang Dasar 1945 telah menetapkan prosedur perubahan Undang-Undang Dasar yakni perubahan dapat dilakukan oleh Majelis Permusyawaratan Rakyat dengan syarat sekurang-kurangnya 2/3 dari jumlah anggota Majelis harus hadir, dan putusan diambil dengan persetujuan sekurang-kurangnya 2/3 dari jumlah yang hadir;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans"/>
+    <rdfs:label xml:lang="id">Menimbang:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii"/>
+    <odh:caraMulaiBerlaku xml:lang="id">pada tanggal diundangkan</odh:caraMulaiBerlaku>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1999-03-23</odh:tanggal>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#TambahanLembaranNegara"/>
+    <rdfs:label xml:lang="id">TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3818</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3818</odh:nomorPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:teks xml:lang="id">Cukup jelas</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranNegara"/>
+    <rdfs:label xml:lang="id">LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 34</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34</odh:nomorPenempatan>
+    <odh:tahunPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</odh:tahunPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan"/>
+    <rdfs:label xml:lang="id">Menetapkan:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-5-1985"/>
+    <odh:teks xml:lang="id">UNDANG-UNDANG TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan"/>
+    <rdfs:label xml:lang="id">Diundangkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AKBAR TANDJUNG</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1999-03-23</odh:tanggal>
+    <odh:teks xml:lang="id">Diundangkan di Jakarta
+pada tanggal 23 Maret 1999
+MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA,
+ttd.
+AKBAR TANDJUNG</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:teks xml:lang="id">Cukup jelas</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">PRESIDEN REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasalDemiPasal"/>
+    <rdfs:label xml:lang="id">II. PASAL DEMI PASAL</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-6-1999"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar"/>
+    <rdfs:label xml:lang="id">Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1945</odh:tahun>
+  </rdf:Description>
+</rdf:RDF>

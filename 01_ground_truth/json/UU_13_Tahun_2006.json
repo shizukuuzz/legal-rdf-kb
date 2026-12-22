@@ -1,0 +1,3556 @@
+{
+  "id": "UU_13_Tahun_2006",
+  "jenis": "UU",
+  "nomor": "13",
+  "tahun": 2006,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN",
+  "id_judul": "UU_13_Tahun_2006/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/13",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          13,
+          21
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/22",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          22,
+          22
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/23",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa salah satu alat bukti yang sah dalam proses peradilan pidana adalah keterangan Saksi dan/atau Korban yang mendengar, melihat, atau mengalami sendiri terjadinya suatu tindak pidana dalam upaya mencari dan menemukan kejelasan tentang tindak pidana yang dilakukan oleh pelaku tindak pidana;",
+        "rentang_sumber": [
+          23,
+          64
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/65",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa penegak hukum dalam mencari dan menemukan kejelasan tentang tindak pidana yang dilakukan oleh pelaku tindak pidana sering mengalami kesulitan karena tidak dapat menghadirkan Saksi dan/atau Korban disebabkan adanya ancaman, baik fisik maupun psikis dari pihak tertentu;",
+        "rentang_sumber": [
+          65,
+          102
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/103",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa sehubungan dengan hal tersebut, perlu dilakukan perlindungan bagi Saksi dan/atau Korban yang sangat penting keberadaannya dalam proses peradilan pidana;",
+        "rentang_sumber": [
+          103,
+          123
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/124",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perlindungan Saksi dan Korban;",
+        "rentang_sumber": [
+          124,
+          145
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/146",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          146,
+          146
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/147",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 1 ayat (3), Pasal 20, Pasal 21, Pasal 28G, Pasal 28I, dan Pasal 28J Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          147,
+          169
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/170",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76; Tambahan Lembaran Negara Republik Indonesia Nomor 3209);",
+        "rentang_sumber": [
+          170,
+          194
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/195",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          195,
+          206
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/207",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          207,
+          207
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/208",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG PERLINDUNGAN SAKSI DAN KORBAN.",
+        "rentang_sumber": [
+          208,
+          214
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/2964",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd DR.H.SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          2964,
+          2970
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/2979",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd HAMID AWALUDIN",
+        "rentang_sumber": [
+          2979,
+          2989
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_13_Tahun_2006/sumber/215",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        215,
+        218
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/219",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            219,
+            226
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/227",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Saksi adalah orang yang dapat memberikan keterangan guna kepentingan penyelidikan, penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu perkara pidana yang ia dengar sendiri, ia lihat sendiri, dan/atau ia alami sendiri.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                227,
+                259
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/260",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Korban adalah seseorang yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang diakibatkan oleh suatu tindak pidana.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                260,
+                277
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/278",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Lembaga Perlindungan Saksi dan Korban, yang selanjutnya disingkat LPSK, adalah lembaga yang bertugas dan berwenang untuk memberikan perlindungan dan hak-hak lain kepada Saksi dan/atau Korban sebagaimana diatur dalam Undang-Undang itu.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                278,
+                308
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/309",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Ancaman adalah segala bentuk perbuatan yang menimbulkan akibat, baik langsung maupun tidak langsung, yang mengakibatkan Saksi dan/atau Korban merasa takut dan/atau dipaksa untuk melakukan atau tidak melakukan sesuatu hal yang berkenaan dengan pemberian kesaksiannya dalam suatu proses peradilan pidana.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                309,
+                348
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/349",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Keluarga adalah orang yang mempunyai hubungan darah dalam garis lurus ke atas atau ke bawah dan garis menyamping sampai derajat ketiga, atau yang mempunyai hubungan perkawinan, atau orang yang menjadi tanggungan Saksi dan/atau Korban.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                349,
+                383
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/384",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Perlindungan adalah segala upaya pemenuhan hak dan pemberian bantuan untuk memberikan rasa aman kepada Saksi dan/atau Korban yang wajib dilaksanakan oleh LPSK atau lembaga lainnya sesuai dengan ketentuan Undang-Undang ini.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                384,
+                414
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/227",
+            "UU_13_Tahun_2006/sumber/260",
+            "UU_13_Tahun_2006/sumber/278",
+            "UU_13_Tahun_2006/sumber/309",
+            "UU_13_Tahun_2006/sumber/349",
+            "UU_13_Tahun_2006/sumber/384"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/415",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "teks": "Undang-Undang ini memberikan perlindungan pada Saksi dan Korban dalam semua tahap proses peradilan pidana dalam lingkungan peradilan.",
+          "rentang_sumber": [
+            415,
+            433
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/434",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "teks": "Perlindungan Saksi dan Korban berasaskan pada:",
+          "rentang_sumber": [
+            434,
+            441
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/442",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "penghargaan atas harkat dan martabat manusia;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                442,
+                448
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/449",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "rasa aman;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                449,
+                451
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/452",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "keadilan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                452,
+                453
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/454",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "tidak diskriminatif; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                454,
+                457
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/458",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "kepastian hukum.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                458,
+                460
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/442",
+            "UU_13_Tahun_2006/sumber/449",
+            "UU_13_Tahun_2006/sumber/452",
+            "UU_13_Tahun_2006/sumber/454",
+            "UU_13_Tahun_2006/sumber/458"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/461",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "teks": "Perlindungan Saksi dan Korban bertujuan memberikan rasa aman kepada Saksi dan/atau Korban dalam memberikan keterangan pada setiap proses peradilan pidana.",
+          "rentang_sumber": [
+            461,
+            482
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/219",
+        "UU_13_Tahun_2006/sumber/415",
+        "UU_13_Tahun_2006/sumber/434",
+        "UU_13_Tahun_2006/sumber/461"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/483",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "PERLINDUNGAN DAN HAK SAKSI DAN KORBAN",
+      "rentang_sumber": [
+        483,
+        490
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/491",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "rentang_sumber": [
+            491,
+            492
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/493",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Seorang Saksi dan Korban berhak:",
+              "rentang_sumber": [
+                493,
+                498
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/499",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "memperoleh perlindungan atas keamanan pribadi, keluarga, dan harta bendanya, serta bebas dari Ancaman yang berkenaan dengan kesaksian yang akan, sedang, atau telah diberikannya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    499,
+                    522
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/523",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "ikut serta dalam proses memilih dan menentukan bentuk perlindungan dan dukungan keamanan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    523,
+                    535
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/536",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "memberikan keterangan tanpa tekanan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    536,
+                    540
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/541",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "mendapat penerjemah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    541,
+                    543
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/544",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "bebas dari pertanyaan yang menjerat;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    544,
+                    549
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/550",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "mendapatkan informasi mengenai perkembangan kasus;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    550,
+                    555
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/556",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "mendapatkan informasi mengenai putusan pengadilan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    556,
+                    561
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/562",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "mengetahui dalam hal terpidana dibebaskan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    562,
+                    567
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/568",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "mendapat identitas baru;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    568,
+                    571
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/572",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "mendapatkan tempat kediaman baru;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    572,
+                    576
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/577",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "memperoleh penggantian biaya transportasi sesuai dengan kebutuhan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    577,
+                    584
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/585",
+                  "jenis": "rincian",
+                  "label": "l.",
+                  "teks": "mendapat nasihat hukum; dan/atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    585,
+                    589
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/590",
+                  "jenis": "rincian",
+                  "label": "m.",
+                  "teks": "memperoleh bantuan biaya hidup sementara sampai batas waktu perlindungan berakhir.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    590,
+                    600
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/499",
+                "UU_13_Tahun_2006/sumber/523",
+                "UU_13_Tahun_2006/sumber/536",
+                "UU_13_Tahun_2006/sumber/541",
+                "UU_13_Tahun_2006/sumber/544",
+                "UU_13_Tahun_2006/sumber/550",
+                "UU_13_Tahun_2006/sumber/556",
+                "UU_13_Tahun_2006/sumber/562",
+                "UU_13_Tahun_2006/sumber/568",
+                "UU_13_Tahun_2006/sumber/572",
+                "UU_13_Tahun_2006/sumber/577",
+                "UU_13_Tahun_2006/sumber/585",
+                "UU_13_Tahun_2006/sumber/590"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/601",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Saksi dan/atau Korban tindak pidana dalam kasus-kasus tertentu sesuai dengan keputusan LPSK.",
+              "rentang_sumber": [
+                601,
+                621
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/493",
+            "UU_13_Tahun_2006/sumber/601"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/622",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "teks": "Korban dalam pelanggaran hak asasi manusia yang berat, selain berhak atas hak sebagaimana dimaksud dalam Pasal 5, juga berhak untuk mendapatkan:",
+          "rentang_sumber": [
+            622,
+            644
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/645",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "bantuan medis; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                645,
+                648
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/649",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "bantuan rehabilitasi psiko-sosial.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                649,
+                652
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/645",
+            "UU_13_Tahun_2006/sumber/649"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/653",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "rentang_sumber": [
+            653,
+            654
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/655",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Korban melalui LPSK berhak mengajukan ke pengadilan berupa:",
+              "rentang_sumber": [
+                655,
+                663
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/664",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "hak atas kompensasi dalam kasus pelanggaran hak asasi manusia yang berat;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    664,
+                    675
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/676",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "hak atas restitusi atau ganti kerugian yang menjadi tanggung jawab pelaku tindak pidana.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    676,
+                    689
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/664",
+                "UU_13_Tahun_2006/sumber/676"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/690",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Keputusan mengenai kompensasi dan restitusi diberikan oleh pengadilan.",
+              "rentang_sumber": [
+                690,
+                698
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/699",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Ketentuan lebih lanjut mengenai pemberian kompensasi dan restitusi diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                699,
+                711
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/655",
+            "UU_13_Tahun_2006/sumber/690",
+            "UU_13_Tahun_2006/sumber/699"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/712",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "teks": "Perlindungan dan hak Saksi dan Korban diberikan sejak tahap penyelidikan dimulai dan berakhir sesuai dengan ketentuan sebagaimana diatur dalam Undang-Undang ini.",
+          "rentang_sumber": [
+            712,
+            734
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/735",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "rentang_sumber": [
+            735,
+            736
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/737",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Saksi dan/atau Korban yang merasa dirinya berada dalam Ancaman yang sangat besar, atas persetujuan hakim dapat memberikan kesaksian tanpa hadir langsung di pengadilan tempat perkara tersebut scdang diperiksa.",
+              "rentang_sumber": [
+                737,
+                765
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/766",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Saksi dan/atau Korban sebagaimana dimaksud pada ayat (1) dapat memberikan kesaksiannya secara tertulis yang disampaikan di hadapan pejabat yang berwenang dan membubuhkan tanda tangannya pada berita acara yang memuat tentang kesaksian tersebut.",
+              "rentang_sumber": [
+                766,
+                798
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/799",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Saksi dan/atau Korban sebagaimana dimaksud pada ayat (1) dapat pula didengar kesaksiannya secara langsung melalui sarana elektronik dengan didampingi oleh pejabat yang berwenang.",
+              "rentang_sumber": [
+                799,
+                822
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/737",
+            "UU_13_Tahun_2006/sumber/766",
+            "UU_13_Tahun_2006/sumber/799"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/823",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "rentang_sumber": [
+            823,
+            824
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/825",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Saksi, Korban, dan pelapor tidak dapat dituntut secara hukum baik pidana maupun perdata atas laporan, kesaksian yang akan, sedang, atau telah diberikannya.",
+              "rentang_sumber": [
+                825,
+                847
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/848",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Seorang Saksi yang juga tersangka dalam kasus yang sama tidak dapat dibebaskan dari tuntutan pidana apabila ia ternyata terbukti secara sah dan meyakinkan bersalah, tetapi kesaksiannya dapat dijadikan pertimbangan hakim dalam meringankan pidana yang akan dijatuhkan.",
+              "rentang_sumber": [
+                848,
+                884
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/885",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku terhadap Saksi, Korban, dan pelapor yang memberikan keterangan tidak dengan itikad baik.",
+              "rentang_sumber": [
+                885,
+                905
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/825",
+            "UU_13_Tahun_2006/sumber/848",
+            "UU_13_Tahun_2006/sumber/885"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/491",
+        "UU_13_Tahun_2006/sumber/622",
+        "UU_13_Tahun_2006/sumber/653",
+        "UU_13_Tahun_2006/sumber/712",
+        "UU_13_Tahun_2006/sumber/735",
+        "UU_13_Tahun_2006/sumber/823"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/906",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN",
+      "rentang_sumber": [
+        906,
+        912
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/913",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Umum",
+          "rentang_sumber": [
+            913,
+            915
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/916",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "rentang_sumber": [
+                916,
+                917
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/918",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK merupakan lembaga yang mandiri.",
+                  "rentang_sumber": [
+                    918,
+                    923
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/924",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "LPSK berkedudukan di Ibu Kota Negara Republik Indonesia.",
+                  "rentang_sumber": [
+                    924,
+                    932
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/933",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "LPSK mempunyai perwakilan di daerah sesuai dengan keperluan.",
+                  "rentang_sumber": [
+                    933,
+                    941
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/918",
+                "UU_13_Tahun_2006/sumber/924",
+                "UU_13_Tahun_2006/sumber/933"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/942",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "teks": "LPSK bertanggung jawab untuk menangani pemberian perlindungan dan bantuan pada Saksi dan Korban berdasarkan tugas dan kewenangan sebagaimana diatur dalam Undang-Undang ini.",
+              "rentang_sumber": [
+                942,
+                965
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/966",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "rentang_sumber": [
+                966,
+                967
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/968",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK bertanggung jawab kepada Presiden.",
+                  "rentang_sumber": [
+                    968,
+                    973
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/974",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "LPSK membuat laporan secara berkala tentang pelaksanaan tugas LPSK kepada Dewan Perwakilan Rakyat paling sedikit sekali dalam 1 (satu) tahun.",
+                  "rentang_sumber": [
+                    974,
+                    994
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/968",
+                "UU_13_Tahun_2006/sumber/974"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/916",
+            "UU_13_Tahun_2006/sumber/942",
+            "UU_13_Tahun_2006/sumber/966"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/995",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Kelembagaan",
+          "rentang_sumber": [
+            995,
+            997
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/998",
+              "jenis": "pasal",
+              "label": "Pasal 14",
+              "teks": "Anggota LPSK terdiri atas 7 (tujuh) orang yang berasal dari unsur profesional yang mempunyai pengalaman di bidang pemajuan, pemenuhan, perlindungan, penegakan hukum dan hak asasi manusia, kepolisian, kejaksaan, Departemen Hukum dan Hak Asasi Manusia, akademisi, advokat, atau lembaga swadaya masyarakat.",
+              "rentang_sumber": [
+                998,
+                1039
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1040",
+              "jenis": "pasal",
+              "label": "Pasal 15",
+              "rentang_sumber": [
+                1040,
+                1041
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1042",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Masa jabatan anggota LPSK adalah 5 (lima) tahun.",
+                  "rentang_sumber": [
+                    1042,
+                    1050
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1051",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Setelah berakhir masa jabatan sebagaimana dimaksud pada ayat (1), anggota LPSK dapat dipilih kembali dalam jabatan yang sama, hanya untuk 1 (satu) kali masa jabatan berikutnya.",
+                  "rentang_sumber": [
+                    1051,
+                    1077
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1042",
+                "UU_13_Tahun_2006/sumber/1051"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1078",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "rentang_sumber": [
+                1078,
+                1079
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1080",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK terdiri atas Pimpinan dan Anggota.",
+                  "rentang_sumber": [
+                    1080,
+                    1086
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1087",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pimpinan LPSK terdiri atas Ketua dan Wakil Ketua yang merangkap anggota.",
+                  "rentang_sumber": [
+                    1087,
+                    1098
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1099",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pimpinan LPSK dipilih dari dan oleh anggota LPSK.",
+                  "rentang_sumber": [
+                    1099,
+                    1107
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1108",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemilihan Pimpinan LPSK diatur dengan Peraturan LPSK.",
+                  "rentang_sumber": [
+                    1108,
+                    1121
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1080",
+                "UU_13_Tahun_2006/sumber/1087",
+                "UU_13_Tahun_2006/sumber/1099",
+                "UU_13_Tahun_2006/sumber/1108"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1122",
+              "jenis": "pasal",
+              "label": "Pasal 17",
+              "teks": "Masa jabatan Ketua dan Wakil Ketua LPSK selama 5 (lima) tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk 1 (satu) kali masa jabatan berikutnya.",
+              "rentang_sumber": [
+                1122,
+                1151
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1152",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "rentang_sumber": [
+                1152,
+                1153
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1154",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam pelaksanaan tugasnya, LPSK dibantu oleh sebuah sekretariat yang bertugas memberikan pelayanan administrasi bagi kegiatan LPSK.",
+                  "rentang_sumber": [
+                    1154,
+                    1170
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1171",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sekretariat LPSK dipimpin oleh seorang Sekretaris yang berasal dari Pegawai Negeri Sipil.",
+                  "rentang_sumber": [
+                    1171,
+                    1183
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1184",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Sekretaris diangkat dan diberhentikan oleh Menteri Sekretaris Negara.",
+                  "rentang_sumber": [
+                    1184,
+                    1192
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1193",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan, organisasi, tugas, dan tanggung jawab sekretariat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Presiden.",
+                  "rentang_sumber": [
+                    1193,
+                    1214
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1215",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Peraturan Presiden sebagaimana dimaksud pada ayat (4) ditetapkan dalam waktu paling lambat 3 (tiga) bulan sejak LPSK terbentuk.",
+                  "rentang_sumber": [
+                    1215,
+                    1233
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1154",
+                "UU_13_Tahun_2006/sumber/1171",
+                "UU_13_Tahun_2006/sumber/1184",
+                "UU_13_Tahun_2006/sumber/1193",
+                "UU_13_Tahun_2006/sumber/1215"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1234",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "rentang_sumber": [
+                1234,
+                1235
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1236",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Untuk pertama kali seleksi dan pemilihan anggota LPSK dilakukan oleh Presiden.",
+                  "rentang_sumber": [
+                    1236,
+                    1247
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1248",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam melaksanakan seleksi dan pemilihan sebagaimana dimaksud pada ayat (1), Presiden membentuk panitia seleksi.",
+                  "rentang_sumber": [
+                    1248,
+                    1262
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1263",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Panitia seleksi sebagaimana dimaksud pada ayat (2) terdiri atas 5 (lima) orang, dengan susunan sebagai berikut:",
+                  "rentang_sumber": [
+                    1263,
+                    1279
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1280",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "2 (dua) orang berasal dari unsur pemerintah; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1280,
+                        1288
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1289",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "3 (tiga) orang berasal dari unsur masyarakat.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1289,
+                        1296
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_13_Tahun_2006/sumber/1280",
+                    "UU_13_Tahun_2006/sumber/1289"
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1297",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Anggota panitia seleksi tidak dapat dicalonkan sebagai anggota LPSK.",
+                  "rentang_sumber": [
+                    1297,
+                    1306
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1307",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Ketentuan lebih lanjut mengenai susunan panitia seleksi, tata cara pelaksanaan scleksi, dan pemilihan calon anggota LPSK, diatur dengan Peraturan Presiden.",
+                  "rentang_sumber": [
+                    1307,
+                    1327
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1236",
+                "UU_13_Tahun_2006/sumber/1248",
+                "UU_13_Tahun_2006/sumber/1263",
+                "UU_13_Tahun_2006/sumber/1297",
+                "UU_13_Tahun_2006/sumber/1307"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1328",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "rentang_sumber": [
+                1328,
+                1329
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1330",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Panitia seleksi mengusulkan kepada Presiden sejumlah 21 (dua puluh satu) orang calon yang telah memenuhi persyaratan.",
+                  "rentang_sumber": [
+                    1330,
+                    1346
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1347",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Presiden memilih sebanyak 14 (empat belas) orang dari sejumlah calon sebagaimana dimaksud pada ayat (1) untuk diajukan kepada Dewan Perwakilan Rakyat.",
+                  "rentang_sumber": [
+                    1347,
+                    1368
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1369",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Dewan Perwakilan Rakyat memilih dan menyetujui 7 (tujuh) orang dari calon sebagaimana dimaksud pada ayat (2).",
+                  "rentang_sumber": [
+                    1369,
+                    1385
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1330",
+                "UU_13_Tahun_2006/sumber/1347",
+                "UU_13_Tahun_2006/sumber/1369"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1386",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "rentang_sumber": [
+                1386,
+                1387
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1388",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dewan Perwakilan Rakyat memberikan persetujuan dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal pengajuan calon anggota LPSK diterima.",
+                  "rentang_sumber": [
+                    1388,
+                    1410
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1411",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal Dewan Perwakilan Rakyat tidak memberikan persetujuan terhadap seorang calon atau lebih yang diajukan oleh Presiden, dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal diterimanya pengajuan calon anggota LPSK, Dewan Perwakilan Rakyat harus memberitahukan kepada Presiden disertai dengan alasan.",
+                  "rentang_sumber": [
+                    1411,
+                    1455
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1456",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Dalam hal Dewan Perwakilan Rakyat tidak memberikan persetujuan sebagaimana dimaksud pada ayat (2), Presiden mengajukan calon pengganti sebanyak 2 (dua) kali jumlah calon anggota yang tidak disetujui.",
+                  "rentang_sumber": [
+                    1456,
+                    1483
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1484",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Dewan Perwakilan Rakyat wajib memberikan persetujuan terhadap calon pengganti sebagaimana dimaksud pada ayat (3), dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal pengajuan calon pengganti diterima.",
+                  "rentang_sumber": [
+                    1484,
+                    1514
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1388",
+                "UU_13_Tahun_2006/sumber/1411",
+                "UU_13_Tahun_2006/sumber/1456",
+                "UU_13_Tahun_2006/sumber/1484"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1515",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "teks": "Presiden menetapkan anggota LPSK yang telah memperoleh persetujuan Dewan Perwakilan Rakyat, dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal persetujuan diterima Presiden.",
+              "rentang_sumber": [
+                1515,
+                1542
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/998",
+            "UU_13_Tahun_2006/sumber/1040",
+            "UU_13_Tahun_2006/sumber/1078",
+            "UU_13_Tahun_2006/sumber/1122",
+            "UU_13_Tahun_2006/sumber/1152",
+            "UU_13_Tahun_2006/sumber/1234",
+            "UU_13_Tahun_2006/sumber/1328",
+            "UU_13_Tahun_2006/sumber/1386",
+            "UU_13_Tahun_2006/sumber/1515"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/1543",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Pengangkatan dan Pemberhentian",
+          "rentang_sumber": [
+            1543,
+            1547
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/1548",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "rentang_sumber": [
+                1548,
+                1549
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1550",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota LPSK diangkat oleh Presiden dengan persetujuan Dewan Perwakilan Rakyat.",
+                  "rentang_sumber": [
+                    1550,
+                    1560
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1561",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Untuk dapat diangkat menjadi anggota LPSK harus memenuhi syarat:",
+                  "rentang_sumber": [
+                    1561,
+                    1570
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1571",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "warga negara Indonesia;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1571,
+                        1574
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1575",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "sehat jasmani dan rohani;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1575,
+                        1579
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1580",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "tidak pernah dijatuhi pidana karena melakukan tindak pidana kejahatan yang ancaman pidananya paling singkat 5 (lima) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1580,
+                        1597
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1598",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "berusia paling rendah 40 (empat puluh) tahun dan paling tinggi 65 (enam puluh lima) tahun pada saat proses pemilihan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1598,
+                        1617
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1618",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "berpendidikan paling rendah S 1 (strata satu);",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1618,
+                        1625
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1626",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "berpengalaman di bidang hukum dan hak asasi manusia paling singkat 10 (sepuluh) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1626,
+                        1639
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1640",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "memiliki integritas dan kepribadian yang tidak tercela; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1640,
+                        1648
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1649",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "memiliki nomor pokok wajib pajak.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1649,
+                        1654
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_13_Tahun_2006/sumber/1571",
+                    "UU_13_Tahun_2006/sumber/1575",
+                    "UU_13_Tahun_2006/sumber/1580",
+                    "UU_13_Tahun_2006/sumber/1598",
+                    "UU_13_Tahun_2006/sumber/1618",
+                    "UU_13_Tahun_2006/sumber/1626",
+                    "UU_13_Tahun_2006/sumber/1640",
+                    "UU_13_Tahun_2006/sumber/1649"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1550",
+                "UU_13_Tahun_2006/sumber/1561"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1655",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "teks": "Anggota LPSK diberhentikan karena:",
+              "rentang_sumber": [
+                1655,
+                1660
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1661",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "meninggal dunia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1661,
+                    1663
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1664",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "masa tugasnya telah berakhir;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1664,
+                    1668
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1669",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "atas permintaan sendiri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1669,
+                    1672
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1673",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "sakit jasmani atau rohani yang mengakibatkan tidak dapat menjalankan tugas selama 30 (tiga puluh) hari secara terus menerus;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1673,
+                    1691
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1692",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "melakukan perbuatan tercela dan/atau hal-hal lain yang berdasarkan Keputusan LPSK yang bersangkutan harus diberhentikan karena telah mencemarkan martabat dan reputasi, dan/atau mengurangi kemandirian dan kredibilitas LPSK; atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1692,
+                    1719
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1720",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "dipidana karena bersalah melakukan tindak pidana kejahatan yang ancaman pidananya paling singkat 5 (lima) tahun.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1720,
+                    1735
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1661",
+                "UU_13_Tahun_2006/sumber/1664",
+                "UU_13_Tahun_2006/sumber/1669",
+                "UU_13_Tahun_2006/sumber/1673",
+                "UU_13_Tahun_2006/sumber/1692",
+                "UU_13_Tahun_2006/sumber/1720"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1736",
+              "jenis": "pasal",
+              "label": "Pasal 25",
+              "teks": "Ketentuan lebih lanjut mengenai tata cara pengangkatan dan pemberhentian anggota LPSK diatur dengan Peraturan Presiden.",
+              "rentang_sumber": [
+                1736,
+                1752
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/1548",
+            "UU_13_Tahun_2006/sumber/1655",
+            "UU_13_Tahun_2006/sumber/1736"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/1753",
+          "jenis": "bagian",
+          "label": "Bagian Keempat",
+          "judul": "Pengambilan Keputusan dan Pembiayaan",
+          "rentang_sumber": [
+            1753,
+            1758
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/1759",
+              "jenis": "pasal",
+              "label": "Pasal 26",
+              "rentang_sumber": [
+                1759,
+                1760
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1761",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Keputusan LPSK diambil berdasarkan musyawarah untuk mufakat.",
+                  "rentang_sumber": [
+                    1761,
+                    1768
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1769",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal keputusan sebagaimana dimaksud pada ayat (1) tidak dapat dicapai, keputusan diambil dengan suara terbanyak.",
+                  "rentang_sumber": [
+                    1769,
+                    1785
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1761",
+                "UU_13_Tahun_2006/sumber/1769"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1786",
+              "jenis": "pasal",
+              "label": "Pasal 27",
+              "teks": "Biaya yang diperlukan untuk pelaksanaan tugas LPSK dibebankan kepada Anggaran Pendapatan dan Belanja Negara.",
+              "rentang_sumber": [
+                1786,
+                1801
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/1759",
+            "UU_13_Tahun_2006/sumber/1786"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/913",
+        "UU_13_Tahun_2006/sumber/995",
+        "UU_13_Tahun_2006/sumber/1543",
+        "UU_13_Tahun_2006/sumber/1753"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/1802",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "SYARAT DAN TATA CARA PEMBERIAN PERLINDUNGAN DAN BANTUAN",
+      "rentang_sumber": [
+        1802,
+        1811
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/1812",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Syarat Pemberian Perlindungan dan Bantuan",
+          "rentang_sumber": [
+            1812,
+            1818
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/1819",
+              "jenis": "pasal",
+              "label": "Pasal 28",
+              "teks": "Perjanjian perlindungan LPSK terhadap Saksi dan/atau Korban tindak pidana sebagaimana dimaksud dalam Pasal 5 ayat (2) diberikan dengan mempertimbangkan syarat sebagai berikut:",
+              "rentang_sumber": [
+                1819,
+                1842
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1843",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "sifat pentingnya keterangan Saksi dan/atau Korban;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1843,
+                    1849
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1850",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "tingkat ancaman yang membahayakan Saksi dan/atau Korban;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1850,
+                    1857
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1858",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "hasil analisis tim medis atau psikolog terhadap Saksi dan/atau Korban;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1858,
+                    1868
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1869",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "rekam jejak kejahatan yang pernah dilakukan oleh Saksi dan/atau Korban.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1869,
+                    1879
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1843",
+                "UU_13_Tahun_2006/sumber/1850",
+                "UU_13_Tahun_2006/sumber/1858",
+                "UU_13_Tahun_2006/sumber/1869"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/1819"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/1880",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Tata Cara Pemberian Perlindungan",
+          "rentang_sumber": [
+            1880,
+            1885
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/1886",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "teks": "Tata cara memperoleh perlindungan sebagaimana dimaksud dalam Pasal 5 sebagai berikut:",
+              "rentang_sumber": [
+                1886,
+                1898
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1899",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Saksi dan/atau Korban yang bersangkutan, baik atas inisiatif sendiri maupun atas permintaan pejabat yang berwenang, mengajukan permohonan secara tertulis kepada LPSK;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1899,
+                    1920
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1921",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "LPSK segera melakukan pemeriksaan terhadap permohonan sebagaimana dimaksud pada huruf a;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1921,
+                    1932
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1933",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Keputusan LPSK diberikan secara tertulis paling lambat 7 (tujuh) hari sejak permohonan perlindungan diajukan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1933,
+                    1947
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1899",
+                "UU_13_Tahun_2006/sumber/1921",
+                "UU_13_Tahun_2006/sumber/1933"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/1948",
+              "jenis": "pasal",
+              "label": "Pasal 30",
+              "rentang_sumber": [
+                1948,
+                1949
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1950",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal LPSK menerima permohonan Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 29, Saksi dan/atau Korban menandatangani pernyataan kesediaan mengikuti syarat dan ketentuan perlindungan Saksi dan Korban.",
+                  "rentang_sumber": [
+                    1950,
+                    1977
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/1978",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pernyataan kesediaan mengikuti syarat dan ketentuan perlindungan Saksi dan Korban sebagaimana dimaksud pada ayat (1) memuat:",
+                  "rentang_sumber": [
+                    1978,
+                    1994
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/1995",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "kesediaan Saksi dan/atau Korban untuk memberikan kesaksian dalam proses peradilan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1995,
+                        2005
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2006",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "kesediaan Saksi dan/atau Korban untuk menaati aturan yang berkenaan dengan keselamatannya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2006,
+                        2017
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2018",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "kesediaan Saksi dan/atau Korban untuk tidak berhubungan dengan cara apa pun dengan orang lain selain atas persetujuan LPSK, selama ia berada dalam perlindungan LPSK;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2018,
+                        2042
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2043",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "kewajiban Saksi dan/atau Korban untuk tidak memberitahukan kepada siapa pun mengenai keberadaannya di bawah perlindungan LPSK; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2043,
+                        2060
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2061",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "hal-hal lain yang dianggap perlu oleh LPSK.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2061,
+                        2068
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_13_Tahun_2006/sumber/1995",
+                    "UU_13_Tahun_2006/sumber/2006",
+                    "UU_13_Tahun_2006/sumber/2018",
+                    "UU_13_Tahun_2006/sumber/2043",
+                    "UU_13_Tahun_2006/sumber/2061"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/1950",
+                "UU_13_Tahun_2006/sumber/1978"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2069",
+              "jenis": "pasal",
+              "label": "Pasal 31",
+              "teks": "LPSK wajib memberikan perlindungan sepenuhnya kepada Saksi dan/atau Korban, termasuk keluarganya, sejak ditandatanganinya pernyataan kesediaan sebagaimana dimaksud dalam Pasal 30.",
+              "rentang_sumber": [
+                2069,
+                2090
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2091",
+              "jenis": "pasal",
+              "label": "Pasal 32",
+              "rentang_sumber": [
+                2091,
+                2092
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2093",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Perlindungan atas keamanan Saksi dan/atau Korban hanya dapat dihentikan berdasarkan alasan:",
+                  "rentang_sumber": [
+                    2093,
+                    2104
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2105",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "Saksi dan/atau Korban meminta agar perlindungan terhadapnya dihentikan dalam hal permohonan diajukan atas inisiatif sendiri;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2105,
+                        2120
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2121",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "atas permintaan pejabat yang berwenang dalam hal permintaan perlindungan terhadap Saksi dan/atau Korban berdasarkan atas permintaan pejabat yang bersangkutan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2121,
+                        2140
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2141",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "Saksi dan/atau Korban melanggar ketentuan sebagaimana tertulis dalam perjanjian; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2141,
+                        2151
+                      ]
+                    },
+                    {
+                      "id": "UU_13_Tahun_2006/sumber/2152",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "LPSK berpendapat bahwa Saksi dan/atau Korban tidak lagi memerlukan perlindungan berdasarkan bukti-bukti yang meyakinkan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2152,
+                        2166
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_13_Tahun_2006/sumber/2105",
+                    "UU_13_Tahun_2006/sumber/2121",
+                    "UU_13_Tahun_2006/sumber/2141",
+                    "UU_13_Tahun_2006/sumber/2152"
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2167",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penghentian perlindungan keamanan seorang Saksi dan/atau Korban harus dilakukan secara tertulis.",
+                  "rentang_sumber": [
+                    2167,
+                    2178
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/2093",
+                "UU_13_Tahun_2006/sumber/2167"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/1886",
+            "UU_13_Tahun_2006/sumber/1948",
+            "UU_13_Tahun_2006/sumber/2069",
+            "UU_13_Tahun_2006/sumber/2091"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2179",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Tata Cara Pemberian Bantuan",
+          "rentang_sumber": [
+            2179,
+            2184
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/2185",
+              "jenis": "pasal",
+              "label": "Pasal 33",
+              "teks": "Bantuan sebagaimana dimaksud dalam Pasal 6 diberikan kepada seorang Saksi dan/atau Korban atas permintaan tertulis dari yang bersangkutan ataupun orang yang mewakilinya kepada LPSK.",
+              "rentang_sumber": [
+                2185,
+                2210
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2211",
+              "jenis": "pasal",
+              "label": "Pasal 34",
+              "rentang_sumber": [
+                2211,
+                2212
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2213",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK menentukan kelayakan diberikannya bantuan kepada Saksi dan/atau Korban.",
+                  "rentang_sumber": [
+                    2213,
+                    2222
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2223",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal Saksi dan/atau Korban layak diberi bantuan, LPSK menentukan jangka waktu dan besaran biaya yang diperlukan.",
+                  "rentang_sumber": [
+                    2223,
+                    2240
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2241",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai kelayakan sebagaimana dimaksud pada ayat (1) serta jangka waktu dan besaran biaya sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    2241,
+                    2266
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/2213",
+                "UU_13_Tahun_2006/sumber/2223",
+                "UU_13_Tahun_2006/sumber/2241"
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2267",
+              "jenis": "pasal",
+              "label": "Pasal 35",
+              "teks": "Keputusan LPSK mengenai pemberian bantuan kepada Saksi dan/atau Korban harus diberitahukan secara tertulis kepada yang bersangkutan dalam waktu paling lambat 7 (tujuh) hari kerja sejak diterimanya permintaan tersebut.",
+              "rentang_sumber": [
+                2267,
+                2296
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2297",
+              "jenis": "pasal",
+              "label": "Pasal 36",
+              "rentang_sumber": [
+                2297,
+                2298
+              ],
+              "anak": [
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2299",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam melaksanakan pemberian perlindungan dan bantuan, LPSK dapat bekerja sama dengan instansi terkait yang berwenang.",
+                  "rentang_sumber": [
+                    2299,
+                    2314
+                  ]
+                },
+                {
+                  "id": "UU_13_Tahun_2006/sumber/2315",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam melaksanakan perlindungan dan bantuan sebagaimana dimaksud pada ayat (1), instansi terkait sesuai dengan kewenangannya wajib melaksanakan keputusan LPSK sesuai dengan ketentuan yang diatur dalam Undang-Undang ini.",
+                  "rentang_sumber": [
+                    2315,
+                    2342
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_13_Tahun_2006/sumber/2299",
+                "UU_13_Tahun_2006/sumber/2315"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/2185",
+            "UU_13_Tahun_2006/sumber/2211",
+            "UU_13_Tahun_2006/sumber/2267",
+            "UU_13_Tahun_2006/sumber/2297"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/1812",
+        "UU_13_Tahun_2006/sumber/1880",
+        "UU_13_Tahun_2006/sumber/2179"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/2343",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "KETENTUAN PIDANA",
+      "rentang_sumber": [
+        2343,
+        2346
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/2347",
+          "jenis": "pasal",
+          "label": "Pasal 37",
+          "rentang_sumber": [
+            2347,
+            2348
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/2349",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Setiap orang yang memaksakan kehendaknya baik menggunakan kekerasan maupun cara-cara tertentu, yang menyebabkan Saksi dan/atau Korban tidak memperoleh perlindungan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a atau huruf d sehingga Saksi dan/atau Korban tidak memberikan kesaksiannya pada tahap pemeriksaan tingkat mana pun, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit Rp.40.000.000,00 (empat puluh juta rupiah) dan paling banyak Rp.200.000.000,00 (dua ratus juta rupiah).",
+              "rentang_sumber": [
+                2349,
+                2426
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2427",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Setiap orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga menimbulkan luka berat pada Saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah).",
+              "rentang_sumber": [
+                2427,
+                2479
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2480",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Setiap orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga mengakibatkan matinya Saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama seumur hidup dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah).",
+              "rentang_sumber": [
+                2480,
+                2529
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/2349",
+            "UU_13_Tahun_2006/sumber/2427",
+            "UU_13_Tahun_2006/sumber/2480"
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2530",
+          "jenis": "pasal",
+          "label": "Pasal 38",
+          "teks": "Setiap orang yang menghalang-halangi dengan cara apapun, sehingga Saksi dan/atau Korban tidak memperoleh perlindungan atau bantuan, sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dan huruf d, Pasal 6, atau Pasal 7 ayat (1), dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah).",
+          "rentang_sumber": [
+            2530,
+            2599
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2600",
+          "jenis": "pasal",
+          "label": "Pasal 39",
+          "teks": "Setiap orang yang menyebabkan Saksi dan/atau Korban atau keluarganya kehilangan pekerjaan karena Saksi dan/atau Korban tersebut memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah).",
+          "rentang_sumber": [
+            2600,
+            2657
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2658",
+          "jenis": "pasal",
+          "label": "Pasal 40",
+          "teks": "Setiap orang yang menyebabkan dirugikannya atau dikuranginya hak-hak Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 5, Pasal 6, atau Pasal 7 ayat (1) karena Saksi dan/atau Korban memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun dan pidana denda paling sedikit Rp.30.000.000,00 (tiga puluh juta rupiah) dan paling banyak Rp.100.000.000,00 (seratus juta rupiah).",
+          "rentang_sumber": [
+            2658,
+            2725
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2726",
+          "jenis": "pasal",
+          "label": "Pasal 41",
+          "teks": "Setiap orang yang memberitahukan keberadaan Saksi dan/atau Korban yang tengah dilindungi dalam suatu tempat khusus yang dirahasiakan oleh LPSK sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf j, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah).",
+          "rentang_sumber": [
+            2726,
+            2788
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2789",
+          "jenis": "pasal",
+          "label": "Pasal 42",
+          "teks": "Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 37, Pasal 38, Pasal 39, Pasal 40, dan Pasal 41 dilakukan oleh pejabat publik, ancaman pidananya ditambah dengan 1/3 (satu per tiga).",
+          "rentang_sumber": [
+            2789,
+            2819
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2820",
+          "jenis": "pasal",
+          "label": "Pasal 43",
+          "rentang_sumber": [
+            2820,
+            2821
+          ],
+          "anak": [
+            {
+              "id": "UU_13_Tahun_2006/sumber/2822",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dalam hal terpidana tidak mampu membayar pidana denda sebagaimana dimaksud dalam Pasal 37, Pasal 38, Pasal 39, Pasal 40, Pasal 41, dan Pasal 42 pidana denda tersebut diganti dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun.",
+              "rentang_sumber": [
+                2822,
+                2864
+              ]
+            },
+            {
+              "id": "UU_13_Tahun_2006/sumber/2865",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pidana penjara sebagai pengganti pidana denda sebagaimana dimaksud pada ayat (1) dicantumkan dalam amar putusan hakim.",
+              "rentang_sumber": [
+                2865,
+                2881
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_13_Tahun_2006/sumber/2822",
+            "UU_13_Tahun_2006/sumber/2865"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/2347",
+        "UU_13_Tahun_2006/sumber/2530",
+        "UU_13_Tahun_2006/sumber/2600",
+        "UU_13_Tahun_2006/sumber/2658",
+        "UU_13_Tahun_2006/sumber/2726",
+        "UU_13_Tahun_2006/sumber/2789",
+        "UU_13_Tahun_2006/sumber/2820"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/2882",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        2882,
+        2885
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/2886",
+          "jenis": "pasal",
+          "label": "Pasal 44",
+          "teks": "Pada saat Undang-Undang ini diundangkan, peraturan perundang-undangan yang mengatur mengenai perlindungan terhadap Saksi dan/atau Korban dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini.",
+          "rentang_sumber": [
+            2886,
+            2911
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/2886"
+      ]
+    },
+    {
+      "id": "UU_13_Tahun_2006/sumber/2912",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2912,
+        2915
+      ],
+      "anak": [
+        {
+          "id": "UU_13_Tahun_2006/sumber/2916",
+          "jenis": "pasal",
+          "label": "Pasal 45",
+          "teks": "LPSK harus dibentuk dalam waktu paling lambat 1 (satu) tahun setelah Undang-Undang ini diundangkan.",
+          "rentang_sumber": [
+            2916,
+            2931
+          ]
+        },
+        {
+          "id": "UU_13_Tahun_2006/sumber/2932",
+          "jenis": "pasal",
+          "label": "Pasal 46",
+          "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            2932,
+            2940
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_13_Tahun_2006/sumber/2916",
+        "UU_13_Tahun_2006/sumber/2932"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/2941",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaga Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2941,
+          2955
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/2956",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 11 Agustus 2006",
+        "rentang_sumber": [
+          2956,
+          2963
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/2971",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 11 Agustus 2006",
+        "rentang_sumber": [
+          2971,
+          2978
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/2990",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2006 NOMOR 64",
+        "rentang_sumber": [
+          2990,
+          2997
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/4125",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4635",
+        "rentang_sumber": [
+          4125,
+          4131
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_13_Tahun_2006/sumber/3011",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          3011,
+          3012
+        ],
+        "anak": [
+          {
+            "id": "UU_13_Tahun_2006/sumber/3013",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Keberhasilan suatu proses peradilan pidana sangat bergantung pada alat bukti yang berhasil diungkap atau ditemukan. Dalam proses persidangan, terutama yang berkenaan dengan Saksi, banyak kasus yang tidak terungkap akibat tidak adanya Saksi yang dapat mendukung tugas penegak hukum. Padahal, adanya Saksi dan Korban merupakan unsur yang sangat menentukan dalam proses peradilan pidana. Keberadaan Saksi dan Korban dalam proses peradilan pidana selama ini kurang mendapat perhatian masyarakat dan penegak hukum. Kasus-kasus yang tidak terungkap dan tidak terselesaikan banyak disebabkan oleh Saksi dan Korban takut memberikan kesaksian kepada penegak hukum karena mendapat ancaman dari pihak tertentu.",
+            "rentang_sumber": [
+              3013,
+              3106
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3107",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam rangka menumbuhkan partisipasi masyarakat untuk mengungkap tindak pidana, perlu diciptakan iklim yang kondusif dengan cara memberikan perlindungan hukum dan keamanan kepada setiap orang yang mengetahui atau menemukan suatu hal yang dapat membantu mengungkap tindak pidana yang telah terjadi dan melaporkan hal tersebut kepada penegak hukum.",
+            "rentang_sumber": [
+              3107,
+              3152
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3153",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pelapor yang demikian itu harus diberi perlindungan hukum dan keamanan yang memadai atas laporannya, sehingga ia tidak merasa terancam atau terintimidasi baik hak maupun jiwanya. Dengan jaminan perlindungan hukum dan keamanan tersebut, diharapkan tercipta suatu keadaan yang memungkinkan masyarakat tidak lagi merasa takut untuk melaporkan suatu tindak pidana yang diketahuinya kepada penegak hukum, karena khawatir atau takut jiwanya terancam oleh pihak tertentu.",
+            "rentang_sumber": [
+              3153,
+              3214
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3215",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Perlindungan Saksi dan Korban dalam proses peradilan pidana di Indonesia belum diatur secara khusus. Pasal 50 sampai dengan Pasal 68 Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana hanya mengatur perlindungan terhadap tersangka atau terdakwa untuk mendapat perlindungan dari berbagai kemungkinan pelanggaran hak asasi manusia. Oleh karena itu, sudah saatnya perlindungan Saksi dan Korban diatur dengan undang-undang tersendiri.",
+            "rentang_sumber": [
+              3215,
+              3273
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3274",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berdasarkan asas kesamaan di depan hukum (equality before the law) yang menjadi salah satu ciri negara hukum, Saksi dan Korban dalam proses peradilan pidana harus diberi jaminan perlindungan hukum. Adapun pokok materi muatan yang diatur dalam Undang-Undang tentang Perlindungan Saksi dan Korban meliputi:",
+            "rentang_sumber": [
+              3274,
+              3316
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3317",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "Perlindungan dan hak Saksi dan Korban;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3317,
+              3323
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3324",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "Lembaga Perlindungan Saksi dan Korban;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3324,
+              3329
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3330",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "Syarat dan tata cara pemberian perlindungan dan bantuan; dan",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3330,
+              3339
+            ]
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3340",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "Ketentuan pidana.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3340,
+              3342
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_13_Tahun_2006/sumber/3013",
+          "UU_13_Tahun_2006/sumber/3107",
+          "UU_13_Tahun_2006/sumber/3153",
+          "UU_13_Tahun_2006/sumber/3215",
+          "UU_13_Tahun_2006/sumber/3274",
+          "UU_13_Tahun_2006/sumber/3317",
+          "UU_13_Tahun_2006/sumber/3324",
+          "UU_13_Tahun_2006/sumber/3330",
+          "UU_13_Tahun_2006/sumber/3340"
+        ]
+      },
+      {
+        "id": "UU_13_Tahun_2006/sumber/3343",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          3343,
+          3346
+        ],
+        "anak": [
+          {
+            "id": "UU_13_Tahun_2006/sumber/3347",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3347,
+              3350
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/219"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3351",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3351,
+              3354
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/415"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3355",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3355,
+              3358
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/434"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3359",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3359,
+              3362
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/461"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3363",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "rentang_sumber": [
+              3363,
+              3364
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3365",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3365,
+                  3366
+                ],
+                "anak": [
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3367",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Perlindungan semacam ini merupakan perlindungan utama yang diperlukan Saksi dan Korban. Apabila perlu, Saksi dan Korban harus ditempatkan dalam suatu lokasi yang dirahasiakan dari siapa pun untuk menjamin agar Saksi dan Korban aman.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3367,
+                      3401
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3402",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3402,
+                      3405
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3406",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3406,
+                      3409
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3410",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Hak ini diberikan kepada Saksi dan Korban yang tidak lancar berbahasa Indonesia untuk memperLancar persidangan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3410,
+                      3426
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3427",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3427,
+                      3430
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3431",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf f",
+                    "teks": "Seringkali Saksi dan Korban hanya berperan dalam pemberian kesaksian di pengadilan, tetapi Saksi dan Korban tidak mengetahui perkembangan kasus yang bersangkutan. Oleh karen itu, sudah seharusnya informasi mengenai perkembangan kasus diberikan kepada Saksi dan Korban.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3431,
+                      3467
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3468",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf g",
+                    "teks": "Informasi ini penting untuk diketahui Saksi dan Korban sebagai tanda penghargaan atas kesediaan Saksi dan Korban dalam proses peradilan tersebut.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3468,
+                      3489
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3490",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf h",
+                    "teks": "Ketakutan Saksi dan Korban akan adanya balas dendam dari terdakwa cukup beralasan dan ia berhak diberi tahu apabila seorang terpidana yang dihukum penjara akan dibebaskan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3490,
+                      3516
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3517",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf i",
+                    "teks": "Dalam berbagai kasus, terutama yang menyangkut kejahatan terorganisasi, Saksi dan Korban dapat terancam walaupun terdakwa sudah dihukum. Dalam kasus-kasus tertentu, Saksi dan Korban dapat diberi identitas baru.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3517,
+                      3545
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3546",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf j",
+                    "teks": "-Apabila keamanan Saksi dan Korban sudah sangat mengkhawatirkan, pemberian tempat baru pada Saksi dan Korban harus dipertimbangkan agar Saksi dan Korban dapat meneruskan kehidupannya tanpa ketakutan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3546,
+                      3573
+                    ],
+                    "anak": [
+                      {
+                        "id": "UU_13_Tahun_2006/sumber/3574",
+                        "jenis": "penjelasan_paragraf",
+                        "teks": "-Yang dimaksud dengan \"tempat kediaman baru\" adalah tempat tertentu yang bersifat sementara dan dianggap aman.",
+                        "rentang_sumber": [
+                          3574,
+                          3588
+                        ]
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_13_Tahun_2006/sumber/3574"
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3589",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf k",
+                    "teks": "Saksi dan Korban yang tidak mampu membiayai dirinya untuk mendatangi lokasi, perlu mendapat bantuan biaya dari negara.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3589,
+                      3607
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3608",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf l",
+                    "teks": "Yang dimaksud dengan \"nasihat hukum\" adalah nasihat hukum yang dibutuhkan oleh Saksi dan Korban apabila diperlukan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3608,
+                      3625
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3626",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf m",
+                    "teks": "Yang dimaksud dengan \"biaya hidup sementara\" adalah biaya hidup yang sesuai dengan situasi yang dihadapi pada waktu itu, misalnya biaya untuk makan sehari-hari.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3626,
+                      3650
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_13_Tahun_2006/sumber/3367",
+                  "UU_13_Tahun_2006/sumber/3402",
+                  "UU_13_Tahun_2006/sumber/3406",
+                  "UU_13_Tahun_2006/sumber/3410",
+                  "UU_13_Tahun_2006/sumber/3427",
+                  "UU_13_Tahun_2006/sumber/3431",
+                  "UU_13_Tahun_2006/sumber/3468",
+                  "UU_13_Tahun_2006/sumber/3490",
+                  "UU_13_Tahun_2006/sumber/3517",
+                  "UU_13_Tahun_2006/sumber/3546",
+                  "UU_13_Tahun_2006/sumber/3589",
+                  "UU_13_Tahun_2006/sumber/3608",
+                  "UU_13_Tahun_2006/sumber/3626"
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3651",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan \"kasus-kasus tertentu\", antara lain, tindak pidana korupsi, tindak pidana narkotika/psikotropika, tindak pidana terorisme, dan tindak pidana lain yang mengakibatkan posisi Saksi dan Korban dihadapkan pada situasi yang sangat membahayakan jiwanya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3651,
+                  3685
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3365",
+              "UU_13_Tahun_2006/sumber/3651"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/491"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3686",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "rentang_sumber": [
+              3686,
+              3687
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3688",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3688,
+                  3691
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3692",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Yang dimaksud dengan \"bantuan rehabilitasi psikososial\" adalah bantuan yang diberikan oleh psikolog kepada Korban yang menderita trauma atau masalah kejiwaan lainnya untuk memulihkan kembali kondisi kejiwaan Korban.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3692,
+                  3720
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3688",
+              "UU_13_Tahun_2006/sumber/3692"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/622"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3721",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "teks": "Cukup Jelas.",
+            "rentang_sumber": [
+              3721,
+              3724
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/653"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3725",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3725,
+              3728
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/712"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3729",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              3729,
+              3730
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3731",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan \"ancaman sangat besar\" adalah ancaman yang menyebabkan Saksi dan/atau Korban tidak dapat memberikan kesaksiannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3731,
+                  3749
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3750",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan \"pejabat yang berwenang\" adalah penyidik sesuai dengan ketentuan peraturan perundang-undangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3750,
+                  3764
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3765",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Kehadiran pejabat ini untuk memastikan bahwa Saksi dan/atau Korban tidak dalam paksaan atau tekanan ketika Saksi dan/atau Korban memberikan keterangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3765,
+                  3786
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3731",
+              "UU_13_Tahun_2006/sumber/3750",
+              "UU_13_Tahun_2006/sumber/3765"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/735"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3787",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "rentang_sumber": [
+              3787,
+              3788
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3789",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan \"pelapor\" adalah orang yang memberikan informasi kepada penegak hukum mengenai terjadinya suatu tindak pidana.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3789,
+                  3807
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3808",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3808,
+                  3811
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3812",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Yang dimaksud dengan \"memberikan keterangan tidak dengan itikad baik\" dalam ketentuan ini antara lain memberikan keterangan palsu, sumpah palsu, dan permufakatan jahat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3812,
+                  3835
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3789",
+              "UU_13_Tahun_2006/sumber/3808",
+              "UU_13_Tahun_2006/sumber/3812"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/823"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3836",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "rentang_sumber": [
+              3836,
+              3837
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3838",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan \"lembaga yang mandiri\" adalah lembaga yang independen, tanpa campur tangan dari pihak mana pun.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3838,
+                  3856
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3857",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3857,
+                  3860
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3861",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3861,
+                  3864
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3838",
+              "UU_13_Tahun_2006/sumber/3857",
+              "UU_13_Tahun_2006/sumber/3861"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/916"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3865",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3865,
+              3868
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/942"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3869",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3869,
+              3872
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/966"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3873",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3873,
+              3876
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/998"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3877",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3877,
+              3880
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1040"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3881",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3881,
+              3884
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1078"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3885",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3885,
+              3888
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1122"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3889",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3889,
+              3892
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1152"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3893",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3893,
+              3896
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1234"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3897",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3897,
+              3900
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1328"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3901",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3901,
+              3904
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1386"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3905",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3905,
+              3908
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1515"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3909",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3909,
+              3912
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1548"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3913",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3913,
+              3916
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1655"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3917",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3917,
+              3920
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1736"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3921",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3921,
+              3924
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1759"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3925",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3925,
+              3928
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1786"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3929",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3929,
+              3932
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1819"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3933",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3933,
+              3936
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1886"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3937",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30",
+            "rentang_sumber": [
+              3937,
+              3938
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/3939",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3939,
+                  3942
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/3943",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3943,
+                  3944
+                ],
+                "anak": [
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3945",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3945,
+                      3948
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3949",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3949,
+                      3952
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3953",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Ketentuan ini ditujukan untuk melindungi Saksi dan/atau Korban dari berbagai kemungkinan yang akan melemahkan perlindungan pada dirinya.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3953,
+                      3971
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3972",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3972,
+                      3975
+                    ]
+                  },
+                  {
+                    "id": "UU_13_Tahun_2006/sumber/3976",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3976,
+                      3979
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_13_Tahun_2006/sumber/3945",
+                  "UU_13_Tahun_2006/sumber/3949",
+                  "UU_13_Tahun_2006/sumber/3953",
+                  "UU_13_Tahun_2006/sumber/3972",
+                  "UU_13_Tahun_2006/sumber/3976"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/3939",
+              "UU_13_Tahun_2006/sumber/3943"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/1948"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3980",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3980,
+              3983
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2069"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3984",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3984,
+              3987
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2091"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3988",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 33",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3988,
+              3991
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2185"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3992",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 34",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3992,
+              3995
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2211"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/3996",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 35",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3996,
+              3999
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2267"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4000",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 36",
+            "rentang_sumber": [
+              4000,
+              4001
+            ],
+            "anak": [
+              {
+                "id": "UU_13_Tahun_2006/sumber/4002",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan \"instansi terkait yang berwenang\" adalah lembaga pemerintah dan non pemerintah atau lembaga swadaya masyarakat yang memiliki kapasitas dan hak untuk memberikan bantuan baik langsung maupun tidak langsung yang dapat mendukung kerja LPSK, yang diperlukan dan disetujui keberadaannya oleh Saksi dan/atau Korban",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4002,
+                  4047
+                ]
+              },
+              {
+                "id": "UU_13_Tahun_2006/sumber/4048",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4048,
+                  4051
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_13_Tahun_2006/sumber/4002",
+              "UU_13_Tahun_2006/sumber/4048"
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2297"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4052",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 37",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4052,
+              4055
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2347"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4056",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 38",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4056,
+              4059
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2530"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4060",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 39",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4060,
+              4063
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2600"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4064",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 40",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4064,
+              4067
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2658"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4068",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 41",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4068,
+              4071
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2726"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4072",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 42",
+            "teks": "Yang dimaksud dengan \"pejabat publik\" adalah pejabat negara dan penyelenggara negara yang menjalankan fungsi eksekutif, legislatif, atau yudikatif, dan pejabat lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara sesuai dengan ketentuan peraturan perundang-undangan.",
+            "rentang_sumber": [
+              4072,
+              4108
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2789"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4109",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 43",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4109,
+              4112
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2820"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4113",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 44",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4113,
+              4116
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2886"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4117",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 45",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4117,
+              4120
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2916"
+          },
+          {
+            "id": "UU_13_Tahun_2006/sumber/4121",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 46",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4121,
+              4124
+            ],
+            "rujukan": "UU_13_Tahun_2006/sumber/2932"
+          }
+        ],
+        "urutan_anak": [
+          "UU_13_Tahun_2006/sumber/3347",
+          "UU_13_Tahun_2006/sumber/3351",
+          "UU_13_Tahun_2006/sumber/3355",
+          "UU_13_Tahun_2006/sumber/3359",
+          "UU_13_Tahun_2006/sumber/3363",
+          "UU_13_Tahun_2006/sumber/3686",
+          "UU_13_Tahun_2006/sumber/3721",
+          "UU_13_Tahun_2006/sumber/3725",
+          "UU_13_Tahun_2006/sumber/3729",
+          "UU_13_Tahun_2006/sumber/3787",
+          "UU_13_Tahun_2006/sumber/3836",
+          "UU_13_Tahun_2006/sumber/3865",
+          "UU_13_Tahun_2006/sumber/3869",
+          "UU_13_Tahun_2006/sumber/3873",
+          "UU_13_Tahun_2006/sumber/3877",
+          "UU_13_Tahun_2006/sumber/3881",
+          "UU_13_Tahun_2006/sumber/3885",
+          "UU_13_Tahun_2006/sumber/3889",
+          "UU_13_Tahun_2006/sumber/3893",
+          "UU_13_Tahun_2006/sumber/3897",
+          "UU_13_Tahun_2006/sumber/3901",
+          "UU_13_Tahun_2006/sumber/3905",
+          "UU_13_Tahun_2006/sumber/3909",
+          "UU_13_Tahun_2006/sumber/3913",
+          "UU_13_Tahun_2006/sumber/3917",
+          "UU_13_Tahun_2006/sumber/3921",
+          "UU_13_Tahun_2006/sumber/3925",
+          "UU_13_Tahun_2006/sumber/3929",
+          "UU_13_Tahun_2006/sumber/3933",
+          "UU_13_Tahun_2006/sumber/3937",
+          "UU_13_Tahun_2006/sumber/3980",
+          "UU_13_Tahun_2006/sumber/3984",
+          "UU_13_Tahun_2006/sumber/3988",
+          "UU_13_Tahun_2006/sumber/3992",
+          "UU_13_Tahun_2006/sumber/3996",
+          "UU_13_Tahun_2006/sumber/4000",
+          "UU_13_Tahun_2006/sumber/4052",
+          "UU_13_Tahun_2006/sumber/4056",
+          "UU_13_Tahun_2006/sumber/4060",
+          "UU_13_Tahun_2006/sumber/4064",
+          "UU_13_Tahun_2006/sumber/4068",
+          "UU_13_Tahun_2006/sumber/4072",
+          "UU_13_Tahun_2006/sumber/4109",
+          "UU_13_Tahun_2006/sumber/4113",
+          "UU_13_Tahun_2006/sumber/4117",
+          "UU_13_Tahun_2006/sumber/4121"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN",
+    "id_judul": "UU_13_Tahun_2006/sumber/2998"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_13_Tahun_2006/sumber/1",
+    "UU_13_Tahun_2006/sumber/13",
+    "UU_13_Tahun_2006/sumber/22",
+    "UU_13_Tahun_2006/sumber/23",
+    "UU_13_Tahun_2006/sumber/65",
+    "UU_13_Tahun_2006/sumber/103",
+    "UU_13_Tahun_2006/sumber/124",
+    "UU_13_Tahun_2006/sumber/146",
+    "UU_13_Tahun_2006/sumber/147",
+    "UU_13_Tahun_2006/sumber/170",
+    "UU_13_Tahun_2006/sumber/195",
+    "UU_13_Tahun_2006/sumber/207",
+    "UU_13_Tahun_2006/sumber/208",
+    "UU_13_Tahun_2006/sumber/215",
+    "UU_13_Tahun_2006/sumber/483",
+    "UU_13_Tahun_2006/sumber/906",
+    "UU_13_Tahun_2006/sumber/1802",
+    "UU_13_Tahun_2006/sumber/2343",
+    "UU_13_Tahun_2006/sumber/2882",
+    "UU_13_Tahun_2006/sumber/2912",
+    "UU_13_Tahun_2006/sumber/2941",
+    "UU_13_Tahun_2006/sumber/2956",
+    "UU_13_Tahun_2006/sumber/2964",
+    "UU_13_Tahun_2006/sumber/2971",
+    "UU_13_Tahun_2006/sumber/2979",
+    "UU_13_Tahun_2006/sumber/2990",
+    "UU_13_Tahun_2006/sumber/2998",
+    "UU_13_Tahun_2006/sumber/3011",
+    "UU_13_Tahun_2006/sumber/3343",
+    "UU_13_Tahun_2006/sumber/4125"
+  ]
+}

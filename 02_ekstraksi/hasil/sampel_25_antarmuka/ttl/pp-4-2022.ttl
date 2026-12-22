@@ -1,0 +1,2164 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Satuan Pendidikan anak usia dini;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Satuan Pendidikan pada Jenjang Pendidikan dasar dan menengah;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "program pendidikan kesetaraan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Satuan Pendidikan pada Jenjang Pendidikan tinggi; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hasil dari akreditasi oleh Pemerintah Pusat menjadi dasar untuk penetapan status akreditasi."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-e>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3/rincian-b> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Dalam hal program Pendidikan pada Jenjang Pendidikan tinggi telah dilakukan akreditasi oleh lembaga mandiri sebagaimana dimaksud dalam Pasal 50 ayat (3) huruf b, maka Pemerintah Pusat tidak melakukan akreditasi sebagaimana dimaksud pada ayat (1) huruf e."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai akreditasi oleh Pemerintah Pusat diatur dengan Peraturan Menteri."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Badan sebagaimana dimaksud pada ayat (1) berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "mengembangkan instrumen akreditasi berdasarkan Standar Nasional Pendidikan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "mengembangkan Standar Nasional Pendidikan berdasarkan evaluasi hasil pencapaian Standar Nasional Pendidikan secara nasional sebagaimana dimaksud dalam huruf c sebagai rekomendasi penetapan Standar Nasional Pendidikan oleh Menteri; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-b> ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "memberikan umpan balik kepada Satuan Pendidikan dan Pemerintah Daerah terhadap hasil pemantauan sebagaimana dimaksud dalam huruf b untuk mendorong pemenuhan Standar Nasional Pendidikan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dalam menjalankan tugas, badan sebagaimana dimaksud pada ayat (1) huruf a bersifat mandiri dan profesional."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Dalam membantu pelaksanaan tugas, badan sebagaimana dimaksud pada ayat (1) huruf a dapat memiliki perwakilan di tingkat provinsi."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai badan sebagaimana dimaksud pada ayat (1) huruf a diatur dengan Peraturan Menteri."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-7> a odh:Ayat ;
+    rdfs:label "(7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-b> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Badan Akreditasi Nasional Perguruan Tinggi sebagaimana dimaksud pada ayat (1) huruf b melaksanakan tugasnya sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "nilai agama dan moral;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "nilai Pancasila;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "fisik motorik;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "kognitif;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "bahasa; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "sosial emosional."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "penumbuhan kompetensi literasi dan numerasi Peserta Didik untuk mengikuti Pendidikan lebih lanjut."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengetahuan untuk meningkatkan kompetensi Peserta Didik agar dapat hidup mandiri dan mengikuti Pendidikan lebih lanjut."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "keterampilan untuk meningkatkan kompetensi Peserta Didik agar dapat hidup mandiri dan mengikuti Pendidikan lebih lanjut sesuai dengan kejuruannya."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengetahuan, keterampilan, kemandirian, dan sikap untuk menemukan, mengembangkan, serta menerapkan ilmu pengetahuan, teknologi, dan seni, yang bermanfaat bagi kemanusiaan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1a> a odh:Ayat ;
+    rdfs:label "(1a)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1> ;
+    odh:nomor "1a"^^xsd:string ;
+    odh:teks "Khusus untuk muatan pembelajaran Pancasila, penetapan oleh Menteri sebagaimana dimaksud pada ayat (1) dilaksanakan setelah berkoordinasi dengan badan yang menyelenggarakan tugas pemerintahan di bidang pembinaan ideologi Pancasila."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks """Hasil evaluasi sebagaimana dimaksud pada ayat (2) digunakan sebagai dasar melakukan
+pengembangan kerangka dasar kurikulum dan struktur kurikulum."""@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-36> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kurikulum sebagaimana dimaksud dalam Pasal 36 pada Jenjang Pendidikan tinggi dikembangkan dan ditetapkan oleh masing-masing perguruan tinggi untuk setiap program studi dengan mengacu pada standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Selain mengacu pada standar nasional pendidikan tinggi, kurikulum pendidikan Pancasila juga mengacu pada pedoman tentang materi pembelajaran Pancasila yang ditetapkan oleh badan yang menyelenggarakan tugas pemerintahan di bidang pembinaan ideologi Pancasila setelah berkoordinasi dengan Menteri."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "peningkatan iman dan takwa;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "nilai Pancasila;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "peningkatan akhlak mulia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "peningkatan potensi, kecerdasan, dan minat Peserta Didik;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "keragaman potensi daerah dan lingkungan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "tuntutan pembangunan daerah dan nasional;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "tuntutan dunia kerja;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "perkembangan ilmu pengetahuan, teknologi, dan seni;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "agama;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "dinamika perkembangan global; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "persatuan nasional dan nilai-nilai kebangsaan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "mata pelajaran;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "modul;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "blok; dan/atau"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "tematik."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "agama;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Pancasila;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kewarganegaraan; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahasa Indonesia."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-2> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-20-2003 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-12-2012 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-4> a odh:ButirDasarHukum ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 87, Tambahan Lembaran Negara Republik Indonesia Nomor 6676);"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-c> ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:teks "PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 4 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-1a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 1A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1/pasal-1a> ;
+    odh:nomor "1A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-51> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 51"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:nomor "51"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-11/pasal-51a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 51A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-11> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:nomor "51A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-6> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-33a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 33A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1/pasal-33a> ;
+    odh:nomor "33A"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan “Standar Nasional Pendidikan tinggi” adalah satuan standar yang meliputi Standar Nasional Pendidikan, ditambah dengan standar penelitian dan standar pengabdian kepada masyarakat."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-5> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-5> ;
+    odh:teks "Dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-34> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "34"^^xsd:string ;
+    odh:teks "Dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:nomor "37"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-8/pasal-39> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39> ;
+    odh:nomor "39"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-6> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-7> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-7> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-8> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (8)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-8> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-b> ;
+    odh:teks """Yang dimaksud dengan “mata pelajaran pendidikan Pancasila” termasuk di
+dalamnya muatan pendidikan kewarganegaraan."""@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-ii> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-ii> ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Pendidikan nasional berdasarkan Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a-2> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "muatan kurikulum dan standar Pendidikan bagi Jenjang Pendidikan tinggi sebagaimana diatur dalam Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan perlu diselaraskan dan dilaksanakan sesuai dengan undang-undang yang mengatur mengenai pendidikan tinggi; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Pendidikan nasional berfungsi mengembangkan kemampuan dan membentuk watak serta peradaban bangsa yang bermartabat dalam rangka mencerdaskan kehidupan bangsa, bertujuan untuk berkembangnya potensi Peserta Didik agar menjadi manusia yang beriman dan bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, sehat, berilmu, cakap, kreatif, mandiri, dan menjadi warga negara yang demokratis serta bertanggung jawab; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b-2> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "agar tercapai cita-cita pendidikan nasional secara berkesinambungan serta menjamin kepastian hukum, perlu upaya pengembangan, pemantauan, dan pelaporan pencapaian standar nasional pendidikan secara nasional, yang dilaksanakan oleh suatu badan standardisasi, penjaminan, dan pengendalian mutu pendidikan, serta keselarasan dengan ketentuan peraturan perundang-undangan lain terkait dengan bidang pendidikan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Pendidikan diselenggarakan secara demokratis dan berkeadilan serta tidak diskriminatif dengan menjunjung tinggi hak asasi manusia, nilai keagamaan, nilai kultural, dan kemajemukan bangsa."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penutup> ;
+    odh:halamanSumber 11 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "program Pendidikan pada Jenjang Pendidikan tinggi."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Badan Akreditasi Nasional Perguruan Tinggi untuk jenjang pendidikan tinggi."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-b> ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaporkan hasil pencapaian Standar Nasional Pendidikan secara nasional berdasarkan hasil akreditasi sebagaimana dimaksud dalam huruf b kepada Menteri;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Standar kompetensi lulusan pada pendidikan anak usia dini merupakan standar tingkat pencapaian perkembangan anak usia dini."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "BAB III dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-34> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Pasal 34 dihapus."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kerangka dasar kurikulum dan struktur kurikulum sebagaimana dimaksud pada ayat (1) dievaluasi relevansi dan dampaknya terhadap praktik dan hasil pembelajaran oleh Kementerian."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pendidikan agama;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pendidikan Pancasila;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pendidikan kewarganegaraan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahasa;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "matematika;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "ilmu pengetahuan alam;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "ilmu pengetahuan sosial;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "seni dan budaya;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "pendidikan jasmani dan olahraga;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "keterampilan/kejuruan; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "muatan lokal."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahasa Indonesia;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahasa daerah; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahasa asing."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pendidikan agama;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pendidikan Pancasila; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahasa Indonesia."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-7> a odh:Ayat ;
+    rdfs:label "(7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Kurikulum pendidikan tinggi sebagaimana dimaksud pada ayat (6) dilaksanakan melalui kegiatan kurikuler, kokurikuler, dan ekstrakurikuler."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-8> a odh:Ayat ;
+    rdfs:label "(8)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Mata kuliah sebagaimana dimaksud pada ayat (6) dilaksanakan untuk program sarjana dan program diploma."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa dalam rangka pengamalan nilai-nilai Pancasila dalam kehidupan berbangsa dan bernegara perlu menegaskan Pancasila sebagai muatan wajib dalam kurikulum setiap jenjang pendidikan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan perlu disesuaikan dengan peraturan perundang-undangan yang mengatur mengenai pendidikan tinggi;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa pengaturan mengenai badan standardisasi, penjaminan, dan pengendalian mutu pendidikan perlu diselaraskan dengan mekanisme akreditasi yang sesuai dengan ketentuan peraturan perundang-undangan;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-1> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-10> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-11> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 4 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-2> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-3> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-4> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-6> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-6> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-7> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-8> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9> ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-ii> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2022-01-12"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-4-2022/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "JOKO WIDODO"^^xsd:string ;
+    odh:tanggal "2022-01-12"^^xsd:date ;
+    odh:teks """Ditetapkan di Jakarta
+pada tanggal 12 Januari 2022
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+JOKO WIDODO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-4-2022/penutup> ;
+    odh:jabatanPejabat "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "YASONNA H. LAOLY"^^xsd:string ;
+    odh:tanggal "2022-01-12"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 12 Januari 2022
+MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,
+ttd.
+YASONNA H. LAOLY"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-1> a odh:UnitRujukan ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-10> a odh:UnitRujukan ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "10"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-11> a odh:UnitRujukan ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "11"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-12> a odh:UnitRujukan ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "12"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-13> a odh:UnitRujukan ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "13"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-14> a odh:UnitRujukan ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "14"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-15> a odh:UnitRujukan ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "15"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-16> a odh:UnitRujukan ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "16"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-17> a odh:UnitRujukan ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "17"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-18> a odh:UnitRujukan ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "18"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-19> a odh:UnitRujukan ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "19"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-2> a odh:UnitRujukan ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "2"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-21> a odh:UnitRujukan ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "21"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-22> a odh:UnitRujukan ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "22"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-23> a odh:UnitRujukan ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "23"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-24> a odh:UnitRujukan ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "24"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-25> a odh:UnitRujukan ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "25"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-26> a odh:UnitRujukan ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "26"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-27> a odh:UnitRujukan ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "27"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-28> a odh:UnitRujukan ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "28"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-29> a odh:UnitRujukan ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "29"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-30> a odh:UnitRujukan ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "30"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-31> a odh:UnitRujukan ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "31"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-32> a odh:UnitRujukan ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "32"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-4> a odh:UnitRujukan ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50> a odh:UnitRujukan ;
+    rdfs:label "Pasal 50"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "50"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3/rincian-a> a odh:UnitRujukan ;
+    rdfs:label "huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3> ;
+    odh:nomor "a"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3/rincian-b> a odh:UnitRujukan ;
+    rdfs:label "huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3> ;
+    odh:nomor "b"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-52> a odh:UnitRujukan ;
+    rdfs:label "Pasal 52"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "52"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-7> a odh:UnitRujukan ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "7"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-8> a odh:UnitRujukan ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "8"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-9> a odh:UnitRujukan ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "9"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> a odh:UnitRujukan ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "5"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-2> a odh:UnitRujukan ;
+    rdfs:label "ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-5> ;
+    odh:nomor "2"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:pp-4-2022 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1/pasal-1a>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-1>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-2> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Di antara Pasal 1 dan Pasal 2 disisipkan 1 (satu) pasal, yakni Pasal 1A sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1/pasal-1a> a odh:Pasal ;
+    rdfs:label "Pasal 1A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1A"^^xsd:string ;
+    odh:teks "Standar Nasional Pendidikan berdasarkan Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 51 diubah, sehingga Pasal 51 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-52> ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Di antara Pasal 51 dan Pasal 52 disisipkan 1 (satu) pasal, yakni Pasal 51A sehingga Pasal 51A berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "memantau pencapaian Standar Nasional Pendidikan melalui pelaksanaan akreditasi;"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan ayat (2) Pasal 5 diubah, sehingga Pasal 5 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "ayat (2)"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 6 diubah, sehingga Pasal 6 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1/pasal-33a>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-33>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-34> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Di antara Pasal 33 dan Pasal 34 disisipkan 1 (satu) pasal, yakni Pasal 33A sehingga Pasal 33A berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1/pasal-33a> a odh:Pasal ;
+    rdfs:label "Pasal 33A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-10>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-11>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-12>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-13>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-14>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-15>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-16>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-17>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-18>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-19>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-20>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-21>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-22>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-23>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-24>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-25>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-26>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-27>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-28>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-29>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-30>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-31>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-32>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-33>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-4>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-7>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-8>,
+        <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-9> ;
+    odh:nomor "33A"^^xsd:string ;
+    odh:teks "Standar Nasional Pendidikan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 33 pada Jenjang Pendidikan tinggi dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang pendidikan tinggi."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Di antara ayat (1) dan ayat (2) Pasal 37 disisipkan 1 (satu) ayat, yakni ayat (1a) sehingga Pasal 37 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "ayat (1) dan ayat (2)"^^xsd:string,
+        "ayat (1a)"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-36> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kerangka dasar kurikulum dan struktur kurikulum sebagaimana dimaksud dalam Pasal 36 untuk pendidikan anak usia dini, pendidikan dasar, dan pendidikan menengah ditetapkan oleh Menteri."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 39 diubah, sehingga Pasal 39 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 40 diubah, sehingga Pasal 40 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-ii> a odh:Pasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/batang-tubuh> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "II. PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan> ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-33> a odh:UnitRujukan ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "33"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-34> a odh:UnitRujukan ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "34"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-36> a odh:UnitRujukan ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari data:pp-57-2021 ;
+    odh:nomor "36"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3> a odh:UnitRujukan ;
+    rdfs:label "ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50> ;
+    odh:nomor "3"^^xsd:string .
+
+data:uu-12-2012 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 12 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "12"^^xsd:string ;
+    odh:tahun 2012 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Akreditasi oleh Pemerintah Pusat sebagaimana dimaksud dalam Pasal 51 dilaksanakan oleh:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan dasar difokuskan pada:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan menengah umum difokuskan pada:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan menengah kejuruan difokuskan pada:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan tinggi difokuskan pada:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:pp-4-2022 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penutup> a odh:Penutup ;
+    odh:bagianDari data:pp-4-2022 ;
+    odh:halamanSumber 11 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "suatu badan standardisasi, penjaminan, dan pengendalian mutu pendidikan untuk pendidikan anak usia dini, Jenjang Pendidikan dasar, dan Jenjang Pendidikan menengah; dan"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39> a odh:Pasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "39"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-d> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Muatan bahasa sebagaimana dimaksud pada ayat (2) huruf d meliputi:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-a>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-b>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-c>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-a> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Muatan kurikulum sebagaimana dimaksud pada ayat (2) huruf a, huruf b, dan huruf c, dan ayat (3) huruf a dituangkan dalam bentuk mata pelajaran wajib:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-57-2021/pasal-50/ayat-3/rincian-a> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Akreditasi oleh Pemerintah Pusat sebagaimana dimaksud dalam Pasal 50 ayat (3) huruf a dilakukan terhadap:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Badan sebagaimana dimaksud pada ayat (1) huruf a mempunyai tugas:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-e>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-f>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-g>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-h>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-i>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-j>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-k>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-b>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-c> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Muatan kurikulum sebagaimana dimaksud pada ayat (2) huruf e sampai dengan huruf k dan ayat (3) huruf b dan huruf c dapat dituangkan secara terpisah atau terintegrasi dalam bentuk:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "I. UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:pp-57-2021,
+        data:uu-20-2003 ;
+    odh:teks """Dalam penyelenggaraan Pendidikan, Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional, menyebutkan bahwa:
+Selain itu, secara khusus:"""@id ;
+    odh:teksPenutup """Ketentuan dalam Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional tersebut memandatkan bahwa Pancasila tidak hanya menjadi salah satu landasan dalam penyelenggaraan Pendidikan, tetapi secara konkrit juga perlu terintegrasi dalam komponen penyelenggaraan Pendidikan yaitu kurikulum.
+Mempertimbangkan hal tersebut maka Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan dirasakan penting untuk disempurnakan dalam Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan."""@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Standar tingkat pencapaian perkembangan anak usia dini sebagaimana dimaksud pada ayat (1) difokuskan pada aspek perkembangan anak yang mencakup:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37> a odh:Pasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "37"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:pp-4-2022 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Kurikulum pendidikan tinggi wajib memuat mata kuliah:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a> a odh:Pasal ;
+    rdfs:label "Pasal 51A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "51A"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51> a odh:Pasal ;
+    rdfs:label "Pasal 51"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "51"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> a odh:Pasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "40"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 2 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:nomor "40"^^xsd:string ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kurikulum disusun sesuai dengan Jenjang Pendidikan dalam kerangka Negara Kesatuan Republik Indonesia dengan memperhatikan:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kurikulum pendidikan dasar dan menengah wajib memuat:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> a odh:Pasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-4-2022/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:pp-57-2021 ;
+    odh:nomor "I"^^xsd:string ;
+    odh:teks "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 87, Tambahan Lembaran Negara Republik Indonesia Nomor 6676) diubah sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-4-2022 ;
+    odh:urutan 1 .
+
+data:pp-57-2021 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 57 Tahun 2021"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "57"^^xsd:string ;
+    odh:tahun 2021 .
+
+data:pp-4-2022 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 4 Tahun 2022"@id ;
+    odh:berdasarkan data:pp-57-2021,
+        data:uu-12-2012,
+        data:uu-20-2003,
+        data:uud-1945 ;
+    odh:idSumber "PP_4_Tahun_2022"^^xsd:string ;
+    odh:judul "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 4 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN"@id ;
+    odh:ketentuanPerubahan <http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/pp-4-2022/peristiwa/pengundangan> ;
+    odh:mengubah data:pp-57-2021 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:tahun 2022 ;
+    odh:tentang "PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN"@id .
+

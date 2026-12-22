@@ -1,0 +1,5011 @@
+{
+  "id": "UU_31_Tahun_2014",
+  "jenis": "UU",
+  "nomor": "31",
+  "tahun": 2014,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 31 TAHUN 2014 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN",
+  "id_judul": "UU_31_Tahun_2014/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/21",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          21,
+          29
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/30",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          30,
+          30
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/31",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa jaminan perlindungan terhadap saksi dan korban memiliki peranan penting dalam proses peradilan pidana sehingga dengan keterangan saksi dan korban yang diberikan secara bebas dari rasa takut dan ancaman dapat mengungkap suatu tindak pidana;",
+        "rentang_sumber": [
+          31,
+          65
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/66",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa untuk meningkatkan upaya pengungkapan secara menyeluruh suatu tindak pidana, khususnya tindak pidana transnasional yang terorganisasi, perlu juga diberikan perlindungan terhadap saksi pelaku, pelapor, dan ahli;",
+        "rentang_sumber": [
+          66,
+          92
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/93",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa beberapa ketentuan dalam Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban perlu disesuaikan dengan perkembangan kebutuhan hukum masyarakat;",
+        "rentang_sumber": [
+          93,
+          114
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/115",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban;",
+        "rentang_sumber": [
+          115,
+          144
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/145",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          145,
+          145
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/146",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 1 ayat (3), Pasal 5 ayat (1), Pasal 20, Pasal 28G, Pasal 28I, dan Pasal 28J Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          146,
+          170
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/171",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209);",
+        "rentang_sumber": [
+          171,
+          195
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/196",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 4635);",
+        "rentang_sumber": [
+          196,
+          221
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/222",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          222,
+          233
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/234",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          234,
+          234
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/235",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN.",
+        "rentang_sumber": [
+          235,
+          249
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/3694",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          3694,
+          3701
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/3710",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, AMIR SYAMSUDIN",
+        "rentang_sumber": [
+          3710,
+          3719
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_31_Tahun_2014/sumber/250",
+      "jenis": "pasal",
+      "label": "Pasal I",
+      "rentang_sumber": [
+        250,
+        251
+      ],
+      "anak": [
+        {
+          "id": "UU_31_Tahun_2014/sumber/252",
+          "jenis": "teks",
+          "teks": "Beberapa ketentuan dalam Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 4635) diubah sebagai berikut:",
+          "rentang_sumber": [
+            252,
+            282
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/283",
+          "jenis": "butir_perubahan",
+          "label": "1.",
+          "teks": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            283,
+            291
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/292",
+              "jenis": "pasal",
+              "label": "Pasal 1",
+              "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+              "rentang_sumber": [
+                292,
+                299
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/300",
+                  "jenis": "rincian",
+                  "label": "1.",
+                  "teks": "Saksi adalah orang yang dapat memberikan keterangan guna kepentingan penyelidikan, penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu tindak pidana yang ia dengar sendiri, ia lihat sendiri, dan/atau ia alami sendiri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    300,
+                    332
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/333",
+                  "jenis": "rincian",
+                  "label": "2.",
+                  "teks": "Saksi Pelaku adalah tersangka, terdakwa, atau terpidana yang bekerja sama dengan penegak hukum untuk mengungkap suatu tindak pidana dalam kasus yang sama.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    333,
+                    355
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/356",
+                  "jenis": "rincian",
+                  "label": "3.",
+                  "teks": "Korban adalah orang yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang diakibatkan oleh suatu tindak pidana.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    356,
+                    373
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/374",
+                  "jenis": "rincian",
+                  "label": "4.",
+                  "teks": "Pelapor adalah orang yang memberikan laporan, informasi, atau keterangan kepada penegak hukum mengenai tindak pidana yang akan, sedang, atau telah terjadi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    374,
+                    395
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/396",
+                  "jenis": "rincian",
+                  "label": "5.",
+                  "teks": "Lembaga Perlindungan Saksi dan Korban yang selanjutnya disingkat LPSK adalah lembaga yang bertugas dan berwenang untuk memberikan perlindungan dan hak-hak lain kepada Saksi dan/atau Korban sebagaimana diatur dalam Undang-Undang ini.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    396,
+                    426
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/427",
+                  "jenis": "rincian",
+                  "label": "6.",
+                  "teks": "Ancaman adalah segala bentuk perbuatan yang menimbulkan akibat, baik langsung maupun tidak langsung sehingga Saksi dan/atau Korban merasa takut atau dipaksa untuk melakukan atau tidak melakukan sesuatu hal yang berkenaan dengan pemberian kesaksiannya dalam suatu proses peradilan pidana.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    427,
+                    465
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/466",
+                  "jenis": "rincian",
+                  "label": "7.",
+                  "teks": "Keluarga adalah orang yang mempunyai hubungan darah dalam garis lurus ke atas atau ke bawah dan garis menyamping sampai derajat ketiga, orang yang mempunyai hubungan perkawinan, atau orang yang menjadi tanggungan Saksi dan/atau Korban.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    466,
+                    500
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/501",
+                  "jenis": "rincian",
+                  "label": "8.",
+                  "teks": "Perlindungan adalah segala upaya pemenuhan hak dan pemberian bantuan untuk memberikan rasa aman kepada Saksi dan/atau Korban yang wajib dilaksanakan oleh LPSK atau lembaga lainnya sesuai dengan ketentuan Undang-Undang ini.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    501,
+                    531
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/532",
+                  "jenis": "rincian",
+                  "label": "9.",
+                  "teks": "Setiap Orang adalah orang perseorangan atau korporasi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    532,
+                    539
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/540",
+                  "jenis": "rincian",
+                  "label": "10.",
+                  "teks": "Kompensasi adalah ganti kerugian yang diberikan oleh negara karena pelaku tidak mampu memberikan ganti kerugian sepenuhnya yang menjadi tanggung jawabnya kepada Korban atau Keluarganya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    540,
+                    564
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/565",
+                  "jenis": "rincian",
+                  "label": "11.",
+                  "teks": "Restitusi adalah ganti kerugian yang diberikan kepada Korban atau Keluarganya oleh pelaku atau pihak ketiga.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    565,
+                    580
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/300",
+                "UU_31_Tahun_2014/sumber/333",
+                "UU_31_Tahun_2014/sumber/356",
+                "UU_31_Tahun_2014/sumber/374",
+                "UU_31_Tahun_2014/sumber/396",
+                "UU_31_Tahun_2014/sumber/427",
+                "UU_31_Tahun_2014/sumber/466",
+                "UU_31_Tahun_2014/sumber/501",
+                "UU_31_Tahun_2014/sumber/532",
+                "UU_31_Tahun_2014/sumber/540",
+                "UU_31_Tahun_2014/sumber/565"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/292"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/581",
+          "jenis": "butir_perubahan",
+          "label": "2.",
+          "teks": "Ketentuan Pasal 5 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            581,
+            589
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/590",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "rentang_sumber": [
+                590,
+                591
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/592",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Saksi dan Korban berhak:",
+                  "rentang_sumber": [
+                    592,
+                    596
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/597",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "memperoleh perlindungan atas keamanan pribadi, Keluarga, dan harta bendanya, serta bebas dari Ancaman yang berkenaan dengan kesaksian yang akan, sedang, atau telah diberikannya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        597,
+                        620
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/621",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "ikut serta dalam proses memilih dan menentukan bentuk perlindungan dan dukungan keamanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        621,
+                        633
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/634",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "memberikan keterangan tanpa tekanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        634,
+                        638
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/639",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "mendapat penerjemah;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        639,
+                        641
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/642",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "bebas dari pertanyaan yang menjerat;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        642,
+                        647
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/648",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "mendapat informasi mengenai perkembangan kasus;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        648,
+                        653
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/654",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "mendapat informasi mengenai putusan pengadilan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        654,
+                        659
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/660",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "mendapat informasi dalam hal terpidana dibebaskan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        660,
+                        666
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/667",
+                      "jenis": "rincian",
+                      "label": "i.",
+                      "teks": "dirahasiakan identitasnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        667,
+                        669
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/670",
+                      "jenis": "rincian",
+                      "label": "j.",
+                      "teks": "mendapat identitas baru;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        670,
+                        673
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/674",
+                      "jenis": "rincian",
+                      "label": "k.",
+                      "teks": "mendapat tempat kediaman sementara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        674,
+                        678
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/679",
+                      "jenis": "rincian",
+                      "label": "l.",
+                      "teks": "mendapat tempat kediaman baru;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        679,
+                        683
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/684",
+                      "jenis": "rincian",
+                      "label": "m.",
+                      "teks": "memperoleh penggantian biaya transportasi sesuai dengan kebutuhan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        684,
+                        691
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/692",
+                      "jenis": "rincian",
+                      "label": "n.",
+                      "teks": "mendapat nasihat hukum;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        692,
+                        695
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/696",
+                      "jenis": "rincian",
+                      "label": "o.",
+                      "teks": "memperoleh bantuan biaya hidup sementara sampai batas waktu Perlindungan berakhir; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        696,
+                        707
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/708",
+                      "jenis": "rincian",
+                      "label": "p.",
+                      "teks": "mendapat pendampingan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        708,
+                        710
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/597",
+                    "UU_31_Tahun_2014/sumber/621",
+                    "UU_31_Tahun_2014/sumber/634",
+                    "UU_31_Tahun_2014/sumber/639",
+                    "UU_31_Tahun_2014/sumber/642",
+                    "UU_31_Tahun_2014/sumber/648",
+                    "UU_31_Tahun_2014/sumber/654",
+                    "UU_31_Tahun_2014/sumber/660",
+                    "UU_31_Tahun_2014/sumber/667",
+                    "UU_31_Tahun_2014/sumber/670",
+                    "UU_31_Tahun_2014/sumber/674",
+                    "UU_31_Tahun_2014/sumber/679",
+                    "UU_31_Tahun_2014/sumber/684",
+                    "UU_31_Tahun_2014/sumber/692",
+                    "UU_31_Tahun_2014/sumber/696",
+                    "UU_31_Tahun_2014/sumber/708"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/711",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Saksi dan/atau Korban tindak pidana dalam kasus tertentu sesuai dengan Keputusan LPSK.",
+                  "rentang_sumber": [
+                    711,
+                    731
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/732",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Selain kepada Saksi dan/atau Korban, hak yang diberikan dalam kasus tertentu sebagaimana dimaksud pada ayat (2), dapat diberikan kepada Saksi Pelaku, Pelapor, dan ahli, termasuk pula orang yang dapat memberikan keterangan yang berhubungan dengan suatu perkara pidana meskipun tidak ia dengar sendiri, tidak ia lihat sendiri, dan tidak ia alami sendiri, sepanjang keterangan orang itu berhubungan dengan tindak pidana.",
+                  "rentang_sumber": [
+                    732,
+                    791
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/592",
+                "UU_31_Tahun_2014/sumber/711",
+                "UU_31_Tahun_2014/sumber/732"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/590"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/792",
+          "jenis": "butir_perubahan",
+          "label": "3.",
+          "teks": "Ketentuan Pasal 6 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            792,
+            800
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/801",
+              "jenis": "pasal",
+              "label": "Pasal 6",
+              "rentang_sumber": [
+                801,
+                802
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/803",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Korban pelanggaran hak asasi manusia yang berat, Korban tindak pidana terorisme, Korban tindak pidana perdagangan orang, Korban tindak pidana penyiksaan, Korban tindak pidana kekerasan seksual, dan Korban penganiayaan berat, selain berhak sebagaimana dimaksud dalam Pasal 5, juga berhak mendapatkan:",
+                  "rentang_sumber": [
+                    803,
+                    842
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/843",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "bantuan medis; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        843,
+                        846
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/847",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "bantuan rehabilitasi psikososial dan psikologis.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        847,
+                        852
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/843",
+                    "UU_31_Tahun_2014/sumber/847"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/853",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Bantuan sebagaimana dimaksud pada ayat (1) diberikan berdasarkan Keputusan LPSK.",
+                  "rentang_sumber": [
+                    853,
+                    863
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/803",
+                "UU_31_Tahun_2014/sumber/853"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/801"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/864",
+          "jenis": "butir_perubahan",
+          "label": "4.",
+          "teks": "Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            864,
+            872
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/873",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "rentang_sumber": [
+                873,
+                874
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/875",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Setiap Korban pelanggaran hak asasi manusia yang berat dan Korban tindak pidana terorisme selain mendapatkan hak sebagaimana dimaksud dalam Pasal 5 dan Pasal 6, juga berhak atas Kompensasi.",
+                  "rentang_sumber": [
+                    875,
+                    903
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/904",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Kompensasi bagi Korban pelanggaran hak asasi manusia yang berat diajukan oleh Korban, Keluarga, atau kuasanya kepada Pengadilan Hak Asasi Manusia melalui LPSK.",
+                  "rentang_sumber": [
+                    904,
+                    926
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/927",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pelaksanaan pembayaran Kompensasi sebagaimana dimaksud pada ayat (2) diberikan oleh LPSK berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap.",
+                  "rentang_sumber": [
+                    927,
+                    947
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/948",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Pemberian Kompensasi bagi Korban tindak pidana terorisme dilaksanakan sesuai dengan ketentuan Undang-Undang yang mengatur mengenai pemberantasan tindak pidana terorisme.",
+                  "rentang_sumber": [
+                    948,
+                    967
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/875",
+                "UU_31_Tahun_2014/sumber/904",
+                "UU_31_Tahun_2014/sumber/927",
+                "UU_31_Tahun_2014/sumber/948"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/873"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/968",
+          "jenis": "butir_perubahan",
+          "label": "5.",
+          "teks": "Di antara Pasal 7 dan Pasal 8 disisipkan 2 (dua) pasal, yakni Pasal 7A dan Pasal 7B yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            968,
+            989
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/990",
+              "jenis": "pasal",
+              "label": "Pasal 7A",
+              "rentang_sumber": [
+                990,
+                991
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/992",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Korban tindak pidana berhak memperoleh Restitusi berupa:",
+                  "rentang_sumber": [
+                    992,
+                    999
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1000",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "ganti kerugian atas kehilangan kekayaan atau penghasilan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1000,
+                        1007
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1008",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "ganti kerugian yang ditimbulkan akibat penderitaan yang berkaitan langsung sebagai akibat tindak pidana; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1008,
+                        1022
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1023",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "penggantian biaya perawatan medis dan/atau psikologis.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1023,
+                        1029
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/1000",
+                    "UU_31_Tahun_2014/sumber/1008",
+                    "UU_31_Tahun_2014/sumber/1023"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1030",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Tindak pidana sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan LPSK.",
+                  "rentang_sumber": [
+                    1030,
+                    1041
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1042",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pengajuan permohonan Restitusi dapat dilakukan sebelum atau setelah putusan pengadilan yang telah memperoleh kekuatan hukum tetap melalui LPSK.",
+                  "rentang_sumber": [
+                    1042,
+                    1060
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1061",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Dalam hal permohonan Restitusi diajukan sebelum putusan pengadilan yang telah memperoleh kekuatan hukum tetap, LPSK dapat mengajukan Restitusi kepada penuntut umum untuk dimuat dalam tuntutannya.",
+                  "rentang_sumber": [
+                    1061,
+                    1086
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1087",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Dalam hal permohonan Restitusi diajukan setelah putusan pengadilan yang telah memperoleh kekuatan hukum tetap, LPSK dapat mengajukan Restitusi kepada pengadilan untuk mendapat penetapan.",
+                  "rentang_sumber": [
+                    1087,
+                    1110
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1111",
+                  "jenis": "ayat",
+                  "label": "(6)",
+                  "teks": "Dalam hal Korban tindak pidana meninggal dunia, Restitusi diberikan kepada Keluarga Korban yang merupakan ahli waris Korban.",
+                  "rentang_sumber": [
+                    1111,
+                    1128
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/992",
+                "UU_31_Tahun_2014/sumber/1030",
+                "UU_31_Tahun_2014/sumber/1042",
+                "UU_31_Tahun_2014/sumber/1061",
+                "UU_31_Tahun_2014/sumber/1087",
+                "UU_31_Tahun_2014/sumber/1111"
+              ]
+            },
+            {
+              "id": "UU_31_Tahun_2014/sumber/1129",
+              "jenis": "pasal",
+              "label": "Pasal 7B",
+              "teks": "Ketentuan lebih lanjut mengenai tata cara permohonan dan pemberian Kompensasi dan Restitusi sebagaimana dimaksud dalam Pasal 7 dan Pasal 7A diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1129,
+                1154
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/990",
+            "UU_31_Tahun_2014/sumber/1129"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1155",
+          "jenis": "butir_perubahan",
+          "label": "6.",
+          "teks": "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1155,
+            1163
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1164",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                1164,
+                1165
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1166",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Perlindungan terhadap Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 5 diberikan sejak tahap penyelidikan dimulai dan berakhir sesuai dengan ketentuan sebagaimana diatur dalam Undang-Undang ini.",
+                  "rentang_sumber": [
+                    1166,
+                    1191
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1192",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam keadaan tertentu, Perlindungan dapat diberikan sesaat setelah permohonan diajukan kepada LPSK.",
+                  "rentang_sumber": [
+                    1192,
+                    1204
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1166",
+                "UU_31_Tahun_2014/sumber/1192"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1164"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1205",
+          "jenis": "butir_perubahan",
+          "label": "7.",
+          "teks": "Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1205,
+            1213
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1214",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "rentang_sumber": [
+                1214,
+                1215
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1216",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Saksi, Korban, Saksi Pelaku, dan/atau Pelapor tidak dapat dituntut secara hukum, baik pidana maupun perdata atas kesaksian dan/atau laporan yang akan, sedang, atau telah diberikannya, kecuali kesaksian atau laporan tersebut diberikan tidak dengan iktikad baik.",
+                  "rentang_sumber": [
+                    1216,
+                    1251
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1252",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal terdapat tuntutan hukum terhadap Saksi, Korban, Saksi Pelaku, dan/atau Pelapor atas kesaksian dan/atau laporan yang akan, sedang, atau telah diberikan, tuntutan hukum tersebut wajib ditunda hingga kasus yang ia laporkan atau ia berikan kesaksian telah diputus oleh pengadilan dan memperoleh kekuatan hukum tetap.",
+                  "rentang_sumber": [
+                    1252,
+                    1297
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1216",
+                "UU_31_Tahun_2014/sumber/1252"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1214"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1298",
+          "jenis": "butir_perubahan",
+          "label": "8.",
+          "teks": "Di antara Pasal 10 dan Pasal 11 disisipkan 1 (satu) pasal, yakni Pasal 10A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1298,
+            1316
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1317",
+              "jenis": "pasal",
+              "label": "Pasal 10A",
+              "rentang_sumber": [
+                1317,
+                1318
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1319",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Saksi Pelaku dapat diberikan penanganan secara khusus dalam proses pemeriksaan dan penghargaan atas kesaksian yang diberikan.",
+                  "rentang_sumber": [
+                    1319,
+                    1335
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1336",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penanganan secara khusus sebagaimana dimaksud pada ayat (1) berupa:",
+                  "rentang_sumber": [
+                    1336,
+                    1345
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1346",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pemisahan tempat penahanan atau tempat menjalani pidana antara Saksi Pelaku dengan tersangka, terdakwa, dan/atau narapidana yang diungkap tindak pidananya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1346,
+                        1365
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1366",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pemisahan pemberkasan antara berkas Saksi Pelaku dengan berkas tersangka dan terdakwa dalam proses penyidikan, dan penuntutan atas tindak pidana yang diungkapkannya; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1366,
+                        1388
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1389",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "memberikan kesaksian di depan persidangan tanpa berhadapan langsung dengan terdakwa yang diungkap tindak pidananya.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1389,
+                        1403
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/1346",
+                    "UU_31_Tahun_2014/sumber/1366",
+                    "UU_31_Tahun_2014/sumber/1389"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1404",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penghargaan atas kesaksian sebagaimana dimaksud pada ayat (1) berupa:",
+                  "rentang_sumber": [
+                    1404,
+                    1413
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1414",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "keringanan penjatuhan pidana; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1414,
+                        1418
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1419",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pembebasan bersyarat, remisi tambahan, dan hak narapidana lain sesuai dengan ketentuan peraturan perundang-undangan bagi Saksi Pelaku yang berstatus narapidana.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1419,
+                        1438
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/1414",
+                    "UU_31_Tahun_2014/sumber/1419"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1439",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Untuk memperoleh penghargaan berupa keringanan penjatuhan pidana sebagaimana dimaksud pada ayat (3) huruf a, LPSK memberikan rekomendasi secara tertulis kepada penuntut umum untuk dimuat dalam tuntutannya kepada hakim.",
+                  "rentang_sumber": [
+                    1439,
+                    1467
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1468",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Untuk memperoleh penghargaan berupa pembebasan bersyarat, remisi tambahan, dan hak narapidana lain sebagaimana dimaksud pada ayat (3) huruf b, LPSK memberikan rekomendasi secara tertulis kepada menteri yang menyelenggarakan urusan pemerintahan di bidang hukum.",
+                  "rentang_sumber": [
+                    1468,
+                    1501
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1319",
+                "UU_31_Tahun_2014/sumber/1336",
+                "UU_31_Tahun_2014/sumber/1404",
+                "UU_31_Tahun_2014/sumber/1439",
+                "UU_31_Tahun_2014/sumber/1468"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1317"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1502",
+          "jenis": "butir_perubahan",
+          "label": "9.",
+          "teks": "Ketentuan Pasal 11 ditambah 1 (satu) ayat, yakni ayat (4) sehingga Pasal 11 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1502,
+            1518
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1519",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "rentang_sumber": [
+                1519,
+                1520
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1521",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK merupakan lembaga yang mandiri.",
+                  "rentang_sumber": [
+                    1521,
+                    1526
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1527",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "LPSK berkedudukan di Ibu Kota Negara Republik Indonesia.",
+                  "rentang_sumber": [
+                    1527,
+                    1535
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1536",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "LPSK mempunyai perwakilan di daerah sesuai dengan keperluan.",
+                  "rentang_sumber": [
+                    1536,
+                    1544
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1545",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Ketentuan mengenai pembentukan, susunan, dan tata kerja perwakilan LPSK di daerah sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Presiden.",
+                  "rentang_sumber": [
+                    1545,
+                    1565
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1521",
+                "UU_31_Tahun_2014/sumber/1527",
+                "UU_31_Tahun_2014/sumber/1536",
+                "UU_31_Tahun_2014/sumber/1545"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1519"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1566",
+          "jenis": "butir_perubahan",
+          "label": "10.",
+          "teks": "Di antara Pasal 12 dan Pasal 13 disisipkan 1 (satu) pasal, yakni Pasal 12A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1566,
+            1584
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1585",
+              "jenis": "pasal",
+              "label": "Pasal 12A",
+              "rentang_sumber": [
+                1585,
+                1586
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1587",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam menyelenggarakan tugas sebagaimana dimaksud dalam Pasal 12, LPSK berwenang:",
+                  "rentang_sumber": [
+                    1587,
+                    1597
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1598",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "meminta keterangan secara lisan dan/atau tertulis dari pemohon dan pihak lain yang terkait dengan permohonan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1598,
+                        1613
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1614",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "menelaah keterangan, surat, dan/atau dokumen yang terkait untuk mendapatkan kebenaran atas permohonan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1614,
+                        1626
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1627",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "meminta salinan atau fotokopi surat dan/atau dokumen terkait yang diperlukan dari instansi manapun untuk memeriksa laporan pemohon sesuai dengan ketentuan peraturan perundang-undangan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1627,
+                        1649
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1650",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "meminta informasi perkembangan kasus dari penegak hukum;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1650,
+                        1657
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1658",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "mengubah identitas terlindung sesuai dengan ketentuan peraturan perundang-undangan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1658,
+                        1666
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1667",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "mengelola rumah aman;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1667,
+                        1670
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1671",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "memindahkan atau merelokasi terlindung ke tempat yang lebih aman;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1671,
+                        1680
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1681",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "melakukan pengamanan dan pengawalan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1681,
+                        1685
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1686",
+                      "jenis": "rincian",
+                      "label": "i.",
+                      "teks": "melakukan pendampingan Saksi dan/atau Korban dalam proses peradilan; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1686,
+                        1695
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1696",
+                      "jenis": "rincian",
+                      "label": "j.",
+                      "teks": "melakukan penilaian ganti rugi dalam pemberian Restitusi dan Kompensasi.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1696,
+                        1705
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/1598",
+                    "UU_31_Tahun_2014/sumber/1614",
+                    "UU_31_Tahun_2014/sumber/1627",
+                    "UU_31_Tahun_2014/sumber/1650",
+                    "UU_31_Tahun_2014/sumber/1658",
+                    "UU_31_Tahun_2014/sumber/1667",
+                    "UU_31_Tahun_2014/sumber/1671",
+                    "UU_31_Tahun_2014/sumber/1681",
+                    "UU_31_Tahun_2014/sumber/1686",
+                    "UU_31_Tahun_2014/sumber/1696"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1706",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal kewenangan LPSK sebagaimana dimaksud pada ayat (1) tidak dipenuhi oleh instansi yang bersangkutan atau pihak lain maka pejabat dari instansi atau pihak lain tersebut dapat dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1706,
+                    1740
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1587",
+                "UU_31_Tahun_2014/sumber/1706"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1585"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1741",
+          "jenis": "butir_perubahan",
+          "label": "11.",
+          "teks": "Ketentuan Pasal 16 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1741,
+            1749
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1750",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "rentang_sumber": [
+                1750,
+                1751
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1752",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pimpinan LPSK terdiri atas 7 (tujuh) orang Anggota LPSK.",
+                  "rentang_sumber": [
+                    1752,
+                    1761
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1762",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pimpinan LPSK sebagaimana dimaksud pada ayat (1) terdiri atas:",
+                  "rentang_sumber": [
+                    1762,
+                    1771
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1772",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "1 (satu) orang Ketua merangkap Anggota LPSK; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1772,
+                        1780
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/1781",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "6 (enam) orang Wakil Ketua masing-masing merangkap sebagai Anggota LPSK.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1781,
+                        1791
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/1772",
+                    "UU_31_Tahun_2014/sumber/1781"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1792",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pimpinan LPSK sebagaimana dimaksud pada ayat (1) bekerja secara kolektif.",
+                  "rentang_sumber": [
+                    1792,
+                    1802
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1752",
+                "UU_31_Tahun_2014/sumber/1762",
+                "UU_31_Tahun_2014/sumber/1792"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1750"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/1803",
+          "jenis": "butir_perubahan",
+          "label": "12.",
+          "teks": "Di antara Pasal 16 dan Pasal 17 disisipkan 4 (empat) pasal, yakni Pasal 16A, Pasal 16B, Pasal 16C, dan Pasal 16D yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1803,
+            1828
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/1829",
+              "jenis": "pasal",
+              "label": "Pasal 16A",
+              "rentang_sumber": [
+                1829,
+                1830
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1831",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Ketua LPSK dipilih dari dan oleh Anggota LPSK.",
+                  "rentang_sumber": [
+                    1831,
+                    1839
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1840",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketua LPSK sebagaimana dimaksud pada ayat (1) merupakan penanggung jawab tertinggi LPSK.",
+                  "rentang_sumber": [
+                    1840,
+                    1852
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1853",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemilihan Ketua LPSK sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan LPSK.",
+                  "rentang_sumber": [
+                    1853,
+                    1871
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1831",
+                "UU_31_Tahun_2014/sumber/1840",
+                "UU_31_Tahun_2014/sumber/1853"
+              ]
+            },
+            {
+              "id": "UU_31_Tahun_2014/sumber/1872",
+              "jenis": "pasal",
+              "label": "Pasal 16B",
+              "rentang_sumber": [
+                1872,
+                1873
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1874",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pimpinan LPSK berhak atas penghasilan, hak lainnya, dan perlindungan keamanan.",
+                  "rentang_sumber": [
+                    1874,
+                    1884
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1885",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan lebih lanjut mengenai penghasilan, hak lainnya, dan perlindungan keamanan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1885,
+                    1904
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1874",
+                "UU_31_Tahun_2014/sumber/1885"
+              ]
+            },
+            {
+              "id": "UU_31_Tahun_2014/sumber/1905",
+              "jenis": "pasal",
+              "label": "Pasal 16C",
+              "rentang_sumber": [
+                1905,
+                1906
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1907",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "LPSK dalam melaksanakan tugas dan wewenangnya dibantu oleh tenaga ahli sesuai dengan kebutuhan organisasi LPSK.",
+                  "rentang_sumber": [
+                    1907,
+                    1922
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1923",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Tenaga ahli sebagaimana dimaksud pada ayat (1) diangkat dan diberhentikan oleh pejabat pembina kepegawaian dengan persetujuan Ketua LPSK.",
+                  "rentang_sumber": [
+                    1923,
+                    1941
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1942",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Tenaga ahli berhak atas penghasilan dan hak lain sesuai dengan ketentuan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1942,
+                    1955
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1956",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Ketentuan lebih lanjut mengenai syarat, tugas, dan tanggung jawab tenaga ahli diatur dengan Peraturan LPSK.",
+                  "rentang_sumber": [
+                    1956,
+                    1971
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1907",
+                "UU_31_Tahun_2014/sumber/1923",
+                "UU_31_Tahun_2014/sumber/1942",
+                "UU_31_Tahun_2014/sumber/1956"
+              ]
+            },
+            {
+              "id": "UU_31_Tahun_2014/sumber/1972",
+              "jenis": "pasal",
+              "label": "Pasal 16D",
+              "rentang_sumber": [
+                1972,
+                1973
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1974",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Untuk memberikan nasihat dan pertimbangan kepada Anggota LPSK dibentuk dewan penasihat.",
+                  "rentang_sumber": [
+                    1974,
+                    1985
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1986",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dewan penasihat sebagaimana dimaksud pada ayat (1) dipilih melalui panitia seleksi.",
+                  "rentang_sumber": [
+                    1986,
+                    1997
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/1998",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Panitia seleksi sebagaimana dimaksud pada ayat (2) dibentuk oleh LPSK yang terdiri atas unsur LPSK, pemerintah, dan masyarakat.",
+                  "rentang_sumber": [
+                    1998,
+                    2016
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2017",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Jumlah anggota dewan penasihat paling banyak 5 (lima) orang dengan mempertimbangkan keterwakilan perempuan.",
+                  "rentang_sumber": [
+                    2017,
+                    2030
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2031",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Masa jabatan anggota dewan penasihat selama 5 (lima) tahun.",
+                  "rentang_sumber": [
+                    2031,
+                    2040
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2041",
+                  "jenis": "ayat",
+                  "label": "(6)",
+                  "teks": "Ketentuan mengenai syarat dan tata cara pengangkatan dan pemberhentian dewan penasihat diatur dalam Peraturan Presiden.",
+                  "rentang_sumber": [
+                    2041,
+                    2056
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/1974",
+                "UU_31_Tahun_2014/sumber/1986",
+                "UU_31_Tahun_2014/sumber/1998",
+                "UU_31_Tahun_2014/sumber/2017",
+                "UU_31_Tahun_2014/sumber/2031",
+                "UU_31_Tahun_2014/sumber/2041"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/1829",
+            "UU_31_Tahun_2014/sumber/1872",
+            "UU_31_Tahun_2014/sumber/1905",
+            "UU_31_Tahun_2014/sumber/1972"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2057",
+          "jenis": "butir_perubahan",
+          "label": "13.",
+          "teks": "Ketentuan Pasal 18 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2057,
+            2065
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2066",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "rentang_sumber": [
+                2066,
+                2067
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2068",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam melaksanakan tugas dan fungsinya, LPSK dibantu oleh sekretariat jenderal yang dipimpin oleh seorang sekretaris jenderal.",
+                  "rentang_sumber": [
+                    2068,
+                    2084
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2085",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam menjalankan tugas dan fungsinya, sekretaris jenderal bertanggung jawab kepada Pimpinan LPSK.",
+                  "rentang_sumber": [
+                    2085,
+                    2097
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2098",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Sekretaris jenderal diangkat dan diberhentikan oleh Presiden.",
+                  "rentang_sumber": [
+                    2098,
+                    2105
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2106",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Syarat dan tata cara pengangkatan dan pemberhentian sekretaris jenderal dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    2106,
+                    2121
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2122",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas, fungsi, dan wewenang sekretaris jenderal diatur dalam Peraturan Presiden.",
+                  "rentang_sumber": [
+                    2122,
+                    2139
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2068",
+                "UU_31_Tahun_2014/sumber/2085",
+                "UU_31_Tahun_2014/sumber/2098",
+                "UU_31_Tahun_2014/sumber/2106",
+                "UU_31_Tahun_2014/sumber/2122"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2066"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2140",
+          "jenis": "butir_perubahan",
+          "label": "14.",
+          "teks": "Ketentuan Pasal 23 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2140,
+            2148
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2149",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "rentang_sumber": [
+                2149,
+                2150
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2151",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota LPSK adalah penyelenggara negara yang diangkat oleh Presiden dengan persetujuan Dewan Perwakilan Rakyat.",
+                  "rentang_sumber": [
+                    2151,
+                    2165
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2166",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Untuk dapat diangkat menjadi anggota LPSK harus memenuhi syarat:",
+                  "rentang_sumber": [
+                    2166,
+                    2175
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2176",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "warga negara Indonesia;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2176,
+                        2179
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2180",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "sehat jasmani dan rohani;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2180,
+                        2184
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2185",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "tidak pernah dijatuhi pidana karena melakukan tindak pidana kejahatan yang ancaman pidananya paling singkat 5 (lima) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2185,
+                        2202
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2203",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "berusia paling rendah 40 (empat puluh) tahun dan paling tinggi 65 (enam puluh lima) tahun pada saat proses pemilihan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2203,
+                        2222
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2223",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "berpendidikan paling rendah S1 (strata 1);",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2223,
+                        2229
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2230",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "berpengalaman di bidang hukum dan hak asasi manusia paling singkat 10 (sepuluh) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2230,
+                        2243
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2244",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "memiliki integritas dan kepribadian yang tidak tercela; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2244,
+                        2252
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2253",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "memiliki nomor pokok wajib pajak.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2253,
+                        2258
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2176",
+                    "UU_31_Tahun_2014/sumber/2180",
+                    "UU_31_Tahun_2014/sumber/2185",
+                    "UU_31_Tahun_2014/sumber/2203",
+                    "UU_31_Tahun_2014/sumber/2223",
+                    "UU_31_Tahun_2014/sumber/2230",
+                    "UU_31_Tahun_2014/sumber/2244",
+                    "UU_31_Tahun_2014/sumber/2253"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2151",
+                "UU_31_Tahun_2014/sumber/2166"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2149"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2259",
+          "jenis": "butir_perubahan",
+          "label": "15.",
+          "teks": "Di antara Pasal 23 dan Pasal 24 disisipkan 1 (satu) pasal, yakni Pasal 23A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2259,
+            2277
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2278",
+              "jenis": "pasal",
+              "label": "Pasal 23A",
+              "rentang_sumber": [
+                2278,
+                2279
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2280",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Sebelum menduduki jabatannya, Anggota LPSK harus mengucapkan sumpah/janji menurut agamanya di hadapan Presiden Republik Indonesia.",
+                  "rentang_sumber": [
+                    2280,
+                    2295
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2296",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Bunyi sumpah/janji sebagaimana dimaksud pada ayat (1) sebagai berikut:",
+                  "rentang_sumber": [
+                    2296,
+                    2305
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2306",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah/Tuhan Yang Maha Esa saya bersumpah/berjanji bahwa saya dalam melaksanakan jabatan ini, langsung atau tidak langsung, dengan menggunakan nama atau cara apapun juga, tidak memberikan atau menjanjikan barang sesuatu kepada siapapun\".",
+                      "rentang_sumber": [
+                        2306,
+                        2337
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2338",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah/Tuhan Yang Maha Esa saya bersumpah/berjanji akan memenuhi kewajiban saya sebagai Anggota LPSK dengan sebaik-baiknya dan seadil-adilnya\".",
+                      "rentang_sumber": [
+                        2338,
+                        2355
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2356",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah/Tuhan Yang Maha Esa saya bersumpah/berjanji bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak sekali-kali akan menerima langsung atau tidak langsung dari siapapun suatu janji atau pemberian\".",
+                      "rentang_sumber": [
+                        2356,
+                        2387
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2388",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah/Tuhan Yang Maha Esa saya bersumpah/berjanji akan memegang teguh Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 serta peraturan perundang-undangan\".",
+                      "rentang_sumber": [
+                        2388,
+                        2409
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2410",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah/Tuhan Yang Maha Esa Saya bersumpah/berjanji akan memelihara kerahasiaan mengenai hal-hal yang diketahui sewaktu memenuhi kewajiban saya\".",
+                      "rentang_sumber": [
+                        2410,
+                        2427
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2306",
+                    "UU_31_Tahun_2014/sumber/2338",
+                    "UU_31_Tahun_2014/sumber/2356",
+                    "UU_31_Tahun_2014/sumber/2388",
+                    "UU_31_Tahun_2014/sumber/2410"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2280",
+                "UU_31_Tahun_2014/sumber/2296"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2278"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2428",
+          "jenis": "butir_perubahan",
+          "label": "16.",
+          "teks": "Di antara Pasal 24 dan Pasal 25 disisipkan 2 (dua) pasal, yakni Pasal 24A dan Pasal 24B yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2428,
+            2449
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2450",
+              "jenis": "pasal",
+              "label": "Pasal 24A",
+              "rentang_sumber": [
+                2450,
+                2451
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2452",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal Anggota LPSK melanggar ketentuan sebagaimana dimaksud dalam Pasal 24 huruf e, dewan penasihat membentuk dewan etik yang bersifat ad hoc.",
+                  "rentang_sumber": [
+                    2452,
+                    2474
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2475",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan mengenai syarat, tata cara, dan jumlah anggota dewan etik diatur dalam Peraturan LPSK.",
+                  "rentang_sumber": [
+                    2475,
+                    2489
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2452",
+                "UU_31_Tahun_2014/sumber/2475"
+              ]
+            },
+            {
+              "id": "UU_31_Tahun_2014/sumber/2490",
+              "jenis": "pasal",
+              "label": "Pasal 24B",
+              "rentang_sumber": [
+                2490,
+                2491
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2492",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal terdapat kekosongan Anggota LPSK, Presiden mengangkat Anggota LPSK pengganti antarwaktu dari calon Anggota LPSK urutan peringkat berikutnya hasil pemilihan Dewan Perwakilan Rakyat.",
+                  "rentang_sumber": [
+                    2492,
+                    2516
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2517",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Masa jabatan Anggota LPSK pengganti antarwaktu adalah sisa masa jabatan Anggota LPSK yang digantikannya.",
+                  "rentang_sumber": [
+                    2517,
+                    2531
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2532",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penggantian Anggota LPSK antarwaktu sebagaimana dimaksud pada ayat (1) tidak dilakukan apabila sisa masa jabatan Anggota LPSK yang diberhentikan kurang dari 1 (satu) tahun.",
+                  "rentang_sumber": [
+                    2532,
+                    2556
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2492",
+                "UU_31_Tahun_2014/sumber/2517",
+                "UU_31_Tahun_2014/sumber/2532"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2450",
+            "UU_31_Tahun_2014/sumber/2490"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2557",
+          "jenis": "butir_perubahan",
+          "label": "17.",
+          "teks": "Ketentuan Pasal 28 diubah dan ditambah 2 (dua) ayat, yakni ayat (2) dan ayat (3) sehingga Pasal 28 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2557,
+            2578
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2579",
+              "jenis": "pasal",
+              "label": "Pasal 28",
+              "rentang_sumber": [
+                2579,
+                2580
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2581",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Perlindungan LPSK terhadap Saksi dan/atau Korban diberikan dengan syarat sebagai berikut:",
+                  "rentang_sumber": [
+                    2581,
+                    2592
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2593",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sifat pentingnya keterangan Saksi dan/atau Korban;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2593,
+                        2599
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2600",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "tingkat Ancaman yang membahayakan Saksi dan/atau Korban;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2600,
+                        2607
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2608",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "hasil analisis tim medis atau psikolog terhadap Saksi dan/atau Korban; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2608,
+                        2619
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2620",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "rekam jejak tindak pidana yang pernah dilakukan oleh Saksi dan/atau Korban.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2620,
+                        2631
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2593",
+                    "UU_31_Tahun_2014/sumber/2600",
+                    "UU_31_Tahun_2014/sumber/2608",
+                    "UU_31_Tahun_2014/sumber/2620"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2632",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Perlindungan LPSK terhadap Saksi Pelaku diberikan dengan syarat sebagai berikut:",
+                  "rentang_sumber": [
+                    2632,
+                    2642
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2643",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "tindak pidana yang akan diungkap merupakan tindak pidana dalam kasus tertentu sesuai dengan keputusan LPSK sebagaimana dimaksud dalam Pasal 5 ayat (2);",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2643,
+                        2665
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2666",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "sifat pentingnya keterangan yang diberikan oleh Saksi Pelaku dalam mengungkap suatu tindak pidana;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2666,
+                        2679
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2680",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "bukan sebagai pelaku utama dalam tindak pidana yang diungkapkannya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2680,
+                        2689
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2690",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "kesediaan mengembalikan aset yang diperoleh dari tindak pidana yang dilakukan dan dinyatakan dalam pernyataan tertulis; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2690,
+                        2706
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2707",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "adanya Ancaman yang nyata atau kekhawatiran akan terjadinya Ancaman, tekanan secara fisik atau psikis terhadap Saksi Pelaku atau Keluarganya jika tindak pidana tersebut diungkap menurut keadaan yang sebenarnya.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2707,
+                        2735
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2643",
+                    "UU_31_Tahun_2014/sumber/2666",
+                    "UU_31_Tahun_2014/sumber/2680",
+                    "UU_31_Tahun_2014/sumber/2690",
+                    "UU_31_Tahun_2014/sumber/2707"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2736",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Perlindungan LPSK terhadap Pelapor dan ahli diberikan dengan syarat sebagai berikut:",
+                  "rentang_sumber": [
+                    2736,
+                    2747
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2748",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sifat pentingnya keterangan Pelapor dan ahli; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2748,
+                        2755
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2756",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "tingkat Ancaman yang membahayakan Pelapor dan ahli.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2756,
+                        2763
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2748",
+                    "UU_31_Tahun_2014/sumber/2756"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2581",
+                "UU_31_Tahun_2014/sumber/2632",
+                "UU_31_Tahun_2014/sumber/2736"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2579"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2764",
+          "jenis": "butir_perubahan",
+          "label": "18.",
+          "teks": "Ketentuan Pasal 29 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2764,
+            2772
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2773",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "rentang_sumber": [
+                2773,
+                2774
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2775",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Tata cara memperoleh Perlindungan sebagaimana dimaksud dalam Pasal 5, yakni sebagai berikut:",
+                  "rentang_sumber": [
+                    2775,
+                    2787
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2788",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "Saksi dan/atau Korban yang bersangkutan, baik atas inisiatif sendiri maupun atas permintaan pejabat yang berwenang, mengajukan permohonan secara tertulis kepada LPSK;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2788,
+                        2809
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2810",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "LPSK segera melakukan pemeriksaan terhadap permohonan sebagaimana dimaksud pada huruf a; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2810,
+                        2822
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2823",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "Keputusan LPSK diberikan secara tertulis paling lambat 7 (tujuh) hari sejak permohonan Perlindungan diajukan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2823,
+                        2837
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2788",
+                    "UU_31_Tahun_2014/sumber/2810",
+                    "UU_31_Tahun_2014/sumber/2823"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2838",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal tertentu LPSK dapat memberikan Perlindungan tanpa diajukan permohonan.",
+                  "rentang_sumber": [
+                    2838,
+                    2848
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2775",
+                "UU_31_Tahun_2014/sumber/2838"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2773"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2849",
+          "jenis": "butir_perubahan",
+          "label": "19.",
+          "teks": "Di antara Pasal 29 dan Pasal 30 disisipkan 1 (satu) pasal, yakni Pasal 29A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2849,
+            2867
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/2868",
+              "jenis": "pasal",
+              "label": "Pasal 29A",
+              "rentang_sumber": [
+                2868,
+                2869
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2870",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Perlindungan LPSK terhadap anak yang menjadi Saksi dan/atau Korban dapat diberikan setelah mendapat izin dari orang tua atau wali.",
+                  "rentang_sumber": [
+                    2870,
+                    2889
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2890",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Izin sebagaimana dimaksud pada ayat (1) tidak diperlukan dalam hal:",
+                  "rentang_sumber": [
+                    2890,
+                    2900
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2901",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "orang tua atau wali diduga sebagai pelaku tindak pidana terhadap anak yang bersangkutan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2901,
+                        2914
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2915",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "orang tua atau wali patut diduga menghalang-halangi anak yang bersangkutan dalam memberikan kesaksian;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2915,
+                        2928
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2929",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "orang tua atau wali tidak cakap menjalankan kewajiban sebagai orang tua atau wali;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2929,
+                        2942
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2943",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "anak tidak memiliki orang tua atau wali; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2943,
+                        2951
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/2952",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "orang tua atau wali anak yang bersangkutan tidak diketahui keberadaannya.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2952,
+                        2962
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/2901",
+                    "UU_31_Tahun_2014/sumber/2915",
+                    "UU_31_Tahun_2014/sumber/2929",
+                    "UU_31_Tahun_2014/sumber/2943",
+                    "UU_31_Tahun_2014/sumber/2952"
+                  ]
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/2963",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Perlindungan LPSK terhadap anak yang menjadi Saksi dan/atau Korban yang tidak memerlukan izin orang tua atau wali sebagaimana dimaksud pada ayat (2), diberikan berdasarkan penetapan Ketua Pengadilan Negeri setempat atas permintaan LPSK.",
+                  "rentang_sumber": [
+                    2963,
+                    2995
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/2870",
+                "UU_31_Tahun_2014/sumber/2890",
+                "UU_31_Tahun_2014/sumber/2963"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/2868"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/2996",
+          "jenis": "butir_perubahan",
+          "label": "20.",
+          "teks": "Di antara Pasal 32 dan Pasal 33 disisipkan 1 (satu) pasal, yakni Pasal 32A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            2996,
+            3014
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3015",
+              "jenis": "pasal",
+              "label": "Pasal 32A",
+              "rentang_sumber": [
+                3015,
+                3016
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3017",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Hak yang diberikan sebagaimana dimaksud dalam Pasal 5 ayat (1) dihentikan jika diketahui bahwa kesaksian, laporan, atau informasi lain diberikan tidak dengan iktikad baik.",
+                  "rentang_sumber": [
+                    3017,
+                    3041
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3042",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal tindak pidana yang dilaporkan atau diungkap oleh Saksi Pelaku dalam pemeriksaan di sidang pengadilan tidak terbukti, tidak menyebabkan batalnya Perlindungan bagi Saksi Pelaku tersebut.",
+                  "rentang_sumber": [
+                    3042,
+                    3068
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/3017",
+                "UU_31_Tahun_2014/sumber/3042"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3015"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3069",
+          "jenis": "butir_perubahan",
+          "label": "21.",
+          "teks": "Ketentuan Pasal 37 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3069,
+            3077
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3078",
+              "jenis": "pasal",
+              "label": "Pasal 37",
+              "rentang_sumber": [
+                3078,
+                3079
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3080",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Setiap Orang yang memaksakan kehendaknya dengan menggunakan kekerasan atau cara tertentu, yang menyebabkan Saksi dan/atau Korban tidak memperoleh Perlindungan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a, huruf i, huruf j, huruf k, atau huruf l sehingga Saksi dan/atau Korban tidak memberikan kesaksiannya pada setiap tahap pemeriksaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan pidana denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).",
+                  "rentang_sumber": [
+                    3080,
+                    3147
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3148",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Setiap Orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga menimbulkan luka berat pada Saksi dan/atau Korban, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).",
+                  "rentang_sumber": [
+                    3148,
+                    3186
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3187",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Setiap Orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga mengakibatkan matinya Saksi dan/atau Korban, dipidana dengan pidana penjara paling lama seumur hidup dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).",
+                  "rentang_sumber": [
+                    3187,
+                    3222
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/3080",
+                "UU_31_Tahun_2014/sumber/3148",
+                "UU_31_Tahun_2014/sumber/3187"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3078"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3223",
+          "jenis": "butir_perubahan",
+          "label": "22.",
+          "teks": "Ketentuan Pasal 38 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3223,
+            3231
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3232",
+              "jenis": "pasal",
+              "label": "Pasal 38",
+              "teks": "Setiap Orang yang menghalang-halangi Saksi dan/atau Korban secara melawan hukum sehingga Saksi dan/atau Korban tidak memperoleh Perlindungan atau bantuan, sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a, huruf i, huruf j, huruf k, huruf l, huruf p, Pasal 6 ayat (1), Pasal 7 ayat (1), atau Pasal 7A ayat (1), dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).",
+              "rentang_sumber": [
+                3232,
+                3303
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3232"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3304",
+          "jenis": "butir_perubahan",
+          "label": "23.",
+          "teks": "Ketentuan Pasal 39 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3304,
+            3312
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3313",
+              "jenis": "pasal",
+              "label": "Pasal 39",
+              "teks": "Setiap Orang yang menyebabkan Saksi dan/atau Korban atau Keluarganya kehilangan pekerjaan karena Saksi dan/atau Korban tersebut memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).",
+              "rentang_sumber": [
+                3313,
+                3356
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3313"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3357",
+          "jenis": "butir_perubahan",
+          "label": "24.",
+          "teks": "Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3357,
+            3365
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3366",
+              "jenis": "pasal",
+              "label": "Pasal 40",
+              "teks": "Setiap Orang yang menyebabkan dirugikannya atau dikuranginya hak Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 5 ayat (1), Pasal 6 ayat (1), Pasal 7 ayat (1), atau Pasal 7A ayat (1) karena Saksi dan/atau Korban memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak Rp100.000.000,00 (seratus juta rupiah).",
+              "rentang_sumber": [
+                3366,
+                3427
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3366"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3428",
+          "jenis": "butir_perubahan",
+          "label": "25.",
+          "teks": "Ketentuan Pasal 41 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3428,
+            3436
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3437",
+              "jenis": "pasal",
+              "label": "Pasal 41",
+              "teks": "Setiap Orang yang secara melawan hukum memberitahukan keberadaan Saksi dan/atau Korban yang sedang dilindungi dalam suatu tempat kediaman sementara atau tempat kediaman baru sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf k dan huruf l dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).",
+              "rentang_sumber": [
+                3437,
+                3492
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3437"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3493",
+          "jenis": "butir_perubahan",
+          "label": "26.",
+          "teks": "Di antara Pasal 42 dan Pasal 43 disisipkan 1 (satu) pasal, yakni Pasal 42A yang berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3493,
+            3511
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3512",
+              "jenis": "pasal",
+              "label": "Pasal 42A",
+              "rentang_sumber": [
+                3512,
+                3513
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3514",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 37 sampai dengan Pasal 41 dilakukan oleh korporasi maka penyidikan, penuntutan, dan pemidanaan dilakukan terhadap korporasi dan/atau pengurusnya.",
+                  "rentang_sumber": [
+                    3514,
+                    3540
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3541",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Selain pidana penjara dan pidana denda terhadap pengurusnya, pidana yang dapat dijatuhkan terhadap korporasi berupa pidana denda dengan pemberatan 3 (tiga) kali dari pidana denda sebagaimana dimaksud dalam Pasal 37 sampai dengan Pasal 41.",
+                  "rentang_sumber": [
+                    3541,
+                    3575
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3576",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Selain pidana denda sebagaimana dimaksud pada ayat (2), korporasi dapat dijatuhi pidana tambahan berupa:",
+                  "rentang_sumber": [
+                    3576,
+                    3590
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/3591",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pencabutan izin usaha;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3591,
+                        3594
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/3595",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pencabutan status badan hukum; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3595,
+                        3600
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_31_Tahun_2014/sumber/3601",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pemecatan pengurus.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3601,
+                        3603
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_31_Tahun_2014/sumber/3591",
+                    "UU_31_Tahun_2014/sumber/3595",
+                    "UU_31_Tahun_2014/sumber/3601"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/3514",
+                "UU_31_Tahun_2014/sumber/3541",
+                "UU_31_Tahun_2014/sumber/3576"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3512"
+          ]
+        },
+        {
+          "id": "UU_31_Tahun_2014/sumber/3604",
+          "jenis": "butir_perubahan",
+          "label": "27.",
+          "teks": "Ketentuan Pasal 43 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            3604,
+            3612
+          ],
+          "kutipan": [
+            {
+              "id": "UU_31_Tahun_2014/sumber/3613",
+              "jenis": "pasal",
+              "label": "Pasal 43",
+              "rentang_sumber": [
+                3613,
+                3614
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3615",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal terpidana tidak mampu membayar pidana denda sebagaimana dimaksud dalam Pasal 37 sampai dengan Pasal 42, pidana denda tersebut diganti dengan pidana penjara paling lama 3 (tiga) tahun.",
+                  "rentang_sumber": [
+                    3615,
+                    3644
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_31_Tahun_2014/sumber/3645",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pidana penjara sebagai pengganti pidana denda sebagaimana dimaksud pada ayat (1) dicantumkan dalam amar putusan hakim.",
+                  "rentang_sumber": [
+                    3645,
+                    3661
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_31_Tahun_2014/sumber/3615",
+                "UU_31_Tahun_2014/sumber/3645"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_31_Tahun_2014/sumber/3613"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_31_Tahun_2014/sumber/252",
+        "UU_31_Tahun_2014/sumber/283",
+        "UU_31_Tahun_2014/sumber/581",
+        "UU_31_Tahun_2014/sumber/792",
+        "UU_31_Tahun_2014/sumber/864",
+        "UU_31_Tahun_2014/sumber/968",
+        "UU_31_Tahun_2014/sumber/1155",
+        "UU_31_Tahun_2014/sumber/1205",
+        "UU_31_Tahun_2014/sumber/1298",
+        "UU_31_Tahun_2014/sumber/1502",
+        "UU_31_Tahun_2014/sumber/1566",
+        "UU_31_Tahun_2014/sumber/1741",
+        "UU_31_Tahun_2014/sumber/1803",
+        "UU_31_Tahun_2014/sumber/2057",
+        "UU_31_Tahun_2014/sumber/2140",
+        "UU_31_Tahun_2014/sumber/2259",
+        "UU_31_Tahun_2014/sumber/2428",
+        "UU_31_Tahun_2014/sumber/2557",
+        "UU_31_Tahun_2014/sumber/2764",
+        "UU_31_Tahun_2014/sumber/2849",
+        "UU_31_Tahun_2014/sumber/2996",
+        "UU_31_Tahun_2014/sumber/3069",
+        "UU_31_Tahun_2014/sumber/3223",
+        "UU_31_Tahun_2014/sumber/3304",
+        "UU_31_Tahun_2014/sumber/3357",
+        "UU_31_Tahun_2014/sumber/3428",
+        "UU_31_Tahun_2014/sumber/3493",
+        "UU_31_Tahun_2014/sumber/3604"
+      ]
+    },
+    {
+      "id": "UU_31_Tahun_2014/sumber/3662",
+      "jenis": "pasal",
+      "label": "Pasal II",
+      "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+      "rentang_sumber": [
+        3662,
+        3670
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/3671",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          3671,
+          3685
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/3686",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 17 Oktober 2014",
+        "rentang_sumber": [
+          3686,
+          3693
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/3702",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 17 Oktober 2014",
+        "rentang_sumber": [
+          3702,
+          3709
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_31_Tahun_2014/sumber/3742",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          3742,
+          3743
+        ],
+        "anak": [
+          {
+            "id": "UU_31_Tahun_2014/sumber/3744",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Lembaga Perlindungan Saksi dan Korban yang dibentuk berdasarkan Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban, memiliki peranan yang sangat penting dalam rangka penegakan hukum dan penanganan pelanggaran hak asasi manusia. Perkembangan sistem peradilan pidana saat ini, tidak saja berorientasi kepada pelaku, tetapi juga berorientasi kepada kepentingan Saksi dan Korban. Oleh karena itu, kelembagaan LPSK harus dikembangkan dan diperkuat agar dalam menjalankan tugas, fungsi, dan kewenangannya dapat sinergis dengan tugas, fungsi, dan kewenangan lembaga penegak hukum yang berada dalam sistem peradilan pidana.",
+            "rentang_sumber": [
+              3744,
+              3827
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/3828",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Keberadaan Saksi dan Korban merupakan hal yang sangat menentukan dalam pengungkapan tindak pidana pada proses peradilan pidana. Oleh karena itu, terhadap Saksi dan Korban diberikan Perlindungan pada semua tahap proses peradilan pidana. Ketentuan mengenai subjek hukum yang dilindungi dalam Undang-Undang ini diperluas selaras dengan perkembangan hukum di masyarakat.",
+            "rentang_sumber": [
+              3828,
+              3875
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/3876",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Selain Saksi dan Korban, ada pihak lain yang juga memiliki kontribusi besar untuk mengungkap tindak pidana tertentu, yaitu Saksi Pelaku (justice collaborator), Pelapor (whistle-blower), dan ahli, termasuk pula orang yang dapat memberikan keterangan yang berhubungan dengan suatu perkara pidana meskipun tidak ia dengar sendiri, tidak ia lihat sendiri, dan tidak ia alami sendiri, sepanjang keterangan orang itu berhubungan dengan tindak pidana, sehingga terhadap mereka perlu diberikan Perlindungan. Tindak pidana tertentu tersebut di atas yakni tindak pidana pelanggaraan hak asasi manusia yang berat, tindak pidana korupsi, tindak pidana pencucian uang, tindak pidana terorisme, tindak pidana perdagangan orang, tindak pidana narkotika, tindak pidana psikotropika, tindak pidana seksual terhadap anak, dan tindak pidana lain yang mengakibatkan posisi Saksi dan/atau Korban dihadapkan pada situasi yang sangat membahayakan jiwanya.",
+            "rentang_sumber": [
+              3876,
+              3999
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4000",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dari pengembangan substansi di atas, tampak beberapa kelemahan yang cukup signifikan dalam pelaksanaan Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban, khususnya mengenai:",
+            "rentang_sumber": [
+              4000,
+              4024
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4025",
+            "jenis": "penjelasan_rincian",
+            "label": "a.",
+            "teks": "kelembagaan yang belum memadai untuk mendukung tugas dan fungsi LPSK dalam memberikan Perlindungan terhadap Saksi dan Korban;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4025,
+              4042
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4043",
+            "jenis": "penjelasan_rincian",
+            "label": "b.",
+            "teks": "keterbatasan kewenangan yang menyangkut substansi penjabaran dari tugas dan fungsi LPSK yang berimplikasi pada kualitas pemberian layanan Perlindungan Saksi, Korban, Saksi Pelaku, Pelapor, dan ahli;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4043,
+              4068
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4069",
+            "jenis": "penjelasan_rincian",
+            "label": "c.",
+            "teks": "koordinasi antarlembaga dalam pelaksanaan pemberian Kompensasi dan Restitusi; dan",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4069,
+              4078
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4079",
+            "jenis": "penjelasan_rincian",
+            "label": "d.",
+            "teks": "Perlindungan terhadap anak yang berhadapan dengan hukum.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4079,
+              4086
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4087",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dari kelemahan tersebut, diperlukan perubahan pengaturan tentang perlindungan saksi dan korban dalam Undang-Undang tentang Perubahan atas Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban, yang mengatur antara lain:",
+            "rentang_sumber": [
+              4087,
+              4116
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4117",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "penguatan kelembagaan LPSK, antara lain peningkatan sekretariat menjadi sekretariat jenderal dan pembentukan dewan penasihat;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4117,
+              4131
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4132",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "penguatan kewenangan LPSK;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4132,
+              4135
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4136",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "perluasan subjek perlindungan;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4136,
+              4139
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4140",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "perluasan pelayanan perlindungan terhadap Korban;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4140,
+              4145
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4146",
+            "jenis": "penjelasan_rincian",
+            "label": "5.",
+            "teks": "peningkatan kerja sama dan koordinasi antarlembaga;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4146,
+              4152
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4153",
+            "jenis": "penjelasan_rincian",
+            "label": "6.",
+            "teks": "pemberian penghargaan dan penanganan khusus yang diberikan terhadap Saksi Pelaku;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4153,
+              4163
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4164",
+            "jenis": "penjelasan_rincian",
+            "label": "7.",
+            "teks": "mekanisme penggantian Anggota LPSK antarwaktu;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4164,
+              4169
+            ]
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4170",
+            "jenis": "penjelasan_rincian",
+            "label": "8.",
+            "teks": "perubahan ketentuan pidana, termasuk tindak pidana yang dilakukan oleh korporasi.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4170,
+              4180
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_31_Tahun_2014/sumber/3744",
+          "UU_31_Tahun_2014/sumber/3828",
+          "UU_31_Tahun_2014/sumber/3876",
+          "UU_31_Tahun_2014/sumber/4000",
+          "UU_31_Tahun_2014/sumber/4025",
+          "UU_31_Tahun_2014/sumber/4043",
+          "UU_31_Tahun_2014/sumber/4069",
+          "UU_31_Tahun_2014/sumber/4079",
+          "UU_31_Tahun_2014/sumber/4087",
+          "UU_31_Tahun_2014/sumber/4117",
+          "UU_31_Tahun_2014/sumber/4132",
+          "UU_31_Tahun_2014/sumber/4136",
+          "UU_31_Tahun_2014/sumber/4140",
+          "UU_31_Tahun_2014/sumber/4146",
+          "UU_31_Tahun_2014/sumber/4153",
+          "UU_31_Tahun_2014/sumber/4164",
+          "UU_31_Tahun_2014/sumber/4170"
+        ]
+      },
+      {
+        "id": "UU_31_Tahun_2014/sumber/4181",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          4181,
+          4184
+        ],
+        "anak": [
+          {
+            "id": "UU_31_Tahun_2014/sumber/4185",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal I",
+            "rentang_sumber": [
+              4185,
+              4186
+            ],
+            "anak": [
+              {
+                "id": "UU_31_Tahun_2014/sumber/4187",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 1",
+                "rentang_sumber": [
+                  4187,
+                  4188
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4189",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 1",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4189,
+                      4192
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/292"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4189"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4193",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 2",
+                "rentang_sumber": [
+                  4193,
+                  4194
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4195",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 5",
+                    "rentang_sumber": [
+                      4195,
+                      4196
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4197",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4197,
+                          4198
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4199",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4199,
+                              4202
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4203",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4203,
+                              4206
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4207",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4207,
+                              4210
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4211",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Hak ini diberikan kepada Saksi dan Korban yang tidak menguasai bahasa Indonesia.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4211,
+                              4224
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4225",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf e",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4225,
+                              4228
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4229",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf f",
+                            "teks": "Yang dimaksud dengan \"informasi\" adalah dalam bentuk keterangan lisan dan tertulis.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4229,
+                              4241
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4242",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf g",
+                            "teks": "Yang dimaksud dengan \"informasi\" adalah dalam bentuk keterangan lisan dan tertulis.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4242,
+                              4254
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4255",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf h",
+                            "teks": "Yang dimaksud dengan \"informasi\" adalah dalam bentuk keterangan lisan atau tertulis.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4255,
+                              4267
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4268",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf i",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4268,
+                              4271
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4272",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf j",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4272,
+                              4275
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4276",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf k",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4276,
+                              4279
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4280",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf l",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4280,
+                              4283
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4284",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf m",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4284,
+                              4287
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4288",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf n",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4288,
+                              4291
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4292",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf o",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4292,
+                              4295
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4296",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf p",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4296,
+                              4299
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_31_Tahun_2014/sumber/4199",
+                          "UU_31_Tahun_2014/sumber/4203",
+                          "UU_31_Tahun_2014/sumber/4207",
+                          "UU_31_Tahun_2014/sumber/4211",
+                          "UU_31_Tahun_2014/sumber/4225",
+                          "UU_31_Tahun_2014/sumber/4229",
+                          "UU_31_Tahun_2014/sumber/4242",
+                          "UU_31_Tahun_2014/sumber/4255",
+                          "UU_31_Tahun_2014/sumber/4268",
+                          "UU_31_Tahun_2014/sumber/4272",
+                          "UU_31_Tahun_2014/sumber/4276",
+                          "UU_31_Tahun_2014/sumber/4280",
+                          "UU_31_Tahun_2014/sumber/4284",
+                          "UU_31_Tahun_2014/sumber/4288",
+                          "UU_31_Tahun_2014/sumber/4292",
+                          "UU_31_Tahun_2014/sumber/4296"
+                        ]
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4300",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Yang dimaksud dengan \"tindak pidana dalam kasus tertentu\" antara lain, tindak pidana pelanggaran hak asasi manusia yang berat, tindak pidana korupsi, tindak pidana pencucian uang, tindak pidana terorisme, tindak pidana perdagangan orang, tindak pidana narkotika, tindak pidana psikotropika, tindak pidana seksual terhadap anak, dan tindak pidana lain yang mengakibatkan posisi Saksi dan/atau Korban dihadapkan pada situasi yang sangat membahayakan jiwanya.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4300,
+                          4361
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4362",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Yang dimaksud dengan “ahli” adalah orang yang memiliki keahlian di bidang tertentu yang diperlukan untuk membuat terang suatu perkara pidana guna kepentingan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4362,
+                          4392
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4197",
+                      "UU_31_Tahun_2014/sumber/4300",
+                      "UU_31_Tahun_2014/sumber/4362"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/590"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4195"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4393",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 3",
+                "rentang_sumber": [
+                  4393,
+                  4394
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4395",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 6",
+                    "rentang_sumber": [
+                      4395,
+                      4396
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4397",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4397,
+                          4398
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4399",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Yang dimaksud dengan \"bantuan medis\" adalah bantuan yang diberikan untuk memulihkan kesehatan fisik Korban, termasuk melakukan pengurusan dalam hal Korban meninggal dunia misalnya pengurusan jenazah hingga pemakaman.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4399,
+                              4427
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4428",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Yang dimaksud dengan \"rehabilitasi psikososial\" adalah semua bentuk pelayanan dan bantuan psikologis serta sosial yang ditujukan untuk membantu meringankan, melindungi, dan memulihkan kondisi fisik, psikologis, sosial, dan spiritual Korban sehingga mampu menjalankan fungsi sosialnya kembali secara wajar, antara lain LPSK berupaya melakukan peningkatan kualitas hidup Korban dengan melakukan kerja sama dengan instansi terkait yang berwenang berupa bantuan pemenuhan sandang, pangan, papan, bantuan memperoleh pekerjaan, atau bantuan kelangsungan pendidikan.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4428,
+                              4497
+                            ],
+                            "dikutip": true,
+                            "anak": [
+                              {
+                                "id": "UU_31_Tahun_2014/sumber/4498",
+                                "jenis": "penjelasan_paragraf",
+                                "teks": "Yang dimaksud dengan \"rehabilitasi psikologis\" adalah bantuan yang diberikan oleh psikolog kepada Korban yang menderita trauma atau masalah kejiwaan lainnya untuk memulihkan kembali kondisi kejiwaan Korban.",
+                                "rentang_sumber": [
+                                  4498,
+                                  4523
+                                ],
+                                "dikutip": true
+                              }
+                            ],
+                            "urutan_anak": [
+                              "UU_31_Tahun_2014/sumber/4498"
+                            ]
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_31_Tahun_2014/sumber/4399",
+                          "UU_31_Tahun_2014/sumber/4428"
+                        ]
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4524",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4524,
+                          4527
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4397",
+                      "UU_31_Tahun_2014/sumber/4524"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/801"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4395"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4528",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 4",
+                "rentang_sumber": [
+                  4528,
+                  4529
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4530",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 7",
+                    "rentang_sumber": [
+                      4530,
+                      4531
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4532",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4532,
+                          4535
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4536",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Pengajuan Kompensasi oleh Keluarga dilakukan jika Korban meninggal dunia, hilang, tidak cakap hukum, atau tidak mampu secara fisik.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4536,
+                          4555
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4556",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Pendanaan yang diperlukan untuk pembayaran Kompensasi dibebankan pada anggaran LPSK.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4556,
+                          4567
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4568",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (4)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4568,
+                          4571
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4532",
+                      "UU_31_Tahun_2014/sumber/4536",
+                      "UU_31_Tahun_2014/sumber/4556",
+                      "UU_31_Tahun_2014/sumber/4568"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/873"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4530"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4572",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 5",
+                "rentang_sumber": [
+                  4572,
+                  4573
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4574",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 7A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4574,
+                      4577
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/990"
+                  },
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4578",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 7B",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4578,
+                      4581
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1129"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4574",
+                  "UU_31_Tahun_2014/sumber/4578"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4582",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 6",
+                "rentang_sumber": [
+                  4582,
+                  4583
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4584",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 8",
+                    "rentang_sumber": [
+                      4584,
+                      4585
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4586",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4586,
+                          4589
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4590",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Yang dimaksud dengan \"keadaan tertentu\" adalah keadaan darurat yang ditetapkan dengan Keputusan LPSK.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4590,
+                          4604
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4586",
+                      "UU_31_Tahun_2014/sumber/4590"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/1164"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4584"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4605",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 7",
+                "rentang_sumber": [
+                  4605,
+                  4606
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4607",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 10",
+                    "rentang_sumber": [
+                      4607,
+                      4608
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4609",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud dengan \"memberikan kesaksian tidak dengan iktikad baik\" antara lain memberikan keterangan palsu, sumpah palsu, dan permufakatan jahat.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4609,
+                          4629
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4630",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4630,
+                          4633
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4609",
+                      "UU_31_Tahun_2014/sumber/4630"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/1214"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4607"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4634",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 8",
+                "rentang_sumber": [
+                  4634,
+                  4635
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4636",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 10A",
+                    "rentang_sumber": [
+                      4636,
+                      4637
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4638",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4638,
+                          4641
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4642",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4642,
+                          4645
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4646",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4646,
+                          4647
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4648",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Yang dimaksud dengan \"keringanan penjatuhan pidana\" mencakup pidana percobaan, pidana bersyarat khusus, atau penjatuhan pidana yang paling ringan di antara terdakwa lainnya.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4648,
+                              4671
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4672",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4672,
+                              4675
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_31_Tahun_2014/sumber/4648",
+                          "UU_31_Tahun_2014/sumber/4672"
+                        ]
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4676",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (4)",
+                        "teks": "Dalam ketentuan ini, hakim memperhatikan dengan sungguh-sungguh rekomendasi dari LPSK yang dimuat dalam tuntutan penuntut umum.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4676,
+                          4693
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4694",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (5)",
+                        "teks": "Dalam ketentuan ini, menteri yang menyelenggarakan urusan pemerintahan di bidang hukum menjalankan dengan sungguh-sungguh rekomendasi LPSK.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4694,
+                          4711
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4638",
+                      "UU_31_Tahun_2014/sumber/4642",
+                      "UU_31_Tahun_2014/sumber/4646",
+                      "UU_31_Tahun_2014/sumber/4676",
+                      "UU_31_Tahun_2014/sumber/4694"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/1317"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4636"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4712",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 9",
+                "rentang_sumber": [
+                  4712,
+                  4713
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4714",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 11",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4714,
+                      4717
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1519"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4714"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4718",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 10",
+                "rentang_sumber": [
+                  4718,
+                  4719
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4720",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 12A",
+                    "rentang_sumber": [
+                      4720,
+                      4721
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4722",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4722,
+                          4723
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4724",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Yang dimaksud dengan \"pihak lain yang terkait\" antara lain penegak hukum, Keluarga Saksi dan/atau Keluarga Korban, dan pelaku.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4724,
+                              4743
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4744",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4744,
+                              4747
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4748",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4748,
+                              4751
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4752",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4752,
+                              4755
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4756",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf e",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4756,
+                              4759
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4760",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf f",
+                            "teks": "Yang dimaksud dengan \"rumah aman\" adalah tempat kediaman sementara atau tempat kediaman baru yang dirahasiakan sesuai dengan standar yang ditentukan oleh LPSK.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4760,
+                              4783
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4784",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf g",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4784,
+                              4787
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4788",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf h",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4788,
+                              4791
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4792",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf i",
+                            "teks": "Pendampingan dilakukan antara lain melalui pemantauan dan pengawasan terhadap pemenuhan hak Saksi dan/atau Korban dalam proses peradilan.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4792,
+                              4810
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_31_Tahun_2014/sumber/4811",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf j",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              4811,
+                              4814
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_31_Tahun_2014/sumber/4724",
+                          "UU_31_Tahun_2014/sumber/4744",
+                          "UU_31_Tahun_2014/sumber/4748",
+                          "UU_31_Tahun_2014/sumber/4752",
+                          "UU_31_Tahun_2014/sumber/4756",
+                          "UU_31_Tahun_2014/sumber/4760",
+                          "UU_31_Tahun_2014/sumber/4784",
+                          "UU_31_Tahun_2014/sumber/4788",
+                          "UU_31_Tahun_2014/sumber/4792",
+                          "UU_31_Tahun_2014/sumber/4811"
+                        ]
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4815",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Yang dimaksud dengan \"ketentuan peraturan perundang-undangan\" antara lain peraturan perundang-undangan di bidang pelayanan publik.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4815,
+                          4830
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4722",
+                      "UU_31_Tahun_2014/sumber/4815"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/1585"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4720"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4831",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 11",
+                "rentang_sumber": [
+                  4831,
+                  4832
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4833",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 16",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4833,
+                      4836
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1750"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4833"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4837",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 12",
+                "rentang_sumber": [
+                  4837,
+                  4838
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4839",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 16A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4839,
+                      4842
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1829"
+                  },
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4843",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 16B",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4843,
+                      4846
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1872"
+                  },
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4847",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 16C",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4847,
+                      4850
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1905"
+                  },
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4851",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 16D",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4851,
+                      4854
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/1972"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4839",
+                  "UU_31_Tahun_2014/sumber/4843",
+                  "UU_31_Tahun_2014/sumber/4847",
+                  "UU_31_Tahun_2014/sumber/4851"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4855",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 13",
+                "rentang_sumber": [
+                  4855,
+                  4856
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4857",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 18",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4857,
+                      4860
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2066"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4857"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4861",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 14",
+                "rentang_sumber": [
+                  4861,
+                  4862
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4863",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 23",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4863,
+                      4866
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2149"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4863"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4867",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 15",
+                "rentang_sumber": [
+                  4867,
+                  4868
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4869",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 23A",
+                    "teks": "Pengucapan sumpah/janji disesuaikan dengan agama dan keyakinan masing-masing.",
+                    "rentang_sumber": [
+                      4869,
+                      4878
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2278"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4869"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4879",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 16",
+                "rentang_sumber": [
+                  4879,
+                  4880
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4881",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 24A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4881,
+                      4884
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2450"
+                  },
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4885",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 24B",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4885,
+                      4888
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2490"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4881",
+                  "UU_31_Tahun_2014/sumber/4885"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4889",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 17",
+                "rentang_sumber": [
+                  4889,
+                  4890
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4891",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 28",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4891,
+                      4894
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2579"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4891"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4895",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 18",
+                "rentang_sumber": [
+                  4895,
+                  4896
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4897",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 29",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4897,
+                      4900
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2773"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4897"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4901",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 19",
+                "rentang_sumber": [
+                  4901,
+                  4902
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4903",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 29A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4903,
+                      4906
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/2868"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4903"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4907",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 20",
+                "rentang_sumber": [
+                  4907,
+                  4908
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4909",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 32A",
+                    "rentang_sumber": [
+                      4909,
+                      4910
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4911",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud “tidak dengan iktikad baik” antara lain memberikan keterangan palsu, sumpah palsu, dan permufakatan jahat.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4911,
+                          4928
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_31_Tahun_2014/sumber/4929",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          4929,
+                          4932
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_31_Tahun_2014/sumber/4911",
+                      "UU_31_Tahun_2014/sumber/4929"
+                    ],
+                    "rujukan": "UU_31_Tahun_2014/sumber/3015"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4909"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4933",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 21",
+                "rentang_sumber": [
+                  4933,
+                  4934
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4935",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4935,
+                      4938
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3078"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4935"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4939",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 22",
+                "rentang_sumber": [
+                  4939,
+                  4940
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4941",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 38",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4941,
+                      4944
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3232"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4941"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4945",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 23",
+                "rentang_sumber": [
+                  4945,
+                  4946
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4947",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 39",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4947,
+                      4950
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3313"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4947"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4951",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 24",
+                "rentang_sumber": [
+                  4951,
+                  4952
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4953",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 40",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4953,
+                      4956
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3366"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4953"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4957",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 25",
+                "rentang_sumber": [
+                  4957,
+                  4958
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4959",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 41",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4959,
+                      4962
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3437"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4959"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4963",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 26",
+                "rentang_sumber": [
+                  4963,
+                  4964
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4965",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 42A",
+                    "teks": "Yang dimaksud dengan “korporasi” adalah kumpulan orang dan/atau kekayaan yang terorganisasi, baik yang berbadan hukum maupun yang tidak berbadan hukum.",
+                    "rentang_sumber": [
+                      4965,
+                      4986
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3512"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4965"
+                ]
+              },
+              {
+                "id": "UU_31_Tahun_2014/sumber/4987",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 27",
+                "rentang_sumber": [
+                  4987,
+                  4988
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_31_Tahun_2014/sumber/4989",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 43",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      4989,
+                      4992
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_31_Tahun_2014/sumber/3613"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_31_Tahun_2014/sumber/4989"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_31_Tahun_2014/sumber/4187",
+              "UU_31_Tahun_2014/sumber/4193",
+              "UU_31_Tahun_2014/sumber/4393",
+              "UU_31_Tahun_2014/sumber/4528",
+              "UU_31_Tahun_2014/sumber/4572",
+              "UU_31_Tahun_2014/sumber/4582",
+              "UU_31_Tahun_2014/sumber/4605",
+              "UU_31_Tahun_2014/sumber/4634",
+              "UU_31_Tahun_2014/sumber/4712",
+              "UU_31_Tahun_2014/sumber/4718",
+              "UU_31_Tahun_2014/sumber/4831",
+              "UU_31_Tahun_2014/sumber/4837",
+              "UU_31_Tahun_2014/sumber/4855",
+              "UU_31_Tahun_2014/sumber/4861",
+              "UU_31_Tahun_2014/sumber/4867",
+              "UU_31_Tahun_2014/sumber/4879",
+              "UU_31_Tahun_2014/sumber/4889",
+              "UU_31_Tahun_2014/sumber/4895",
+              "UU_31_Tahun_2014/sumber/4901",
+              "UU_31_Tahun_2014/sumber/4907",
+              "UU_31_Tahun_2014/sumber/4933",
+              "UU_31_Tahun_2014/sumber/4939",
+              "UU_31_Tahun_2014/sumber/4945",
+              "UU_31_Tahun_2014/sumber/4951",
+              "UU_31_Tahun_2014/sumber/4957",
+              "UU_31_Tahun_2014/sumber/4963",
+              "UU_31_Tahun_2014/sumber/4987"
+            ],
+            "rujukan": "UU_31_Tahun_2014/sumber/250"
+          },
+          {
+            "id": "UU_31_Tahun_2014/sumber/4993",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal II",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4993,
+              4996
+            ],
+            "rujukan": "UU_31_Tahun_2014/sumber/3662"
+          }
+        ],
+        "urutan_anak": [
+          "UU_31_Tahun_2014/sumber/4185",
+          "UU_31_Tahun_2014/sumber/4993"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 31 TAHUN 2014 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN",
+    "id_judul": "UU_31_Tahun_2014/sumber/3720"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_31_Tahun_2014/sumber/1",
+    "UU_31_Tahun_2014/sumber/21",
+    "UU_31_Tahun_2014/sumber/30",
+    "UU_31_Tahun_2014/sumber/31",
+    "UU_31_Tahun_2014/sumber/66",
+    "UU_31_Tahun_2014/sumber/93",
+    "UU_31_Tahun_2014/sumber/115",
+    "UU_31_Tahun_2014/sumber/145",
+    "UU_31_Tahun_2014/sumber/146",
+    "UU_31_Tahun_2014/sumber/171",
+    "UU_31_Tahun_2014/sumber/196",
+    "UU_31_Tahun_2014/sumber/222",
+    "UU_31_Tahun_2014/sumber/234",
+    "UU_31_Tahun_2014/sumber/235",
+    "UU_31_Tahun_2014/sumber/250",
+    "UU_31_Tahun_2014/sumber/3662",
+    "UU_31_Tahun_2014/sumber/3671",
+    "UU_31_Tahun_2014/sumber/3686",
+    "UU_31_Tahun_2014/sumber/3694",
+    "UU_31_Tahun_2014/sumber/3702",
+    "UU_31_Tahun_2014/sumber/3710",
+    "UU_31_Tahun_2014/sumber/3720",
+    "UU_31_Tahun_2014/sumber/3742",
+    "UU_31_Tahun_2014/sumber/4181"
+  ]
+}

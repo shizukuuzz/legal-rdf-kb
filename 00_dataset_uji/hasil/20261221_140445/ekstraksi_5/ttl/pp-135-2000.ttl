@@ -1,0 +1,1497 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penanggung Pajak adalah orang pribadi atau badan yang bertanggung jawab atas pembayaran pajak, termasuk wakil yang menjalankan hak dan memenuhi kewajiban Wajib Pajak menurut ketentuan peraturan perundang-undangan perpajakan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Barang adalah tiap benda atau hak yang dapat dijadikan objek sita."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Pemblokiran adalah tindakan pengamanan harta kekayaan milik Penanggung Pajak yang tersimpan pada bank dengan tujuan agar terhadap harta kekayaan dimaksud tidak terdapat perubahan apapun, selain penambahan jumlah atau nilai."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Penyitaan adalah tindakan Jurusita Pajak untuk menguasai barang Penanggung Pajak, guna dijadikan jaminan untuk melunasi Utang pajak menurut peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Hari adalah hari kalender."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pejabat adalah pejabat yang berwenang mengangkat dan memberhentikan Jurusita Pajak, menerbitkan Surat Perintah Penagihan Seketika dan Sekaligus, Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Surat Pencabutan Sita, Pengumuman Lelang, Surat Penentuan Harga Limit, Pembatalan Lelang, Surat Perintah Penyanderaan dan surat lain yang diperlukan untuk penagihan pajak sehubungan dengan Penanggung Pajak tidak melunasi sebagian atau seluruh utang pajak menurut undang-undang dan peraturan daerah."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Jurusita Pajak adalah pelaksana tindakan penagihan pajak yang meliputi penagihan seketika dan sekaligus, pemberitahuan Surat Paksa, penyitaan dan penyanderaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Penagihan Pajak adalah serangkaian tindakan agar Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak dengan menegur atau memperingatkan, melaksanakan penagihan seketika dan sekaligus, memberitahukan Surat Paksa, mengusulkan pencegahan, melaksanakan penyitaan, melaksanakan penyanderaan, menjual barang yang telah disita."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Utang Pajak adalah pajak yang masih harus dibayar termasuk sanksi administrasi berupa bunga, denda atau kenaikan yang tercantum dalam surat ketetapan pajak atau surat sejenisnya berdasarkan ketentuan peraturan perundang-undangan perpajakan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Biaya Penagihan Pajak adalah biaya pelaksanaan Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Pengumuman Lelang, Pembatalan Lelang, Jasa Penilai dan biaya lainnya sehubungan dengan penagihan pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Surat Paksa adalah surat perintah membayar utang pajak dan Biaya Penagihan Pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Surat Perintah Melaksanakan Penyitaan adalah surat perintah yang diterbitkan oleh Pejabat untuk melaksanakan penyitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Objek Sita adalah barang Penanggung Pajak yang dapat dijadikan jaminan utang pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penempelan segel sita dilaksanakan dengan memperhatikan jenis, sifat dan bentuk barang sitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "kata \" DISITA\";"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "nomor dan tanggal Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "larangan untuk memindahtangankan, memindahkan hak, meminjamkan, merusak barang yang disita."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pencabutan sita sebagaimana dimaksud dalam ayat (1) dilaksanakan berdasarkan Surat Pencabutan Sita yang diterbitkan oleh Pejabat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Surat Pencabutan Sita sekaligus berfungsi sebagai pencabutan Berita Acara Pelaksanaan Sita disampaikan oleh Jurusita Pajak kepada Penanggung Pajak dan instansi yang terkait, diikuti dengan pengembalian penguasaan barang yang disita kepada Penanggung Pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "deposito berjangka, tabungan, saldo rekening koran, giro atau yang dipersamakan dengan itu dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada bank yang bersangkutan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "surat berharga berupa obligasi, saham atau sejenisnya baik yang diperdagangkan maupun yang tidak diperdagangkan di bursa efek dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait yang sekaligus berfungsi sebagai pembatalan Berita Acara Pengalihan Hak Atas Surat Berharga tersebut;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "piutang dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak yang berutang yang sekaligus berfungsi sebagai pembatalan Berita Acara Persetujuan Pengalihan Hak Menagih Piutang;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "penyertaan modal pada perusahaan lain dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait serta membuat Akte Pembatalan Pengalihan Hak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "memindahkan hak, memindahtangankan, menyewakan, meminjamkan, menyembunyikan, menghilangkan, atau merusak barang yang telah disita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membebani barang tidak bergerak yang telah disita dengan hak tanggungan untuk pelunasan utang tertentu;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membebani barang bergerak yang telah disita dengan fidusia atau diagunkan untuk pelunasan utang tertentu; dan atau"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "merusak, mencabut, atau menghilangkan segel sita atau salinan Berita Acara Pelaksanaan Sita yang telah ditempel pada barang sitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-b>,
+        <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-c>,
+        <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-d>,
+        <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-e>,
+        <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-f> ;
+    odh:merujukPeraturan data:uu-19-1997,
+        data:uu-19-2000 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pihak-pihak yang terkait dengan pelaksanaan penyitaan atas barang-barang sebagaimana dimaksud dalam Pasal 25 ayat (3) huruf b, huruf c, huruf d, huruf e dan huruf f Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, wajib membantu pelaksanaan penyitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Setiap orang dilarang dengan sengaja untuk tidak menuruti perintah atau permintaan yang dilakukan menurut undang-undang, atau dengan sengaja mencegah, menghalang-halangi atau menggagalkan tindakan penagihan pajak yang dilakukan oleh Juru Sita Pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Apabila utang pajak dan atau biaya penagihan pajak tidak dilunasi setelah dilaksanakan penyitaan, Pejabat berwenang melaksanakan penjualan secara lelang atau tidak secara lelang, maupun menggunakan atau memindahbukukan barang yang disita untuk pelunasan utang pajak dan atau biaya penagihan pajak dimaksud."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pengumuman Lelang sebagaimana dimaksud dalam ayat (2), dilaksanakan paling cepat setelah lewat jangka waktu 14 (empat belas) hari terhitung sejak penyitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Apabila hasil lelang sudah mencapai jumlah yang cukup untuk melunasi biaya penagihan pajak dan utang pajak, maka pelaksanaan lelang dihentikan dan sisa barang serta kelebihan uang hasil lelang dikembalikan oleh Pejabat kepada Penanggung Pajak paling lambat 3 (tiga) hari setelah pelaksanaan lelang."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Penanggung Pajak dapat melunasi utang pajak dan biaya yang timbul dalam rangka penagihan pajak selama barang yang telah disita belum dijual, digunakan atau dipindahbukukan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "secara lelang, 1% (satu persen) dari pokok lelang."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "tidak secara lelang, 1% (satu persen) dari hasil penjualan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-1>,
+        <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Biaya penagihan pajak sebagaimana dimaksud dalam ayat (1) dan tambahan biaya penagihan pajak sebagaimana dimaksud dalam ayat (2) merupakan Penerimaan Negara Bukan Pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Tata cara pengelolaan dan penggunaan biaya penagihan pajak dan tambahan biaya penagihan pajak diatur sesuai dengan peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-iii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur dengan Keputusan Menteri Keuangan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan oleh Jurusita Pajak berdasarkan Surat Perintah Melaksanakan Penyitaan yang diterbitkan oleh Pejabat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penyitaan dilaksanakan apabila utang pajak tidak dilunasi dalam jangka waktu 2 (dua) kali 24 (dua puluh empat) jam terhitung sejak tanggal Surat Paksa diberitahukan kepada Penanggung Pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "barang bergerak termasuk mobil, perhiasan, uang tunai, dan deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu, obligasi, saham, atau surat berharga lainnya, piutang, dan penyertaan modal pada perusahaan lain; dan atau"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "barang tidak bergerak termasuk tanah, bangunan, dan kapal dengan isi kotor tertentu."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Terhadap Penanggung Pajak Orang Pribadi penyitaan dapat dilaksanakan atas barang milik pribadi yang bersangkutan, isteri, dan anak yang masih dalam tanggungan, kecuali dikehendaki secara tertulis oleh suami atau isteri berdasarkan perjanjian pemisahan harta dan penghasilan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Terhadap Penanggung Pajak Badan penyitaan dapat dilaksanakan atas barang milik perusahaan, pengurus, kepala perwakilan, kepala cabang, penanggung jawab, pemilik modal, baik di tempat kedudukan yang bersangkutan, di tempat tinggal mereka maupun di tempat lain."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Penyitaan dilaksanakan dengan mendahulukan barang bergerak kecuali dalam keadaan tertentu dapat dilaksanakan langsung terhadap barang tidak bergerak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Urutan barang bergerak dan atau barang tidak bergerak yang disita ditentukan oleh Jurusita Pajak dengan memperhatikan jumlah utang pajak dan biaya penagihan pajak, kemudahan penjualan atau pencairannya."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "memperlihatkan kartu tanda pengenal Jurusita Pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "memperlihatkan Surat Perintah Melaksanakan Penyitaan; dan"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "memberitahukan tentang maksud dan tujuan penyitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Setiap melaksanakan penyitaan Jurusita Pajak harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dalam hal Penanggung Pajak menolak untuk menandatangani Berita Acara Pelaksanaan Sita, Jurusita Pajak harus mencantumkan penolakan tersebut dalam Berita Acara Pelaksanaan Sita, dan Berita Acara Pelaksanaan Sita tersebut ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Penyitaan tetap dapat dilaksanakan walaupun Penanggung Pajak tidak hadir, sepanjang salah seorang saksi sebagaimana dimaksud dalam ayat (1) berasal dari Pemerintah Daerah setempat, sekurang-kurangnya setingkat Sekretaris Kelurahan atau Sekretaris Desa."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Dalam hal pelaksanaan penyitaan tidak dihadiri oleh Penanggung Pajak, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-7> a odh:Ayat ;
+    rdfs:label "(7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Salinan Berita Acara Pelaksanaan Sita dapat ditempelkan pada barang bergerak dan atau barang tidak bergerak yang disita, atau di tempat barang bergerak dan atau barang tidak bergerak yang disita berada, atau di tempat-tempat umum."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Penanggung Pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Kepolisian untuk barang bergerak yang kepemilikannya terdaftar;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Badan Pertanahan Nasional, untuk tanah yang kepemilikannya sudah terdaftar;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Pemerintah Daerah dan Pengadilan Negeri setempat, untuk tanah yang kepemilikannya belum terdaftar;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Direktorat Jenderal Perhubungan Laut, untuk kapal."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "membuat rincian tentang jenis, jumlah dan harga perhiasan yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pelaksanaan Sita."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "menghitung terlebih dahulu uang tunai yang disita dan membuat rinciannya dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "menyimpan uang tunai yang telah disita dalam tempat penyimpanan yang selanjutnya ditempeli dengan segel sita dan kemudian menitipkannya pada Penanggung Pajak atau menitipkannya pada bank."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Pejabat mengajukan permintaan pemblokiran kepada bank disertai dengan penyampaian Salinan Surat Paksa dan Surat Perintah Melaksanakan Penyitaan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bank wajib memblokir seketika setelah menerima permintaan pemblokiran dari Pejabat dan membuat berita acara pemblokiran serta menyampaikan salinannya kepada Pejabat dan Penanggung Pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "dalam hal Penanggung Pajak tidak memberikan kuasa kepada bank sebagaimana dimaksud dalam huruf c, Pejabat meminta Bank Indonesia melalui Menteri Keuangan untuk memerintahkan bank untuk memberitahukan saldo kekayaan Penanggung Pajak yang tersimpan pada bank yang dimaksud;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "setelah saldo kekayaan yang tersimpan pada bank diketahui, Jurusita Pajak melaksanakan penyitaan dan membuat Berita Acara Pelaksanaan Sita, dan menyampaikan salinan Berita Acara Pelaksanaan Sita kepada Penanggung Pajak dan bank yang bersangkutan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "Pejabat mengajukan permintaan pencabutan pemblokiran kepada bank setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap kekayaan Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-b> ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Berdasarkan perintah tertulis dari Ketua Badan Pengawas Pasar Modal sebagaimana dimaksud pada huruf b, Kustodian melakukan pemblokiran;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Dalam hal permintaan pemblokiran tersebut disertai dengan permintaan keterangan tentang Rekening Efek pada Kustodian, maka permintaan tertulis dari Direktur Jenderal Pajak harus memuat nama Pejabat yang berwenang mendapat keterangan tersebut;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Kustodian yang melakukan pemblokiran dan memberikan keterangan tentang Rekening Efek Pemegang Rekening membuat Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan tersebut disampaikan kepada Direktur Jenderal Pajak dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Pemegang Rekening sebagai Penanggung Pajak, selambat-lambatnya 2 (dua) hari kerja setelah pemblokiran dan pemberian keterangan tersebut dilakukan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "Jurusita Pajak melaksanakan penyitaan atas Efek dan atau dana dalam Rekening Efek pada Kustodian segera setelah menerima Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "Jurusita Pajak yang melakukan penyitaan harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "Dalam hal Penanggung Pajak tidak hadir, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "Berita Acara Pelaksanaan Sita disampaikan kepada Penanggung Pajak, dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Kustodian;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak kepada Kustodian, setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-l> a odh:Rincian ;
+    rdfs:label "l."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "l"^^xsd:string ;
+    odh:teks "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-m> a odh:Rincian ;
+    rdfs:label "m."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "m"^^xsd:string ;
+    odh:teks "Efek yang diperdagangkan di bursa yang telah disita, dijual di bursa melalui Perantara Pedagang Efek Anggota Bursa atas permintaan Pejabat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melakukan inventarisasi dan membuat rincian tentang jenis, jumlah dan nilai nominal atau perkiraan nilai lainnya dari surat berharga yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pengalihan Hak Surat Berharga atas nama dari Penanggung Pajak kepada Pejabat."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melakukan inventarisasi dan membuat rincian tentang jenis dan jumlah piutang yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membuat Berita Acara Persetujuan Pengalihan Hak Menagih Piutang dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada Penanggung Pajak dan pihak yang berkewajiban membayar utang."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melakukan inventarisasi dan membuat rincian tentang jumlah penyertaan modal pada perusahaan lain dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membuat Berita Acara Pelaksanaan Sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membuat Akte Persetujuan Pengalihan Hak Penyertaan Modal pada perusahaan lain dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada perusahaan tempat penyertaan modal."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-8> a odh:Ayat ;
+    rdfs:label "(8)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Tata cara pemblokiran diatur dengan Keputusan Menteri Keuangan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks """Penyitaan terhadap barang yang telah disita oleh Kejaksaan atau Kepolisian sebagai barang bukti dalam
+kasus pidana, baru dapat dilaksanakan setelah barang bukti tersebut dikembalikan kepada Penanggung Pajak."""@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan sampai dengan jumlah nilai barang yang disita diperkirakan cukup untuk melunasi utang pajak dan biaya penagihan pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "barang bergerak yang telah disita dapat dititipkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "barang tidak bergerak pengawasannya diserahkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita tersebut."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Tempat lain yang dapat digunakan sebagai tempat penitipan barang yang telah disita sebagaimana dimaksud dalam ayat (1) adalah Kantor Pegadaian, bank, Kantor Pos atau tempat lain yang ditetapkan oleh Menteri Keuangan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "nilai barang yang disita nilainya tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak; atau"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "hasil lelang barang yang telah disita tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 5 ayat (1) dan Pasal 20 ayat (2) Undang Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-19-1997,
+        data:uu-19-2000 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 42, Tambahan Lembaran Negara Nomor 3686) sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 129, Tambahan Lembaran Negara Nomor 3987);"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/konsiderans/butir-u1> a odh:ButirKonsiderans ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-24> ;
+    odh:merujukPeraturan data:uu-19-1997,
+        data:uu-19-2000 ;
+    odh:teks "bahwa dalam rangka melaksanakan ketentuan Pasal 24 Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, perlu menetapkan Peraturan Pemerintah tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PERATURAN PEMERINTAH TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/penutup> ;
+    odh:halamanSumber 12 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/batang-tubuh> ;
+    odh:halamanSumber 1 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Atas barang yang disita dapat ditempeli atau diberi segel sita."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pencabutan sita dilaksanakan apabila Penanggung Pajak telah melunasi biaya penagihan pajak dan utang pajak atau berdasarkan putusan pengadilan atau berdasarkan putusan badan peradilan pajak atau ditetapkan lain oleh Menteri Keuangan atau Gubernur atau Bupati/Walikota."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penjualan secara lelang dilakukan melalui Kantor Lelang dan dilaksanakan paling cepat setelah jangka waktu 14 (empat belas) hari terhitung sejak Pengumuman Lelang;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Besarnya biaya penagihan pajak adalah Rp.50.000,00 (lima puluh ribu rupiah) untuk setiap pemberitahuan Surat Paksa dan Rp100.000,00 (seratus ribu rupiah) untuk setiap pelaksanaan Surat Perintah Melaksanakan Penyitaan."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-iii> ;
+    odh:halamanSumber 11 ;
+    odh:merujukPeraturan data:pp-3-1998 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 3 Tahun 1998 tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa (lembaran Negara Republik Indonesia Tahun 1998 Nomor 5, Tambahan Lembaran Negara Nomor 3725) dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-iii> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Januari 2001."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penyitaan dilaksanakan oleh Jurusita Pajak dengan disaksikan oleh sekurang-kurangnya 2 (dua) orang yang telah dewasa, penduduk Indonesia, dikenal oleh Jurusita Pajak dan dapat dipercaya."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Jurusita Pajak setelah menerima berita acara pemblokiran dari bank memerintahkan Penanggung Pajak untuk memberi kuasa kepada bank agar memberitahukan saldo kekayaannya yang tersimpan pada bank tersebut kepada Jurusita Pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Pemblokiran Rekening Efek pada Kustodian dilakukan berdasarkan permintaan tertulis dari Direktur Jenderal Pajak atau Pejabat yang ditunjuknya kepada Ketua Badan Pengawas Pasar"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-a> ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Berdasarkan permintaan Direktur Jenderal Pajak atau Pejabat yang ditunjuknya sebagaimana dimaksud pada huruf a, Ketua Badan Pengawas Pasar Modal dapat menyampaikan perintah tertulis kepada Kustodian untuk melakukan pemblokiran terhadap Rekening Efek Penanggung Pajak;"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Barang yang telah disita dititipkan kepada Penanggung Pajak, kecuali apabila menurut pertimbangan Jurusita Pajak barang sitaan tersebut perlu disimpan di kantor Pejabat atau di tempat lain."@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 247"@id ;
+    odh:nomorPenempatan "247"^^xsd:string ;
+    odh:tahunPenempatan 2000 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-19> ;
+    odh:caraMulaiBerlaku "pada tanggal 1 Januari 2001"@id ;
+    odh:tanggal "2001-01-01"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-135-2000/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "ABDURRAHMAN WAHID"^^xsd:string ;
+    odh:teks """Ditetapkan di Jakarta
+pada tanggal 2000
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+ABDURRAHMAN WAHID"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/pp-135-2000/penutup> ;
+    odh:jabatanPejabat "SEKRETARIS NEGARA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "DJOHAN EFFENDI"^^xsd:string ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal
+SEKRETARIS NEGARA REPUBLIK INDONESIA,
+ttd.
+DJOHAN EFFENDI"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-24> a odh:UnitRujukan ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari data:uu-19-1997 ;
+    odh:nomor "24"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25> a odh:UnitRujukan ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari data:uu-19-1997 ;
+    odh:nomor "25"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-b> a odh:UnitRujukan ;
+    rdfs:label "huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> ;
+    odh:nomor "b"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-c> a odh:UnitRujukan ;
+    rdfs:label "huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> ;
+    odh:nomor "c"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-d> a odh:UnitRujukan ;
+    rdfs:label "huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> ;
+    odh:nomor "d"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-e> a odh:UnitRujukan ;
+    rdfs:label "huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> ;
+    odh:nomor "e"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3/rincian-f> a odh:UnitRujukan ;
+    rdfs:label "huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> ;
+    odh:nomor "f"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-2> a odh:UnitRujukan ;
+    rdfs:label "ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-20> ;
+    odh:nomor "2"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> a odh:UnitRujukan ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "5"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-5> ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Barang milik Penanggung Pajak yang dapat disita adalah barang yang berada di tempat tinggal, tempat usaha, tempat kedudukan, atau di tempat lain termasuk yang penguasaannya berada di tangan pihak lain atau yang dijaminkan sebagai pelunasan utang tertentu yang dapat berupa:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penyitaan terhadap perhiasan emas, permata dan sejenisnya dilaksanakan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam hal penyitaan tidak dihadiri oleh Penanggung Pajak:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Penyitaan tambahan dapat dilaksanakan apabila:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+data:pp-3-1998 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 3 Tahun 1998"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 1998 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:pp-135-2000 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Segel sita sebagaimana dimaksud dalam ayat (1) memuat sekurang-kurangnya:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Besarnya tambahan biaya penagihan pajak yang dibayar oleh Penanggung Pajak dalam hal barang yang telah disita dijual adalah sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam melaksanakan penyitaan, Jurusita Pajak harus:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penyitaan terhadap uang tunai termasuk mata uang asing dilaksanakan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang tidak diperdagangkan di bursa efek dilaksanakan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Penyitaan terhadap piutang dilaksanakan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7> a odh:Ayat ;
+    rdfs:label "(7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Penyitaan terhadap penyertaan modal pada perusahaan lain yang tidak ada surat sahamnya dilaksanakan sebagi berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/penutup> a odh:Penutup ;
+    odh:bagianDari data:pp-135-2000 ;
+    odh:halamanSumber 12 ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pencabutan sita terhadap :"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Penanggung Pajak dilarang:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 15 .
+
+data:uu-19-2000 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 19 Tahun 2000"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "19"^^xsd:string ;
+    odh:tahun 2000 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8> a odh:Ayat ;
+    rdfs:label "(8)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Salinan Berita Acara Pelaksanaan Sita disampaikan kepada:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:pp-135-2000 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25/ayat-3> a odh:UnitRujukan ;
+    rdfs:label "ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-19-1997/pasal-25> ;
+    odh:nomor "3"^^xsd:string .
+
+data:uu-19-1997 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 19 Tahun 1997"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "19"^^xsd:string ;
+    odh:tahun 1997 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Penyitaan terhadap kekayaan Penanggung Pajak yang disimpan di bank berupa deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu dilaksanakan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/bab-i> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Peraturan Pemerintah ini yang dimaksud dengan:"@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang diperdagangkan di bursa efek dilaksanakan sebagai berikut:"@id ;
+    odh:teksPenutup """Modal dengan menyebutkan nama Pemegang Rekening atau nomor Pemegang Rekening sebagai Penanggung Pajak, sebab dan alasan perlunya pemblokiran tersebut dilakukan;
+Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran;"""@id ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II PELAKSANAAN PENYITAAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/pp-135-2000/batang-tubuh> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "PELAKSANAAN PENYITAAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:pp-135-2000 ;
+    odh:urutan 2 .
+
+data:pp-135-2000 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 135 Tahun 2000"@id ;
+    odh:berdasarkan data:uu-19-1997,
+        data:uu-19-2000,
+        data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/pp-135-2000/penempatan/lembaran-negara> ;
+    odh:idSumber "PP_135_Tahun_2000"^^xsd:string ;
+    odh:judul "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 135 TAHUN 2000 TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA"@id ;
+    odh:ketentuanPencabutan <http://www.semanticweb.org/odh/data/pp-135-2000/pasal-18> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/pp-135-2000/peristiwa/pengundangan> ;
+    odh:mencabut data:pp-3-1998 ;
+    odh:nomor "135"^^xsd:string ;
+    odh:tahun 2000 ;
+    odh:tentang "TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA"@id .
+

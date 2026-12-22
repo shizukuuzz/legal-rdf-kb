@@ -1,0 +1,23 @@
+## OWL API 3.4.3 DLExpressivityChecker
+### a) kosakata_odh.ttl apa adanya (RDFS murni)
+DL expressivity = AL(D)
+constructs = [AL, (D)]
+axioms=295 logical=93 classes=65 objProp=18 dataProp=15 annProp=42 individuals=0
+{AnnotationAssertion=102, AnnotationPropertyDomain=31, DataPropertyRange=15, Declaration=61, ObjectPropertyRange=18, SubAnnotationPropertyOf=8, SubClassOf=60}
+### b) kosakata_bertipe.ttl (properti diberi tipe OWL menurut rdfs:range; ketik.py)
+DL expressivity = ALH(D)
+constructs = [AL, H, (D)]
+axioms=329 logical=132 classes=65 objProp=21 dataProp=24 annProp=5 individuals=0
+{AnnotationAssertion=99, DataPropertyDomain=18, DataPropertyRange=15, Declaration=98, ObjectPropertyDomain=13, ObjectPropertyRange=18, SubClassOf=60, SubDataPropertyOf=4, SubObjectPropertyOf=4}
+### c) b + gabungan.ttl (ABox 50 dokumen)
+DL expressivity = ALH(D)
+constructs = [AL, H, (D)]
+axioms=329 logical=132 classes=65 objProp=21 dataProp=24 annProp=5 individuals=0
+{AnnotationAssertion=99, DataPropertyDomain=18, DataPropertyRange=15, Declaration=98, ObjectPropertyDomain=13, ObjectPropertyRange=18, SubClassOf=60, SubDataPropertyOf=4, SubObjectPropertyOf=4}
+axioms=80276 logical=9908 classes=48 objProp=0 dataProp=0 annProp=35 individuals=9908
+{AnnotationAssertion=70368, ClassAssertion=9908}
+### d) kosakata_bertipe.ttl + gabungan.ttl digabung dalam SATU ontologi (deklarasi properti berlaku untuk ABox)
+DL expressivity = ALH(D)
+constructs = [AL, H, (D)]
+axioms=80605 logical=71046 classes=65 objProp=21 dataProp=24 annProp=5 individuals=9908
+{AnnotationAssertion=9461, ClassAssertion=9908, DataPropertyAssertion=36840, DataPropertyDomain=18, DataPropertyRange=15, Declaration=98, ObjectPropertyAssertion=24166, ObjectPropertyDomain=13, ObjectPropertyRange=18, SubClassOf=60, SubDataPropertyOf=4, SubObjectPropertyOf=4}

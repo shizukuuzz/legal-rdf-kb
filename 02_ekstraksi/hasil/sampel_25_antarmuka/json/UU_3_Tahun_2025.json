@@ -1,0 +1,3380 @@
+{
+ "id": "UU_3_Tahun_2025",
+ "meta": {
+  "id": "UU_3_Tahun_2025",
+  "jenis": "UU",
+  "nomor": "3",
+  "tahun": "2025",
+  "jumlah_halaman": "19",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "3",
+  "tahun": 2025,
+  "tentang": "PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa tujuan nasional Indonesia adalah untuk melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut serta melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa pertahanan negara adalah segala usaha untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah Negara Kesatuan Republik Indonesia, dan keselamatan segenap bangsa dari ancaman militer serta ancaman bersenjata terhadap keutuhan bangsa dan negara;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa Tentara Nasional Indonesia sebagai alat pertahanan Negara Kesatuan Republik Indonesia, bertugas melaksanakan kebijakan pertahanan negara untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah, melindungi keselamatan bangsa, menjalankan operasi militer untuk perang dan operasi militer selain perang, serta ikut secara aktif dalam tugas memelihara perdamaian dunia;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa Tentara Nasional Indonesia dibangun dan dikembangkan secara profesional sesuai kepentingan politik negara, mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan, dengan dukungan anggaran belanja negara yang dikelola secara transparan dan akuntabel;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "e",
+      "label": "e.",
+      "judul": null,
+      "teks": [
+       "bahwa beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu disesuaikan dengan perkembangan organisasi dan kelembagaan serta peraturan perundang-undangan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-e",
+      "urutan": 5
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "f",
+      "label": "f.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, dan huruf e, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-f",
+      "urutan": 6
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 20, Pasal 21, Pasal 30 ayat (2), ayat (3), dan ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4169);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan Bersama",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+     "dan",
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439) diubah sebagai berikut:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Ketentuan ayat (2) Pasal 3 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "3",
+          "label": "Pasal 3",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Dalam pengerahan dan penggunaan kekuatan militer, TNI berkedudukan di bawah Presiden."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Kebijakan dan strategi pertahanan serta dukungan administrasi yang berkaitan dengan aspek perencanaan strategis TNI, berada di dalam koordinasi Kementerian Pertahanan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "7",
+          "label": "Pasal 7",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Tugas pokok TNI adalah menegakkan kedaulatan Negara, mempertahankan keutuhan Wilayah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, serta melindungi segenap bangsa dan seluruh tumpah darah Indonesia dari Ancaman dan gangguan terhadap keutuhan bangsa dan Negara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Tugas pokok sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "operasi militer untuk perang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "operasi militer selain perang, yaitu untuk:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "1",
+                "label": "1.",
+                "judul": null,
+                "teks": [
+                 "mengatasi gerakan separatis bersenjata;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-1",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "2",
+                "label": "2.",
+                "judul": null,
+                "teks": [
+                 "mengatasi pemberontakan bersenjata;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-2",
+                "urutan": 2
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "3",
+                "label": "3.",
+                "judul": null,
+                "teks": [
+                 "mengatasi aksi terorisme;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-3",
+                "urutan": 3
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "4",
+                "label": "4.",
+                "judul": null,
+                "teks": [
+                 "mengamankan Wilayah perbatasan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-4",
+                "urutan": 4
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "5",
+                "label": "5.",
+                "judul": null,
+                "teks": [
+                 "mengamankan objek vital nasional yang bersifat strategis;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-5",
+                "urutan": 5
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "6",
+                "label": "6.",
+                "judul": null,
+                "teks": [
+                 "melaksanakan tugas perdamaian dunia sesuai dengan kebijakan politik luar negeri;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-6",
+                "urutan": 6
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "7",
+                "label": "7.",
+                "judul": null,
+                "teks": [
+                 "mengamankan Presiden dan Wakil Presiden beserta keluarganya;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-7",
+                "urutan": 7
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "8",
+                "label": "8.",
+                "judul": null,
+                "teks": [
+                 "memberdayakan Wilayah pertahanan dan kekuatan pendukungnya secara dini sesuai dengan sistem pertahanan semesta;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 3,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-8",
+                "urutan": 8
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "9",
+                "label": "9.",
+                "judul": null,
+                "teks": [
+                 "membantu tugas pemerintahan di daerah;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-9",
+                "urutan": 9
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "10",
+                "label": "10.",
+                "judul": null,
+                "teks": [
+                 "membantu Kepolisian Negara Republik Indonesia dalam rangka tugas keamanan dan ketertiban masyarakat yang diatur dalam Undang-Undang;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-10",
+                "urutan": 10
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "11",
+                "label": "11.",
+                "judul": null,
+                "teks": [
+                 "membantu mengamankan tamu negara setingkat kepala negara dan perwakilan pemerintah asing yang sedang berada di Indonesia;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-11",
+                "urutan": 11
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "12",
+                "label": "12.",
+                "judul": null,
+                "teks": [
+                 "membantu menanggulangi akibat bencana alam, pengungsian, dan pemberian bantuan kemanusiaan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-12",
+                "urutan": 12
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "13",
+                "label": "13.",
+                "judul": null,
+                "teks": [
+                 "membantu pencarian dan pertolongan dalam kecelakaan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-13",
+                "urutan": 13
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "14",
+                "label": "14.",
+                "judul": null,
+                "teks": [
+                 "membantu Pemerintah dalam pengamanan pelayaran dan penerbangan terhadap pembajakan, perompakan, dan penyelundupan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-14",
+                "urutan": 14
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "15",
+                "label": "15.",
+                "judul": null,
+                "teks": [
+                 "membantu dalam upaya menanggulangi Ancaman pertahanan siber; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-15",
+                "urutan": 15
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "16",
+                "label": "16.",
+                "judul": null,
+                "teks": [
+                 "membantu dalam melindungi dan menyelamatkan Warga Negara serta kepentingan nasional di luar negeri."
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 4,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-16",
+                "urutan": 16
+               }
+              ],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Pelaksanaan operasi militer untuk perang sebagaimana dimaksud pada ayat (2) huruf a dilaksanakan berdasarkan kebijakan dan keputusan politik Negara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Pelaksanaan operasi militer selain perang sebagaimana dimaksud pada ayat (2) huruf b diatur lebih lanjut dengan Peraturan Pemerintah atau Peraturan Presiden, kecuali untuk ayat (2) huruf b angka 10."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "8",
+          "label": "Pasal 8",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Angkatan Darat bertugas:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI matra darat di bidang pertahanan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI dalam menjaga Wilayah pertahanan di darat termasuk perbatasan dengan negara lain;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra darat; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "melaksanakan pemberdayaan Wilayah pertahanan di darat."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tugas Angkatan Darat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 9 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "9",
+          "label": "Pasal 9",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Angkatan Laut bertugas:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI matra laut di bidang pertahanan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "menegakkan hukum dan menjaga keamanan di Wilayah laut sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas diplomasi Angkatan Laut dalam rangka mendukung kebijakan politik luar negeri yang ditetapkan oleh Pemerintah;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra laut; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "melaksanakan pemberdayaan Wilayah pertahanan laut."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-e",
+              "urutan": 5
+             }
+            ],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tugas Angkatan Laut sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "5",
+      "label": "5.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "10",
+          "label": "Pasal 10",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Angkatan Udara bertugas:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI matra udara di bidang pertahanan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "menegakkan hukum dan menjaga keamanan di ruang udara sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra udara; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "melaksanakan pemberdayaan Wilayah pertahanan udara."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tugas Angkatan Udara sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "6",
+      "label": "6.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 47 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "47",
+          "label": "Pasal 47",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Prajurit dapat menduduki jabatan pada kementerian/lembaga yang membidangi koordinator bidang politik dan keamanan negara, pertahanan negara termasuk dewan pertahanan nasional, kesekretariatan negara yang menangani urusan kesekretariatan presiden dan kesekretariatan militer presiden, intelijen negara, siber dan/atau sandi negara, lembaga ketahanan nasional, pencarian dan pertolongan, narkotika nasional, pengelola perbatasan, penanggulangan bencana, penanggulangan terorisme, keamanan laut, Kejaksaan Republik Indonesia, dan Mahkamah Agung."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Selain menduduki jabatan pada kementerian/lembaga sebagaimana dimaksud pada ayat (1), Prajurit dapat menduduki jabatan sipil lain setelah mengundurkan diri atau pensiun dari dinas aktif keprajuritan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) didasarkan atas permintaan pimpinan kementerian/lembaga serta tunduk pada ketentuan administrasi yang berlaku dalam lingkungan kementerian dan lembaga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Pengangkatan dan pemberhentian jabatan tertentu bagi Prajurit sebagaimana dimaksud pada ayat (1) dilakukan sesuai kebutuhan organisasi kementerian dan lembaga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Pembinaan karir Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Panglima melalui koordinasi dengan pimpinan kementerian dan lembaga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai Prajurit yang menduduki jabatan tertentu pada kementerian dan lembaga sebagaimana dimaksud pada ayat (1), ayat (3), dan ayat (4) diatur dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-6",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "7",
+      "label": "7.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 53 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "53",
+          "label": "Pasal 53",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Prajurit melaksanakan dinas keprajuritan sampai dengan batas usia pensiun."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Batas usia pensiun Prajurit sebagaimana dimaksud pada ayat (1) diatur dengan ketentuan sebagai berikut:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "bintara dan tamtama paling tinggi 55 (lima puluh lima) tahun;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "perwira sampai dengan pangkat kolonel paling tinggi 58 (lima puluh delapan) tahun;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "perwira tinggi bintang 1 (satu) paling tinggi 60 (enam puluh) tahun;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "perwira tinggi bintang 2 (dua) paling tinggi 61 (enam puluh satu) tahun; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "perwira tinggi bintang 3 (tiga) paling tinggi 62 (enam puluh dua) tahun."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-e",
+              "urutan": 5
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Khusus bagi Prajurit yang menduduki jabatan fungsional dapat melaksanakan masa dinas keprajuritan yang ditetapkan dengan peraturan perundang-undangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Khusus untuk perwira tinggi bintang 4 (empat), batas usia pensiun paling tinggi 63 (enam puluh tiga) tahun dan dapat diperpanjang maksimal 2 (dua) kali sesuai dengan kebutuhan yang ditetapkan dengan Keputusan Presiden."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Ketentuan mengenai perpanjangan sebagaimana dimaksud pada ayat (4) yaitu 1 (satu) kali perpanjangan untuk 1 (satu) tahun."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Khusus bagi perwira yang telah memasuki usia pensiun dan memenuhi persyaratan dapat direkrut sebagai perwira komponen cadangan dalam rangka mobilisasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai masa dinas keprajuritan dan perekrutan perwira yang telah memasuki usia pensiun untuk menjadi perwira komponen cadangan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-7",
+            "urutan": 7
+           }
+          ],
+          "dikutip": true,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7",
+      "urutan": 7
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pada saat Undang-Undang ini mulai berlaku, ketentuan tentang usia pensiun sebagaimana dimaksud dalam Pasal 53 diatur sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "bintara dan tamtama:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "1",
+          "label": "1)",
+          "judul": null,
+          "teks": [
+           "yang berusia 52 (lima puluh dua) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 53 (lima puluh tiga) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "2",
+          "label": "2)",
+          "judul": null,
+          "teks": [
+           "yang berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 54 (lima puluh empat) tahun; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "3",
+          "label": "3)",
+          "judul": null,
+          "teks": [
+           "yang belum berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 55 (lima puluh lima) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "perwira tinggi bintang 1 (satu):"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "1",
+          "label": "1)",
+          "judul": null,
+          "teks": [
+           "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "2",
+          "label": "2)",
+          "judul": null,
+          "teks": [
+           "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "3",
+          "label": "3)",
+          "judul": null,
+          "teks": [
+           "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "perwira tinggi bintang 2 (dua):"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "1",
+          "label": "1)",
+          "judul": null,
+          "teks": [
+           "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "2",
+          "label": "2)",
+          "judul": null,
+          "teks": [
+           "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "3",
+          "label": "3)",
+          "judul": null,
+          "teks": [
+           "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 61 (enam puluh satu) tahun; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "perwira tinggi bintang 3 (tiga):"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "1",
+          "label": "1)",
+          "judul": null,
+          "teks": [
+           "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "2",
+          "label": "2)",
+          "judul": null,
+          "teks": [
+           "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "3",
+          "label": "3)",
+          "judul": null,
+          "teks": [
+           "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 62 (enam puluh dua) tahun."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 8,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penutup/rumusan",
+    "urutan": 1
+   },
+   {
+    "jenis": "Autentikasi",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Salinan sesuai dengan aslinya",
+     "KEMENTERIAN SEKRETARIAT NEGARA",
+     "REPUBLIK INDONESIA",
+     "Deputi Bidang Perundang-undangan",
+     "dan Administrasi Hukum,",
+     "Lydia Silvanna Djaman"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penutup/autentikasi",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 10,
+  "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Untuk mewujudkan tujuan nasional sebagai amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 diperlukan upaya bersama segenap bangsa Indonesia dalam mempertahankan kelangsungan hidup berbangsa dan bernegara. Upaya bersama dimaksud diwujudkan dalam peran, fungsi, dan tugas tiap-tiap komponen bangsa serta dilaksanakan secara sungguh-sungguh untuk Pertahanan Negara.",
+     "Pertahanan Negara merupakan salah satu bentuk upaya bangsa Indonesia dalam mencapai tujuan nasional. Hakikat Pertahanan Negara adalah keikutsertaan tiap-tiap Warga Negara sebagai perwujudan hak dan kewajiban dalam usaha Pertahanan Negara. Usaha Pertahanan Negara juga dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta, yaitu TNI sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung. TNI sebagai kekuatan utama bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan Negara.",
+     "Dalam menghadapi kompleksitas tantangan Pertahanan Negara seperti tantangan geopolitik, stabilitas pertahanan nasional dan internasional, Ancaman Militer, nonmiliter, dan hibrida (terorisme dan perang siber) perlu dilakukan penguatan terhadap tugas dan fungsi TNI. Selain itu, dalam rangka mendukung optimalisasi pencapaian tugas dan fungsi, kementerian/lembaga tertentu dapat melibatkan Prajurit sesuai dengan kekhususannya. Selanjutnya, dalam rangka pemenuhan kebutuhan organisasi TNI perlu dilakukan peninjauan terhadap batas usia pensiun Prajurit yang merupakan tindak lanjut Putusan Mahkamah Konstitusi Nomor 62/PUU-XIX/2021 tentang Pengujian Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia terkait masa dinas Prajurit TNI.",
+     "Untuk itu, Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu dilakukan perubahan, khususnya terhadap substansi yang mengatur:"
+    ],
+    "teks_penutup": [
+     "Perubahan Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia tersebut tetap mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan."
+    ],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "kedudukan TNI;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "tugas TNI;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "penempatan Prajurit pada kementerian/lembaga; dan"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "usia masa dinas keprajuritan TNI."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "I",
+      "label": "Pasal I",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 1",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "3",
+          "label": "Pasal 3",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “berkedudukan di bawah Presiden” adalah keberadaan TNI di bawah kekuasaan Presiden."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “berada di dalam koordinasi Kementerian Pertahanan” adalah segala sesuatu yang berkaitan dengan perencanaan strategis TNI yang meliputi aspek pengelolaan Pertahanan Negara, kebijakan penganggaran, pengadaan, pemeliharaan, dan/atau perawatan, perekrutan, pengelolaan sumber daya nasional, serta pembinaan teknologi industri pertahanan yang diperlukan oleh TNI dan komponen pertahanan lainnya. Adapun pembinaan kekuatan TNI yang berkaitan dengan pendidikan, latihan, penyiapan kekuatan, dan doktrin militer berada pada Panglima dengan dibantu Kepala Staf Angkatan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 12,
+          "cakupan": [
+           "3"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 2",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "7",
+          "label": "Pasal 7",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “menegakkan kedaulatan Negara” adalah mempertahankan kekuasaan Negara untuk melaksanakan pemerintahan sendiri yang bebas dari Ancaman.",
+             "Yang dimaksud dengan “mempertahankan keutuhan Wilayah” adalah menjaga kesatuan Wilayah kekuasaan Negara dengan segala isinya, di darat, laut, dan udara yang batas-batasnya ditetapkan dengan Undang-Undang.",
+             "Yang dimaksud dengan “melindungi segenap bangsa dan seluruh tumpah darah” adalah melindungi jiwa, kemerdekaan, dan harta benda setiap Warga Negara.",
+             "Ancaman dan gangguan terhadap keutuhan bangsa dan Negara, antara lain:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "agresi berupa penggunaan kekuatan bersenjata oleh negara lain terhadap kedaulatan Negara, keutuhan Wilayah, dan keselamatan segenap bangsa atau dalam bentuk dan cara, antara lain:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "1",
+                "label": "1.",
+                "judul": null,
+                "teks": [
+                 "invasi berupa kekuatan bersenjata;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-1",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "2",
+                "label": "2.",
+                "judul": null,
+                "teks": [
+                 "bombardemen berupa penggunaan senjata lainnya;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-2",
+                "urutan": 2
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "3",
+                "label": "3.",
+                "judul": null,
+                "teks": [
+                 "blokade pelabuhan, pantai, ruang udara, atau seluruh Wilayah Negara Kesatuan Republik Indonesia;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-3",
+                "urutan": 3
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "4",
+                "label": "4.",
+                "judul": null,
+                "teks": [
+                 "serangan bersenjata negara lain terhadap unsur satuan darat, laut, dan udara;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-4",
+                "urutan": 4
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "5",
+                "label": "5.",
+                "judul": null,
+                "teks": [
+                 "keberadaan atau tindakan unsur kekuatan bersenjata asing dalam Wilayah Negara Kesatuan Republik Indonesia yang bertentangan dengan ketentuan atau perjanjian yang telah disepakati;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-5",
+                "urutan": 5
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "6",
+                "label": "6.",
+                "judul": null,
+                "teks": [
+                 "tindakan suatu Negara yang mengijinkan penggunaan wilayahnya oleh negara lain untuk melakukan agresi atau invasi terhadap Negara Kesatuan Republik Indonesia;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-6",
+                "urutan": 6
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "7",
+                "label": "7.",
+                "judul": null,
+                "teks": [
+                 "pengiriman kelompok bersenjata atau tentara bayaran untuk melakukan tindakan kekerasan di Wilayah Negara Kesatuan Republik Indonesia; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-7",
+                "urutan": 7
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "8",
+                "label": "8.",
+                "judul": null,
+                "teks": [
+                 "Ancaman lain yang ditetapkan oleh Presiden;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 13,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-8",
+                "urutan": 8
+               }
+              ],
+              "dikutip": true,
+              "halaman": 13,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "pelanggaran Wilayah yang dilakukan oleh negara lain;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 13,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pemberontakan bersenjata, yaitu suatu gerakan bersenjata yang melawan Pemerintah yang sah;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 13,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "sabotase dari pihak tertentu untuk merusak instalasi penting dan objek vital nasional;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 13,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "spionase yang dilakukan oleh negara lain untuk mencari dan mendapatkan rahasia militer;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "aksi teror bersenjata yang dilakukan oleh teroris internasional atau bekerja sama dengan teroris dalam negeri atau oleh teroris dalam negeri;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-f",
+              "urutan": 6
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "g",
+              "label": "g.",
+              "judul": null,
+              "teks": [
+               "Ancaman keamanan di Wilayah laut atau ruang udara, yang dilakukan pihak tertentu, dapat berupa:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "1",
+                "label": "1.",
+                "judul": null,
+                "teks": [
+                 "pembajakan atau perompakan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 14,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-1",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "2",
+                "label": "2.",
+                "judul": null,
+                "teks": [
+                 "penyelundupan senjata, amunisi, dan bahan peledak atau bahan lain yang dapat membahayakan keselamatan bangsa; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 14,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-2",
+                "urutan": 2
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "3",
+                "label": "3.",
+                "judul": null,
+                "teks": [
+                 "penangkapan ikan secara ilegal atau pencurian kekayaan di laut; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 14,
+                "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-3",
+                "urutan": 3
+               }
+              ],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g",
+              "urutan": 7
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "h",
+              "label": "h.",
+              "judul": null,
+              "teks": [
+               "konflik komunal yang terjadi antarkelompok masyarakat yang dapat membahayakan keselamatan bangsa."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-h",
+              "urutan": 8
+             }
+            ],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “operasi militer untuk perang” adalah segala bentuk pengerahan dan penggunaan kekuatan TNI, untuk melawan kekuatan militer negara lain yang melakukan agresi terhadap Indonesia, dan/atau dalam konflik bersenjata dengan suatu negara lain atau lebih, yang didahului dengan adanya pernyataan perang dan tunduk pada hukum perang internasional."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/huruf-a",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/huruf-b",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 1",
+            "judul": null,
+            "teks": [
+             "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi separatis bersenjata."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-1",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 2",
+            "judul": null,
+            "teks": [
+             "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi pemberontakan bersenjata."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-2",
+            "urutan": 6
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 3",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-3",
+            "urutan": 7
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 4",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-4",
+            "urutan": 8
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 5",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “objek vital nasional yang bersifat strategis” adalah objek yang menyangkut hajat hidup orang banyak, harkat dan martabat bangsa, serta kepentingan nasional yang ditentukan oleh keputusan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-5",
+            "urutan": 9
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 6",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-6",
+            "urutan": 10
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 7",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-7",
+            "urutan": 11
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 8",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “memberdayakan Wilayah pertahanan” adalah:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "membantu Pemerintah menyiapkan potensi nasional menjadi kekuatan pertahanan yang dipersiapkan secara dini meliputi Wilayah pertahanan beserta kekuatan pendukungnya, untuk melaksanakan operasi militer untuk perang, yang pelaksanaannya didasarkan pada kepentingan Pertahanan Negara sesuai dengan sistem pertahanan semesta;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "membantu Pemerintah menyelenggarakan pelatihan dasar kemiliteran secara wajib bagi Warga Negara sesuai dengan peraturan perundang-undangan; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "membantu Pemerintah memberdayakan rakyat sebagai kekuatan pendukung."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8",
+            "urutan": 12
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 9",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “membantu tugas pemerintahan di daerah” adalah membantu pelaksanaan fungsi Pemerintah dalam situasi dan kondisi yang memerlukan sarana, alat, dan kemampuan TNI untuk menyelesaikan permasalahan yang sedang dihadapi, antara lain membantu mengatasi akibat bencana alam, merehabilitasi infrastruktur, serta mengatasi masalah akibat pemogokan dan konflik komunal."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-9",
+            "urutan": 13
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 10",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-10",
+            "urutan": 14
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 11",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-11",
+            "urutan": 15
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 12",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-12",
+            "urutan": 16
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 13",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-13",
+            "urutan": 17
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 14",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-14",
+            "urutan": 18
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 15",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “membantu dalam upaya menanggulangi Ancaman pertahanan siber” adalah TNI berperan serta dalam upaya menanggulangi Ancaman siber pada sektor pertahanan (*cyber defense*)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-15",
+            "urutan": 19
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Angka 16",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “membantu” adalah TNI berperan serta."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-16",
+            "urutan": 20
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-3",
+            "urutan": 21
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-4",
+            "urutan": 22
+           }
+          ],
+          "dikutip": true,
+          "halaman": 12,
+          "cakupan": [
+           "7"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 3",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "8",
+          "label": "Pasal 8",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-a",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “menjaga Wilayah pertahanan di darat” adalah segala upaya, pekerjaan, dan kegiatan untuk menjamin tegaknya kedaulatan Negara, keutuhan Wilayah, dan keselamatan bangsa dari segala bentuk Ancaman, dan gangguan dari dan/atau di Wilayah darat."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-b",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-c",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-d",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/ayat-2",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "8"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "9",
+          "label": "Pasal 9",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-a",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di Wilayah laut” adalah segala bentuk kegiatan yang berhubungan dengan penegakan hukum di laut sesuai dengan kewenangan TNI Angkatan Laut (*constabulary function*) yang berlaku secara universal dan sesuai dengan ketentuan perundang-undangan yang berlaku untuk mengatasi Ancaman tindakan kekerasan, Ancaman navigasi, serta pelanggaran hukum di Wilayah laut.",
+             "Menegakkan hukum yang dilaksanakan oleh TNI Angkatan Laut di laut, terbatas dalam lingkup pengejaran, penghentian, penangkapan, penyelidikan, dan penyidikan perkara yang selanjutnya diserahkan kepada Kejaksaan Republik Indonesia.",
+             "Penegakan hukum di laut dilakukan oleh kapal perang Republik Indonesia dan kapal Angkatan Laut serta kewenangannya dilakukan oleh perwira TNI Angkatan Laut sesuai dengan ketentuan peraturan perundang-undangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-b",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “diplomasi Angkatan Laut” adalah fungsi diplomasi sesuai dengan kebijakan politik luar negeri yang melekat pada peran Angkatan Laut secara universal sesuai dengan kebiasaan internasional, serta sudah menjadi sifat dasar dari setiap kapal perang suatu negara yang berada di negara lain memiliki kekebalan diplomatik dan kedaulatan penuh."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-c",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-d",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf e",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-e",
+            "urutan": 6
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/ayat-2",
+            "urutan": 7
+           }
+          ],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "9"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "10",
+          "label": "Pasal 10",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-a",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di ruang udara” adalah segala upaya dan kegiatan untuk menjamin terciptanya kondisi ruang udara yang aman serta bebas dari Ancaman kekerasan, Ancaman navigasi, serta pelanggaran hukum di ruang udara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-b",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-c",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-d",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/ayat-2",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "10"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "47",
+          "label": "Pasal 47",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “jabatan pada Kejaksaan Republik Indonesia” adalah jabatan pada Kejaksaan Republik Indonesia di bidang pidana militer."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (5)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (6)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-6",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "47"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 7",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "53",
+          "label": "Pasal 53",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "53"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-53",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-7",
+        "urutan": 7
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "cakupan": [
+       "I"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "II",
+      "label": "Pasal II",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "II"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-ii",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 11,
+  "iri": "http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 26 Maret 2025",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd.",
+    "PRABOWO SUBIANTO"
+   ],
+   "halaman": 10,
+   "tempat": "Jakarta",
+   "tanggal": "2025-03-26",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "PRABOWO SUBIANTO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 26 Maret 2025",
+    "MENTERI SEKRETARIS NEGARA",
+    "REPUBLIK INDONESIA,",
+    "ttd.",
+    "PRASETYO HADI"
+   ],
+   "halaman": 10,
+   "tempat": "Jakarta",
+   "tanggal": "2025-03-26",
+   "jabatan": "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "PRASETYO HADI"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2025,
+   "nomor": "35",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR 35",
+   "halaman": 10
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "7104",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7104",
+   "halaman": 19
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 51,
+  "penutup": 210,
+  "penjelasan": 241,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2025-03-26",
+ "ragam_lama_aktif": true,
+ "slug": "uu-3-2025",
+ "iri": "http://www.semanticweb.org/odh/data/uu-3-2025",
+ "catatan": []
+}

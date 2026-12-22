@@ -1,0 +1,4400 @@
+{
+  "id": "UU_9_Tahun_2006",
+  "jenis": "UU",
+  "nomor": "9",
+  "tahun": 2006,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG",
+  "id_judul": "UU_9_Tahun_2006/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/12",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          12,
+          20
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/21",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          21,
+          21
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/22",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa pembangunan bidang ekonomi khususnya kelancaran produksi dan distribusi barang dalam sistem perdagangan diarahkan pada upaya memajukan kesejahteraan umum yang berkeadilan sosial berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          22,
+          54
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/55",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa untuk mendukung terwujudnya kelancaran produksi dan distribusi barang, diperlukan adanya Sistem Resi Gudang sebagai salah satu instrumen pembiayaan;",
+        "rentang_sumber": [
+          55,
+          74
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/75",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa agar penyelenggaraan Sistem Resi Gudang dapat berjalan dengan lancar, tertib, dan teratur serta memberikan kepastian hukum bagi pihak yang melakukan kegiatan dalam Sistem Resi Gudang, maka diperlukan landasan hukum yang kuat;",
+        "rentang_sumber": [
+          75,
+          107
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/108",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Sistem Resi Gudang;",
+        "rentang_sumber": [
+          108,
+          128
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/129",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          129,
+          129
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/130",
+        "jenis": "mengingat",
+        "teks": "Pasal 5 ayat (1), Pasal 20, dan Pasal 33 ayat (1) dan ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          130,
+          150
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/151",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          151,
+          162
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/163",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          163,
+          163
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/164",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG SISTEM RESI GUDANG.",
+        "rentang_sumber": [
+          164,
+          169
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2880",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          2880,
+          2888
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/2897",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd HAMID AWALUDIN",
+        "rentang_sumber": [
+          2897,
+          2907
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_9_Tahun_2006/sumber/170",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        170,
+        173
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/174",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            174,
+            181
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/182",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Sistem Resi Gudang adalah kegiatan yang berkaitan dengan penerbitan, pengalihan, penjaminan, dan penyelesaian transaksi Resi Gudang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                182,
+                198
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/199",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Resi Gudang adalah dokumen bukti kepemilikan atas barang yang disimpan di Gudang yang diterbitkan oleh Pengelola Gudang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                199,
+                216
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/217",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Derivatif Resi Gudang adalah turunan Resi Gudang yang dapat berupa kontrak berjangka Resi Gudang, Opsi atas Resi Gudang, indeks atas Resi Gudang, surat berharga diskonto Resi Gudang, unit Resi Gudang, atau derivatif lainnya dari Resi Gudang sebagai instrumen keuangan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                217,
+                256
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/257",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Gudang adalah semua ruangan yang tidak bergerak dan tidak dapat dipindah-pindahkan dengan tujuan tidak dikunjungi oleh umum, tetapi untuk dipakai khusus sebagai tempat penyimpanan barang yang dapat diperdagangkan secara umum dan memenuhi syarat-syarat lain yang ditetapkan oleh Menteri.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                257,
+                295
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/296",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Barang adalah setiap benda bergerak yang dapat disimpan dalam jangka waktu tertentu dan diperdagangkan secara umum.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                296,
+                312
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/313",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Barang Bercampur adalah barang-barang yang secara alami atau kebiasaan dalam praktik perdagangan dianggap setara serta sama satuan unitnya dan dapat disimpan secara bercampur.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                313,
+                336
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/337",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Pemegang Resi Gudang adalah pemilik barang atau pihak yang menerima pengalihan dari pemilik barang atau pihak lain yang menerima pengalihan lebih lanjut.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                337,
+                359
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/360",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Pengelola Gudang adalah pihak yang melakukan usaha pergudangan, baik Gudang milik sendiri maupun milik orang lain, yang melakukan penyimpanan, pemeliharaan, dan pengawasan barang yang disimpan oleh pemilik barang serta berhak menerbitkan Resi Gudang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                360,
+                393
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/394",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Hak Jaminan atas Resi Gudang, yang selanjutnya disebut Hak Jaminan, adalah hak jaminan yang dibebankan pada Resi Gudang untuk pelunasan utang, yang memberikan kedudukan untuk diutamakan bagi penerima hak jaminan terhadap kreditor yang lain.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                394,
+                428
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/429",
+              "jenis": "rincian",
+              "label": "10.",
+              "teks": "Menteri adalah Menteri yang melaksanakan urusan pemerintahan di bidang perdagangan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                429,
+                439
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/440",
+              "jenis": "rincian",
+              "label": "11.",
+              "teks": "Badan Pengawas Sistem Resi Gudang yang selanjutnya disebut Badan Pengawas adalah unit organisasi di bawah Menteri yang diberi wewenang untuk melakukan pembinaan, pengaturan, dan pengawasan pelaksanaan Sistem Resi Gudang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                440,
+                469
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/470",
+              "jenis": "rincian",
+              "label": "12.",
+              "teks": "Lembaga Penilaian Kesesuaian adalah lembaga terakreditasi yang melakukan serangkaian kegiatan untuk menilai atau membuktikan bahwa persyaratan tertentu yang berkaitan dengan produk, proses, sistem, dan/atau personel terpenuhi.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                470,
+                496
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/497",
+              "jenis": "rincian",
+              "label": "13.",
+              "teks": "Pusat Registrasi Resi Gudang yang selanjutnya disebut Pusat Registrasi adalah badan usaha berbadan hukum yang mendapat persetujuan Badan Pengawas untuk melakukan penatausahaan Resi Gudang dan Derivatif Resi Gudang yang meliputi pencatatan, penyimpanan, pemindahbukuan kepemilikan, pembebanan hak jaminan, pelaporan, serta penyediaan sistem dan jaringan informasi.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                497,
+                541
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/182",
+            "UU_9_Tahun_2006/sumber/199",
+            "UU_9_Tahun_2006/sumber/217",
+            "UU_9_Tahun_2006/sumber/257",
+            "UU_9_Tahun_2006/sumber/296",
+            "UU_9_Tahun_2006/sumber/313",
+            "UU_9_Tahun_2006/sumber/337",
+            "UU_9_Tahun_2006/sumber/360",
+            "UU_9_Tahun_2006/sumber/394",
+            "UU_9_Tahun_2006/sumber/429",
+            "UU_9_Tahun_2006/sumber/440",
+            "UU_9_Tahun_2006/sumber/470",
+            "UU_9_Tahun_2006/sumber/497"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/174"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/542",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "LINGKUP RESI GUDANG",
+      "rentang_sumber": [
+        542,
+        546
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/547",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Bentuk dan Sifat",
+          "rentang_sumber": [
+            547,
+            551
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/552",
+              "jenis": "pasal",
+              "label": "Pasal 2",
+              "rentang_sumber": [
+                552,
+                553
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/554",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Resi Gudang hanya dapat diterbitkan oleh Pengelola Gudang yang telah memperoleh persetujuan Badan Pengawas.",
+                  "rentang_sumber": [
+                    554,
+                    568
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/569",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Derivatif Resi Gudang hanya dapat diterbitkan oleh bank, lembaga keuangan non bank, dan pedagang berjangka yang telah mendapat persetujuan Badan Pengawas.",
+                  "rentang_sumber": [
+                    569,
+                    590
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/591",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Resi Gudang dan Derivatif Resi Gudang dapat diterbitkan dalam bentuk warkat atau tanpa warkat.",
+                  "rentang_sumber": [
+                    591,
+                    605
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/606",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Penatausahaan Resi Gudang dan Derivatif Resi Gudang dilaksanakan oleh Pusat Registrasi yang mendapat persetujuan Badan Pengawas.",
+                  "rentang_sumber": [
+                    606,
+                    622
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/623",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Badan Pengawas menetapkan Pusat Registrasi untuk melakukan penatausahaan Resi Gudang dan Derivatif Resi Gudang yang meliputi pencatatan, penyimpanan, pemindahbukuan kepemilikan, pembebanan hak jaminan, pelaporan, serta penyediaan sistem dan jaringan informasi.",
+                  "rentang_sumber": [
+                    623,
+                    653
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/554",
+                "UU_9_Tahun_2006/sumber/569",
+                "UU_9_Tahun_2006/sumber/591",
+                "UU_9_Tahun_2006/sumber/606",
+                "UU_9_Tahun_2006/sumber/623"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/654",
+              "jenis": "pasal",
+              "label": "Pasal 3",
+              "rentang_sumber": [
+                654,
+                655
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/656",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Resi Gudang terdiri atas Resi Gudang Atas Nama dan Resi Gudang Atas Perintah.",
+                  "rentang_sumber": [
+                    656,
+                    669
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/670",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Resi Gudang Atas Nama\" sebagaimana dimaksud pada ayat (1) adalah Resi Gudang yang mencantumkan nama pihak yang berhak menerima penyerahan barang.",
+                  "rentang_sumber": [
+                    670,
+                    691
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/692",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Resi Gudang Atas Perintah sebagaimana dimaksud pada ayat (1) adalah Resi Gudang yang mencantumkan perintah pihak yang berhak menerima penyerahan barang.",
+                  "rentang_sumber": [
+                    692,
+                    713
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/656",
+                "UU_9_Tahun_2006/sumber/670",
+                "UU_9_Tahun_2006/sumber/692"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/714",
+              "jenis": "pasal",
+              "label": "Pasal 4",
+              "rentang_sumber": [
+                714,
+                715
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/716",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Resi Gudang dapat dialihkan, dijadikan jaminan utang, atau digunakan sebagai dokumen penyerahan barang.",
+                  "rentang_sumber": [
+                    716,
+                    729
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/730",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Resi Gudang sebagai dokumen kepemilikan dapat dijadikan jaminan utang sepenuhnya tanpa dipersyaratkan adanya agunan lainnya.",
+                  "rentang_sumber": [
+                    730,
+                    745
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/716",
+                "UU_9_Tahun_2006/sumber/730"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/746",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "teks": "Resi Gudang harus memuat sekurang-kurangnya:",
+              "rentang_sumber": [
+                746,
+                752
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/753",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "judul Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    753,
+                    756
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/757",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "jenis Resi Gudang, yaitu Resi Gudang Atas Nama atau Resi Gudang Atas Perintah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    757,
+                    770
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/771",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "nama dan alamat pihak pemilik barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    771,
+                    777
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/778",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "lokasi gudang tempat penyimpanan barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    778,
+                    783
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/784",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "tanggal penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    784,
+                    786
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/787",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "nomor penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    787,
+                    789
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/790",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "waktu jatuh tempo;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    790,
+                    793
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/794",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "deskripsi barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    794,
+                    796
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/797",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "biaya penyimpanan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    797,
+                    799
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/800",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "tanda tangan pemilik barang dan Pengelola Gudang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    800,
+                    808
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/809",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "nilai barang berdasarkan harga pasar pada saat barang dimasukkan ke dalam Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    809,
+                    821
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/753",
+                "UU_9_Tahun_2006/sumber/757",
+                "UU_9_Tahun_2006/sumber/771",
+                "UU_9_Tahun_2006/sumber/778",
+                "UU_9_Tahun_2006/sumber/784",
+                "UU_9_Tahun_2006/sumber/787",
+                "UU_9_Tahun_2006/sumber/790",
+                "UU_9_Tahun_2006/sumber/794",
+                "UU_9_Tahun_2006/sumber/797",
+                "UU_9_Tahun_2006/sumber/800",
+                "UU_9_Tahun_2006/sumber/809"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/552",
+            "UU_9_Tahun_2006/sumber/654",
+            "UU_9_Tahun_2006/sumber/714",
+            "UU_9_Tahun_2006/sumber/746"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/822",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Penerbitan Resi Gudang",
+          "rentang_sumber": [
+            822,
+            826
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/827",
+              "jenis": "pasal",
+              "label": "Pasal 6",
+              "rentang_sumber": [
+                827,
+                828
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/829",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Setiap pemilik Barang yang menyimpan barang di Gudang berhak memperoleh Resi Gudang.",
+                  "rentang_sumber": [
+                    829,
+                    841
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/842",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengelola Gudang menerbitkan Resi Gudang untuk setiap penyimpanan barang setelah pemilik barang menyerahkan barangnya.",
+                  "rentang_sumber": [
+                    842,
+                    856
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/829",
+                "UU_9_Tahun_2006/sumber/842"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/827"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/857",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Resi Gudang Pengganti",
+          "rentang_sumber": [
+            857,
+            861
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/862",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "rentang_sumber": [
+                862,
+                863
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/864",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam hal Resi Gudang hilang atau rusak, Pengelola Gudang wajib menerbitkan Resi Gudang Pengganti atas permintaan Pemegang Resi Gudang.",
+                  "rentang_sumber": [
+                    864,
+                    883
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/884",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Permintaan penerbitan Resi Gudang Pengganti sebagaimana dimaksud pada ayat (1) harus disertai bukti-bukti yang dapat dipertanggungjawabkan secara hukum.",
+                  "rentang_sumber": [
+                    884,
+                    902
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/903",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pengelola Gudang sebagaimana dimaksud pada ayat (1) bertanggung jawab atas segala kerugian yang diderita oleh setiap pihak sebagai akibat dari tidak dicantumkannya tanda kata \"Resi Gudang Pengganti\".",
+                  "rentang_sumber": [
+                    903,
+                    930
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/931",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Resi Gudang yang hilang atau rusak dinyatakan tidak berlaku setelah diterbitkan Resi Gudang Pengganti.",
+                  "rentang_sumber": [
+                    931,
+                    945
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/946",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Resi Gudang Pengganti sebagaimana dimaksud pada ayat (1) mempunyai kekuatan hukum yang sama dengan Resi Gudang yang digantikan.",
+                  "rentang_sumber": [
+                    946,
+                    964
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/864",
+                "UU_9_Tahun_2006/sumber/884",
+                "UU_9_Tahun_2006/sumber/903",
+                "UU_9_Tahun_2006/sumber/931",
+                "UU_9_Tahun_2006/sumber/946"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/862"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/965",
+          "jenis": "bagian",
+          "label": "Bagian Keempat",
+          "judul": "Pengalihan Resi Gudang",
+          "rentang_sumber": [
+            965,
+            969
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/970",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                970,
+                971
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/972",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengalihan Resi Gudang Atas Nama dilakukan dengan akta autentik.",
+                  "rentang_sumber": [
+                    972,
+                    981
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/982",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengalihan Resi Gudang Atas Perintah dilakukan dengan endosemen yang disertai penyerahan Resi Gudang.",
+                  "rentang_sumber": [
+                    982,
+                    995
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/996",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pihak yang mengalihkan Resi Gudang wajib melaporkan kepada Pusat Registrasi.",
+                  "rentang_sumber": [
+                    996,
+                    1006
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1007",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Resi Gudang yang telah jatuh tempo tidak dapat dialihkan.",
+                  "rentang_sumber": [
+                    1007,
+                    1016
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/972",
+                "UU_9_Tahun_2006/sumber/982",
+                "UU_9_Tahun_2006/sumber/996",
+                "UU_9_Tahun_2006/sumber/1007"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1017",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "rentang_sumber": [
+                1017,
+                1018
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1019",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Resi Gudang dan Derivatif Resi Gudang dapat diperdagangkan di bursa atau di luar bursa.",
+                  "rentang_sumber": [
+                    1019,
+                    1033
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1034",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam hal Resi Gudang dan Derivatif Resi Gudang diperdagangkan di bursa, mekanisme transaksinya tunduk pada ketentuan bursa tempat Resi Gudang tersebut diperdagangkan.",
+                  "rentang_sumber": [
+                    1034,
+                    1056
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1019",
+                "UU_9_Tahun_2006/sumber/1034"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1057",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "rentang_sumber": [
+                1057,
+                1058
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1059",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Penerima pengalihan Resi Gudang memperoleh hak atas dokumen dan barang.",
+                  "rentang_sumber": [
+                    1059,
+                    1069
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1070",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pihak yang mengalihkan Resi Gudang memberikan jaminan kepada penerima pengalihan bahwa:",
+                  "rentang_sumber": [
+                    1070,
+                    1081
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1082",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "Resi Gudang tersebut asli;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1082,
+                        1086
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1087",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "penerima pengalihan dianggap tidak mempunyai pengetahuan atas setiap fakta yang dapat mengganggu keabsahan Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1087,
+                        1102
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1103",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pihak yang mengalihkan mempunyai hak untuk mengalihkan Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1103,
+                        1112
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1113",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "penerima pengalihan selanjutnya dibebaskan dari segala tanggung jawab atas kesalahan pengalihan Pemegang Resi Gudang terdahulu; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1113,
+                        1129
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1130",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "proses pengalihan telah terjadi secara sah sesuai dengan undang-undang.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1130,
+                        1139
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2006/sumber/1082",
+                    "UU_9_Tahun_2006/sumber/1087",
+                    "UU_9_Tahun_2006/sumber/1103",
+                    "UU_9_Tahun_2006/sumber/1113",
+                    "UU_9_Tahun_2006/sumber/1130"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1059",
+                "UU_9_Tahun_2006/sumber/1070"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1140",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "teks": "Pengalihan Resi Gudang sebagaimana dimaksud dalam Pasal 8 ayat (1) dan ayat (2) dapat terjadi karena:",
+              "rentang_sumber": [
+                1140,
+                1157
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1158",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "pewarisan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1158,
+                    1159
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1160",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "hibah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1160,
+                    1161
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1162",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Jual beli; dan/atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1162,
+                    1165
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1166",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "sebab-sebab lain yang dibenarkan undang-undang, termasuk pemilikan barang karena pembubaran badan usaha yang semula merupakan Pemegang Resi Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1166,
+                    1184
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1158",
+                "UU_9_Tahun_2006/sumber/1160",
+                "UU_9_Tahun_2006/sumber/1162",
+                "UU_9_Tahun_2006/sumber/1166"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/970",
+            "UU_9_Tahun_2006/sumber/1017",
+            "UU_9_Tahun_2006/sumber/1057",
+            "UU_9_Tahun_2006/sumber/1140"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/1185",
+          "jenis": "bagian",
+          "label": "Bagian Kelima",
+          "judul": "Hak Jaminan",
+          "rentang_sumber": [
+            1185,
+            1188
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1189",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "rentang_sumber": [
+                1189,
+                1190
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1191",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Perjanjian Hak Jaminan merupakan perjanjian ikutan dari suatu perjanjian utang-piutang yang menjadi perjanjian pokok.",
+                  "rentang_sumber": [
+                    1191,
+                    1205
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1206",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Setiap Resi Gudang yang diterbitkan hanya dapat dibebani satu jaminan utang.",
+                  "rentang_sumber": [
+                    1206,
+                    1217
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1191",
+                "UU_9_Tahun_2006/sumber/1206"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1218",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "teks": "Penerima Hak Jaminan harus memberitahukan perjanjian pengikatan Resi Gudang sebagai Hak Jaminan kepada Pusat Registrasi dan Pengelola Gudang.",
+              "rentang_sumber": [
+                1218,
+                1237
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1238",
+              "jenis": "pasal",
+              "label": "Pasal 14",
+              "rentang_sumber": [
+                1238,
+                1239
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1240",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pembebanan Hak Jaminan terhadap Resi Gudang dibuat dengan Akta Perjanjian Hak Jaminan.",
+                  "rentang_sumber": [
+                    1240,
+                    1252
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1253",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Perjanjian Hak Jaminan sebagaimana dimaksud pada ayat (1) sekurang-kurangnya memuat:",
+                  "rentang_sumber": [
+                    1253,
+                    1263
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1264",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "identitas pihak pemberi dan penerima Hak Jaminan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1264,
+                        1271
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1272",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "data perjanjian pokok yang dijamin dengan Hak Jaminan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1272,
+                        1280
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1281",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "spesifikasi Resi Gudang yang diagunkan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1281,
+                        1286
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1287",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "nilai jaminan utang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1287,
+                        1291
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1292",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "nilai barang berdasarkan harga pasar pada saat barang dimasukkan ke dalam Gudang.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1292,
+                        1304
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2006/sumber/1264",
+                    "UU_9_Tahun_2006/sumber/1272",
+                    "UU_9_Tahun_2006/sumber/1281",
+                    "UU_9_Tahun_2006/sumber/1287",
+                    "UU_9_Tahun_2006/sumber/1292"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1240",
+                "UU_9_Tahun_2006/sumber/1253"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1305",
+              "jenis": "pasal",
+              "label": "Pasal 15",
+              "teks": "Hak Jaminan yang dimiliki oleh penerima Hak Jaminan hapus karena hal-hal sebagai berikut:",
+              "rentang_sumber": [
+                1305,
+                1319
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1320",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "hapusnya utang pokok yang dijamin dengan Hak Jaminan dan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1320,
+                    1329
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1330",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pelepasan Hak Jaminan oleh penerima Hak Jaminan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1330,
+                    1337
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1320",
+                "UU_9_Tahun_2006/sumber/1330"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1338",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "rentang_sumber": [
+                1338,
+                1339
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1340",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Apabila pemberi Hak Jaminan cedera janji, penerima Hak Jaminan mempunyai hak untuk menjual objek jaminan atas kekuasaan sendiri melalui lelang umum atau penjualan langsung.",
+                  "rentang_sumber": [
+                    1340,
+                    1364
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1365",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penerima Hak Jaminan memiliki hak untuk mengambil pelunasan piutangnya atas hasil penjualan sebagaimana dimaksud pada ayat (1) setelah dikurangi biaya penjualan dan biaya pengelolaan.",
+                  "rentang_sumber": [
+                    1365,
+                    1389
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1390",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penjualan objek jaminan sebagaimana dimaksud pada ayat (1) hanya dapat dilakukan atas sepengetahuan pihak pemberi Hak Jaminan.",
+                  "rentang_sumber": [
+                    1390,
+                    1407
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1340",
+                "UU_9_Tahun_2006/sumber/1365",
+                "UU_9_Tahun_2006/sumber/1390"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1189",
+            "UU_9_Tahun_2006/sumber/1218",
+            "UU_9_Tahun_2006/sumber/1238",
+            "UU_9_Tahun_2006/sumber/1305",
+            "UU_9_Tahun_2006/sumber/1338"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/1408",
+          "jenis": "bagian",
+          "label": "Bagian Keenam",
+          "judul": "Penyerahan Barang",
+          "rentang_sumber": [
+            1408,
+            1411
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1412",
+              "jenis": "pasal",
+              "label": "Pasal 17",
+              "rentang_sumber": [
+                1412,
+                1413
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1414",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Penyerahan Barang wajib dilakukan oleh Pengelola Gudang kepada Pemegang Resi Gudang pada saat Resi Gudang telah jatuh tempo atau atas permintaan Pemegang Resi Gudang.",
+                  "rentang_sumber": [
+                    1414,
+                    1438
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1439",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengelola Gudang menyerahkan Barang kepada Pemegang Resi Gudang terakhir.",
+                  "rentang_sumber": [
+                    1439,
+                    1448
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1414",
+                "UU_9_Tahun_2006/sumber/1439"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1449",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "teks": "Ketentuan lebih lanjut mengenai penerbitan, pengalihan Resi Gudang, Resi Gudang Pengganti, Derivatif Resi Gudang, pembebanan Hak Jaminan, dan penyerahan Barang diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1449,
+                1474
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1412",
+            "UU_9_Tahun_2006/sumber/1449"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/547",
+        "UU_9_Tahun_2006/sumber/822",
+        "UU_9_Tahun_2006/sumber/857",
+        "UU_9_Tahun_2006/sumber/965",
+        "UU_9_Tahun_2006/sumber/1185",
+        "UU_9_Tahun_2006/sumber/1408"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/1475",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "KELEMBAGAAN",
+      "rentang_sumber": [
+        1475,
+        1477
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/1478",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Umum",
+          "rentang_sumber": [
+            1478,
+            1480
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1481",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "teks": "Kebijakan umum di bidang Sistem Resi Gudang ditetapkan oleh Menteri.",
+              "rentang_sumber": [
+                1481,
+                1492
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1481"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/1493",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Badan Pengawas",
+          "rentang_sumber": [
+            1493,
+            1496
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1497",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "rentang_sumber": [
+                1497,
+                1498
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1499",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Badan Pengawas bertugas melakukan pembinaan pengaturan dan pengawasan terhadap kegiatan yang berkaitan dengan Sistem Resi Gudang.",
+                  "rentang_sumber": [
+                    1499,
+                    1515
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1516",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Badan Pengawas bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    1516,
+                    1522
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1523",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai susunan organisasi pengangkatan dan pemberhentian Badan Pengawas diatur dengan Peraturan Presiden.",
+                  "rentang_sumber": [
+                    1523,
+                    1538
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1499",
+                "UU_9_Tahun_2006/sumber/1516",
+                "UU_9_Tahun_2006/sumber/1523"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1539",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "teks": "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 20 ayat (1) Badan Pengawas berwenang:",
+              "rentang_sumber": [
+                1539,
+                1556
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1557",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "memberikan persetujuan sebagai Pengelola Gudang Lembaga Penilaian Kesesuaian, dan Pusat Registrasi serta bank lembaga keuangan non bank dan pedagang berjangka sebagai penerbit Derivatif Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1557,
+                    1582
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1583",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "memeriksa Pengelola Gudang, Lembaga Penilaian Kesesuaian, Pusat Registrasi dan Pedagang Berjangka;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1583,
+                    1594
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1595",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "memerintahkan pemeriksaan dan penyidikan terhadap setiap pihak yang diduga melakukan pelanggaran terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1595,
+                    1613
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1614",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "menunjuk pihak lain untuk melakukan pemeriksaan tertentu;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1614,
+                    1621
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1622",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "melakukan tindakan yang diperlukan untuk mencegah kerugian masyarakat sebagai akibat pelanggaran ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1622,
+                    1640
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1641",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "membuat penjelasan lebih lanjut yang bersifat teknis berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1641,
+                    1654
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1557",
+                "UU_9_Tahun_2006/sumber/1583",
+                "UU_9_Tahun_2006/sumber/1595",
+                "UU_9_Tahun_2006/sumber/1614",
+                "UU_9_Tahun_2006/sumber/1622",
+                "UU_9_Tahun_2006/sumber/1641"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1497",
+            "UU_9_Tahun_2006/sumber/1539"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/1655",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Pengelola Gudang",
+          "rentang_sumber": [
+            1655,
+            1658
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1659",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "rentang_sumber": [
+                1659,
+                1660
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1661",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Gudang dalam Sistem Resi Gudang harus memenuhi persyaratan teknis sebagai tempat penyimpanan barang.",
+                  "rentang_sumber": [
+                    1661,
+                    1674
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1675",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Gudang sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan dari Badan Pengawas.",
+                  "rentang_sumber": [
+                    1675,
+                    1687
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1688",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai persyaratan teknis dan tata cara mendapatkan persetujuan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1688,
+                    1711
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1661",
+                "UU_9_Tahun_2006/sumber/1675",
+                "UU_9_Tahun_2006/sumber/1688"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1712",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "rentang_sumber": [
+                1712,
+                1713
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1714",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengelola Gudang harus berbentuk badan usaha berbadan hukum dan telah mendapat persetujuan Badan Pengawas.",
+                  "rentang_sumber": [
+                    1714,
+                    1728
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1729",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengelola Gudang dilarang menerbitkan lebih dari satu Resi Gudang untuk barang yang sama yang disimpan di Gudang.",
+                  "rentang_sumber": [
+                    1729,
+                    1746
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1747",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai Pengelola Gudang sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1747,
+                    1762
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1714",
+                "UU_9_Tahun_2006/sumber/1729",
+                "UU_9_Tahun_2006/sumber/1747"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1763",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "rentang_sumber": [
+                1763,
+                1764
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1765",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengelola Gudang wajib membuat perjanjian pengelolaan barang secara tertulis dengan pemilik barang atau kuasanya.",
+                  "rentang_sumber": [
+                    1765,
+                    1779
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1780",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Perjanjian pengelolaan barang sebagaimana dimaksud pada ayat (1) sekurang-kurangnya memuat:",
+                  "rentang_sumber": [
+                    1780,
+                    1790
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1791",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "identitas para pihak;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1791,
+                        1794
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1795",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "hak dan kewajiban para pihak;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1795,
+                        1800
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1801",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "jangka waktu penyimpanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1801,
+                        1804
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/1805",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "deskripsi barang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1805,
+                        1808
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2006/sumber/1791",
+                    "UU_9_Tahun_2006/sumber/1795",
+                    "UU_9_Tahun_2006/sumber/1801",
+                    "UU_9_Tahun_2006/sumber/1805"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1809",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Kuasa untuk membuat perjanjian pengelolaan barang sebagaimana dimaksud pada ayat (1) harus dibuat dalam bentuk tertulis.",
+                  "rentang_sumber": [
+                    1809,
+                    1825
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1765",
+                "UU_9_Tahun_2006/sumber/1780",
+                "UU_9_Tahun_2006/sumber/1809"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1826",
+              "jenis": "pasal",
+              "label": "Pasal 25",
+              "rentang_sumber": [
+                1826,
+                1827
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1828",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengelola Gudang, berdasarkan kesepakatan, dapat mencampur barang yang jenis, standar mutu, dan unit satuannya setara atau menurut kebiasaan praktik perdagangan.",
+                  "rentang_sumber": [
+                    1828,
+                    1848
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1849",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengelola Gudang sebagaimana dimaksud pada ayat (1) wajib menyerahkan bagian Barang Bercampur kepada Pemegang Resi Gudang sesuai dengan jumlah dan mutu yang tercantum dalam Resi Gudang.",
+                  "rentang_sumber": [
+                    1849,
+                    1875
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1828",
+                "UU_9_Tahun_2006/sumber/1849"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1876",
+              "jenis": "pasal",
+              "label": "Pasal 26",
+              "teks": "Dalam hal Pemegang Resi Gudang cedera janji, Pengelola Gudang dapat menjual Resi Gudang secara langsung atau melalui lelang umum berdasarkan peraturan perundang-undangan dengan persetujuan Badan Pengawas.",
+              "rentang_sumber": [
+                1876,
+                1903
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1904",
+              "jenis": "pasal",
+              "label": "Pasal 27",
+              "rentang_sumber": [
+                1904,
+                1905
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1906",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengelola Gudang bertanggung jawab atas kesalahan penulisan keterangan dalam Resi Gudang.",
+                  "rentang_sumber": [
+                    1906,
+                    1917
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1918",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengelola Gudang bertanggung jawab atas kehilangan dan/atau kerugian barang yang disebabkan oleh kelalaiannya dalam menyimpan dan menyerahkan barang.",
+                  "rentang_sumber": [
+                    1918,
+                    1936
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1906",
+                "UU_9_Tahun_2006/sumber/1918"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1659",
+            "UU_9_Tahun_2006/sumber/1712",
+            "UU_9_Tahun_2006/sumber/1763",
+            "UU_9_Tahun_2006/sumber/1826",
+            "UU_9_Tahun_2006/sumber/1876",
+            "UU_9_Tahun_2006/sumber/1904"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/1937",
+          "jenis": "bagian",
+          "label": "Bagian Keempat",
+          "judul": "Lembaga Penilaian Kesesuaian",
+          "rentang_sumber": [
+            1937,
+            1941
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/1942",
+              "jenis": "pasal",
+              "label": "Pasal 28",
+              "teks": "Kegiatan penilaian kesesuaian dalam Sistem Resi Gudang dilakukan oleh Lembaga Penilaian Kesesuaian dan mendapat persetujuan Badan Pengawas.",
+              "rentang_sumber": [
+                1942,
+                1960
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/1961",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "teks": "Lembaga Penilaian Kesesuaian mengeluarkan sertifikat untuk barang yang sekurang-kurangnya memuat:",
+              "rentang_sumber": [
+                1961,
+                1972
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1973",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "nomor dan tanggal penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1973,
+                    1977
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1978",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "identitas pemilik barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1978,
+                    1981
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1982",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "jenis dan jumlah barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1982,
+                    1986
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1987",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "sifat barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1987,
+                    1989
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1990",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "metode pengujian mutu barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1990,
+                    1994
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/1995",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "tingkat mutu dan kelas barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1995,
+                    2000
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2001",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "jangka waktu mutu barang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2001,
+                    2006
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2007",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "tanda tangan pihak yang berwenang mewakili lembaga.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2007,
+                    2014
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/1973",
+                "UU_9_Tahun_2006/sumber/1978",
+                "UU_9_Tahun_2006/sumber/1982",
+                "UU_9_Tahun_2006/sumber/1987",
+                "UU_9_Tahun_2006/sumber/1990",
+                "UU_9_Tahun_2006/sumber/1995",
+                "UU_9_Tahun_2006/sumber/2001",
+                "UU_9_Tahun_2006/sumber/2007"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2015",
+              "jenis": "pasal",
+              "label": "Pasal 30",
+              "rentang_sumber": [
+                2015,
+                2016
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2017",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Lembaga Penilaian Kesesuaian bertanggung jawab atas segala keterangan yang tercantum dalam sertifikat untuk barang.",
+                  "rentang_sumber": [
+                    2017,
+                    2031
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2032",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Lembaga Penilaian Kesesuaian tidak bertanggung jawab atas perubahan mutu barang yang diakibatkan oleh kelalaian Pengelola Gudang.",
+                  "rentang_sumber": [
+                    2032,
+                    2048
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2017",
+                "UU_9_Tahun_2006/sumber/2032"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2049",
+              "jenis": "pasal",
+              "label": "Pasal 31",
+              "teks": "Ketentuan lebih lanjut mengenai persyaratan dan tata cara mendapatkan persetujuan sebagai Lembaga Penilaian Kesesuaian sebagaimana dimaksud dalam Pasal 28 diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                2049,
+                2073
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/1942",
+            "UU_9_Tahun_2006/sumber/1961",
+            "UU_9_Tahun_2006/sumber/2015",
+            "UU_9_Tahun_2006/sumber/2049"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2074",
+          "jenis": "bagian",
+          "label": "Bagian Kelima",
+          "judul": "Hubungan Kelembagaan Pusat dan Daerah",
+          "rentang_sumber": [
+            2074,
+            2080
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2081",
+              "jenis": "pasal",
+              "label": "Pasal 32",
+              "teks": "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang meliputi:",
+              "rentang_sumber": [
+                2081,
+                2092
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2093",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "penyusunan kebijakan nasional untuk mempercepat pengembangan Sistem Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2093,
+                    2102
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2103",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pengoordinasian antar sektor pertanian, keuangan, perbankan, dan sektor terkait lainnya untuk pengembangan Sistem Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2103,
+                    2118
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2119",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pengoordinasian antara Sistem Resi Gudang dan Perdagangan Berjangka Komoditi;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2119,
+                    2128
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2129",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pengembangan standardisasi komoditas dan pengembangan infrastuktur teknologi informasi;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2129,
+                    2137
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2138",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pemberian kemudahan bagi sektor usaha kecil dan menengah serta kelompok tani di bidang Sistem Resi Gudang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2138,
+                    2155
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2156",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "penguatan kelembagaan Sistem Resi Gudang dan infrastruktur pendukungnya khususnya sektor keuangan dan pasar lelang komoditas.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2156,
+                    2171
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2093",
+                "UU_9_Tahun_2006/sumber/2103",
+                "UU_9_Tahun_2006/sumber/2119",
+                "UU_9_Tahun_2006/sumber/2129",
+                "UU_9_Tahun_2006/sumber/2138",
+                "UU_9_Tahun_2006/sumber/2156"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2172",
+              "jenis": "pasal",
+              "label": "Pasal 33",
+              "teks": "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang meliputi:",
+              "rentang_sumber": [
+                2172,
+                2183
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2184",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "pembuatan kebijakan daerah untuk mempercepat pelaksanaan Sistem Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2184,
+                    2193
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2194",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pengembangan komoditas unggulan di Daerah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2194,
+                    2199
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2200",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "penguatan peran pelaku usaha ekonomi kerakyatan untuk mengembangkan pelaksanaan Sistem Resi Gudang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2200,
+                    2213
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2214",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pemfasilitasan pengembangan pasar lelang komoditas.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2214,
+                    2219
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2184",
+                "UU_9_Tahun_2006/sumber/2194",
+                "UU_9_Tahun_2006/sumber/2200",
+                "UU_9_Tahun_2006/sumber/2214"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2081",
+            "UU_9_Tahun_2006/sumber/2172"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2220",
+          "jenis": "bagian",
+          "label": "Bagian Keenam",
+          "judul": "Pusat Registrasi",
+          "rentang_sumber": [
+            2220,
+            2223
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2224",
+              "jenis": "pasal",
+              "label": "Pasal 34",
+              "rentang_sumber": [
+                2224,
+                2225
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2226",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Kegiatan sebagai Pusat Registrasi hanya dapat dilakukan oleh badan usaha berbadan hukum dan mendapat Persetujuan Badan Pengawas.",
+                  "rentang_sumber": [
+                    2226,
+                    2243
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2244",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan lebih lanjut mengenai Pusat Registrasi sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah",
+                  "rentang_sumber": [
+                    2244,
+                    2259
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2226",
+                "UU_9_Tahun_2006/sumber/2244"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2224"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2260",
+          "jenis": "bagian",
+          "label": "Bagian Ketujuh",
+          "judul": "Praktek Perdagangan Yang Dilarang",
+          "rentang_sumber": [
+            2260,
+            2265
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2266",
+              "jenis": "pasal",
+              "label": "Pasal 35",
+              "teks": "Setiap pihak dilarang melakukan manipulasi data atau keterangan yang berkaitan dengan penerbitan Resi Gudang dan Derivatif Resi Gudang.",
+              "rentang_sumber": [
+                2266,
+                2285
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2266"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/1478",
+        "UU_9_Tahun_2006/sumber/1493",
+        "UU_9_Tahun_2006/sumber/1655",
+        "UU_9_Tahun_2006/sumber/1937",
+        "UU_9_Tahun_2006/sumber/2074",
+        "UU_9_Tahun_2006/sumber/2220",
+        "UU_9_Tahun_2006/sumber/2260"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/2286",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PEMBUKUAN DAN PELAPORAN",
+      "rentang_sumber": [
+        2286,
+        2290
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/2291",
+          "jenis": "pasal",
+          "label": "Pasal 36",
+          "teks": "Pengelola Gudang, Pusat Registrasi, dan Lembaga Penilaian Kesesuaian wajib:",
+          "rentang_sumber": [
+            2291,
+            2301
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2302",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "membuat, menyimpan pembukuan, dan catatan kegiatan yang berkaitan dengan Sistem Resi Gudang; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2302,
+                2315
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2316",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "menyampaikan laporan secara berkala dan/atau sewaktu-waktu kepada Badan Pengawas.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2316,
+                2325
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2302",
+            "UU_9_Tahun_2006/sumber/2316"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2326",
+          "jenis": "pasal",
+          "label": "Pasal 37",
+          "teks": "Ketentuan lebih lanjut mengenai pembukuan dan pelaporan sebagaimana dimaksud dalam Pasal 36 diatur dalam Peraturan Pemerintah.",
+          "rentang_sumber": [
+            2326,
+            2343
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/2291",
+        "UU_9_Tahun_2006/sumber/2326"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/2344",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PEMERIKSMN DAN PENYIDlKAN",
+      "rentang_sumber": [
+        2344,
+        2348
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/2349",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Pemeriksaan",
+          "rentang_sumber": [
+            2349,
+            2351
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2352",
+              "jenis": "pasal",
+              "label": "Pasal 38",
+              "rentang_sumber": [
+                2352,
+                2353
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2354",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pemeriksa di lingkungan Badan Pengawas dapat melakukan pemeriksaan terhadap setiap pihak yang diduga melakukan pelanggaran peraturan perundang-undangan di bidang Sistem Resi Gudang.",
+                  "rentang_sumber": [
+                    2354,
+                    2376
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2377",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam melakukan pemeriksaan sebagaimana dimaksud pada ayat (1), pemeriksa berwenang meminta keterangan dan/atau konfirmasi dari setiap pihak yang diduga melakukan pelanggaran peraturan perundang-undangan di bidang Sistem Resi Gudang.",
+                  "rentang_sumber": [
+                    2377,
+                    2405
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2406",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pemeriksaan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    2406,
+                    2423
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2354",
+                "UU_9_Tahun_2006/sumber/2377",
+                "UU_9_Tahun_2006/sumber/2406"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2352"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2424",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Penyidikan",
+          "rentang_sumber": [
+            2424,
+            2426
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2427",
+              "jenis": "pasal",
+              "label": "Pasal 39",
+              "rentang_sumber": [
+                2427,
+                2428
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2429",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Penyidik Pegawai Negeri Sipil di lingkungan Badan Pengawas diberi wewenang khusus sebagai penyidik sebagaimana dimaksud dalam Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana untuk melakukan penyidikan tindak pidana di bidang Sistem Resi Gudang.",
+                  "rentang_sumber": [
+                    2429,
+                    2464
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2465",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penyidik sebagaimana dimaksud pada ayat (1) berwenang:",
+                  "rentang_sumber": [
+                    2465,
+                    2472
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2473",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "memeriksa kebenaran laporan atau keterangan yang berkenaan dengan tindak pidana di bidang Sistem Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2473,
+                        2488
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2489",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "memeriksa setiap Pihak yang diduga melakukan tindak pidana di bidang Sistem Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2489,
+                        2502
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2503",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "meminta keterangan dan barang bukti dari setiap Pihak sehubungan dengan peristiwa tindak pidana di bidang Sistem Resi Gudang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2503,
+                        2522
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2523",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "meminta bantuan ahli dalam rangka pelaksanaan tugas penyidikan tindak pidana di bidang Sistem Resi Gudang.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2523,
+                        2538
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2006/sumber/2473",
+                    "UU_9_Tahun_2006/sumber/2489",
+                    "UU_9_Tahun_2006/sumber/2503",
+                    "UU_9_Tahun_2006/sumber/2523"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2539",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penyidik sebagaimana dimaksud pada ayat (1) memberitahukan saat dimulainya penyidikan kepada Penuntut Umum.",
+                  "rentang_sumber": [
+                    2539,
+                    2552
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2429",
+                "UU_9_Tahun_2006/sumber/2465",
+                "UU_9_Tahun_2006/sumber/2539"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2427"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/2349",
+        "UU_9_Tahun_2006/sumber/2424"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/2553",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "SANKSI ADMINISTRATIF DAN KETENTUAN PIDANA",
+      "rentang_sumber": [
+        2553,
+        2559
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/2560",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Sanksi Administratif",
+          "rentang_sumber": [
+            2560,
+            2563
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2564",
+              "jenis": "pasal",
+              "label": "Pasal 40",
+              "rentang_sumber": [
+                2564,
+                2565
+              ],
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2566",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Badan Pengawas berwenang mengenakan sanksi administratif atas pelanggaran terhadap Pasal 24 dan Pasal 36.",
+                  "rentang_sumber": [
+                    2566,
+                    2580
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2006/sumber/2581",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) dapat berupa:",
+                  "rentang_sumber": [
+                    2581,
+                    2590
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2591",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "peringatan tertulis;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2591,
+                        2593
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2594",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "denda administratif;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2594,
+                        2596
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2597",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pembatasan kegiatan usaha;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2597,
+                        2600
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2601",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pembekuan kegiatan usaha; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2601,
+                        2605
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2006/sumber/2606",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pembatalan persetujuan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2606,
+                        2608
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2006/sumber/2591",
+                    "UU_9_Tahun_2006/sumber/2594",
+                    "UU_9_Tahun_2006/sumber/2597",
+                    "UU_9_Tahun_2006/sumber/2601",
+                    "UU_9_Tahun_2006/sumber/2606"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2006/sumber/2566",
+                "UU_9_Tahun_2006/sumber/2581"
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2609",
+              "jenis": "pasal",
+              "label": "Pasal 41",
+              "teks": "Ketentuan mengenai sanksi administratif sebagaimana dimaksud dalam Pasal 40 diatur lebih lanjut dalam Peraturan Pemerintah.",
+              "rentang_sumber": [
+                2609,
+                2625
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2564",
+            "UU_9_Tahun_2006/sumber/2609"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2626",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Ketentuan Pidana",
+          "rentang_sumber": [
+            2626,
+            2629
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2630",
+              "jenis": "pasal",
+              "label": "Pasal 42",
+              "teks": "Setiap orang yang melakukan manipulasi data atau keterangan yang berkaitan dengan Resi Gudang dan Derivatif Resi Gudang sebagaimana dimaksud dalam Pasal 35 diancam dengan pidana penjara paling lama 8 (delapan) tahun dan pidana denda paling banyak Rp.10.000.000.000,00 (sepuluh miliar rupiah).",
+              "rentang_sumber": [
+                2630,
+                2671
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2672",
+              "jenis": "pasal",
+              "label": "Pasal 43",
+              "teks": "Setiap orang yang melakukan kegiatan Sistem Resi Gudang tanpa memiliki persetujuan sebagaimana dimaksud dalam Pasal 2 ayat (2), Pasal 23 ayat (1), Pasal 28, dan Pasal 34, diancam dengan pidana penjara paling lama 5 (lima) tahun dan pidana denda paling banyak Rp. 6.500.000.000,00 (enam miliar lima ratus juta rupiah).",
+              "rentang_sumber": [
+                2672,
+                2722
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2630",
+            "UU_9_Tahun_2006/sumber/2672"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/2560",
+        "UU_9_Tahun_2006/sumber/2626"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/2723",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        2723,
+        2726
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/2727",
+          "jenis": "pasal",
+          "label": "Pasal 44",
+          "rentang_sumber": [
+            2727,
+            2728
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2729",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Sebelum Badan Pengawas dibentuk berdasarkan ketentuan Undang-Undang ini, maka tugas, fungsi, dan kewenangan Badan Pengawas dilaksanakan oleh Badan Pengawas Perdagangan Berjangka Komoditi sebagaimana diatur dalam ketentuan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                2729,
+                2757
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2758",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Sebelum Pusat Registrasi dibentuk berdasarkan ketentuan Undang-Undang ini, maka Badan Pengawas Perdagangan Berjangka Komoditi memberikan persetujuan kepada Lembaga Kliring Berjangka untuk melaksanakan fungsi registrasi sebagaimana diatur dalam ketentuan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                2758,
+                2788
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2729",
+            "UU_9_Tahun_2006/sumber/2758"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/2727"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2006/sumber/2789",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2789,
+        2792
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2006/sumber/2793",
+          "jenis": "pasal",
+          "label": "Pasal 45",
+          "rentang_sumber": [
+            2793,
+            2794
+          ],
+          "anak": [
+            {
+              "id": "UU_9_Tahun_2006/sumber/2795",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang telah dikeluarkan sebelum berlakunya Undang-Undang ini dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diatur dengan ketentuan yang baru berdasarkan Undang-Undang ini.",
+              "rentang_sumber": [
+                2795,
+                2827
+              ]
+            },
+            {
+              "id": "UU_9_Tahun_2006/sumber/2828",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Semua peraturan perundang-undangan yang diperlukan untuk melaksanakan Undang-Undang ini harus diselesaikan paling lambat 1 (satu) tahun sejak diundangkannya Undang-Undang ini.",
+              "rentang_sumber": [
+                2828,
+                2848
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2006/sumber/2795",
+            "UU_9_Tahun_2006/sumber/2828"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2006/sumber/2849",
+          "jenis": "pasal",
+          "label": "Pasal 46",
+          "teks": "Undang-Undang ini berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            2849,
+            2856
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2006/sumber/2793",
+        "UU_9_Tahun_2006/sumber/2849"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2857",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2857,
+          2871
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2872",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 14 Juli 2006",
+        "rentang_sumber": [
+          2872,
+          2879
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2889",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 14 Juli 2006",
+        "rentang_sumber": [
+          2889,
+          2896
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2908",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2006 NOMOR 59",
+        "rentang_sumber": [
+          2908,
+          2915
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/5382",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4630",
+        "rentang_sumber": [
+          5382,
+          5388
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_9_Tahun_2006/sumber/2929",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          2929,
+          2930
+        ],
+        "anak": [
+          {
+            "id": "UU_9_Tahun_2006/sumber/2931",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Salah satu tujuan pembangunan nasional adalah mewujudkan masyarakat adil dan makmur berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam wadah Negara Kesatuan Republik Indonesia yang merdeka, bersatu, dan berkedaulatan rakyat dalam suasana perikehidupan bangsa yang aman, tenteram, tertib, dan dinamis. Pembangunan Nasional sebagai pengamalan Pancasila yang mencakup seluruh aspek kehidupan bangsa diselenggarakan bersama oleh masyarakat dan pemerintah. Masyarakat sebagai pelaku utama pembangunan dan pemerintah berkewajiban mengarahkan, membimbing, melindungi, serta menumbuhkan suasana yang kondusif.",
+            "rentang_sumber": [
+              2931,
+              3006
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3007",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam menghadapi persaingan yang semakin ketat pada era globalisasi diperlukan kesiapan dunia usaha untuk menghadapi perubahan yang sangat cepat di bidang ekonomi khususnya perdagangan. Salah satu upaya untuk menghadapi persaingan tersebut, diperlukan instrumen dalam penataan sistem perdagangan yang efektif dan efisien, sehingga harga barang yang ditawarkan dapat bersaing di pasar global.",
+            "rentang_sumber": [
+              3007,
+              3057
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3058",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Efisiensi perdagangan dapat tercapai apabila didukung oleh iklim usaha yang kondusif dengan tersedianya dan tertatanya sistem pembiayaan perdagangan yang dapat diakses oleh setiap pelaku usaha secara tepat waktu, Sistem pembiayaan perdagangan sangat diperlukan bagi dunia usaha untuk menjamin kelancaran usahanya terutama bagi usaha kecil dan menengah, termasuk petani yang umumnya menghadapi masalah pembiayaan karena keterbatasan akses dan jaminan kredit, Sistem Resi Gudang merupakan salah satu instrumen penting dan efektif dalam sistem pembiayaan perdagangan. Sistem Resi Gudang dapat memfasilitasi pemberian kredit bagi dunia usaha dengan agunan inventori atau barang yang disimpan di gudang.",
+            "rentang_sumber": [
+              3058,
+              3149
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3150",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sistem Resi Gudang juga bermanfaat dalam menstabilkan harga pasar dengan memfasilitasi cara penjualan yang dapat dilakukan sepanjang tahun. Di samping itu, Sistem Resi Gudang dapat digunakan oleh Pemerintah untuk pengendalian harga dan persediaan nasional, Resi Gudang sebagai atas hak (document of title) atas barang dapat digunakan sebagai agunan karena Resi Gudang tersebut dijamin dengan komoditas tertentu dalam pengawasan Pengelola Gudang yang terakreditasi.",
+            "rentang_sumber": [
+              3150,
+              3211
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3212",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sistem Resi Gudang merupakan bagian yang tidak terpisahkan dari sistem pemasaran yang telah dikembangkan di berbagai negara. Sistem ini terbukti telah mampu meningkatkan efisiensi sektor agro industri karena baik produsen maupun sektor komersial dapat mengubah status Persediaan bahan mentah dan setengah jadi menjadi suatu produk yang dapat diperjualbelikan secara luas. Hal ini dimungkinkan karena Resi Gudang juga merupakan instrumen keuangan yang dapat diperjualbelikan, dipertukarkan, dan dalam perdagangan derivatif dapat diterima sebagai alat penyelesaian transaksi kontrak berjangka yang jatuh tempo di bursa berjangka.",
+            "rentang_sumber": [
+              3212,
+              3293
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3294",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam Sistem Resi Gudang pembiayaan yang akan diperoleh pemilik barang tidak hanya berasal dari perbankan dan lembaga keuangan non bank, tetapi dapat berasal dari investor melalui Derivatif Resi Gudang. Adapun pengaturan mengenai transaksi Derivatif Resi Gudang tunduk pada ketentuan-ketentuan yang mengatur hal tersebut.",
+            "rentang_sumber": [
+              3294,
+              3336
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3337",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sebagai surat berharga, Resi Gudang juga dapat dialihkan atau diperjualbelikan di pasar yang terorganisasi (bursa) atau di luar bursa oleh Pemegang Resi Gudang kepada pihak ketiga. Dengan terjadinya pengalihan Resi Gudang tersebut, kepada Pemegang Resi Gudang yang baru diberikan hak untuk mengambil barang yang tercantum di dalamnya. Hal ini akan menciptakan sistem perdagangan yang lebih efisien dengan menghilangkan komponen biaya pemindahan barang.",
+            "rentang_sumber": [
+              3337,
+              3398
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3399",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-Undang tentang Sistem Resi Gudang ini dimaksudkan untuk memberikan kepastian hukum, menjamin dan melindungi kepentingan masyarakat, kelancaran arus barang, efisiensi biaya distribusi barang, serta mampu menciptakan iklim usaha yang dapat lebih mendorong laju pembangunan nasional. Untuk mendukung maksud tersebut diperlukan sinergi antara Pemerintah Pusat, Pemerintah Daerah, dan sektor-sektor terkait yang mendukung Sistem Resi Gudang, serta pasar lelang komoditas.",
+            "rentang_sumber": [
+              3399,
+              3456
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3457",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan Undang-Undang ini, diharapkan Sistem Resi Gudang dapat menjadi salah satu pilar pembangunan ekonomi nasional yang berasaskan kekeluargaan menurut dasar-dasar demokrasi ekonomi sebagai pengejawantahan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+            "rentang_sumber": [
+              3457,
+              3489
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_9_Tahun_2006/sumber/2931",
+          "UU_9_Tahun_2006/sumber/3007",
+          "UU_9_Tahun_2006/sumber/3058",
+          "UU_9_Tahun_2006/sumber/3150",
+          "UU_9_Tahun_2006/sumber/3212",
+          "UU_9_Tahun_2006/sumber/3294",
+          "UU_9_Tahun_2006/sumber/3337",
+          "UU_9_Tahun_2006/sumber/3399",
+          "UU_9_Tahun_2006/sumber/3457"
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2006/sumber/3490",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          3490,
+          3493
+        ],
+        "anak": [
+          {
+            "id": "UU_9_Tahun_2006/sumber/3494",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3494,
+              3497
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/174"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3498",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "rentang_sumber": [
+              3498,
+              3499
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/3500",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Sebagai bukti kepemilikan, Resi Gudang adalah surat berharga yang mewakili barang yang disimpan di Gudang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3500,
+                  3516
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3517",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Pedagang Berjangka adalah badan usaha yang telah terdaftar di Badan Pengawas yang hanya berhak melakukan transaksi untuk diri sendiri atau kelompok usahanya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3517,
+                  3540
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3541",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Resi Gudang dengan warkat adalah surat berharga yang kepemilikannya berupa sertifikat baik atas nama maupun atas perintah, sedangkan Resi Gudang tanpa warkat (scripless) adalah surat berharga yang kepemilikannya dicatat secara elektronic. Dalam hal Resi Gudang tanpa warkat, bukti kepemilikan yang autentik dan sah adalah pencatatan kepemilikan secara elektronis. Cara pencatatan secara elektronis dimaksudkan agar pengadministrasian data kepemilikan dan penyelesaian transaksi perdagangan Resi Gudang tanpa warkat dapat diselenggarakan secara efisien, cepat, aman, transparan, dan dapat dipertanggungjawabkan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3541,
+                  3617
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3618",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Kegiatan Pusat Registrasi dapat dilakukan oleh Lembaga Kliring Berjangka yang dibentuk berdasarkan Undang-Undang Nomor 32 Tahun 1997 tentang Perdagangan Berjangka Komoditi atau badan usaha lain yang khusus dibentuk untuk itu dan memenuhi persyaratan yang ditetapkan oleh pemerintah. Penatausahaan oleh Pusat Registrasi mempunyai tujuan agar peredaran, pengalihan, serta penjaminan Resi Gudang dan Derivatif Resi Gudang baik yang warkat maupun tanpa warkat dapat dipantau oleh Pusat Registrasi sehingga memberikan kepastian hukum bagi Pemegang Resi Gudang dan Kreditor. Selain itu, dengan penatausahaan yang terpusat akan memudahkan pemerintah memantau persediaan nasional.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3618,
+                  3706
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3707",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3707,
+                  3710
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/3500",
+              "UU_9_Tahun_2006/sumber/3517",
+              "UU_9_Tahun_2006/sumber/3541",
+              "UU_9_Tahun_2006/sumber/3618",
+              "UU_9_Tahun_2006/sumber/3707"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/552"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3711",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "rentang_sumber": [
+              3711,
+              3712
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/3713",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Penggunaan Resi Gudang Atas Nama dan Resi Gudang Atas Perintah dalam Sistem Resi Gudang adalah untuk memberikan pilihan kepada pemilik barang berdasarkan kebutuhannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3713,
+                  3737
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3738",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Resi Gudang Atas Nama apabila mencantumkan nama pihak yang berhak menerima harus dengan jelas tanpa tambahan apapun.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3738,
+                  3756
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3757",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Resi Gudang Atas Perintah apabila nama pihak yang berhak menerima disebut dengan jelas dengan tambahan kata-kata atas perintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3757,
+                  3776
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/3713",
+              "UU_9_Tahun_2006/sumber/3738",
+              "UU_9_Tahun_2006/sumber/3757"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/654"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3777",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3777,
+              3780
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/714"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3781",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3781,
+              3784
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/746"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3785",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3785,
+              3788
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/827"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3789",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "rentang_sumber": [
+              3789,
+              3790
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/3791",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Resi Gudang yang hilang atau rusak tidak mengubah status Pemegang Resi Gudang sebagai pemilik barang. Oleh karena itu, Pengelola Gudang mempunyai kewajiban untuk menerbitkan Resi Gudang baru yang memuat penjelasan nomor dan tanggal penerbitan Resi Gudang yang asli dengan diberi tanda kata \"Resi Gudang Pengganti\". Resi Gudang dikategorikan rusak apabila satu atau lebih hal-hal yang seharusnya tercantum dalam Resi Gudang sebagaimana dimaksud dalam Pasal 5 tidak terbaca, terhapus, atau hilang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3791,
+                  3862
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3863",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Dalam hal Resi Gudang hilang, maka yang dimaksud dengan bukti-bukti yang dapat dipertanggung-jawabkan antara lain adalah bukti-bukti berupa surat keterangan dari instansi berwenang yang menjelaskan mengenai hilangnya Resi Gudang dan dokumen pendukung lainnya. Dalam hal Resi Gudang rusak, penggantiannya hanya dapat dilakukan, apabila Pemegang Resi Gudang menyerahkan Resi Gudang yang rusak tersebut kepada Pengelola Gudang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3863,
+                  3919
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3920",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3920,
+                  3923
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3924",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3924,
+                  3927
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3928",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3928,
+                  3931
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/3791",
+              "UU_9_Tahun_2006/sumber/3863",
+              "UU_9_Tahun_2006/sumber/3920",
+              "UU_9_Tahun_2006/sumber/3924",
+              "UU_9_Tahun_2006/sumber/3928"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/862"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3932",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              3932,
+              3933
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/3934",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3934,
+                  3937
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3938",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3938,
+                  3941
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3942",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Ketentuan ini dimaksudkan untuk memberikan perlindungan hukum kepada Pemegang Resi Gudang berikutnya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3942,
+                  3955
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/3956",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Ketentuan ini dimaksudkan untuk mencegah terjadinya penyalahgunaan Resi Gudang yang telah jatuh tempo, yang dapat menimbulkan kerugian bagi pihak lain.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3956,
+                  3977
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/3934",
+              "UU_9_Tahun_2006/sumber/3938",
+              "UU_9_Tahun_2006/sumber/3942",
+              "UU_9_Tahun_2006/sumber/3956"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/970"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/3978",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              3978,
+              3979
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/3980",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan bursa adalah bursa berjangka, bursa efek, atau bursa lain sebagai pasar yang terorganisasi (organized market).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3980,
+                  3999
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4000",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4000,
+                  4003
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/3980",
+              "UU_9_Tahun_2006/sumber/4000"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1017"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4004",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4004,
+              4007
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1057"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4008",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4008,
+              4011
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1140"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4012",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "rentang_sumber": [
+              4012,
+              4013
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4014",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Lembaga jaminan telah diatur dalam Undang-Undang Nomor 4 Tahun 1996 tentang Hak Tanggungan yang merupakan pelaksanaan Pasal 51 Undang-Undang Pokok Agraria dan sekaligus sebagai pengganti Lembaga Hipotek atas tanah dan creditverband. Di samping itu, hak jaminan lainnya yang banyak digunakan dewasa ini adalah gadai, hipotek selain tanah dan jaminan fidusia. Namun dari berbagai ketentuan jaminan tersebut, dan dengan memperhatikan sifatnya, Resi Gudang tidak dapat dijadikan objek yang dapat dibebani oleh satu di antara bentuk jaminan tersebut. Undang-Undang ini dimaksudkan untuk menampung kebutuhan Pemegang Resi Gudang atas ketersediaan dana melalui lembaga jaminan tanpa harus mengubah bangunan hukum mengenai lembaga-lembaga jaminan yang sudah ada. Dengan demikian, Undang-Undang ini menciptakan lembaga hukum jaminan tersendiri di luar lembaga-lembaga jaminan yang telah ada yang disebut \"Hak Jaminan atas Resi Gudang\" sebagai salah satu sarana untuk membantu kegiatan usaha dan memberikan kepastian hukum kepada para pihak yang berkepentingan. Secara khusus, ayat ini menegaskan kembali ketentuan mengenai dibuatnya terlebih dahulu perjanjian kredit antara Pemegang Resi Gudang dengan Kreditor yang menjadi perjanjian pokok untuk dapat diberikannya jaminan dengan Resi Gudang sebagaimana sifat hak jaminan pada umumnya. Hak Jaminan dalam Undang-Undang ini meliputi klaim asuransi dalam hal barang sebagaimana tersebut dalam Resi Gudang yang menjadi objek hak jaminan diasuransikan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4014,
+                  4215
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4216",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Resi Gudang yang dijadikan jaminan wajib diserahkan atau berada dalam penguasaan Kreditor selaku penerima jaminan. Oleh karena itu, apabila telah berada ditangan Kreditor penerima jaminan, Resi Gudang tersebut tidak mungkin lagi dijaminkan ulang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4216,
+                  4250
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4014",
+              "UU_9_Tahun_2006/sumber/4216"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1189"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4251",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Pemberitahuan ini memuat pula data perjanjian pokok utang piutang yang mendasari timbulnya jaminan. Pemberitahuan tersebut akan mempermudah Pusat Registrasi dan Pengelola Gudang dalam rangka mencegah adanya penjaminan ganda serta memantau peredaran Resi Gudang dan memberikan kepastian hukum tentang pihak yang berhak atas barang dalam hal terjadi cedera janji.",
+            "rentang_sumber": [
+              4251,
+              4300
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1218"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4301",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "rentang_sumber": [
+              4301,
+              4302
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4303",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Ketentuan ini dimaksudkan untuk lebih melindungi dan memberikan kekuatan hukum bagi para pihak dan dapat digunakan sebagai salah satu alat bukti yang sempurna dalam penyelesaian setiap perselisihan yang muncul di kemudian hari.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4303,
+                  4336
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4337",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4337,
+                  4338
+                ],
+                "anak": [
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4339",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4339,
+                      4342
+                    ]
+                  },
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4343",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Yang dimaksud dengan data perjanjian pokok adalah mengenai jenis perjanjian dan utang yang dijamin dengan hak jaminan, jumlah, serta tanggal jatuh tempo utang.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4343,
+                      4367
+                    ]
+                  },
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4368",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Spesifikasi Resi Gudang memuat seluruh data yang tercantum dalam Resi Gudang.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4368,
+                      4380
+                    ]
+                  },
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4381",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4381,
+                      4384
+                    ]
+                  },
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4385",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4385,
+                      4388
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2006/sumber/4339",
+                  "UU_9_Tahun_2006/sumber/4343",
+                  "UU_9_Tahun_2006/sumber/4368",
+                  "UU_9_Tahun_2006/sumber/4381",
+                  "UU_9_Tahun_2006/sumber/4385"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4303",
+              "UU_9_Tahun_2006/sumber/4337"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1238"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4389",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "rentang_sumber": [
+              4389,
+              4390
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4391",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Sesuai dengan sifat ikutan dari Hak Jaminan, adanya Hak Jaminan bergantung pada adanya piutang yang dijamin pelunasannya. Apabila piutang tersebut hapus karena hapusnya utang atau karena pelepasan, dengan sendirinya hak jaminan yang bersangkutan menjadi hapus. Yang dimaksud dengan hapusnya utang, antara lain, karena pelunasan dari Pemegang Resi Gudang atau terjadinya perpindahan Kreditor. Bukti hapusnya utang berupa keterangan yang dibuat Kreditor.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4391,
+                  4452
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4453",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Dalam hal-hal tertentu, yakni hubungan antara Pemegang Resi Gudang dan Kreditor didasari kepercayaan, Kreditor merasa tidak perlu lagi memegang hak jaminan dan melepaskan hak jaminan tersebut. Dalam hal ini, Kreditor tidak lagi memegang hak jaminan dan Resi Gudang yang dijaminkan diserahkan kembali kepada Pemegang Resi Gudang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4453,
+                  4500
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4391",
+              "UU_9_Tahun_2006/sumber/4453"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1305"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4501",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "rentang_sumber": [
+              4501,
+              4502
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4503",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Ketentuan ini dimaksudkan bahwa Penerima Hak Jaminan mempunyai hak eksekusi melalui lelang umum atau penjualan langsung tanpa memerlukan penetapan pengadilan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4503,
+                  4524
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4525",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan biaya pengelolaan, antara lain, meliputi biaya penyimpanan dan biaya asuransi.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4525,
+                  4539
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4540",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Sebelum melakukan eksekusi terhadap objek jaminan, penerima Hak Jaminan harus memberitahukan secara tertulis kepada pemberi Hak Jaminan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4540,
+                  4558
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4503",
+              "UU_9_Tahun_2006/sumber/4525",
+              "UU_9_Tahun_2006/sumber/4540"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1338"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4559",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "rentang_sumber": [
+              4559,
+              4560
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4561",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4561,
+                  4564
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4565",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan Pemegang Resi Gudang terakhir adalah orang atau pihak yang terakhir tertera namanya dalam Resi Gudang. Dalam hal Resi Gudang tanpa warkat, pihak terakhir yang dicatat secara elektronis adalah pihak yang berhak menerima penyerahan barang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4565,
+                  4603
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4561",
+              "UU_9_Tahun_2006/sumber/4565"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1412"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4604",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4604,
+              4607
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1449"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4608",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "teks": "Yang dimaksud dengan kebijakan umum adalah kebijakan di bidang perdagangan yang secara langsung atau tidak langsung berkaitan dengan kebijakan mengenai perlindungan kepentingan masyarakat terhadap kemungkinan penyalahgunaan Sistem Resi Gudang, kelancaran distribusi Barang, dan efisiensi biaya.",
+            "rentang_sumber": [
+              4608,
+              4644
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1481"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4645",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "rentang_sumber": [
+              4645,
+              4646
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4647",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4647,
+                  4650
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4651",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4651,
+                  4654
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4647",
+              "UU_9_Tahun_2006/sumber/4651"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1497"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4655",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "rentang_sumber": [
+              4655,
+              4656
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4657",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4657,
+                  4660
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4661",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Pemeriksaan sebagaimana dimaksud dalam huruf ini adalah pemeriksaan secara berkala dan sewaktu-waktu apabila diperlukan terhadap pihak yang memiliki persetujuan dari Badan Pengawas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4661,
+                  4684
+                ],
+                "anak": [
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4685",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Pemeriksaan tersebut dapat dilakukan oleh Badan Pengawas dengan mewajibkan pihak dimaksud untuk menyampaikan laporan tertentu atau memeriksa kantor dan catatan seperti pembukuan, dokumen, atau catatan lain.",
+                    "rentang_sumber": [
+                      4685,
+                      4710
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2006/sumber/4685"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4711",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Yang dimaksud dengan pemeriksaan adalah pemeriksaan secara berkala atau sewaktu-waktu diperlukan. Pemeriksaan tersebut dapat dilakukan oleh Badan Pengawas atau pihak lain yang ditunjuk untuk memeriksa laporan dan catatan seperti pembukuan, dokumen, atau catatan lain.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4711,
+                  4746
+                ],
+                "anak": [
+                  {
+                    "id": "UU_9_Tahun_2006/sumber/4747",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Apabila dalam pemeriksaan tersebut ditemukan unsur-unsur tindak pidana, akan dilakukan penyidikan oleh pejabat yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.",
+                    "rentang_sumber": [
+                      4747,
+                      4766
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2006/sumber/4747"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4767",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf d",
+                "teks": "Pihak lain yang dapat ditunjuk oleh Badan Pengawas untuk melakukan pemeriksaan sebagaimana dimaksud pada huruf ini, misalnya, akuntan publik, konsultan hukum, ahli komoditas, atau ahli laboratorium untuk memeriksa kasus-kasus tertentu dari Pengelola Gudang, Lembaga Penilaian Kesesuaian, Pusat Registrasi, dan Pedagang Berjangka.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4767,
+                  4809
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4810",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf e",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4810,
+                  4813
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4814",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf f",
+                "teks": "Untuk memberi kejelasan bagi masyarakat terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya, Badan Pengawas diberi kewenangan untuk membuat penjelasan secara tertulis.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4814,
+                  4836
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4657",
+              "UU_9_Tahun_2006/sumber/4661",
+              "UU_9_Tahun_2006/sumber/4711",
+              "UU_9_Tahun_2006/sumber/4767",
+              "UU_9_Tahun_2006/sumber/4810",
+              "UU_9_Tahun_2006/sumber/4814"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1539"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4837",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4837,
+              4840
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1659"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4841",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4841,
+              4844
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1712"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4845",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "rentang_sumber": [
+              4845,
+              4846
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4847",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Kewajiban membuat perjanjian pengelolaan barang secara tertulis dimaksudkan untuk menguatkan kedudukan hukum pemilik barang. Dalam hal terjadi perselisihan, perjanjian pengelolaan akan menjadi bukti adanya penyimpanan barang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4847,
+                  4874
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4875",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4875,
+                  4878
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4847",
+              "UU_9_Tahun_2006/sumber/4875"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1763"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4879",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "rentang_sumber": [
+              4879,
+              4880
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/4881",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Untuk keperluan efisiensi penyimpanan barang tertentu, Pengelola Gudang dimungkinkan untuk mencampur barang. Namun, hal tersebut perlu memperoleh persetujuan pemilik barang karena pada dasarnya hubungan antara Pengelola Gudang dan Pemilik Barang merupakan hubungan kontraktual.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4881,
+                  4915
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/4916",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4916,
+                  4919
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/4881",
+              "UU_9_Tahun_2006/sumber/4916"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1826"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/4920",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26",
+            "teks": "Lelang umum ditujukan untuk lelang terhadap barang yang dinilai mempunyai jangka waktu yang masih lama. Penjualan langsung ditujukan untuk penjualan terhadap barang yang jangka waktunya telah habis atau jika tidak dilakukan penjualan, nilai komoditas akan bertambah turun. Untuk keadaan tertentu Pengelola Gudang diberi wewenang untuk menjual langsung. Dengan prosedur penjualan secara langsung dan melalui lelang umum, Pengelola Gudang mendapat perlindungan dengan mempunyai hak untuk mencegah kerugian yang mungkin dideritanya akibat cedera janji yang dilakukan oleh pemegang Resi Gudang. Cedera janji meliputi, antara lain, Pemegang Resi Gudang tidak membayar biaya penyimpanan, atau tidak mengambil barang walaupun Resi Gudang jatuh tempo.",
+            "rentang_sumber": [
+              4920,
+              5020
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1876"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5021",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27",
+            "rentang_sumber": [
+              5021,
+              5022
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5023",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Tanggung jawab dalam ketentuan ini meliputi memperbaiki kesalahan penulisan dan membayar ganti kerugian apabila kesalahan tersebut menimbulkan kerugian.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5023,
+                  5042
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5043",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Apabila kehilangan dan/atau kerugian barang terjadi akibat kelalaian Pengelola Gudang dalam melakukan penyimpanan dan penyerahan barang yang mengakibatkan kerugian bagi Pemegang Resi Gudang, Pengelola Gudang wajib membayar ganti kerugian.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5043,
+                  5073
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5023",
+              "UU_9_Tahun_2006/sumber/5043"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1904"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5074",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28",
+            "teks": "Kegiatan penilaian kesesuaian dalam Sistem Resi Gudang mencakup kegiatan sertifikasi, inspeksi, dan pengujian yang berkaitan dengan Barang, Gudang, dan Pengelola Gudang.",
+            "rentang_sumber": [
+              5074,
+              5096
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5097",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Penyimpanan Barang di Gudang sangat erat kaitannya dengan konsistensi mutu barang yang disimpan sehingga perlu disiapkan sistem penilaian kesesuaian yang dapat menjamin konsistensi mutu barang yang disimpan.",
+                "rentang_sumber": [
+                  5097,
+                  5123
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5097"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1942"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5124",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5124,
+              5127
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/1961"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5128",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30",
+            "rentang_sumber": [
+              5128,
+              5129
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5130",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Semua keterangan yang tercantum di dalam sertifikat untuk barang merupakan hasil penilaian kesesuaian yang dijamin Lembaga Penilaian Kesesuaian berdasarkan pengalaman dan keahlian yang dimiliki di bidang sertifikasi. Terhadap jaminan yang tercantum dalam sertifikat untuk barang tersebut, Lembaga Penilaian Kesesuaian mempunyai kewajiban untuk mempertanggung-jawabkannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5130,
+                  5174
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5175",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5175,
+                  5178
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5130",
+              "UU_9_Tahun_2006/sumber/5175"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2015"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5179",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5179,
+              5182
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2049"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5183",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5183,
+              5186
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2081"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5187",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 33",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5187,
+              5190
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2172"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5191",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 34",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5191,
+              5194
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2224"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5195",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 35",
+            "teks": "Manipulasi data atau keterangan yang berkaitan dengan Resi Gudang dapat mengakibatkan nilai Resi Gudang yang sebenarnya tidak dapat digambarkan dan dapat pula menyebabkan harga Resi Gudang berfluktuasi terlalu tinggi atau terlalu rendah dalam waktu yang singkat.",
+            "rentang_sumber": [
+              5195,
+              5232
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2266"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5233",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 36",
+            "rentang_sumber": [
+              5233,
+              5234
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5235",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5235,
+                  5238
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5239",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b.",
+                "teks": "Apabila diperlukan laporan sewaktu-waktu untuk kelengkapan data dan informasi mengenai kegiatan para pihak dalam pengalihan Resi Gudang dan/atau ditemukan indikasi atau laporan penyimpangan terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya, Badan Pengawas mewajibkan pemegang persetujuan untuk menyampaikan laporan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5239,
+                  5278
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5235",
+              "UU_9_Tahun_2006/sumber/5239"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2291"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5279",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 37",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5279,
+              5282
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2326"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5283",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 38",
+            "rentang_sumber": [
+              5283,
+              5284
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5285",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5285,
+                  5288
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5289",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Dalam rangka pemeriksaan, Badan Pengawas dapat menggunakan data, informasi, bahan, dan/atau keterangan lain sebagai bukti awal dalam tahap penyidikan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5289,
+                  5309
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5310",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5310,
+                  5313
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5285",
+              "UU_9_Tahun_2006/sumber/5289",
+              "UU_9_Tahun_2006/sumber/5310"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2352"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5314",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 39",
+            "rentang_sumber": [
+              5314,
+              5315
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2006/sumber/5316",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Pejabat pegawai negeri sipil tertentu pada Badan Pengawas yang diberi wewenang khusus sebagai penyidik adalah pegawai negeri sipil di lingkungan departemen yang melaksanakan urusan pemerintahan di bidang perdagangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5316,
+                  5345
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5346",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5346,
+                  5349
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2006/sumber/5350",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5350,
+                  5353
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2006/sumber/5316",
+              "UU_9_Tahun_2006/sumber/5346",
+              "UU_9_Tahun_2006/sumber/5350"
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2427"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5354",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 40",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5354,
+              5357
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2564"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5358",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 41",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5358,
+              5361
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2609"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5362",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 42",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5362,
+              5365
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2630"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5366",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 43",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5366,
+              5369
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2672"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5370",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 44",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5370,
+              5373
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2727"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5374",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 45",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5374,
+              5377
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2793"
+          },
+          {
+            "id": "UU_9_Tahun_2006/sumber/5378",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 46",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5378,
+              5381
+            ],
+            "rujukan": "UU_9_Tahun_2006/sumber/2849"
+          }
+        ],
+        "urutan_anak": [
+          "UU_9_Tahun_2006/sumber/3494",
+          "UU_9_Tahun_2006/sumber/3498",
+          "UU_9_Tahun_2006/sumber/3711",
+          "UU_9_Tahun_2006/sumber/3777",
+          "UU_9_Tahun_2006/sumber/3781",
+          "UU_9_Tahun_2006/sumber/3785",
+          "UU_9_Tahun_2006/sumber/3789",
+          "UU_9_Tahun_2006/sumber/3932",
+          "UU_9_Tahun_2006/sumber/3978",
+          "UU_9_Tahun_2006/sumber/4004",
+          "UU_9_Tahun_2006/sumber/4008",
+          "UU_9_Tahun_2006/sumber/4012",
+          "UU_9_Tahun_2006/sumber/4251",
+          "UU_9_Tahun_2006/sumber/4301",
+          "UU_9_Tahun_2006/sumber/4389",
+          "UU_9_Tahun_2006/sumber/4501",
+          "UU_9_Tahun_2006/sumber/4559",
+          "UU_9_Tahun_2006/sumber/4604",
+          "UU_9_Tahun_2006/sumber/4608",
+          "UU_9_Tahun_2006/sumber/4645",
+          "UU_9_Tahun_2006/sumber/4655",
+          "UU_9_Tahun_2006/sumber/4837",
+          "UU_9_Tahun_2006/sumber/4841",
+          "UU_9_Tahun_2006/sumber/4845",
+          "UU_9_Tahun_2006/sumber/4879",
+          "UU_9_Tahun_2006/sumber/4920",
+          "UU_9_Tahun_2006/sumber/5021",
+          "UU_9_Tahun_2006/sumber/5074",
+          "UU_9_Tahun_2006/sumber/5124",
+          "UU_9_Tahun_2006/sumber/5128",
+          "UU_9_Tahun_2006/sumber/5179",
+          "UU_9_Tahun_2006/sumber/5183",
+          "UU_9_Tahun_2006/sumber/5187",
+          "UU_9_Tahun_2006/sumber/5191",
+          "UU_9_Tahun_2006/sumber/5195",
+          "UU_9_Tahun_2006/sumber/5233",
+          "UU_9_Tahun_2006/sumber/5279",
+          "UU_9_Tahun_2006/sumber/5283",
+          "UU_9_Tahun_2006/sumber/5314",
+          "UU_9_Tahun_2006/sumber/5354",
+          "UU_9_Tahun_2006/sumber/5358",
+          "UU_9_Tahun_2006/sumber/5362",
+          "UU_9_Tahun_2006/sumber/5366",
+          "UU_9_Tahun_2006/sumber/5370",
+          "UU_9_Tahun_2006/sumber/5374",
+          "UU_9_Tahun_2006/sumber/5378"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG",
+    "id_judul": "UU_9_Tahun_2006/sumber/2916"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_9_Tahun_2006/sumber/1",
+    "UU_9_Tahun_2006/sumber/12",
+    "UU_9_Tahun_2006/sumber/21",
+    "UU_9_Tahun_2006/sumber/22",
+    "UU_9_Tahun_2006/sumber/55",
+    "UU_9_Tahun_2006/sumber/75",
+    "UU_9_Tahun_2006/sumber/108",
+    "UU_9_Tahun_2006/sumber/129",
+    "UU_9_Tahun_2006/sumber/130",
+    "UU_9_Tahun_2006/sumber/151",
+    "UU_9_Tahun_2006/sumber/163",
+    "UU_9_Tahun_2006/sumber/164",
+    "UU_9_Tahun_2006/sumber/170",
+    "UU_9_Tahun_2006/sumber/542",
+    "UU_9_Tahun_2006/sumber/1475",
+    "UU_9_Tahun_2006/sumber/2286",
+    "UU_9_Tahun_2006/sumber/2344",
+    "UU_9_Tahun_2006/sumber/2553",
+    "UU_9_Tahun_2006/sumber/2723",
+    "UU_9_Tahun_2006/sumber/2789",
+    "UU_9_Tahun_2006/sumber/2857",
+    "UU_9_Tahun_2006/sumber/2872",
+    "UU_9_Tahun_2006/sumber/2880",
+    "UU_9_Tahun_2006/sumber/2889",
+    "UU_9_Tahun_2006/sumber/2897",
+    "UU_9_Tahun_2006/sumber/2908",
+    "UU_9_Tahun_2006/sumber/2916",
+    "UU_9_Tahun_2006/sumber/2929",
+    "UU_9_Tahun_2006/sumber/3490",
+    "UU_9_Tahun_2006/sumber/5382"
+  ]
+}

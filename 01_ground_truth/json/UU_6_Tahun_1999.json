@@ -1,0 +1,350 @@
+{
+  "id": "UU_6_Tahun_1999",
+  "jenis": "UU",
+  "nomor": "6",
+  "tahun": 1999,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM",
+  "id_judul": "UU_6_Tahun_1999/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/17",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          17,
+          25
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/26",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          26,
+          26
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/27",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa Pasal 37 Undang-Undang Dasar 1945 telah menetapkan prosedur perubahan Undang-Undang Dasar yakni perubahan dapat dilakukan oleh Majelis Permusyawaratan Rakyat dengan syarat sekurang-kurangnya 2/3 dari jumlah anggota Majelis harus hadir, dan putusan diambil dengan persetujuan sekurang-kurangnya 2/3 dari jumlah yang hadir;",
+        "rentang_sumber": [
+          27,
+          68
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/69",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan tentang Referendum;",
+        "rentang_sumber": [
+          69,
+          79
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/80",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Republik Indonesia Nomor IV/MPR/1983 tentang Referendum, sehingga Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut;",
+        "rentang_sumber": [
+          80,
+          115
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/116",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, perlu membentuk Undang-undang yang mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum;",
+        "rentang_sumber": [
+          116,
+          139
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/140",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          140,
+          140
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/141",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 37 Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          141,
+          155
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/156",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 tentang Pencabutan Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.",
+        "rentang_sumber": [
+          156,
+          176
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/177",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          177,
+          183
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/184",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          184,
+          184
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/185",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM.",
+        "rentang_sumber": [
+          185,
+          195
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/249",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd. BACHARUDDIN JUSUF HABIBIE",
+        "rentang_sumber": [
+          249,
+          255
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/264",
+        "jenis": "pejabat",
+        "teks": "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. AKBAR TANDJUNG",
+        "rentang_sumber": [
+          264,
+          272
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_6_Tahun_1999/sumber/196",
+      "jenis": "pasal",
+      "label": "Pasal I",
+      "teks": "Mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum (Lembaran Negara Tahun 1985 Nomor 29, Tambahan Lembaran Negara Nomor 3288).",
+      "rentang_sumber": [
+        196,
+        216
+      ]
+    },
+    {
+      "id": "UU_6_Tahun_1999/sumber/217",
+      "jenis": "pasal",
+      "label": "Pasal II",
+      "teks": "Undang-undang ini mulai berlaku pada tanggal diundangkan.",
+      "rentang_sumber": [
+        217,
+        225
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/226",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          226,
+          240
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/241",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 23 Maret 1999",
+        "rentang_sumber": [
+          241,
+          248
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/256",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 23 Maret 1999",
+        "rentang_sumber": [
+          256,
+          263
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/273",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 34",
+        "rentang_sumber": [
+          273,
+          280
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/419",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3818",
+        "rentang_sumber": [
+          419,
+          425
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_6_Tahun_1999/sumber/299",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          299,
+          300
+        ],
+        "anak": [
+          {
+            "id": "UU_6_Tahun_1999/sumber/301",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam Pasal 37 Undang-Undang Dasar 1945 telah ditentukan secara jelas prosedur untuk mengubah Undang-Undang Dasar 1945, sedangkan dalam Undang-undang Nomor 5 Tahun 1985 tentang Referendum, ketentuan mengenai perubahan Undang-Undang Dasar tidak sesuai dengan jiwa dan semangat serta prinsip perwakilan sebagaimana diamanatkan Undang-Undang Dasar 1945. Selain itu hal yang sangat mendasar bahwa di dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan mengenai Referendum.",
+            "rentang_sumber": [
+              301,
+              361
+            ]
+          },
+          {
+            "id": "UU_6_Tahun_1999/sumber/362",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Selanjutnya, ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.",
+            "rentang_sumber": [
+              362,
+              387
+            ]
+          },
+          {
+            "id": "UU_6_Tahun_1999/sumber/388",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berdasarkan berbagai pertimbangan tersebut, maka sebagai tindak lanjut yang konkret, Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut.",
+            "rentang_sumber": [
+              388,
+              406
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_6_Tahun_1999/sumber/301",
+          "UU_6_Tahun_1999/sumber/362",
+          "UU_6_Tahun_1999/sumber/388"
+        ]
+      },
+      {
+        "id": "UU_6_Tahun_1999/sumber/407",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          407,
+          410
+        ],
+        "anak": [
+          {
+            "id": "UU_6_Tahun_1999/sumber/411",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal I",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              411,
+              414
+            ],
+            "rujukan": "UU_6_Tahun_1999/sumber/196"
+          },
+          {
+            "id": "UU_6_Tahun_1999/sumber/415",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal II",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              415,
+              418
+            ],
+            "rujukan": "UU_6_Tahun_1999/sumber/217"
+          }
+        ],
+        "urutan_anak": [
+          "UU_6_Tahun_1999/sumber/411",
+          "UU_6_Tahun_1999/sumber/415"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM",
+    "id_judul": "UU_6_Tahun_1999/sumber/281"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_6_Tahun_1999/sumber/1",
+    "UU_6_Tahun_1999/sumber/17",
+    "UU_6_Tahun_1999/sumber/26",
+    "UU_6_Tahun_1999/sumber/27",
+    "UU_6_Tahun_1999/sumber/69",
+    "UU_6_Tahun_1999/sumber/80",
+    "UU_6_Tahun_1999/sumber/116",
+    "UU_6_Tahun_1999/sumber/140",
+    "UU_6_Tahun_1999/sumber/141",
+    "UU_6_Tahun_1999/sumber/156",
+    "UU_6_Tahun_1999/sumber/177",
+    "UU_6_Tahun_1999/sumber/184",
+    "UU_6_Tahun_1999/sumber/185",
+    "UU_6_Tahun_1999/sumber/196",
+    "UU_6_Tahun_1999/sumber/217",
+    "UU_6_Tahun_1999/sumber/226",
+    "UU_6_Tahun_1999/sumber/241",
+    "UU_6_Tahun_1999/sumber/249",
+    "UU_6_Tahun_1999/sumber/256",
+    "UU_6_Tahun_1999/sumber/264",
+    "UU_6_Tahun_1999/sumber/273",
+    "UU_6_Tahun_1999/sumber/281",
+    "UU_6_Tahun_1999/sumber/299",
+    "UU_6_Tahun_1999/sumber/407",
+    "UU_6_Tahun_1999/sumber/419"
+  ]
+}

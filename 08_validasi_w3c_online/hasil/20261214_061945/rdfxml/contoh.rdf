@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a">
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <odh:teks xml:lang="id">penyelesaian ganti kerugian negara/daerah yang ditetapkan oleh Pemerintah terhadap pegawai negeri bukan bendahara dan pejabat lain;</odh:teks>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10">
+    <rdfs:label xml:lang="id">Pasal 10</rdfs:label>
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3">
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+    <odh:teks xml:lang="id">Untuk menjamin pelaksanaan pembayaran ganti kerugian, BPK berwenang memantau:</odh:teks>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-15-2006"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+  </rdf:Description>
+</rdf:RDF>

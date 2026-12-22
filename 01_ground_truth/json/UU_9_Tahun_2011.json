@@ -1,0 +1,3132 @@
+{
+  "id": "UU_9_Tahun_2011",
+  "jenis": "UU",
+  "nomor": "9",
+  "tahun": 2011,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG",
+  "id_judul": "UU_9_Tahun_2011/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/20",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          20,
+          28
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/29",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          29,
+          29
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/30",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa Sistem Resi Gudang bertujuan untuk meningkatkan kesejahteraan masyarakat yang berkeadilan sosial berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          30,
+          52
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/53",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa untuk memenuhi kebutuhan pelaku usaha di bidang Sistem Resi Gudang perlu adanya pengaturan mengenai Lembaga Jaminan Resi Gudang;",
+        "rentang_sumber": [
+          53,
+          72
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/73",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang;",
+        "rentang_sumber": [
+          73,
+          99
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/100",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          100,
+          100
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/101",
+        "jenis": "mengingat",
+        "teks": "Pasal 20, Pasal 21, dan Pasal 33 ayat (1) dan ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          101,
+          119
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/120",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          120,
+          131
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/132",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          132,
+          132
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/133",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG.",
+        "rentang_sumber": [
+          133,
+          146
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2176",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          2176,
+          2184
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/2193",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd PATRIALIS AKBAR",
+        "rentang_sumber": [
+          2193,
+          2203
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_9_Tahun_2011/sumber/147",
+      "jenis": "pasal",
+      "label": "Pasal I",
+      "rentang_sumber": [
+        147,
+        148
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2011/sumber/149",
+          "jenis": "teks",
+          "teks": "Beberapa ketentuan dalam Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4630) diubah sebagai berikut:",
+          "rentang_sumber": [
+            149,
+            178
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/179",
+          "jenis": "butir_perubahan",
+          "label": "1.",
+          "teks": "Ketentuan Pasal 1 angka 12 diubah dan ditambahkan 2 (dua) angka, yakni angka 14 dan angka 15 sehingga Pasal 1 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            179,
+            202
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/203",
+              "jenis": "pasal",
+              "label": "Pasal 1",
+              "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+              "rentang_sumber": [
+                203,
+                210
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/211",
+                  "jenis": "rincian",
+                  "label": "1.",
+                  "teks": "Sistem Resi Gudang adalah kegiatan yang berkaitan dengan penerbitan, pengalihan, penjaminan, dan penyelesaian transaksi Resi Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    211,
+                    227
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/228",
+                  "jenis": "rincian",
+                  "label": "2.",
+                  "teks": "Resi Gudang adalah dokumen bukti kepemilikan atas barang yang disimpan di Gudang yang diterbitkan oleh Pengelola Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    228,
+                    245
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/246",
+                  "jenis": "rincian",
+                  "label": "3.",
+                  "teks": "Derivatif Resi Gudang adalah turunan Resi Gudang yang dapat berupa kontrak berjangka Resi Gudang, Opsi atas Resi Gudang, indeks atas Resi Gudang, surat berharga diskonto Resi Gudang, unit Resi Gudang, atau derivatif lainnya dari Resi Gudang sebagai instrumen keuangan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    246,
+                    285
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/286",
+                  "jenis": "rincian",
+                  "label": "4.",
+                  "teks": "Gudang adalah semua ruangan yang tidak bergerak dan tidak dapat dipindah-pindahkan dengan tujuan tidak dikunjungi oleh umum, tetapi untuk dipakai khusus sebagai tempat penyimpanan barang yang dapat diperdagangkan secara umum dan memenuhi syarat-syarat lain yang ditetapkan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    286,
+                    324
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/325",
+                  "jenis": "rincian",
+                  "label": "5.",
+                  "teks": "Barang adalah setiap benda bergerak yang dapat disimpan dalam jangka waktu tertentu dan diperdagangkan secara umum.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    325,
+                    341
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/342",
+                  "jenis": "rincian",
+                  "label": "6.",
+                  "teks": "Barang Bercampur adalah barang-barang yang secara alami atau kebiasaan dalam praktik perdagangan dianggap setara serta sama satuan unitnya dan dapat disimpan secara bercampur.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    342,
+                    365
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/366",
+                  "jenis": "rincian",
+                  "label": "7.",
+                  "teks": "Pemegang Resi Gudang adalah pemilik barang atau pihak yang menerima pengalihan dari pemilik barang atau pihak lain yang menerima pengalihan lebih lanjut.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    366,
+                    388
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/389",
+                  "jenis": "rincian",
+                  "label": "8.",
+                  "teks": "Pengelola Gudang adalah pihak yang melakukan usaha pergudangan, baik Gudang milik sendiri maupun milik orang lain, yang melakukan penyimpanan, pemeliharaan, dan pengawasan barang yang disimpan oleh pemilik barang serta berhak menerbitkan Resi Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    389,
+                    422
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/423",
+                  "jenis": "rincian",
+                  "label": "9.",
+                  "teks": "Hak Jaminan atas Resi Gudang, yang selanjutnya disebut Hak Jaminan, adalah hak jaminan yang dibebankan pada Resi Gudang untuk pelunasan utang, yang memberikan kedudukan untuk diutamakan bagi penerima hak jaminan terhadap kreditor yang lain.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    423,
+                    457
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/458",
+                  "jenis": "rincian",
+                  "label": "10.",
+                  "teks": "Menteri adalah Menteri yang melaksanakan urusan pemerintahan di bidang perdagangan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    458,
+                    468
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/469",
+                  "jenis": "rincian",
+                  "label": "11.",
+                  "teks": "Badan Pengawas Sistem Resi Gudang yang selanjutnya disebut Badan Pengawas adalah unit organisasi di bawah Menteri yang diberi wewenang untuk melakukan pembinaan, pengaturan, dan pengawasan pelaksanaan Sistem Resi Gudang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    469,
+                    498
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/499",
+                  "jenis": "rincian",
+                  "label": "12.",
+                  "teks": "Lembaga Penilaian Kesesuaian adalah lembaga yang telah mendapat persetujuan Badan Pengawas untuk melakukan serangkaian kegiatan untuk menilai atau membuktikan bahwa persyaratan tertentu yang berkaitan dengan produk, proses, sistem, dan/atau personel terpenuhi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    499,
+                    530
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/531",
+                  "jenis": "rincian",
+                  "label": "13.",
+                  "teks": "Pusat Registrasi Resi Gudang yang selanjutnya disebut Pusat Registrasi adalah badan usaha berbadan hukum yang mendapat persetujuan Badan Pengawas untuk melakukan penatausahaan Resi Gudang dan Derivatif Resi Gudang yang meliputi pencatatan, penyimpanan, pemindahbukuan kepemilikan, pembebanan hak jaminan, pelaporan, serta penyediaan sistem dan jaringan informasi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    531,
+                    575
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/576",
+                  "jenis": "rincian",
+                  "label": "14.",
+                  "teks": "Lembaga Jaminan Resi Gudang yang selanjutnya disebut Lembaga Jaminan adalah badan hukum Indonesia yang menjamin hak dan kepentingan pemegang Resi Gudang atau Penerima Hak Jaminan terhadap kegagalan, kelalaian, atau ketidakmampuan Pengelola Gudang dalam melaksanakan kewajibannya dalam menyimpan dan menyerahkan barang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    576,
+                    616
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/617",
+                  "jenis": "rincian",
+                  "label": "15.",
+                  "teks": "Penerima Hak Jaminan adalah pihak yang memegang atau berhak atas Hak Jaminan atas Resi Gudang sesuai dengan Akta Pembebanan Hak Jaminan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    617,
+                    638
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/211",
+                "UU_9_Tahun_2011/sumber/228",
+                "UU_9_Tahun_2011/sumber/246",
+                "UU_9_Tahun_2011/sumber/286",
+                "UU_9_Tahun_2011/sumber/325",
+                "UU_9_Tahun_2011/sumber/342",
+                "UU_9_Tahun_2011/sumber/366",
+                "UU_9_Tahun_2011/sumber/389",
+                "UU_9_Tahun_2011/sumber/423",
+                "UU_9_Tahun_2011/sumber/458",
+                "UU_9_Tahun_2011/sumber/469",
+                "UU_9_Tahun_2011/sumber/499",
+                "UU_9_Tahun_2011/sumber/531",
+                "UU_9_Tahun_2011/sumber/576",
+                "UU_9_Tahun_2011/sumber/617"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/203"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/639",
+          "jenis": "butir_perubahan",
+          "label": "2.",
+          "teks": "Ketentuan Pasal 5 huruf b dan huruf g diubah serta huruf k dihapus sehingga Pasal 5 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            639,
+            658
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/659",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "teks": "Resi Gudang harus memuat sekurang-kurangnya:",
+              "rentang_sumber": [
+                659,
+                665
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/666",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "judul Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    666,
+                    669
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/670",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "jenis Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    670,
+                    673
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/674",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "nama dan alamat pihak pemilik barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    674,
+                    680
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/681",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "lokasi gudang tempat penyimpanan barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    681,
+                    686
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/687",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "tanggal penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    687,
+                    689
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/690",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "nomor penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    690,
+                    692
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/693",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "waktu jatuh tempo simpan barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    693,
+                    698
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/699",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "deskripsi barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    699,
+                    701
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/702",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "biaya penyimpanan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    702,
+                    704
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/705",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "tanda tangan pemilik barang dan Pengelola Gudang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    705,
+                    713
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/714",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "dihapus.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    714,
+                    715
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/666",
+                "UU_9_Tahun_2011/sumber/670",
+                "UU_9_Tahun_2011/sumber/674",
+                "UU_9_Tahun_2011/sumber/681",
+                "UU_9_Tahun_2011/sumber/687",
+                "UU_9_Tahun_2011/sumber/690",
+                "UU_9_Tahun_2011/sumber/693",
+                "UU_9_Tahun_2011/sumber/699",
+                "UU_9_Tahun_2011/sumber/702",
+                "UU_9_Tahun_2011/sumber/705",
+                "UU_9_Tahun_2011/sumber/714"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/659"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/716",
+          "jenis": "butir_perubahan",
+          "label": "3.",
+          "teks": "Ketentuan Pasal 21 huruf b diubah sehingga Pasal 21 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            716,
+            728
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/729",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "teks": "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 20 ayat (1), Badan Pengawas berwenang:",
+              "rentang_sumber": [
+                729,
+                746
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/747",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "memberikan persetujuan sebagai Pengelola Gudang, Lembaga Penilaian Kesesuaian, dan Pusat Registrasi serta bank, lembaga keuangan nonbank, dan pedagang berjangka sebagai penerbit Derivatif Resi Gudang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    747,
+                    771
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/772",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "melakukan pemeriksaan teknis terhadap Pengelola Gudang, Lembaga Penilaian Kesesuaian, Pusat Registrasi, dan pedagang berjangka;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    772,
+                    786
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/787",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "memerintahkan pemeriksaan dan penyidikan terhadap setiap pihak yang diduga melakukan pelanggaran terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    787,
+                    805
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/806",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "menunjuk pihak lain untuk melakukan pemeriksaan tertentu;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    806,
+                    813
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/814",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "melakukan tindakan yang diperlukan untuk mencegah kerugian masyarakat sebagai akibat pelanggaran ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    814,
+                    832
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/833",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "membuat penjelasan lebih lanjut yang bersifat teknis berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    833,
+                    846
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/747",
+                "UU_9_Tahun_2011/sumber/772",
+                "UU_9_Tahun_2011/sumber/787",
+                "UU_9_Tahun_2011/sumber/806",
+                "UU_9_Tahun_2011/sumber/814",
+                "UU_9_Tahun_2011/sumber/833"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/729"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/847",
+          "jenis": "butir_perubahan",
+          "label": "4.",
+          "teks": "Ketentuan Pasal 29 huruf d dihapus dan huruf g diubah sehingga Pasal 29 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            847,
+            863
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/864",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "teks": "Lembaga Penilaian Kesesuaian mengeluarkan sertifikat untuk barang yang sekurang-kurangnya memuat:",
+              "rentang_sumber": [
+                864,
+                875
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/876",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "nomor dan tanggal penerbitan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    876,
+                    880
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/881",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "identitas pemilik barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    881,
+                    884
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/885",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "jenis dan jumlah barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    885,
+                    889
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/890",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "dihapus;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    890,
+                    891
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/892",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "metode pengujian mutu barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    892,
+                    896
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/897",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "tingkat mutu dan kelas barang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    897,
+                    902
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/903",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "jangka waktu sertifikat untuk barang; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    903,
+                    909
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/910",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "tanda tangan pihak yang berwenang mewakili lembaga.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    910,
+                    917
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/876",
+                "UU_9_Tahun_2011/sumber/881",
+                "UU_9_Tahun_2011/sumber/885",
+                "UU_9_Tahun_2011/sumber/890",
+                "UU_9_Tahun_2011/sumber/892",
+                "UU_9_Tahun_2011/sumber/897",
+                "UU_9_Tahun_2011/sumber/903",
+                "UU_9_Tahun_2011/sumber/910"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/864"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/918",
+          "jenis": "butir_perubahan",
+          "label": "5.",
+          "teks": "Ketentuan Pasal 32 huruf e diubah dan ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 32 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            918,
+            938
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/939",
+              "jenis": "pasal",
+              "label": "Pasal 32",
+              "rentang_sumber": [
+                939,
+                940
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/941",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang meliputi:",
+                  "rentang_sumber": [
+                    941,
+                    951
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/952",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "penyusunan kebijakan nasional untuk mempercepat pengembangan Sistem Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        952,
+                        961
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/962",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pengoordinasian antarsektor pertanian, keuangan, perbankan, dan sektor terkait lainnya untuk pengembangan Sistem Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        962,
+                        976
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/977",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pengoordinasian antara Sistem Resi Gudang dan Perdagangan Berjangka Komoditi;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        977,
+                        986
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/987",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pengembangan standardisasi komoditas dan pengembangan infrastruktur teknologi informasi;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        987,
+                        995
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/996",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pemberian kemudahan bagi sektor koperasi, usaha kecil dan menengah, serta kelompok tani di bidang Sistem Resi Gudang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        996,
+                        1014
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1015",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "penguatan kelembagaan Sistem Resi Gudang dan infrastruktur pendukungnya, khususnya sektor keuangan dan pasar lelang komoditas.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1015,
+                        1030
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/952",
+                    "UU_9_Tahun_2011/sumber/962",
+                    "UU_9_Tahun_2011/sumber/977",
+                    "UU_9_Tahun_2011/sumber/987",
+                    "UU_9_Tahun_2011/sumber/996",
+                    "UU_9_Tahun_2011/sumber/1015"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1031",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dilaksanakan dan dikoordinasikan oleh Menteri.",
+                  "rentang_sumber": [
+                    1031,
+                    1050
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/941",
+                "UU_9_Tahun_2011/sumber/1031"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/939"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1051",
+          "jenis": "butir_perubahan",
+          "label": "6.",
+          "teks": "Ketentuan Pasal 33 ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 33 berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1051,
+            1067
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1068",
+              "jenis": "pasal",
+              "label": "Pasal 33",
+              "rentang_sumber": [
+                1068,
+                1069
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1070",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang meliputi:",
+                  "rentang_sumber": [
+                    1070,
+                    1080
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1081",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pembuatan kebijakan daerah untuk mempercepat pelaksanaan Sistem Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1081,
+                        1090
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1091",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pengembangan komoditas unggulan di daerah;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1091,
+                        1096
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1097",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "penguatan peran pelaku usaha ekonomi kerakyatan untuk mengembangkan pelaksanaan Sistem Resi Gudang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1097,
+                        1110
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1111",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pemfasilitasian pengembangan pasar lelang komoditas.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1111,
+                        1116
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1081",
+                    "UU_9_Tahun_2011/sumber/1091",
+                    "UU_9_Tahun_2011/sumber/1097",
+                    "UU_9_Tahun_2011/sumber/1111"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1117",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dikoordinasikan dengan Badan Pengawas.",
+                  "rentang_sumber": [
+                    1117,
+                    1135
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/1070",
+                "UU_9_Tahun_2011/sumber/1117"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1068"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1136",
+          "jenis": "butir_perubahan",
+          "label": "7.",
+          "teks": "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1136,
+            1154
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1155",
+              "jenis": "bab",
+              "label": "BAB IVA",
+              "judul": "LEMBAGA JAMINAN RESI GUDANG",
+              "rentang_sumber": [
+                1155,
+                1160
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1161",
+                  "jenis": "pasal",
+                  "label": "Pasal 37A",
+                  "rentang_sumber": [
+                    1161,
+                    1162
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1163",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Berdasarkan Undang-Undang ini dibentuk Lembaga Jaminan.",
+                      "rentang_sumber": [
+                        1163,
+                        1169
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1170",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Lembaga Jaminan melaksanakan tugas dan wewenangnya secara independen, transparan, dan akuntabel.",
+                      "rentang_sumber": [
+                        1170,
+                        1181
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1182",
+                      "jenis": "ayat",
+                      "label": "(3)",
+                      "teks": "Lembaga Jaminan bertanggung jawab kepada Menteri.",
+                      "rentang_sumber": [
+                        1182,
+                        1188
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1163",
+                    "UU_9_Tahun_2011/sumber/1170",
+                    "UU_9_Tahun_2011/sumber/1182"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1189",
+                  "jenis": "pasal",
+                  "label": "Pasal 37B",
+                  "rentang_sumber": [
+                    1189,
+                    1190
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1191",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Lembaga Jaminan berkedudukan di ibu kota Negara Republik Indonesia.",
+                      "rentang_sumber": [
+                        1191,
+                        1200
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1201",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Lembaga Jaminan dapat memiliki kantor perwakilan di wilayah Negara Republik Indonesia.",
+                      "rentang_sumber": [
+                        1201,
+                        1212
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1213",
+                      "jenis": "ayat",
+                      "label": "(3)",
+                      "teks": "Ketentuan mengenai persyaratan dan tata cara pembentukan kantor perwakilan diatur dalam Peraturan Pemerintah.",
+                      "rentang_sumber": [
+                        1213,
+                        1226
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1191",
+                    "UU_9_Tahun_2011/sumber/1201",
+                    "UU_9_Tahun_2011/sumber/1213"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1227",
+                  "jenis": "pasal",
+                  "label": "Pasal 37C",
+                  "teks": "Modal awal Lembaga Jaminan diatur dalam Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1227,
+                    1236
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1237",
+                  "jenis": "pasal",
+                  "label": "Pasal 37D",
+                  "teks": "Lembaga Jaminan memiliki fungsi:",
+                  "rentang_sumber": [
+                    1237,
+                    1242
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1243",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "melindungi hak Pemegang Resi Gudang dan/atau Penerima Hak Jaminan apabila terjadi kegagalan, ketidakmampuan, dan/atau kebangkrutan Pengelola Gudang dalam menjalankan kewajibannya; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1243,
+                        1264
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1265",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "memelihara stabilitas dan integritas Sistem Resi Gudang sesuai dengan kewenangannya.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1265,
+                        1275
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1243",
+                    "UU_9_Tahun_2011/sumber/1265"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1276",
+                  "jenis": "pasal",
+                  "label": "Pasal 37E",
+                  "rentang_sumber": [
+                    1276,
+                    1277
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1278",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf a, Lembaga Jaminan mempunyai tugas:",
+                      "rentang_sumber": [
+                        1278,
+                        1292
+                      ],
+                      "dikutip": true,
+                      "anak": [
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1293",
+                          "jenis": "rincian",
+                          "label": "a.",
+                          "teks": "merumuskan dan menetapkan kebijakan pelaksanaan penjaminan pengelolaan barang oleh Pengelola Gudang; dan",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1293,
+                            1305
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1306",
+                          "jenis": "rincian",
+                          "label": "b.",
+                          "teks": "melaksanakan penjaminan pengelolaan barang oleh Pengelola Gudang.",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1306,
+                            1313
+                          ],
+                          "dikutip": true
+                        }
+                      ],
+                      "urutan_anak": [
+                        "UU_9_Tahun_2011/sumber/1293",
+                        "UU_9_Tahun_2011/sumber/1306"
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1314",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf b, Lembaga Jaminan mempunyai tugas sebagai berikut:",
+                      "rentang_sumber": [
+                        1314,
+                        1330
+                      ],
+                      "dikutip": true,
+                      "anak": [
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1331",
+                          "jenis": "rincian",
+                          "label": "a.",
+                          "teks": "merumuskan dan menetapkan kebijakan dalam rangka memelihara stabilitas dan integritas Sistem Resi Gudang;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1331,
+                            1344
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1345",
+                          "jenis": "rincian",
+                          "label": "b.",
+                          "teks": "merumuskan, menetapkan, dan melaksanakan kebijakan penyelesaian Pengelola Gudang gagal yang tidak berdampak luas (sistemik); dan",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1345,
+                            1360
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1361",
+                          "jenis": "rincian",
+                          "label": "c.",
+                          "teks": "melaksanakan penanganan Pengelola Gudang gagal yang berdampak luas (sistemik).",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1361,
+                            1370
+                          ],
+                          "dikutip": true
+                        }
+                      ],
+                      "urutan_anak": [
+                        "UU_9_Tahun_2011/sumber/1331",
+                        "UU_9_Tahun_2011/sumber/1345",
+                        "UU_9_Tahun_2011/sumber/1361"
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1278",
+                    "UU_9_Tahun_2011/sumber/1314"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1371",
+                  "jenis": "pasal",
+                  "label": "Pasal 37F",
+                  "rentang_sumber": [
+                    1371,
+                    1372
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1373",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Dalam rangka melaksanakan tugas sebagaimana dimaksud dalam Pasal 37E, Lembaga Jaminan mempunyai wewenang sebagai berikut:",
+                      "rentang_sumber": [
+                        1373,
+                        1388
+                      ],
+                      "dikutip": true,
+                      "anak": [
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1389",
+                          "jenis": "rincian",
+                          "label": "a.",
+                          "teks": "menetapkan dan memungut kontribusi pada saat Pengelola Gudang pertama kali menjadi peserta;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1389,
+                            1401
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1402",
+                          "jenis": "rincian",
+                          "label": "b.",
+                          "teks": "menetapkan dan memungut uang jaminan atas setiap barang yang disimpan;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1402,
+                            1412
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1413",
+                          "jenis": "rincian",
+                          "label": "c.",
+                          "teks": "melakukan pengelolaan kekayaan dan kewajiban Lembaga Jaminan;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1413,
+                            1420
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1421",
+                          "jenis": "rincian",
+                          "label": "d.",
+                          "teks": "mendapatkan dan memastikan data barang yang disimpan pemilik barang pada Pengelola Gudang sesuai dengan data dalam Resi Gudang, data dan laporan keadaan keuangan Pengelola Gudang;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1421,
+                            1446
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1447",
+                          "jenis": "rincian",
+                          "label": "e.",
+                          "teks": "melakukan pencocokan (rekonsiliasi), verifikasi, dan/atau konfirmasi atas data sebagaimana dimaksud pada huruf d;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1447,
+                            1460
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1461",
+                          "jenis": "rincian",
+                          "label": "f.",
+                          "teks": "menetapkan syarat, tata cara, dan ketentuan pembayaran klaim;",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1461,
+                            1469
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1470",
+                          "jenis": "rincian",
+                          "label": "g.",
+                          "teks": "menunjuk, menguasakan, dan/atau menugaskan pihak lain untuk bertindak bagi kepentingan dan/atau atas nama Lembaga Jaminan, guna melaksanakan sebagian tugas tertentu; dan",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1470,
+                            1491
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_9_Tahun_2011/sumber/1492",
+                          "jenis": "rincian",
+                          "label": "h.",
+                          "teks": "menjatuhkan sanksi administratif.",
+                          "tingkat": 1,
+                          "rentang_sumber": [
+                            1492,
+                            1495
+                          ],
+                          "dikutip": true
+                        }
+                      ],
+                      "urutan_anak": [
+                        "UU_9_Tahun_2011/sumber/1389",
+                        "UU_9_Tahun_2011/sumber/1402",
+                        "UU_9_Tahun_2011/sumber/1413",
+                        "UU_9_Tahun_2011/sumber/1421",
+                        "UU_9_Tahun_2011/sumber/1447",
+                        "UU_9_Tahun_2011/sumber/1461",
+                        "UU_9_Tahun_2011/sumber/1470",
+                        "UU_9_Tahun_2011/sumber/1492"
+                      ]
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1496",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Lembaga Jaminan dapat melakukan penyelesaian dan penanganan Pengelola Gudang gagal.",
+                      "rentang_sumber": [
+                        1496,
+                        1506
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1507",
+                      "jenis": "ayat",
+                      "label": "(3)",
+                      "teks": "Dalam melakukan penyelesaian dan penanganan Pengelola Gudang gagal sebagaimana dimaksud pada ayat (2), Lembaga Jaminan dapat bertindak sebagai kreditur terhadap Pengelola Gudang berdasarkan hak subrogasi dari pemegang Resi Gudang dan/atau pemegang Hak Jaminan yang dapat mengajukan permohonan pailit kepada Pengadilan Niaga.",
+                      "rentang_sumber": [
+                        1507,
+                        1548
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1373",
+                    "UU_9_Tahun_2011/sumber/1496",
+                    "UU_9_Tahun_2011/sumber/1507"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1549",
+                  "jenis": "pasal",
+                  "label": "Pasal 37G",
+                  "rentang_sumber": [
+                    1549,
+                    1550
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1551",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Dalam menjalankan tugas dan wewenangnya, Lembaga Jaminan dapat meminta data, informasi, dan/atau dokumen kepada pihak lain.",
+                      "rentang_sumber": [
+                        1551,
+                        1567
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1568",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Setiap pihak yang dimintai data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (1), wajib memberikannya kepada Lembaga Jaminan, sepanjang tidak bertentangan dengan peraturan perundang-undangan.",
+                      "rentang_sumber": [
+                        1568,
+                        1592
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1593",
+                      "jenis": "ayat",
+                      "label": "(3)",
+                      "teks": "Setiap pihak yang karena jabatannya dilarang untuk memberitahukan data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (2) dapat memberikan data, informasi, atau dokumen tersebut setelah mendapat izin dari pihak yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.",
+                      "rentang_sumber": [
+                        1593,
+                        1629
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1551",
+                    "UU_9_Tahun_2011/sumber/1568",
+                    "UU_9_Tahun_2011/sumber/1593"
+                  ]
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1630",
+                  "jenis": "pasal",
+                  "label": "Pasal 37H",
+                  "teks": "Setiap Pengelola Gudang yang melakukan kegiatan usaha di wilayah Republik Indonesia wajib menjadi peserta penjaminan yang dilaksanakan Lembaga Jaminan.",
+                  "rentang_sumber": [
+                    1630,
+                    1650
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1651",
+                  "jenis": "pasal",
+                  "label": "Pasal 37I",
+                  "rentang_sumber": [
+                    1651,
+                    1652
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1653",
+                      "jenis": "ayat",
+                      "label": "(1)",
+                      "teks": "Ketentuan mengenai pembinaan, pengawasan, persyaratan dan kepesertaan penjaminan, pengumpulan dana, pengelolaan dana, serta struktur organisasi dan fungsi administrasi Lembaga Jaminan serta hal-hal yang terkait dengan pelaksanaan penjaminan Lembaga Jaminan akan diatur dengan Peraturan Pemerintah.",
+                      "rentang_sumber": [
+                        1653,
+                        1687
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1688",
+                      "jenis": "ayat",
+                      "label": "(2)",
+                      "teks": "Dana yang terkumpul dalam Lembaga Jaminan hanya dapat digunakan untuk melindungi kepentingan pemegang Resi Gudang dan keamanan Penerima Hak Jaminan terhadap kegagalan atau ketidakmampuan dari Pengelola Gudang untuk melaksanakan kewajiban dengan baik terkait dengan diterbitkannya Resi Gudang.",
+                      "rentang_sumber": [
+                        1688,
+                        1725
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1726",
+                      "jenis": "ayat",
+                      "label": "(3)",
+                      "teks": "Ketentuan mengenai penatausahaan rekening dalam kaitannya dengan jenis barang yang dijamin oleh Lembaga Jaminan diatur dengan Peraturan Pemerintah.",
+                      "rentang_sumber": [
+                        1726,
+                        1744
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1653",
+                    "UU_9_Tahun_2011/sumber/1688",
+                    "UU_9_Tahun_2011/sumber/1726"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/1161",
+                "UU_9_Tahun_2011/sumber/1189",
+                "UU_9_Tahun_2011/sumber/1227",
+                "UU_9_Tahun_2011/sumber/1237",
+                "UU_9_Tahun_2011/sumber/1276",
+                "UU_9_Tahun_2011/sumber/1371",
+                "UU_9_Tahun_2011/sumber/1549",
+                "UU_9_Tahun_2011/sumber/1630",
+                "UU_9_Tahun_2011/sumber/1651"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1155"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1745",
+          "jenis": "butir_perubahan",
+          "label": "8.",
+          "teks": "Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1745,
+            1753
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1754",
+              "jenis": "pasal",
+              "label": "Pasal 40",
+              "rentang_sumber": [
+                1754,
+                1755
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1756",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Badan Pengawas berwenang mengenakan sanksi administratif atas pelanggaran terhadap ketentuan Undang-Undang ini dan peraturan pelaksanaannya oleh setiap pihak yang memperoleh persetujuan dari Badan Pengawas.",
+                  "rentang_sumber": [
+                    1756,
+                    1780
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1781",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) dapat berupa:",
+                  "rentang_sumber": [
+                    1781,
+                    1790
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1791",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "peringatan tertulis;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1791,
+                        1793
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1794",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "denda administratif;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1794,
+                        1796
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1797",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pembatasan kegiatan usaha;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1797,
+                        1800
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1801",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "perintah penggantian barang yang rusak dan/atau hilang dengan barang dengan mutu dan jumlah yang sama sesuai dengan yang tercantum dalam dokumen Resi Gudang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1801,
+                        1824
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1825",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pembekuan kegiatan usaha; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1825,
+                        1829
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_9_Tahun_2011/sumber/1830",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "pembatalan persetujuan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1830,
+                        1832
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_9_Tahun_2011/sumber/1791",
+                    "UU_9_Tahun_2011/sumber/1794",
+                    "UU_9_Tahun_2011/sumber/1797",
+                    "UU_9_Tahun_2011/sumber/1801",
+                    "UU_9_Tahun_2011/sumber/1825",
+                    "UU_9_Tahun_2011/sumber/1830"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/1756",
+                "UU_9_Tahun_2011/sumber/1781"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1754"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1833",
+          "jenis": "butir_perubahan",
+          "label": "9.",
+          "teks": "Di antara Pasal 40 dan Pasal 41 disisipkan 1 (satu) pasal, yakni Pasal 40A sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1833,
+            1851
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1852",
+              "jenis": "pasal",
+              "label": "Pasal 40A",
+              "rentang_sumber": [
+                1852,
+                1853
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1854",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Lembaga Jaminan menjatuhkan sanksi administratif kepada Pengelola Gudang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 37H.",
+                  "rentang_sumber": [
+                    1854,
+                    1870
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1871",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa denda administratif dan/atau bunga.",
+                  "rentang_sumber": [
+                    1871,
+                    1883
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1884",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif diatur dengan peraturan Lembaga Jaminan.",
+                  "rentang_sumber": [
+                    1884,
+                    1898
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/1854",
+                "UU_9_Tahun_2011/sumber/1871",
+                "UU_9_Tahun_2011/sumber/1884"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1852"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1899",
+          "jenis": "butir_perubahan",
+          "label": "10.",
+          "teks": "Di antara Pasal 42 dan Pasal 43 disisipkan 1 (satu) pasal, yakni Pasal 42A sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1899,
+            1917
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1918",
+              "jenis": "pasal",
+              "label": "Pasal 42A",
+              "teks": "Setiap orang yang menolak memberikan data, informasi, dan/atau dokumen sebagaimana dimaksud dalam Pasal 37G ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp250.000.000,00 (dua ratus lima puluh juta rupiah).",
+              "rentang_sumber": [
+                1918,
+                1955
+              ],
+              "dikutip": true
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1918"
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/1956",
+          "jenis": "butir_perubahan",
+          "label": "11.",
+          "teks": "Di antara Pasal 44 dan Pasal 45 disisipkan 1 (satu) pasal, yakni Pasal 44A sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1956,
+            1974
+          ],
+          "kutipan": [
+            {
+              "id": "UU_9_Tahun_2011/sumber/1975",
+              "jenis": "pasal",
+              "label": "Pasal 44A",
+              "rentang_sumber": [
+                1975,
+                1976
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_9_Tahun_2011/sumber/1977",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Urusan Sistem Resi Gudang yang pada saat berlakunya Undang-Undang ini belum dapat diselesaikan, penyelesaiannya dilakukan berdasarkan ketentuan perundang-undangan di bidang Sistem Resi Gudang yang meringankan setiap orang.",
+                  "rentang_sumber": [
+                    1977,
+                    2004
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/2005",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sebelum Lembaga Jaminan dibentuk berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya, fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan dilaksanakan oleh lembaga yang melaksanakan kegiatan penjaminan.",
+                  "rentang_sumber": [
+                    2005,
+                    2029
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/2030",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Persyaratan dan tata cara penetapan lembaga yang melaksanakan fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    2030,
+                    2056
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_9_Tahun_2011/sumber/2057",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Dengan berlakunya Undang-Undang ini, segala bentuk dan jenis Resi Gudang dan/atau sejenisnya wajib menyesuaikan dengan Undang-Undang dan/atau peraturan pelaksanaannya dalam jangka waktu paling lama 1 (satu) tahun setelah diundangkannya Undang-Undang ini.",
+                  "rentang_sumber": [
+                    2057,
+                    2088
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_9_Tahun_2011/sumber/1977",
+                "UU_9_Tahun_2011/sumber/2005",
+                "UU_9_Tahun_2011/sumber/2030",
+                "UU_9_Tahun_2011/sumber/2057"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_9_Tahun_2011/sumber/1975"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2011/sumber/149",
+        "UU_9_Tahun_2011/sumber/179",
+        "UU_9_Tahun_2011/sumber/639",
+        "UU_9_Tahun_2011/sumber/716",
+        "UU_9_Tahun_2011/sumber/847",
+        "UU_9_Tahun_2011/sumber/918",
+        "UU_9_Tahun_2011/sumber/1051",
+        "UU_9_Tahun_2011/sumber/1136",
+        "UU_9_Tahun_2011/sumber/1745",
+        "UU_9_Tahun_2011/sumber/1833",
+        "UU_9_Tahun_2011/sumber/1899",
+        "UU_9_Tahun_2011/sumber/1956"
+      ]
+    },
+    {
+      "id": "UU_9_Tahun_2011/sumber/2089",
+      "jenis": "pasal",
+      "label": "Pasal II",
+      "rentang_sumber": [
+        2089,
+        2090
+      ],
+      "anak": [
+        {
+          "id": "UU_9_Tahun_2011/sumber/2091",
+          "jenis": "rincian",
+          "label": "1.",
+          "teks": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan pelaksanaan dalam Sistem Resi Gudang yang telah ada tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Undang-Undang ini.",
+          "tingkat": 1,
+          "rentang_sumber": [
+            2091,
+            2123
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/2124",
+          "jenis": "rincian",
+          "label": "2.",
+          "teks": "Semua peraturan perundang-undangan yang diperlukan untuk melaksanakan Undang-Undang ini harus diselesaikan paling lambat 1 (satu) tahun sejak diundangkannya Undang-Undang ini.",
+          "tingkat": 1,
+          "rentang_sumber": [
+            2124,
+            2144
+          ]
+        },
+        {
+          "id": "UU_9_Tahun_2011/sumber/2145",
+          "jenis": "rincian",
+          "label": "3.",
+          "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+          "tingkat": 1,
+          "rentang_sumber": [
+            2145,
+            2152
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_9_Tahun_2011/sumber/2091",
+        "UU_9_Tahun_2011/sumber/2124",
+        "UU_9_Tahun_2011/sumber/2145"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2153",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2153,
+          2167
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2168",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 8 Agustus 2911",
+        "rentang_sumber": [
+          2168,
+          2175
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2185",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 8 Agustus 2011",
+        "rentang_sumber": [
+          2185,
+          2192
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2204",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 78",
+        "rentang_sumber": [
+          2204,
+          2211
+        ]
+      }
+    ],
+    "autentikasi": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2212",
+        "jenis": "autentikasi",
+        "teks": "Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Asisten Deputi Perundang-undangan Bidang Perekonomian, ttd Setio Sapto Nugroho",
+        "rentang_sumber": [
+          2212,
+          2229
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/3238",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 5231",
+        "rentang_sumber": [
+          3238,
+          3244
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_9_Tahun_2011/sumber/2251",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          2251,
+          2252
+        ],
+        "anak": [
+          {
+            "id": "UU_9_Tahun_2011/sumber/2253",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Salah satu tujuan pembangunan nasional adalah mewujudkan masyarakat adil dan makmur berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam wadah Negara Kesatuan Republik Indonesia yang merdeka, bersatu, dan berkedaulatan rakyat dalam suasana perikehidupan bangsa yang aman, tenteram, tertib, dan dinamis. Pembangunan nasional sebagai pengamalan Pancasila yang mencakup seluruh aspek kehidupan bangsa diselenggarakan bersama oleh masyarakat dan pemerintah. Masyarakat sebagai pelaku utama pembangunan bersama pemerintah berkewajiban mengarahkan, membimbing, melindungi, serta menumbuhkan suasana yang kondusif.",
+            "rentang_sumber": [
+              2253,
+              2328
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2329",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam menghadapi persaingan yang semakin ketat pada era globalisasi diperlukan kesiapan dunia usaha untuk menghadapi perubahan yang sangat cepat di bidang ekonomi khususnya perdagangan. Salah satu upaya untuk menghadapi persaingan tersebut diperlukan instrumen dalam penataan sistem perdagangan yang efektif dan efisien sehingga harga barang yang ditawarkan dapat bersaing di pasar global.",
+            "rentang_sumber": [
+              2329,
+              2379
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2380",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Efisiensi perdagangan dapat tercapai apabila didukung oleh iklim usaha yang kondusif dengan tersedianya dan tertatanya sistem pembiayaan perdagangan yang dapat diakses oleh setiap pelaku usaha secara tepat waktu. Sistem pembiayaan perdagangan sangat diperlukan bagi dunia usaha untuk menjamin kelancaran usahanya, terutama bagi petani serta usaha kecil dan menengah yang berbasis pertanian yang umumnya menghadapi masalah pembiayaan karena keterbatasan akses dan jaminan kredit. Dalam konteks pemberdayaan dan pembinaan kepada petani serta usaha kecil dan menengah yang berbasis pertanian tersebut, Resi Gudang merupakan salah satu solusi untuk memperoleh pembiayaan dengan jaminan komoditi yang tersimpan di gudang.",
+            "rentang_sumber": [
+              2380,
+              2473
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2474",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Melalui Resi Gudang, akses untuk memperoleh pembiayaan dengan mekanisme yang sederhana dapat diperoleh petani serta usaha kecil dan menengah yang berbasis pertanian. Kata kunci dari Sistem Resi Gudang adalah kelaikan gudang (warehouse ability). Diharapkan dengan Sistem Resi Gudang ini dapat meningkatkan produktivitas dan kualitas produk yang dihasilkan para petani, serta menetapkan strategi jadwal tanam dan pemasarannya.",
+            "rentang_sumber": [
+              2474,
+              2529
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2530",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Setelah diundangkannya Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 14 Juli 2006 dan Peraturan Pemerintah Nomor 36 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 22 Juni 2007, Sistem Resi Gudang di Indonesia diharapkan dapat berjalan dengan baik dan meningkat dengan cepat. Namun, dalam perkembangannya terdapat beberapa kelemahan di lapangan yang sangat menghambat perkembangan Resi Gudang, di antaranya adalah dengan tidak tersedianya mekanisme jaminan yang relatif terjangkau bagi pelaku usaha apabila Pengelola Gudang mengalami pailit atau melakukan kelalaian dalam pengelolaan (mishandling) sehingga tidak dapat melaksanakan kewajibannya mengembalikan barang yang disimpan di gudang sesuai dengan kualitas dan kuantitas yang tertera dalam Resi Gudang.",
+            "rentang_sumber": [
+              2530,
+              2642
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2643",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Mekanisme jaminan yang relatif terjangkau bagi pelaku usaha dapat diatasi dengan membentuk Lembaga Jaminan Resi Gudang. Pembentukan Lembaga Jaminan Resi Gudang (Guarantee Fund) ini memerlukan dasar hukum yang kuat berupa Undang-Undang karena mewajibkan Pengelola Gudang untuk menjadi anggota Lembaga Jaminan Resi Gudang dan membayar sejumlah uang (iuran) ke Lembaga Jaminan Resi Gudang. Lembaga Jaminan Resi Gudang inilah yang akan bertindak sebagai penjamin apabila terdapat Pengelola Gudang yang mengalami kegagalan (wanprestasi) terhadap pemegang Resi Gudang dan pemegang Hak Jaminan atas Resi Gudang.",
+            "rentang_sumber": [
+              2643,
+              2723
+            ]
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/2724",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan dibentuknya Lembaga Jaminan Resi Gudang diharapkan kepercayaan pelaku usaha (pemegang Resi Gudang, bank, dan Pengelola Gudang) terhadap integritas Sistem Resi Gudang akan makin meningkat. Dengan demikian, seluruh pelaku usaha dari skala besar (pedagang, prosesor, eksportir, dan perusahaan perkebunan) sampai skala kecil (petani, kelompok tani, gabungan kelompok tani, dan koperasi) merasa terlindungi dengan mempergunakan Sistem Resi Gudang sehingga dalam waktu singkat diharapkan jumlah pelaku usaha yang terlibat, volume barang yang disimpan di gudang, jumlah kredit yang dikucurkan oleh bank dapat meningkat dengan cepat.",
+            "rentang_sumber": [
+              2724,
+              2806
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_9_Tahun_2011/sumber/2253",
+          "UU_9_Tahun_2011/sumber/2329",
+          "UU_9_Tahun_2011/sumber/2380",
+          "UU_9_Tahun_2011/sumber/2474",
+          "UU_9_Tahun_2011/sumber/2530",
+          "UU_9_Tahun_2011/sumber/2643",
+          "UU_9_Tahun_2011/sumber/2724"
+        ]
+      },
+      {
+        "id": "UU_9_Tahun_2011/sumber/2807",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          2807,
+          2810
+        ],
+        "anak": [
+          {
+            "id": "UU_9_Tahun_2011/sumber/2811",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal I",
+            "rentang_sumber": [
+              2811,
+              2812
+            ],
+            "anak": [
+              {
+                "id": "UU_9_Tahun_2011/sumber/2813",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 1",
+                "rentang_sumber": [
+                  2813,
+                  2814
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/2815",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 1",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      2815,
+                      2818
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/203"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/2815"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/2819",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 2",
+                "rentang_sumber": [
+                  2819,
+                  2820
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/2821",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 5",
+                    "rentang_sumber": [
+                      2821,
+                      2822
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2823",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf a",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2823,
+                          2826
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2827",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf b",
+                        "teks": "Yang dimaksud dengan “jenis Resi Gudang” adalah Resi Gudang Atas Nama atau Resi Gudang Atas Perintah.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2827,
+                          2844
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2845",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf c",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2845,
+                          2848
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2849",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf d",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2849,
+                          2852
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2853",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf e",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2853,
+                          2856
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2857",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf f",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2857,
+                          2860
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2861",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf g",
+                        "teks": "Yang dimaksud dengan “waktu jatuh tempo simpan barang” adalah masa jatuh tempo penyimpanan barang. Berakhirnya masa jatuh tempo tidak bisa dianggap sebagai berakhirnya hak atas Resi Gudang oleh Pemegang Resi Gudang untuk menuntut hak atas barang.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2861,
+                          2898
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/2899",
+                            "jenis": "penjelasan_paragraf",
+                            "teks": "Ada 2 metode penyimpanan barang:",
+                            "rentang_sumber": [
+                              2899,
+                              2903
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/2904",
+                            "jenis": "penjelasan_rincian",
+                            "label": "a.",
+                            "teks": "metode pencampuran (co-mingled); dan",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2904,
+                              2908
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/2909",
+                            "jenis": "penjelasan_rincian",
+                            "label": "b.",
+                            "teks": "metode menjaga identitas barang (identity preserve).",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2909,
+                              2915
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/2916",
+                            "jenis": "penjelasan_paragraf",
+                            "teks": "Metode tersebut harus dinyatakan oleh Pengelola Gudang. Jika barang disimpan dengan metode menjaga identitas barang, tanggal kadaluarsa dari tanggal jatuh tempo akan menyebabkan Resi Gudang tidak berlaku untuk dikuasakan, ditransfer, atau diperjualbelikan.",
+                            "rentang_sumber": [
+                              2916,
+                              2947
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_9_Tahun_2011/sumber/2899",
+                          "UU_9_Tahun_2011/sumber/2904",
+                          "UU_9_Tahun_2011/sumber/2909",
+                          "UU_9_Tahun_2011/sumber/2916"
+                        ]
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2948",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf h",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2948,
+                          2951
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2952",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf i",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2952,
+                          2955
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2956",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf j",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2956,
+                          2959
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_9_Tahun_2011/sumber/2823",
+                      "UU_9_Tahun_2011/sumber/2827",
+                      "UU_9_Tahun_2011/sumber/2845",
+                      "UU_9_Tahun_2011/sumber/2849",
+                      "UU_9_Tahun_2011/sumber/2853",
+                      "UU_9_Tahun_2011/sumber/2857",
+                      "UU_9_Tahun_2011/sumber/2861",
+                      "UU_9_Tahun_2011/sumber/2948",
+                      "UU_9_Tahun_2011/sumber/2952",
+                      "UU_9_Tahun_2011/sumber/2956"
+                    ],
+                    "rujukan": "UU_9_Tahun_2011/sumber/659"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/2821"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/2960",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 3",
+                "rentang_sumber": [
+                  2960,
+                  2961
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/2962",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 21",
+                    "rentang_sumber": [
+                      2962,
+                      2963
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2964",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf a",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2964,
+                          2967
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/2968",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf b",
+                        "teks": "Yang dimaksud dengan “pemeriksaan teknis” adalah rangkaian kegiatan mencari, mengumpulkan, dan mengolah data dan/atau keterangan lain yang dilakukan oleh pemeriksa untuk menentukan ada atau tidaknya pelanggaran terhadap ketentuan peraturan perundang-undangan dalam Sistem Resi Gudang.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2968,
+                          3003
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3004",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf c",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3004,
+                          3007
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3008",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf d",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3008,
+                          3011
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3012",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf e",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3012,
+                          3015
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3016",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Huruf f",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3016,
+                          3019
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_9_Tahun_2011/sumber/2964",
+                      "UU_9_Tahun_2011/sumber/2968",
+                      "UU_9_Tahun_2011/sumber/3004",
+                      "UU_9_Tahun_2011/sumber/3008",
+                      "UU_9_Tahun_2011/sumber/3012",
+                      "UU_9_Tahun_2011/sumber/3016"
+                    ],
+                    "rujukan": "UU_9_Tahun_2011/sumber/729"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/2962"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3020",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 4",
+                "rentang_sumber": [
+                  3020,
+                  3021
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3022",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 29",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3022,
+                      3025
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/864"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3022"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3026",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 5",
+                "rentang_sumber": [
+                  3026,
+                  3027
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3028",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 32",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3028,
+                      3031
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/939"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3028"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3032",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 6",
+                "rentang_sumber": [
+                  3032,
+                  3033
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3034",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 33",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3034,
+                      3037
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1068"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3034"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3038",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 7",
+                "rentang_sumber": [
+                  3038,
+                  3039
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3040",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3040,
+                      3043
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1161"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3044",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37B",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3044,
+                      3047
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1189"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3048",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37C",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3048,
+                      3051
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1227"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3052",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37D",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3052,
+                      3055
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1237"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3056",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37E",
+                    "rentang_sumber": [
+                      3056,
+                      3057
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3058",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3058,
+                          3061
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3062",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3062,
+                          3063
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3064",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3064,
+                              3067
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3068",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Yang dimaksud dengan “tidak berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang tidak menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3068,
+                              3093
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3094",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Yang dimaksud dengan “berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3094,
+                              3117
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_9_Tahun_2011/sumber/3064",
+                          "UU_9_Tahun_2011/sumber/3068",
+                          "UU_9_Tahun_2011/sumber/3094"
+                        ]
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_9_Tahun_2011/sumber/3058",
+                      "UU_9_Tahun_2011/sumber/3062"
+                    ],
+                    "rujukan": "UU_9_Tahun_2011/sumber/1276"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3118",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37F",
+                    "rentang_sumber": [
+                      3118,
+                      3119
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3120",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3120,
+                          3121
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3122",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3122,
+                              3125
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3126",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3126,
+                              3129
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3130",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3130,
+                              3133
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3134",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3134,
+                              3137
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3138",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf e",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3138,
+                              3141
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3142",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf f",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3142,
+                              3145
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3146",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf g",
+                            "teks": "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3146,
+                              3162
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_9_Tahun_2011/sumber/3163",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf h",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3163,
+                              3166
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_9_Tahun_2011/sumber/3122",
+                          "UU_9_Tahun_2011/sumber/3126",
+                          "UU_9_Tahun_2011/sumber/3130",
+                          "UU_9_Tahun_2011/sumber/3134",
+                          "UU_9_Tahun_2011/sumber/3138",
+                          "UU_9_Tahun_2011/sumber/3142",
+                          "UU_9_Tahun_2011/sumber/3146",
+                          "UU_9_Tahun_2011/sumber/3163"
+                        ]
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3167",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3167,
+                          3170
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3171",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3171,
+                          3174
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_9_Tahun_2011/sumber/3120",
+                      "UU_9_Tahun_2011/sumber/3167",
+                      "UU_9_Tahun_2011/sumber/3171"
+                    ],
+                    "rujukan": "UU_9_Tahun_2011/sumber/1371"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3175",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37G",
+                    "rentang_sumber": [
+                      3175,
+                      3176
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3177",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3177,
+                          3193
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3194",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3194,
+                          3197
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_9_Tahun_2011/sumber/3198",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3198,
+                          3201
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_9_Tahun_2011/sumber/3177",
+                      "UU_9_Tahun_2011/sumber/3194",
+                      "UU_9_Tahun_2011/sumber/3198"
+                    ],
+                    "rujukan": "UU_9_Tahun_2011/sumber/1549"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3202",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37H",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3202,
+                      3205
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1630"
+                  },
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3206",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 37I",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3206,
+                      3209
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1651"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3040",
+                  "UU_9_Tahun_2011/sumber/3044",
+                  "UU_9_Tahun_2011/sumber/3048",
+                  "UU_9_Tahun_2011/sumber/3052",
+                  "UU_9_Tahun_2011/sumber/3056",
+                  "UU_9_Tahun_2011/sumber/3118",
+                  "UU_9_Tahun_2011/sumber/3175",
+                  "UU_9_Tahun_2011/sumber/3202",
+                  "UU_9_Tahun_2011/sumber/3206"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3210",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 8",
+                "rentang_sumber": [
+                  3210,
+                  3211
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3212",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 40",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3212,
+                      3215
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1754"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3212"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3216",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 9",
+                "rentang_sumber": [
+                  3216,
+                  3217
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3218",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 40A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3218,
+                      3221
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1852"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3218"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3222",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 10",
+                "rentang_sumber": [
+                  3222,
+                  3223
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3224",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 42A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3224,
+                      3227
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1918"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3224"
+                ]
+              },
+              {
+                "id": "UU_9_Tahun_2011/sumber/3228",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 11",
+                "rentang_sumber": [
+                  3228,
+                  3229
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_9_Tahun_2011/sumber/3230",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 44A",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3230,
+                      3233
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_9_Tahun_2011/sumber/1975"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_9_Tahun_2011/sumber/3230"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_9_Tahun_2011/sumber/2813",
+              "UU_9_Tahun_2011/sumber/2819",
+              "UU_9_Tahun_2011/sumber/2960",
+              "UU_9_Tahun_2011/sumber/3020",
+              "UU_9_Tahun_2011/sumber/3026",
+              "UU_9_Tahun_2011/sumber/3032",
+              "UU_9_Tahun_2011/sumber/3038",
+              "UU_9_Tahun_2011/sumber/3210",
+              "UU_9_Tahun_2011/sumber/3216",
+              "UU_9_Tahun_2011/sumber/3222",
+              "UU_9_Tahun_2011/sumber/3228"
+            ],
+            "rujukan": "UU_9_Tahun_2011/sumber/147"
+          },
+          {
+            "id": "UU_9_Tahun_2011/sumber/3234",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal II",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3234,
+              3237
+            ],
+            "rujukan": "UU_9_Tahun_2011/sumber/2089"
+          }
+        ],
+        "urutan_anak": [
+          "UU_9_Tahun_2011/sumber/2811",
+          "UU_9_Tahun_2011/sumber/3234"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG",
+    "id_judul": "UU_9_Tahun_2011/sumber/2230"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_9_Tahun_2011/sumber/1",
+    "UU_9_Tahun_2011/sumber/20",
+    "UU_9_Tahun_2011/sumber/29",
+    "UU_9_Tahun_2011/sumber/30",
+    "UU_9_Tahun_2011/sumber/53",
+    "UU_9_Tahun_2011/sumber/73",
+    "UU_9_Tahun_2011/sumber/100",
+    "UU_9_Tahun_2011/sumber/101",
+    "UU_9_Tahun_2011/sumber/120",
+    "UU_9_Tahun_2011/sumber/132",
+    "UU_9_Tahun_2011/sumber/133",
+    "UU_9_Tahun_2011/sumber/147",
+    "UU_9_Tahun_2011/sumber/2089",
+    "UU_9_Tahun_2011/sumber/2153",
+    "UU_9_Tahun_2011/sumber/2168",
+    "UU_9_Tahun_2011/sumber/2176",
+    "UU_9_Tahun_2011/sumber/2185",
+    "UU_9_Tahun_2011/sumber/2193",
+    "UU_9_Tahun_2011/sumber/2204",
+    "UU_9_Tahun_2011/sumber/2212",
+    "UU_9_Tahun_2011/sumber/2230",
+    "UU_9_Tahun_2011/sumber/2251",
+    "UU_9_Tahun_2011/sumber/2807",
+    "UU_9_Tahun_2011/sumber/3238"
+  ]
+}

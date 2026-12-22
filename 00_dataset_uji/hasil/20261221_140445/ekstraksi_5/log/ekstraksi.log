@@ -1,0 +1,38 @@
+mulai 2026-12-21T14:04:52  masukan=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\eksperimen_ijodas_rdf\00_dataset_uji\md  mode_ragam_lama=semua
+PERPRES_178_Tahun_2024               triple=  1579 pasal= 48 rujukan=  19 (dalam 16, antar 0, luar 3, tak 0)
+PP_135_Tahun_2000                    triple=  1310 pasal= 19 rujukan=  18 (dalam 10, antar 0, luar 8, tak 0)
+PP_29_Tahun_1980                     triple=  1632 pasal= 25 rujukan=  27 (dalam 21, antar 0, luar 6, tak 0)
+PP_4_Tahun_2022                      triple=  1915 pasal=  2 rujukan=  97 (dalam 54, antar 0, luar 39, tak 4)
+UU_3_Tahun_2025                      triple=  1959 pasal=  2 rujukan=  41 (dalam 35, antar 0, luar 5, tak 1)
+{
+ "run": "ekstraksi_5",
+ "dokumen": 5,
+ "triple_gabungan": 8363,
+ "triple_jumlah_per_dokumen": 8395,
+ "statistik_kategori_per_dokumen_dijumlah": {
+  "metadata": 30,
+  "struktur": 5699,
+  "teks": 771,
+  "rujukan dalam peraturan": 127,
+  "rujukan antarperaturan": 0,
+  "rujukan ke luar korpus": 423,
+  "rujukan tak terselesaikan": 4,
+  "perubahan dan pencabutan": 8,
+  "penjelasan": 157,
+  "peristiwa dan penempatan": 122,
+  "penetapan kelas": 1054
+ },
+ "rujukan_status": {
+  "luar": 61,
+  "dalam": 136,
+  "tak_terselesaikan": 5
+ },
+ "relasi": {
+  "berdasarkan": 18,
+  "mencabut": 2,
+  "mulaiBerlaku": 5,
+  "mengubah": 4
+ },
+ "peraturan_luar_korpus": 18
+}
+selesai 2026-12-21T14:04:54  keluaran=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\eksperimen_ijodas_rdf\00_dataset_uji\hasil\20261221_140445\ekstraksi_5

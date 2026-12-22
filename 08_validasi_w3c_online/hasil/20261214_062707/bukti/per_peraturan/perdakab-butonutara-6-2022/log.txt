@@ -1,0 +1,22 @@
+Bukti validasi W3C RDF Validator untuk: perdakab-butonutara-6-2022
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\perdakab-butonutara-6-2022.ttl
+Triple Turtle      : 889  | triple RDF/XML dibaca ulang rdflib: 889
+Jumlah kiriman     : 1 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:27:54
+  HTTP                   : 200 (percobaan ke-1, 1.9 detik)
+  ukuran RDF/XML         : 106.0 KB
+  triple dikirim (rdflib): 889
+  triple menurut W3C     : 889
+  dokumen dikembalikan W3C dibaca ulang: 889 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 746b6bab3306eb8ac7efda14e7c6eb038466d8921a463cb5da58ff9adc546707
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 889 triple; Turtle asal: 889 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

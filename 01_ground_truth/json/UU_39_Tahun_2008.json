@@ -1,0 +1,2699 @@
+{
+  "id": "UU_39_Tahun_2008",
+  "jenis": "UU",
+  "nomor": "39",
+  "tahun": 2008,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA",
+  "id_judul": "UU_39_Tahun_2008/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/11",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          11,
+          19
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/20",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          20,
+          20
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/21",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa Presiden sebagai pemegang kekuasaan pemerintahan menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam menjalankan tugasnya dibantu oleh menteri-menteri negara yang membidangi urusan tertentu di bidang pemerintahan;",
+        "rentang_sumber": [
+          21,
+          49
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/50",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa setiap menteri memimpin kementerian negara untuk menyelenggarakan urusan tertentu dalam pemerintahan guna mencapai tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          50,
+          77
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/78",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa sesuai ketentuan Pasal 17 ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam undang-undang;",
+        "rentang_sumber": [
+          78,
+          101
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/102",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Kementerian Negara;",
+        "rentang_sumber": [
+          102,
+          121
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/122",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          122,
+          122
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/123",
+        "jenis": "mengingat",
+        "teks": "Pasal 4, Pasal 17, Pasal 20, dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          123,
+          138
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/139",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          139,
+          150
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/151",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          151,
+          151
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/152",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG KEMENTERIAN NEGARA.",
+        "rentang_sumber": [
+          152,
+          156
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1656",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          1656,
+          1663
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/1672",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ANDI MATTALATTA",
+        "rentang_sumber": [
+          1672,
+          1681
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_39_Tahun_2008/sumber/157",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        157,
+        160
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/161",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            161,
+            168
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/169",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Kementerian Negara yang selanjutnya disebut Kementerian adalah perangkat pemerintah yang membidangi urusan tertentu dalam pemerintahan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                169,
+                184
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/185",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Menteri Negara yang selanjutnya disebut Menteri adalah pembantu Presiden yang memimpin Kementerian.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                185,
+                197
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/198",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Urusan Pemerintahan adalah setiap urusan sebagaimana dimaksud dalam ketentuan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                198,
+                214
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/215",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Pembentukan Kementerian adalah pembentukan Kementerian dengan nomenklatur tertentu setelah Presiden mengucapkan sumpah/janji.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                215,
+                227
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/228",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Pengubahan Kementerian adalah pengubahan nomenklatur Kementerian dengan cara menggabungkan, memisahkan, dan/atau mengganti nomenklatur Kementerian yang sudah terbentuk.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                228,
+                245
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/246",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Pembubaran Kementerian adalah menghapus Kementerian yang sudah terbentuk.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                246,
+                254
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/169",
+            "UU_39_Tahun_2008/sumber/185",
+            "UU_39_Tahun_2008/sumber/198",
+            "UU_39_Tahun_2008/sumber/215",
+            "UU_39_Tahun_2008/sumber/228",
+            "UU_39_Tahun_2008/sumber/246"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/161"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/255",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "KEDUDUKAN DAN URUSAN PEMERINTAHAN",
+      "rentang_sumber": [
+        255,
+        260
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/261",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Kedudukan",
+          "rentang_sumber": [
+            261,
+            263
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/264",
+              "jenis": "pasal",
+              "label": "Pasal 2",
+              "teks": "Kementerian berkedudukan di Ibu Kota Negara Republik Indonesia.",
+              "rentang_sumber": [
+                264,
+                273
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/274",
+              "jenis": "pasal",
+              "label": "Pasal 3",
+              "teks": "Kementerian berada di bawah dan bertanggung jawab kepada Presiden.",
+              "rentang_sumber": [
+                274,
+                284
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/264",
+            "UU_39_Tahun_2008/sumber/274"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/285",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Urusan Pemerintahan",
+          "rentang_sumber": [
+            285,
+            288
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/289",
+              "jenis": "pasal",
+              "label": "Pasal 4",
+              "rentang_sumber": [
+                289,
+                290
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/291",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Setiap Menteri membidangi urusan tertentu dalam pemerintahan.",
+                  "rentang_sumber": [
+                    291,
+                    298
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/299",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Urusan tertentu dalam pemerintahan sebagaimana dimaksud pada ayat (1) terdiri atas:",
+                  "rentang_sumber": [
+                    299,
+                    310
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/311",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "urusan pemerintahan yang nomenklatur Kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        311,
+                        327
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/328",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        328,
+                        343
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/344",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        344,
+                        354
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/311",
+                    "UU_39_Tahun_2008/sumber/328",
+                    "UU_39_Tahun_2008/sumber/344"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/291",
+                "UU_39_Tahun_2008/sumber/299"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/355",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "rentang_sumber": [
+                355,
+                356
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/357",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf a meliputi urusan luar negeri, dalam negeri, dan pertahanan.",
+                  "rentang_sumber": [
+                    357,
+                    376
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/377",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf b meliputi urusan agama, hukum, keuangan, keamanan, hak asasi manusia, pendidikan, kebudayaan, kesehatan, sosial, ketenagakerjaan, industri, perdagangan, pertambangan, energi, pekerjaan umum, transmigrasi, transportasi, informasi, komunikasi, pertanian, perkebunan, kehutanan, peternakan, kelautan, dan perikanan.",
+                  "rentang_sumber": [
+                    377,
+                    419
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/420",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf c meliputi urusan perencanaan pembangunan nasional, aparatur negara, kesekretariatan negara, badan usaha milik negara, pertanahan, kependudukan, lingkungan hidup, ilmu pengetahuan, teknologi, investasi, koperasi, usaha kecil dan menengah, pariwisata, pemberdayaan perempuan, pemuda, olahraga, perumahan, dan pembangunan kawasan atau daerah tertinggal.",
+                  "rentang_sumber": [
+                    420,
+                    469
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/357",
+                "UU_39_Tahun_2008/sumber/377",
+                "UU_39_Tahun_2008/sumber/420"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/470",
+              "jenis": "pasal",
+              "label": "Pasal 6",
+              "teks": "Setiap urusan pemerintahan sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3) tidak harus dibentuk dalam satu Kementerian tersendiri.",
+              "rentang_sumber": [
+                470,
+                491
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/289",
+            "UU_39_Tahun_2008/sumber/355",
+            "UU_39_Tahun_2008/sumber/470"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/261",
+        "UU_39_Tahun_2008/sumber/285"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/492",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "TUGAS, FUNGSI, DAN SUSUNAN ORGANISASI",
+      "rentang_sumber": [
+        492,
+        498
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/499",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Tugas",
+          "rentang_sumber": [
+            499,
+            501
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/502",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "teks": "Kementerian mempunyai tugas menyelenggarakan urusan tertentu dalam pemerintahan untuk membantu Presiden dalam menyelenggarakan pemerintahan negara.",
+              "rentang_sumber": [
+                502,
+                518
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/502"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/519",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Fungsi",
+          "rentang_sumber": [
+            519,
+            521
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/522",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                522,
+                523
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/524",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) menyelenggarakan fungsi:",
+                  "rentang_sumber": [
+                    524,
+                    540
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/541",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        541,
+                        548
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/549",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        549,
+                        557
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/558",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pengawasan atas pelaksanaan tugas di bidangnya; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        558,
+                        565
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/566",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pelaksanaan kegiatan teknis dari pusat sampai ke daerah.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        566,
+                        574
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/541",
+                    "UU_39_Tahun_2008/sumber/549",
+                    "UU_39_Tahun_2008/sumber/558",
+                    "UU_39_Tahun_2008/sumber/566"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/575",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) menyelenggarakan fungsi:",
+                  "rentang_sumber": [
+                    575,
+                    591
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/592",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        592,
+                        599
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/600",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        600,
+                        608
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/609",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pengawasan atas pelaksanaan tugas di bidangnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        609,
+                        615
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/616",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pelaksanaan bimbingan teknis dan supervisi atas pelaksanaan urusan Kementerian di daerah; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        616,
+                        628
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/629",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pelaksanaan kegiatan teknis yang berskala nasional.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        629,
+                        635
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/592",
+                    "UU_39_Tahun_2008/sumber/600",
+                    "UU_39_Tahun_2008/sumber/609",
+                    "UU_39_Tahun_2008/sumber/616",
+                    "UU_39_Tahun_2008/sumber/629"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/636",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) menyelenggarakan fungsi:",
+                  "rentang_sumber": [
+                    636,
+                    652
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/653",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "perumusan dan penetapan kebijakan di bidangnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        653,
+                        659
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/660",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidangnya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        660,
+                        667
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/668",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        668,
+                        677
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/678",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pengawasan atas pelaksanaan tugas di bidangnya.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        678,
+                        684
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/653",
+                    "UU_39_Tahun_2008/sumber/660",
+                    "UU_39_Tahun_2008/sumber/668",
+                    "UU_39_Tahun_2008/sumber/678"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/524",
+                "UU_39_Tahun_2008/sumber/575",
+                "UU_39_Tahun_2008/sumber/636"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/522"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/685",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Susunan Organisasi",
+          "rentang_sumber": [
+            685,
+            688
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/689",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "rentang_sumber": [
+                689,
+                690
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/691",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Susunan organisasi Kementerian yang menangani urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) terdiri atas unsur:",
+                  "rentang_sumber": [
+                    691,
+                    707
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/708",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pemimpin, yaitu Menteri;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        708,
+                        711
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/712",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pembantu pemimpin, yaitu sekretariat jenderal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        712,
+                        717
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/718",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pelaksana tugas pokok, yaitu direktorat jenderal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        718,
+                        724
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/725",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pengawas, yaitu inspektorat jenderal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        725,
+                        729
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/730",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pendukung, yaitu badan dan/atau pusat; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        730,
+                        736
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/737",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "pelaksana tugas pokok di daerah dan/atau perwakilan luar negeri sesuai dengan peraturan perundang-undangan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        737,
+                        750
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/708",
+                    "UU_39_Tahun_2008/sumber/712",
+                    "UU_39_Tahun_2008/sumber/718",
+                    "UU_39_Tahun_2008/sumber/725",
+                    "UU_39_Tahun_2008/sumber/730",
+                    "UU_39_Tahun_2008/sumber/737"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/751",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) terdiri atas unsur:",
+                  "rentang_sumber": [
+                    751,
+                    767
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/768",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pemimpin, yaitu Menteri;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        768,
+                        771
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/772",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pembantu pemimpin, yaitu sekretariat jenderal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        772,
+                        777
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/778",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pelaksana, yaitu direktorat jenderal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        778,
+                        782
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/783",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pengawas, yaitu inspektorat jenderal; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        783,
+                        788
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/789",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "pendukung, yaitu badan dan/atau pusat.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        789,
+                        794
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/768",
+                    "UU_39_Tahun_2008/sumber/772",
+                    "UU_39_Tahun_2008/sumber/778",
+                    "UU_39_Tahun_2008/sumber/783",
+                    "UU_39_Tahun_2008/sumber/789"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/795",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan sebagaimana dimaksud dalam Pasal 5 ayat (2) juga memiliki unsur pelaksana tugas pokok di daerah.",
+                  "rentang_sumber": [
+                    795,
+                    819
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/820",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) terdiri atas unsur:",
+                  "rentang_sumber": [
+                    820,
+                    836
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/837",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pemimpin, yaitu Menteri;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        837,
+                        840
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/841",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pembantu pemimpin, yaitu sekretariat Kementerian;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        841,
+                        846
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/847",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pelaksana, yaitu deputi; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        847,
+                        851
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/852",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "pengawas, yaitu inspektorat.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        852,
+                        855
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/837",
+                    "UU_39_Tahun_2008/sumber/841",
+                    "UU_39_Tahun_2008/sumber/847",
+                    "UU_39_Tahun_2008/sumber/852"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/691",
+                "UU_39_Tahun_2008/sumber/751",
+                "UU_39_Tahun_2008/sumber/795",
+                "UU_39_Tahun_2008/sumber/820"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/856",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "teks": "Dalam hal terdapat beban kerja yang membutuhkan penanganan secara khusus, Presiden dapat mengangkat wakil Menteri pada Kementerian tertentu.",
+              "rentang_sumber": [
+                856,
+                875
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/876",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "teks": "Ketentuan lebih lanjut mengenai tugas, fungsi, dan susunan organisasi Kementerian diatur dengan Peraturan Presiden.",
+              "rentang_sumber": [
+                876,
+                891
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/689",
+            "UU_39_Tahun_2008/sumber/856",
+            "UU_39_Tahun_2008/sumber/876"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/499",
+        "UU_39_Tahun_2008/sumber/519",
+        "UU_39_Tahun_2008/sumber/685"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/892",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PEMBENTUKAN, PENGUBAHAN, DAN PEMBUBARAN KEMENTERIAN",
+      "rentang_sumber": [
+        892,
+        898
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/899",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Pembentukan Kementerian",
+          "rentang_sumber": [
+            899,
+            902
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/903",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "teks": "Presiden membentuk Kementerian luar negeri, dalam negeri, dan pertahanan, sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "rentang_sumber": [
+                903,
+                923
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/924",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "rentang_sumber": [
+                924,
+                925
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/926",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Presiden membentuk Kementerian sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3).",
+                  "rentang_sumber": [
+                    926,
+                    939
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/940",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pembentukan Kementerian sebagaimana dimaksud pada ayat (1) dengan mempertimbangkan:",
+                  "rentang_sumber": [
+                    940,
+                    949
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/950",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "efisiensi dan efektivitas;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        950,
+                        953
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/954",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "cakupan tugas dan proporsionalitas beban tugas;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        954,
+                        960
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/961",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        961,
+                        968
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/969",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "perkembangan lingkungan global.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        969,
+                        972
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/950",
+                    "UU_39_Tahun_2008/sumber/954",
+                    "UU_39_Tahun_2008/sumber/961",
+                    "UU_39_Tahun_2008/sumber/969"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/926",
+                "UU_39_Tahun_2008/sumber/940"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/973",
+              "jenis": "pasal",
+              "label": "Pasal 14",
+              "teks": "Untuk kepentingan sinkronisasi dan koordinasi urusan Kementerian, Presiden dapat membentuk Kementerian koordinasi.",
+              "rentang_sumber": [
+                973,
+                986
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/987",
+              "jenis": "pasal",
+              "label": "Pasal 15",
+              "teks": "Jumlah keseluruhan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling banyak 34 (tiga puluh empat).",
+              "rentang_sumber": [
+                987,
+                1007
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1008",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "teks": "Pembentukan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling lama 14 (empat belas) hari kerja sejak Presiden mengucapkan sumpah/janji.",
+              "rentang_sumber": [
+                1008,
+                1032
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/903",
+            "UU_39_Tahun_2008/sumber/924",
+            "UU_39_Tahun_2008/sumber/973",
+            "UU_39_Tahun_2008/sumber/987",
+            "UU_39_Tahun_2008/sumber/1008"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/1033",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Pengubahan Kementerian",
+          "rentang_sumber": [
+            1033,
+            1036
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/1037",
+              "jenis": "pasal",
+              "label": "Pasal 17",
+              "teks": "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat diubah oleh Presiden.",
+              "rentang_sumber": [
+                1037,
+                1049
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1050",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "rentang_sumber": [
+                1050,
+                1051
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1052",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat diubah oleh Presiden.",
+                  "rentang_sumber": [
+                    1052,
+                    1062
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1063",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengubahan sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan:",
+                  "rentang_sumber": [
+                    1063,
+                    1072
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1073",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "efisiensi dan efektivitas;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1073,
+                        1076
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1077",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "perubahan dan/atau perkembangan tugas dan fungsi;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1077,
+                        1083
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1084",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "cakupan tugas dan proporsionalitas beban tugas;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1084,
+                        1090
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1091",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1091,
+                        1097
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1098",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "peningkatan kinerja dan beban kerja pemerintah;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1098,
+                        1104
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1105",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "kebutuhan penanganan urusan tertentu dalam pemerintahan secara mandiri; dan/atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1105,
+                        1114
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1115",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "kebutuhan penyesuaian peristilahan yang berkembang.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1115,
+                        1120
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/1073",
+                    "UU_39_Tahun_2008/sumber/1077",
+                    "UU_39_Tahun_2008/sumber/1084",
+                    "UU_39_Tahun_2008/sumber/1091",
+                    "UU_39_Tahun_2008/sumber/1098",
+                    "UU_39_Tahun_2008/sumber/1105",
+                    "UU_39_Tahun_2008/sumber/1115"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/1052",
+                "UU_39_Tahun_2008/sumber/1063"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1121",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "rentang_sumber": [
+                1121,
+                1122
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1123",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pengubahan sebagai akibat pemisahan atau penggabungan Kementerian dilakukan dengan pertimbangan Dewan Perwakilan Rakyat.",
+                  "rentang_sumber": [
+                    1123,
+                    1136
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1137",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pertimbangan sebagaimana dimaksud pada ayat (1) diberikan Dewan Perwakilan Rakyat paling lama 7 (tujuh) hari kerja sejak surat Presiden diterima.",
+                  "rentang_sumber": [
+                    1137,
+                    1157
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1158",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Apabila dalam waktu 7 (tujuh) hari kerja sebagaimana dimaksud pada ayat (2) Dewan Perwakilan Rakyat belum menyampaikan pertimbangannya, Dewan Perwakilan Rakyat dianggap sudah memberikan pertimbangan.",
+                  "rentang_sumber": [
+                    1158,
+                    1183
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/1123",
+                "UU_39_Tahun_2008/sumber/1137",
+                "UU_39_Tahun_2008/sumber/1158"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/1037",
+            "UU_39_Tahun_2008/sumber/1050",
+            "UU_39_Tahun_2008/sumber/1121"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/1184",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Pembubaran Kementerian",
+          "rentang_sumber": [
+            1184,
+            1187
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/1188",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "teks": "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat dibubarkan oleh Presiden.",
+              "rentang_sumber": [
+                1188,
+                1200
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1201",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "teks": "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat dibubarkan oleh Presiden dengan meminta pertimbangan Dewan Perwakilan Rakyat, kecuali Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan harus dengan persetujuan Dewan Perwakilan Rakyat.",
+              "rentang_sumber": [
+                1201,
+                1234
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/1188",
+            "UU_39_Tahun_2008/sumber/1201"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/899",
+        "UU_39_Tahun_2008/sumber/1033",
+        "UU_39_Tahun_2008/sumber/1184"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/1235",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PENGANGKATAN DAN PEMBERHENTIAN",
+      "rentang_sumber": [
+        1235,
+        1239
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/1240",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Pengangkatan",
+          "rentang_sumber": [
+            1240,
+            1242
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/1243",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "rentang_sumber": [
+                1243,
+                1244
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1245",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Menteri diangkat oleh Presiden.",
+                  "rentang_sumber": [
+                    1245,
+                    1249
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1250",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Untuk dapat diangkat menjadi Menteri, seseorang harus memenuhi persyaratan:",
+                  "rentang_sumber": [
+                    1250,
+                    1259
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1260",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "warga negara Indonesia;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1260,
+                        1263
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1264",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "bertakwa kepada Tuhan Yang Maha Esa;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1264,
+                        1270
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1271",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "setia kepada Pancasila sebagai dasar negara, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, dan cita-cita proklamasi kemerdekaan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1271,
+                        1288
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1289",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "sehat jasmani dan rohani;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1289,
+                        1293
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1294",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "memiliki integritas dan kepribadian yang baik; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1294,
+                        1301
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1302",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "tidak pernah dipidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1302,
+                        1329
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/1260",
+                    "UU_39_Tahun_2008/sumber/1264",
+                    "UU_39_Tahun_2008/sumber/1271",
+                    "UU_39_Tahun_2008/sumber/1289",
+                    "UU_39_Tahun_2008/sumber/1294",
+                    "UU_39_Tahun_2008/sumber/1302"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/1245",
+                "UU_39_Tahun_2008/sumber/1250"
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1330",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "teks": "Menteri dilarang merangkap jabatan sebagai:",
+              "rentang_sumber": [
+                1330,
+                1336
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1337",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "pejabat negara lainnya sesuai dengan peraturan perundang-undangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1337,
+                    1344
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1345",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "komisaris atau direksi pada perusahaan negara atau perusahaan swasta; atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1345,
+                    1355
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1356",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1356,
+                    1370
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/1337",
+                "UU_39_Tahun_2008/sumber/1345",
+                "UU_39_Tahun_2008/sumber/1356"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/1243",
+            "UU_39_Tahun_2008/sumber/1330"
+          ]
+        },
+        {
+          "id": "UU_39_Tahun_2008/sumber/1371",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Pemberhentian",
+          "rentang_sumber": [
+            1371,
+            1373
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/1374",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "rentang_sumber": [
+                1374,
+                1375
+              ],
+              "anak": [
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1376",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Menteri berhenti dari jabatannya karena:",
+                  "rentang_sumber": [
+                    1376,
+                    1381
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1382",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "meninggal dunia; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1382,
+                        1385
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1386",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "berakhir masa jabatan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1386,
+                        1389
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/1382",
+                    "UU_39_Tahun_2008/sumber/1386"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1390",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Menteri diberhentikan dari jabatannya oleh Presiden karena:",
+                  "rentang_sumber": [
+                    1390,
+                    1397
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1398",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "mengundurkan diri atas permintaan sendiri secara tertulis;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1398,
+                        1405
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1406",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara berturut-turut;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1406,
+                        1416
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1417",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "dinyatakan bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1417,
+                        1442
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1443",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "melanggar ketentuan larangan rangkap jabatan sebagaimana dimaksud dalam Pasal 23; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1443,
+                        1454
+                      ]
+                    },
+                    {
+                      "id": "UU_39_Tahun_2008/sumber/1455",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "alasan lain yang ditetapkan oleh Presiden.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1455,
+                        1461
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_39_Tahun_2008/sumber/1398",
+                    "UU_39_Tahun_2008/sumber/1406",
+                    "UU_39_Tahun_2008/sumber/1417",
+                    "UU_39_Tahun_2008/sumber/1443",
+                    "UU_39_Tahun_2008/sumber/1455"
+                  ]
+                },
+                {
+                  "id": "UU_39_Tahun_2008/sumber/1462",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Presiden memberhentikan sementara Menteri yang didakwa melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih.",
+                  "rentang_sumber": [
+                    1462,
+                    1481
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_39_Tahun_2008/sumber/1376",
+                "UU_39_Tahun_2008/sumber/1390",
+                "UU_39_Tahun_2008/sumber/1462"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/1374"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/1240",
+        "UU_39_Tahun_2008/sumber/1371"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/1482",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN",
+      "rentang_sumber": [
+        1482,
+        1490
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/1491",
+          "jenis": "pasal",
+          "label": "Pasal 25",
+          "rentang_sumber": [
+            1491,
+            1492
+          ],
+          "anak": [
+            {
+              "id": "UU_39_Tahun_2008/sumber/1493",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Hubungan fungsional antara Kementerian dan lembaga pemerintah nonkementerian dilaksanakan secara sinergis sebagai satu sistem pemerintahan dalam Negara Kesatuan Republik Indonesia sesuai dengan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                1493,
+                1517
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1518",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Lembaga pemerintah nonkementerian berkedudukan di bawah Presiden dan bertanggung jawab kepada Presiden melalui Menteri yang mengoordinasikan.",
+              "rentang_sumber": [
+                1518,
+                1534
+              ]
+            },
+            {
+              "id": "UU_39_Tahun_2008/sumber/1535",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Ketentuan lebih lanjut mengenai hubungan fungsional antara Menteri dan lembaga pemerintah nonkementerian sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Presiden.",
+              "rentang_sumber": [
+                1535,
+                1559
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_39_Tahun_2008/sumber/1493",
+            "UU_39_Tahun_2008/sumber/1518",
+            "UU_39_Tahun_2008/sumber/1535"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/1491"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/1560",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "HUBUNGAN KEMENTERIAN DENGAN PEMERINTAH DAERAH",
+      "rentang_sumber": [
+        1560,
+        1566
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/1567",
+          "jenis": "pasal",
+          "label": "Pasal 26",
+          "teks": "Hubungan antara Kementerian dan pemerintah daerah dilaksanakan dalam kerangka sistem pemerintahan Negara Kesatuan Republik Indonesia dengan memperhatikan prinsip-prinsip penyelenggaraan otonomi daerah sesuai peraturan perundang-undangan.",
+          "rentang_sumber": [
+            1567,
+            1592
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/1567"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/1593",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        1593,
+        1596
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/1597",
+          "jenis": "pasal",
+          "label": "Pasal 27",
+          "teks": "Kementerian yang sudah ada pada saat berlakunya Undang-Undang ini tetap menjalankan tugasnya sampai dengan terbentuknya Kementerian berdasarkan ketentuan dalam Undang-Undang ini.",
+          "rentang_sumber": [
+            1597,
+            1619
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/1597"
+      ]
+    },
+    {
+      "id": "UU_39_Tahun_2008/sumber/1620",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        1620,
+        1623
+      ],
+      "anak": [
+        {
+          "id": "UU_39_Tahun_2008/sumber/1624",
+          "jenis": "pasal",
+          "label": "Pasal 28",
+          "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            1624,
+            1632
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_39_Tahun_2008/sumber/1624"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1633",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          1633,
+          1647
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1648",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 6 Nopember 2008",
+        "rentang_sumber": [
+          1648,
+          1655
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1664",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 6 Nopember 2008",
+        "rentang_sumber": [
+          1664,
+          1671
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1682",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 166",
+        "rentang_sumber": [
+          1682,
+          1689
+        ]
+      }
+    ],
+    "autentikasi": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1690",
+        "jenis": "autentikasi",
+        "teks": "Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+        "rentang_sumber": [
+          1690,
+          1707
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/2508",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4916",
+        "rentang_sumber": [
+          2508,
+          2514
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_39_Tahun_2008/sumber/1720",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          1720,
+          1721
+        ],
+        "anak": [
+          {
+            "id": "UU_39_Tahun_2008/sumber/1722",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Penyelenggara negara mempunyai peran yang penting dalam mewujudkan tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Tujuan negara adalah untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Oleh karena itu, sejak proklamasi kemerdekaan pada tanggal 17 Agustus 1945, Pemerintah Negara Republik Indonesia bertekad menjalankan fungsi pemerintahan negara ke arah tujuan yang dicita-citakan.",
+            "rentang_sumber": [
+              1722,
+              1799
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/1800",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 4 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bahwa Presiden Republik Indonesia memegang kekuasaan pemerintahan menurut Undang-Undang Dasar. Dalam menjalankan kekuasaan pemerintahan, Presiden dibantu oleh menteri-menteri negara yang diangkat dan diberhentikan oleh Presiden.",
+            "rentang_sumber": [
+              1800,
+              1834
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/1835",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Menteri-menteri negara tersebut membidangi urusan tertentu dalam pemerintahan yang pembentukan, pengubahan, dan pembubaran kementeriannya diatur dalam undang-undang sebagaimana dimaksud dalam Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Pasal 17 ini menegaskan bahwa kekuasaan Presiden tidak tak terbatas karenanya dikehendaki setiap pembentukan, pengubahan, dan pembubaran kementerian negara haruslah berdasarkan undang-undang.",
+            "rentang_sumber": [
+              1835,
+              1885
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/1886",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini sama sekali tidak mengurangi apalagi menghilangkan hak Presiden dalam menyusun kementerian negara yang akan membantunya dalam menyelenggarakan urusan pemerintahan. Sebaliknya, undang-undang ini justru dimaksudkan untuk memudahkan Presiden dalam menyusun kementerian negara karena secara jelas dan tegas mengatur kedudukan, tugas, fungsi, dan susunan organisasi kementerian negara.",
+            "rentang_sumber": [
+              1886,
+              1932
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/1933",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pengaturan mengenai kementerian negara tidak didekati melalui pemberian nama tertentu pada setiap kementerian. Akan tetapi, undang-undang ini melakukan pendekatan melalui urusan-urusan pemerintahan yang harus dijalankan Presiden secara menyeluruh dalam rangka pencapaian tujuan negara. Urusan-urusan pemerintahan tersebut adalah urusan pemerintahan yang nomenklatur kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah.",
+            "rentang_sumber": [
+              1933,
+              2010
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2011",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam melaksanakan urusan-urusan tersebut tidak berarti satu urusan dilaksanakan oleh satu kementerian. Akan tetapi satu kementerian bisa melaksanakan lebih dari satu urusan sesuai dengan tugas yang diberikan oleh Presiden.",
+            "rentang_sumber": [
+              2011,
+              2039
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2040",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini juga mengatur tentang persyaratan pengangkatan dan pemberhentian menteri. Pengaturan persyaratan pengangkatan menteri tidak dimaksudkan untuk membatasi hak Presiden dalam memilih seorang Menteri, sebaliknya menekankan bahwa seorang Menteri yang diangkat memiliki integritas dan kepribadian yang baik. Namun demikian Presiden diharapkan juga memperhatikan kompetensi dalam bidang tugas kementerian, memiliki pengalaman kepemimpinan, dan sanggup bekerjasama sebagai pembantu Presiden.",
+            "rentang_sumber": [
+              2040,
+              2096
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2097",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini disusun dalam rangka membangun sistem pemerintahan presidensial yang efektif dan efisien, yang menitikberatkan pada peningkatan pelayanan publik yang prima. Oleh karena itu, menteri dilarang merangkap jabatan sebagai pejabat negara lainnya, komisaris dan direksi pada perusahaan, dan pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah. Bahkan diharapkan seorang menteri dapat melepaskan tugas dan jabatan-jabatan lainnya termasuk jabatan dalam partai politik. Kesemuanya itu dalam rangka meningkatkan profesionalisme, pelaksanaan urusan kementerian yang lebih fokus kepada tugas pokok dan fungsinya yang lebih bertanggung jawab.",
+            "rentang_sumber": [
+              2097,
+              2184
+            ]
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2185",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini juga dimaksudkan untuk melakukan reformasi birokrasi dengan membatasi jumlah kementerian paling banyak 34 (tiga puluh empat). Artinya, jumlah kementerian tidak dimungkinkan melebihi jumlah tersebut dan diharapkan akan terjadi pengurangan.",
+            "rentang_sumber": [
+              2185,
+              2215
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_39_Tahun_2008/sumber/1722",
+          "UU_39_Tahun_2008/sumber/1800",
+          "UU_39_Tahun_2008/sumber/1835",
+          "UU_39_Tahun_2008/sumber/1886",
+          "UU_39_Tahun_2008/sumber/1933",
+          "UU_39_Tahun_2008/sumber/2011",
+          "UU_39_Tahun_2008/sumber/2040",
+          "UU_39_Tahun_2008/sumber/2097",
+          "UU_39_Tahun_2008/sumber/2185"
+        ]
+      },
+      {
+        "id": "UU_39_Tahun_2008/sumber/2216",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          2216,
+          2219
+        ],
+        "anak": [
+          {
+            "id": "UU_39_Tahun_2008/sumber/2220",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2220,
+              2223
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/161"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2224",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2224,
+              2227
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/264"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2228",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "teks": "Yang dimaksud dengan \"berada di bawah\" dalam ketentuan ini adalah kedudukan kementerian dalam struktur pemerintahan.",
+            "rentang_sumber": [
+              2228,
+              2244
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/274"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2245",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2245,
+              2248
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/289"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2249",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2249,
+              2252
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/355"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2253",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2253,
+              2256
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/470"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2257",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2257,
+              2260
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/502"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2261",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              2261,
+              2262
+            ],
+            "anak": [
+              {
+                "id": "UU_39_Tahun_2008/sumber/2263",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2263,
+                  2266
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2267",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2267,
+                  2268
+                ],
+                "anak": [
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2269",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2269,
+                      2272
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2273",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2273,
+                      2276
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2277",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2277,
+                      2280
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2281",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Pelaksanaan urusan kementerian di daerah yang dimaksud adalah kegiatan teknis yang berskala provinsi/kabupaten/kota yang dilaksanakan oleh dinas provinsi/kabupaten/kota disertai penyerahan keuangannya.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2281,
+                      2303
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2304",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2304,
+                      2307
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_39_Tahun_2008/sumber/2269",
+                  "UU_39_Tahun_2008/sumber/2273",
+                  "UU_39_Tahun_2008/sumber/2277",
+                  "UU_39_Tahun_2008/sumber/2281",
+                  "UU_39_Tahun_2008/sumber/2304"
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2308",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2308,
+                  2311
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_39_Tahun_2008/sumber/2263",
+              "UU_39_Tahun_2008/sumber/2267",
+              "UU_39_Tahun_2008/sumber/2308"
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/522"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2312",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              2312,
+              2313
+            ],
+            "anak": [
+              {
+                "id": "UU_39_Tahun_2008/sumber/2314",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2314,
+                  2317
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2318",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Kementerian yang menangani urusan tertentu dapat membentuk perwakilan di luar negeri sesuai dengan peraturan perundang-undangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2318,
+                  2334
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2335",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2335,
+                  2338
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2339",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2339,
+                  2342
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_39_Tahun_2008/sumber/2314",
+              "UU_39_Tahun_2008/sumber/2318",
+              "UU_39_Tahun_2008/sumber/2335",
+              "UU_39_Tahun_2008/sumber/2339"
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/689"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2343",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "teks": "Yang dimaksud dengan \"Wakil Menteri\" adalah pejabat karir dan bukan merupakan anggota kabinet.",
+            "rentang_sumber": [
+              2343,
+              2357
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/856"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2358",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2358,
+              2361
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/876"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2362",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2362,
+              2365
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/903"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2366",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2366,
+              2369
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/924"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2370",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2370,
+              2373
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/973"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2374",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2374,
+              2377
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/987"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2378",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2378,
+              2381
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1008"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2382",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2382,
+              2385
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1037"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2386",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2386,
+              2389
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1050"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2390",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2390,
+              2393
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1121"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2394",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2394,
+              2397
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1188"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2398",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2398,
+              2401
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1201"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2402",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "rentang_sumber": [
+              2402,
+              2403
+            ],
+            "anak": [
+              {
+                "id": "UU_39_Tahun_2008/sumber/2404",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Menteri dalam ketentuan ini adalah pejabat negara sesuai dengan ketentuan peraturan perundang-undangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2404,
+                  2417
+                ]
+              },
+              {
+                "id": "UU_39_Tahun_2008/sumber/2418",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2418,
+                  2419
+                ],
+                "anak": [
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2420",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2420,
+                      2423
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2424",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2424,
+                      2427
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2428",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2428,
+                      2431
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2432",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2432,
+                      2435
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2436",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2436,
+                      2439
+                    ]
+                  },
+                  {
+                    "id": "UU_39_Tahun_2008/sumber/2440",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf f",
+                    "teks": "Orang yang dipidana penjara karena alasan politik dan telah mendapatkan rehabilitasi dikecualikan dari ketentuan ini.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2440,
+                      2456
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_39_Tahun_2008/sumber/2420",
+                  "UU_39_Tahun_2008/sumber/2424",
+                  "UU_39_Tahun_2008/sumber/2428",
+                  "UU_39_Tahun_2008/sumber/2432",
+                  "UU_39_Tahun_2008/sumber/2436",
+                  "UU_39_Tahun_2008/sumber/2440"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_39_Tahun_2008/sumber/2404",
+              "UU_39_Tahun_2008/sumber/2418"
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1243"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2457",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2457,
+              2460
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1330"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2461",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2461,
+              2464
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1374"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2465",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2465,
+              2468
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1491"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2469",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2469,
+              2472
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1567"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2473",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27",
+            "teks": "Nomenklatur kementerian yang berlaku selama ini, seperti Departemen dan Kementerian Negara, diakui berdasarkan undang-undang ini dan tetap menjalankan tugas dan fungsinya sampai terbentuknya kementerian berdasarkan ketentuan dalam undang-undang ini.",
+            "rentang_sumber": [
+              2473,
+              2503
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1597"
+          },
+          {
+            "id": "UU_39_Tahun_2008/sumber/2504",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2504,
+              2507
+            ],
+            "rujukan": "UU_39_Tahun_2008/sumber/1624"
+          }
+        ],
+        "urutan_anak": [
+          "UU_39_Tahun_2008/sumber/2220",
+          "UU_39_Tahun_2008/sumber/2224",
+          "UU_39_Tahun_2008/sumber/2228",
+          "UU_39_Tahun_2008/sumber/2245",
+          "UU_39_Tahun_2008/sumber/2249",
+          "UU_39_Tahun_2008/sumber/2253",
+          "UU_39_Tahun_2008/sumber/2257",
+          "UU_39_Tahun_2008/sumber/2261",
+          "UU_39_Tahun_2008/sumber/2312",
+          "UU_39_Tahun_2008/sumber/2343",
+          "UU_39_Tahun_2008/sumber/2358",
+          "UU_39_Tahun_2008/sumber/2362",
+          "UU_39_Tahun_2008/sumber/2366",
+          "UU_39_Tahun_2008/sumber/2370",
+          "UU_39_Tahun_2008/sumber/2374",
+          "UU_39_Tahun_2008/sumber/2378",
+          "UU_39_Tahun_2008/sumber/2382",
+          "UU_39_Tahun_2008/sumber/2386",
+          "UU_39_Tahun_2008/sumber/2390",
+          "UU_39_Tahun_2008/sumber/2394",
+          "UU_39_Tahun_2008/sumber/2398",
+          "UU_39_Tahun_2008/sumber/2402",
+          "UU_39_Tahun_2008/sumber/2457",
+          "UU_39_Tahun_2008/sumber/2461",
+          "UU_39_Tahun_2008/sumber/2465",
+          "UU_39_Tahun_2008/sumber/2469",
+          "UU_39_Tahun_2008/sumber/2473",
+          "UU_39_Tahun_2008/sumber/2504"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA",
+    "id_judul": "UU_39_Tahun_2008/sumber/1708"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_39_Tahun_2008/sumber/1",
+    "UU_39_Tahun_2008/sumber/11",
+    "UU_39_Tahun_2008/sumber/20",
+    "UU_39_Tahun_2008/sumber/21",
+    "UU_39_Tahun_2008/sumber/50",
+    "UU_39_Tahun_2008/sumber/78",
+    "UU_39_Tahun_2008/sumber/102",
+    "UU_39_Tahun_2008/sumber/122",
+    "UU_39_Tahun_2008/sumber/123",
+    "UU_39_Tahun_2008/sumber/139",
+    "UU_39_Tahun_2008/sumber/151",
+    "UU_39_Tahun_2008/sumber/152",
+    "UU_39_Tahun_2008/sumber/157",
+    "UU_39_Tahun_2008/sumber/255",
+    "UU_39_Tahun_2008/sumber/492",
+    "UU_39_Tahun_2008/sumber/892",
+    "UU_39_Tahun_2008/sumber/1235",
+    "UU_39_Tahun_2008/sumber/1482",
+    "UU_39_Tahun_2008/sumber/1560",
+    "UU_39_Tahun_2008/sumber/1593",
+    "UU_39_Tahun_2008/sumber/1620",
+    "UU_39_Tahun_2008/sumber/1633",
+    "UU_39_Tahun_2008/sumber/1648",
+    "UU_39_Tahun_2008/sumber/1656",
+    "UU_39_Tahun_2008/sumber/1664",
+    "UU_39_Tahun_2008/sumber/1672",
+    "UU_39_Tahun_2008/sumber/1682",
+    "UU_39_Tahun_2008/sumber/1690",
+    "UU_39_Tahun_2008/sumber/1708",
+    "UU_39_Tahun_2008/sumber/1720",
+    "UU_39_Tahun_2008/sumber/2216",
+    "UU_39_Tahun_2008/sumber/2508"
+  ]
+}

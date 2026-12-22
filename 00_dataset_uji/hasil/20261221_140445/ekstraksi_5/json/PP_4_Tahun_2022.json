@@ -1,0 +1,2968 @@
+{
+ "id": "PP_4_Tahun_2022",
+ "meta": {
+  "id": "PP_4_Tahun_2022",
+  "jenis": "PP",
+  "nomor": "4",
+  "tahun": "2022",
+  "jumlah_halaman": "15",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 4 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN",
+ "identitas": {
+  "kode": "pp",
+  "kelas": "PeraturanPemerintah",
+  "daerah": null,
+  "nomor": "4",
+  "tahun": 2022,
+  "tentang": "PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa dalam rangka pengamalan nilai-nilai Pancasila dalam kehidupan berbangsa dan bernegara perlu menegaskan Pancasila sebagai muatan wajib dalam kurikulum setiap jenjang pendidikan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan perlu disesuaikan dengan peraturan perundang-undangan yang mengatur mengenai pendidikan tinggi;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa pengaturan mengenai badan standardisasi, penjaminan, dan pengendalian mutu pendidikan perlu diselaraskan dengan mekanisme akreditasi yang sesuai dengan ketentuan peraturan perundang-undangan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 87, Tambahan Lembaran Negara Republik Indonesia Nomor 6676);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum/butir-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/memutuskan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan/menetapkan",
+    "urutan": 6
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 87, Tambahan Lembaran Negara Republik Indonesia Nomor 6676) diubah sebagai berikut:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 1 dan Pasal 2 disisipkan 1 (satu) pasal, yakni Pasal 1A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "1A",
+          "label": "Pasal 1A",
+          "judul": null,
+          "teks": [
+           "Standar Nasional Pendidikan berdasarkan Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 2,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1/pasal-1a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Ketentuan ayat (2) Pasal 5 diubah, sehingga Pasal 5 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "5",
+          "label": "Pasal 5",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Standar kompetensi lulusan pada pendidikan anak usia dini merupakan standar tingkat pencapaian perkembangan anak usia dini."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Standar tingkat pencapaian perkembangan anak usia dini sebagaimana dimaksud pada ayat (1) difokuskan pada aspek perkembangan anak yang mencakup:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "nilai agama dan moral;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "nilai Pancasila;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "fisik motorik;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "kognitif;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "bahasa; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "sosial emosional."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2/rincian-f",
+              "urutan": 6
+             }
+            ],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1/pasal-5",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 6 diubah, sehingga Pasal 6 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "6",
+          "label": "Pasal 6",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan dasar difokuskan pada:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "penumbuhan kompetensi literasi dan numerasi Peserta Didik untuk mengikuti Pendidikan lebih lanjut."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 3,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan menengah umum difokuskan pada:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pengetahuan untuk meningkatkan kompetensi Peserta Didik agar dapat hidup mandiri dan mengikuti Pendidikan lebih lanjut."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan menengah kejuruan difokuskan pada:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "keterampilan untuk meningkatkan kompetensi Peserta Didik agar dapat hidup mandiri dan mengikuti Pendidikan lebih lanjut sesuai dengan kejuruannya."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Standar kompetensi lulusan pada Satuan Pendidikan Jenjang Pendidikan tinggi difokuskan pada:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "persiapan Peserta Didik menjadi anggota masyarakat yang beriman dan bertakwa kepada Tuhan Yang Maha Esa serta berakhlak mulia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "penanaman karakter yang sesuai dengan nilai-nilai Pancasila; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pengetahuan, keterampilan, kemandirian, dan sikap untuk menemukan, mengembangkan, serta menerapkan ilmu pengetahuan, teknologi, dan seni, yang bermanfaat bagi kemanusiaan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 4,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1/pasal-6",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 33 dan Pasal 34 disisipkan 1 (satu) pasal, yakni Pasal 33A sehingga Pasal 33A berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "33A",
+          "label": "Pasal 33A",
+          "judul": null,
+          "teks": [
+           "Standar Nasional Pendidikan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 33 pada Jenjang Pendidikan tinggi dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang pendidikan tinggi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1/pasal-33a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "5",
+      "label": "5.",
+      "judul": null,
+      "teks": [
+       "BAB III dihapus."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "6",
+      "label": "6.",
+      "judul": null,
+      "teks": [
+       "Pasal 34 dihapus."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "7",
+      "label": "7.",
+      "judul": null,
+      "teks": [
+       "Di antara ayat (1) dan ayat (2) Pasal 37 disisipkan 1 (satu) ayat, yakni ayat (1a) sehingga Pasal 37 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "37",
+          "label": "Pasal 37",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Kerangka dasar kurikulum dan struktur kurikulum sebagaimana dimaksud dalam Pasal 36 untuk pendidikan anak usia dini, pendidikan dasar, dan pendidikan menengah ditetapkan oleh Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "1a",
+            "label": "(1a)",
+            "judul": null,
+            "teks": [
+             "Khusus untuk muatan pembelajaran Pancasila, penetapan oleh Menteri sebagaimana dimaksud pada ayat (1) dilaksanakan setelah berkoordinasi dengan badan yang menyelenggarakan tugas pemerintahan di bidang pembinaan ideologi Pancasila."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-1a",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Kerangka dasar kurikulum dan struktur kurikulum sebagaimana dimaksud pada ayat (1) dievaluasi relevansi dan dampaknya terhadap praktik dan hasil pembelajaran oleh Kementerian."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-2",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Hasil evaluasi sebagaimana dimaksud pada ayat (2) digunakan sebagai dasar melakukan",
+             "pengembangan kerangka dasar kurikulum dan struktur kurikulum."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37/ayat-3",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1/pasal-37",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "8",
+      "label": "8.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 39 diubah, sehingga Pasal 39 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "39",
+          "label": "Pasal 39",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Kurikulum sebagaimana dimaksud dalam Pasal 36 pada Jenjang Pendidikan tinggi dikembangkan dan ditetapkan oleh masing-masing perguruan tinggi untuk setiap program studi dengan mengacu pada standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Selain mengacu pada standar nasional pendidikan tinggi, kurikulum pendidikan Pancasila juga mengacu pada pedoman tentang materi pembelajaran Pancasila yang ditetapkan oleh badan yang menyelenggarakan tugas pemerintahan di bidang pembinaan ideologi Pancasila setelah berkoordinasi dengan Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1/pasal-39",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "9",
+      "label": "9.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 40 diubah, sehingga Pasal 40 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "40",
+          "label": "Pasal 40",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Kurikulum disusun sesuai dengan Jenjang Pendidikan dalam kerangka Negara Kesatuan Republik Indonesia dengan memperhatikan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "peningkatan iman dan takwa;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "nilai Pancasila;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "peningkatan akhlak mulia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "peningkatan potensi, kecerdasan, dan minat Peserta Didik;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "keragaman potensi daerah dan lingkungan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "tuntutan pembangunan daerah dan nasional;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-f",
+              "urutan": 6
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "g",
+              "label": "g.",
+              "judul": null,
+              "teks": [
+               "tuntutan dunia kerja;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-g",
+              "urutan": 7
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "h",
+              "label": "h.",
+              "judul": null,
+              "teks": [
+               "perkembangan ilmu pengetahuan, teknologi, dan seni;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-h",
+              "urutan": 8
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "i",
+              "label": "i.",
+              "judul": null,
+              "teks": [
+               "agama;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-i",
+              "urutan": 9
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "j",
+              "label": "j.",
+              "judul": null,
+              "teks": [
+               "dinamika perkembangan global; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-j",
+              "urutan": 10
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "k",
+              "label": "k.",
+              "judul": null,
+              "teks": [
+               "persatuan nasional dan nilai-nilai kebangsaan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1/rincian-k",
+              "urutan": 11
+             }
+            ],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Kurikulum pendidikan dasar dan menengah wajib memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "pendidikan agama;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "pendidikan Pancasila;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pendidikan kewarganegaraan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "bahasa;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "matematika;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "ilmu pengetahuan alam;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-f",
+              "urutan": 6
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "g",
+              "label": "g.",
+              "judul": null,
+              "teks": [
+               "ilmu pengetahuan sosial;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-g",
+              "urutan": 7
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "h",
+              "label": "h.",
+              "judul": null,
+              "teks": [
+               "seni dan budaya;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-h",
+              "urutan": 8
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "i",
+              "label": "i.",
+              "judul": null,
+              "teks": [
+               "pendidikan jasmani dan olahraga;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-i",
+              "urutan": 9
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "j",
+              "label": "j.",
+              "judul": null,
+              "teks": [
+               "keterampilan/kejuruan; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-j",
+              "urutan": 10
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "k",
+              "label": "k.",
+              "judul": null,
+              "teks": [
+               "muatan lokal."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2/rincian-k",
+              "urutan": 11
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Muatan bahasa sebagaimana dimaksud pada ayat (2) huruf d meliputi:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "bahasa Indonesia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "bahasa daerah; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "bahasa asing."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Muatan kurikulum sebagaimana dimaksud pada ayat (2) huruf a, huruf b, dan huruf c, dan ayat (3) huruf a dituangkan dalam bentuk mata pelajaran wajib:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "pendidikan agama;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "pendidikan Pancasila; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "bahasa Indonesia."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Muatan kurikulum sebagaimana dimaksud pada ayat (2) huruf e sampai dengan huruf k dan ayat (3) huruf b dan huruf c dapat dituangkan secara terpisah atau terintegrasi dalam bentuk:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "mata pelajaran;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "modul;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "blok; dan/atau"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "tematik."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Kurikulum pendidikan tinggi wajib memuat mata kuliah:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "agama;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "Pancasila;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "kewarganegaraan; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "bahasa Indonesia."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "Kurikulum pendidikan tinggi sebagaimana dimaksud pada ayat (6) dilaksanakan melalui kegiatan kurikuler, kokurikuler, dan ekstrakurikuler."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "8",
+            "label": "(8)",
+            "judul": null,
+            "teks": [
+             "Mata kuliah sebagaimana dimaksud pada ayat (6) dilaksanakan untuk program sarjana dan program diploma."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40/ayat-8",
+            "urutan": 8
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1/pasal-40",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "10",
+      "label": "10.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 51 diubah, sehingga Pasal 51 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "51",
+          "label": "Pasal 51",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Akreditasi oleh Pemerintah Pusat sebagaimana dimaksud dalam Pasal 50 ayat (3) huruf a dilakukan terhadap:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "Satuan Pendidikan anak usia dini;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "Satuan Pendidikan pada Jenjang Pendidikan dasar dan menengah;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "program pendidikan kesetaraan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "Satuan Pendidikan pada Jenjang Pendidikan tinggi; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "program Pendidikan pada Jenjang Pendidikan tinggi."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1/rincian-e",
+              "urutan": 5
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Hasil dari akreditasi oleh Pemerintah Pusat menjadi dasar untuk penetapan status akreditasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Dihapus."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dihapus."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Dalam hal program Pendidikan pada Jenjang Pendidikan tinggi telah dilakukan akreditasi oleh lembaga mandiri sebagaimana dimaksud dalam Pasal 50 ayat (3) huruf b, maka Pemerintah Pusat tidak melakukan akreditasi sebagaimana dimaksud pada ayat (1) huruf e."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai akreditasi oleh Pemerintah Pusat diatur dengan Peraturan Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51/ayat-6",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1/pasal-51",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "11",
+      "label": "11.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 51 dan Pasal 52 disisipkan 1 (satu) pasal, yakni Pasal 51A sehingga Pasal 51A berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "51A",
+          "label": "Pasal 51A",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Akreditasi oleh Pemerintah Pusat sebagaimana dimaksud dalam Pasal 51 dilaksanakan oleh:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "suatu badan standardisasi, penjaminan, dan pengendalian mutu pendidikan untuk pendidikan anak usia dini, Jenjang Pendidikan dasar, dan Jenjang Pendidikan menengah; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "Badan Akreditasi Nasional Perguruan Tinggi untuk jenjang pendidikan tinggi."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Badan sebagaimana dimaksud pada ayat (1) berada di bawah dan bertanggung jawab kepada Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Badan sebagaimana dimaksud pada ayat (1) huruf a mempunyai tugas:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "mengembangkan instrumen akreditasi berdasarkan Standar Nasional Pendidikan;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "memantau pencapaian Standar Nasional Pendidikan melalui pelaksanaan akreditasi;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "melaporkan hasil pencapaian Standar Nasional Pendidikan secara nasional berdasarkan hasil akreditasi sebagaimana dimaksud dalam huruf b kepada Menteri;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "mengembangkan Standar Nasional Pendidikan berdasarkan evaluasi hasil pencapaian Standar Nasional Pendidikan secara nasional sebagaimana dimaksud dalam huruf c sebagai rekomendasi penetapan Standar Nasional Pendidikan oleh Menteri; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "memberikan umpan balik kepada Satuan Pendidikan dan Pemerintah Daerah terhadap hasil pemantauan sebagaimana dimaksud dalam huruf b untuk mendorong pemenuhan Standar Nasional Pendidikan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3/rincian-e",
+              "urutan": 5
+             }
+            ],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dalam menjalankan tugas, badan sebagaimana dimaksud pada ayat (1) huruf a bersifat mandiri dan profesional."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Dalam membantu pelaksanaan tugas, badan sebagaimana dimaksud pada ayat (1) huruf a dapat memiliki perwakilan di tingkat provinsi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai badan sebagaimana dimaksud pada ayat (1) huruf a diatur dengan Peraturan Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "Badan Akreditasi Nasional Perguruan Tinggi sebagaimana dimaksud pada ayat (1) huruf b melaksanakan tugasnya sesuai dengan ketentuan peraturan perundang-undangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a/ayat-7",
+            "urutan": 7
+           }
+          ],
+          "dikutip": true,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1/pasal-51a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i/rincian-11",
+      "urutan": 11
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [
+     "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 11,
+  "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 4 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 57 TAHUN 2021 TENTANG STANDAR NASIONAL PENDIDIKAN"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Dalam penyelenggaraan Pendidikan, Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional, menyebutkan bahwa:",
+     "Selain itu, secara khusus:"
+    ],
+    "teks_penutup": [
+     "Ketentuan dalam Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional tersebut memandatkan bahwa Pancasila tidak hanya menjadi salah satu landasan dalam penyelenggaraan Pendidikan, tetapi secara konkrit juga perlu terintegrasi dalam komponen penyelenggaraan Pendidikan yaitu kurikulum.",
+     "Mempertimbangkan hal tersebut maka Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan dirasakan penting untuk disempurnakan dalam Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan."
+    ],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "Pendidikan nasional berdasarkan Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "Pendidikan nasional berfungsi mengembangkan kemampuan dan membentuk watak serta peradaban bangsa yang bermartabat dalam rangka mencerdaskan kehidupan bangsa, bertujuan untuk berkembangnya potensi Peserta Didik agar menjadi manusia yang beriman dan bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, sehat, berilmu, cakap, kreatif, mandiri, dan menjadi warga negara yang demokratis serta bertanggung jawab; dan"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "Pendidikan diselenggarakan secara demokratis dan berkeadilan serta tidak diskriminatif dengan menjunjung tinggi hak asasi manusia, nilai keagamaan, nilai kultural, dan kemajemukan bangsa."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "muatan kurikulum dan standar Pendidikan bagi Jenjang Pendidikan tinggi sebagaimana diatur dalam Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan perlu diselaraskan dan dilaksanakan sesuai dengan undang-undang yang mengatur mengenai pendidikan tinggi; dan"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a-2",
+      "urutan": 4
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "agar tercapai cita-cita pendidikan nasional secara berkesinambungan serta menjamin kepastian hukum, perlu upaya pengembangan, pemantauan, dan pelaporan pencapaian standar nasional pendidikan secara nasional, yang dilaksanakan oleh suatu badan standardisasi, penjaminan, dan pengendalian mutu pendidikan, serta keselarasan dengan ketentuan peraturan perundang-undangan lain terkait dengan bidang pendidikan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b-2",
+      "urutan": 5
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "I",
+      "label": "Pasal I",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 1",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "1A",
+          "label": "Pasal 1A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 2,
+          "cakupan": [
+           "1A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-1a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 2",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "5",
+          "label": "Pasal 5",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 2,
+          "cakupan": [
+           "5"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 3",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "6",
+          "label": "Pasal 6",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 2,
+          "cakupan": [
+           "6"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-6",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "33A",
+          "label": "Pasal 33A",
+          "judul": null,
+          "teks": [
+           "Yang dimaksud dengan “Standar Nasional Pendidikan tinggi” adalah satuan standar yang meliputi Standar Nasional Pendidikan, ditambah dengan standar penelitian dan standar pengabdian kepada masyarakat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "33A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-33a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 5",
+        "judul": null,
+        "teks": [
+         "Dihapus."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "34",
+          "label": "Pasal 34",
+          "judul": null,
+          "teks": [
+           "Dihapus."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "34"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-34",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 7",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37",
+          "label": "Pasal 37",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "37"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "39",
+          "label": "Pasal 39",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "39"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-8/pasal-39",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 9",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "40",
+          "label": "Pasal 40",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-a",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “mata pelajaran pendidikan Pancasila” termasuk di",
+             "dalamnya muatan pendidikan kewarganegaraan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-b",
+            "urutan": 6
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/huruf-c",
+            "urutan": 7
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (5)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-5",
+            "urutan": 8
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (6)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-6",
+            "urutan": 9
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (7)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-7",
+            "urutan": 10
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (8)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40/ayat-8",
+            "urutan": 11
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "40"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 10",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "51",
+          "label": "Pasal 51",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "51"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-51",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 11",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "51A",
+          "label": "Pasal 51A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "51A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-11/pasal-51a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i/angka-11",
+        "urutan": 11
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "cakupan": [
+       "I"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-i",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "II",
+      "label": "Pasal II",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "cakupan": [
+       "II"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal/pasal-ii",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 12 Januari 2022",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd.",
+    "JOKO WIDODO"
+   ],
+   "halaman": 11,
+   "tempat": "Jakarta",
+   "tanggal": "2022-01-12",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "JOKO WIDODO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 12 Januari 2022",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,",
+    "ttd.",
+    "YASONNA H. LAOLY"
+   ],
+   "halaman": 11,
+   "tempat": "Jakarta",
+   "tanggal": "2022-01-12",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "YASONNA H. LAOLY"
+  }
+ ],
+ "penempatan": [],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 41,
+  "penutup": 247,
+  "penjelasan": 269,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2022-01-12",
+ "ragam_lama_aktif": true,
+ "slug": "pp-4-2022",
+ "iri": "http://www.semanticweb.org/odh/data/pp-4-2022",
+ "catatan": [
+  "IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a-2",
+  "IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b-2",
+  "penjelasan Pasal 34 tidak menemukan Pasal di batang tubuh"
+ ]
+}

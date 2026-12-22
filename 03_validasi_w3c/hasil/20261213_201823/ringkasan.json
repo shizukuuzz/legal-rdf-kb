@@ -1,0 +1,29 @@
+{
+ "run_ekstraksi": "..\\02_ekstraksi\\hasil\\20261213_154926",
+ "triple_gabungan": 80276,
+ "berkas_turtle": 51,
+ "V1_berkas_lolos": 51,
+ "V2_berkas_lolos": 51,
+ "riot_exit_turtle": 0,
+ "riot_exit_ntriples": 0,
+ "riot_pesan_total": 0,
+ "IRI_unik": 9992,
+ "literal": 46202,
+ "literal_bertag_bahasa": 17585,
+ "literal_bertipe_xsd": 28617,
+ "V3_triple_melanggar": 0,
+ "V3_persen_lolos": 100.0,
+ "V4_triple_melanggar": 0,
+ "V4_persen_lolos": 100.0,
+ "V5_triple_melanggar": 0,
+ "V5_persen_lolos": 100.0,
+ "V6_triple_melanggar": 0,
+ "V6_persen_lolos": 100.0,
+ "uji_kepekaan": {
+  "V1 (berkas N-Triples rusak ditolak RIOT)": true,
+  "V3 (IRI berspasi ditandai)": true,
+  "V4 (12x sebagai xsd:integer dan 2020-02-30 ditandai)": true,
+  "V5 (tag bahasa id-123456789 ditandai)": true,
+  "V6 (kelas/predikat tak terdefinisi, domain/range dilanggar)": true
+ }
+}

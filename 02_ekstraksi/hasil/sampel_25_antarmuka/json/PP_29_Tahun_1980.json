@@ -1,0 +1,2998 @@
+{
+ "id": "PP_29_Tahun_1980",
+ "meta": {
+  "id": "PP_29_Tahun_1980",
+  "jenis": "PP",
+  "nomor": "29",
+  "tahun": "1980",
+  "jumlah_halaman": "15",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 29 TAHUN 1980 TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN",
+ "identitas": {
+  "kode": "pp",
+  "kelas": "PeraturanPemerintah",
+  "daerah": null,
+  "nomor": "29",
+  "tahun": 1980,
+  "tentang": "PELAKSANAAN PENGUMPULAN SUMBANGAN"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Presiden Republik Indonesia"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/jabatan-pembentuk",
+    "urutan": 1
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa pengumpulan sumbangan untuk pembangunan dalam bidang kesejahteraan sosial sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273), merupakan salah satu unsur penunjang usaha kesejahteraan sosial yang dilandasi oleh jiwa kegotong royongan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa pengumpulan sumbangan tersebut termasuk salah satu usaha pengerahan dan penggunaan dana bagi kegiatan kesejahteraan sosial di dalam masyarakat, sebagaimana dimaksud dalam Pasal 10 Undang-undang Nomor 6 Tahun 1974 (Lembaran Negara Tahun 1974 Nomor 53);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk kelancaran dan ketertiban pelaksanaan yang menyangkut pengerahan dan penggunaan dana bagi kesejahteraan sosial di dalam masyarakat, maka pelaksanaan pengumpulan sumbangan perlu diatur dengan Peraturan Pemerintah;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/konsiderans",
+    "urutan": 2
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (2) Undang-Undang Dasar 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Undang-undang Nomor 6 Tahun 1974 tentang Ketentuan-ketentuan Pokok Kesejahteraan Sosial (Lembaran Negara Tahun 1974 Nomor 53, Tambahan Lembaran Negara Nomor 3039);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/dasar-hukum/butir-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/dasar-hukum",
+    "urutan": 3
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/memutuskan",
+    "urutan": 4
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN PEMERINTAH TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan/menetapkan",
+    "urutan": 5
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Peraturan Pemerintah ini yang dimaksud dengan :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Usaha Kesejahteraan Sosial adalah semua program, upaya, dan kegiatan yang ditujukan untuk mewujudkan, membina, memelihara, memulihkan, dan mengembangkan kesejahteraan sosial, sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 6 Tahun 1974 tentang Ketentuan ketentuan Pokok Kesejahteraan Sosial;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Organisasi adalah organisasi kemasyarakatan Indonesia yang memenuhi persyaratan tertentu yang mempunyai program, upaya, dan kegiatan yang ditujukan untuk mewujudkan, membina, memelihara, dan meningkatkan kesejahteraan sosial masyarakat;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Pengumpulan sumbangan adalah setiap usaha mendapatkan uang atau barang untuk pembangunan dalam bidang kesejahteraan sosial, mental/ agama/kerokhanian, kejasmanian, pendidikan dan bidang kebudayaan, sebagaimana dimaksud dalam Pasal 1 Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Usaha pengumpulan sumbangan adalah semua program, upaya, dan kegiatan dalam rangka pengumpulan sumbangan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Pejabat yang berwenang adalah Pejabat yang berwenang memberi izin yakni Menteri Sosial, Gubernur/Kepala Daerah Tingkat I, dan Bupati/ Walikotamadya Kepala Daerah Tingkat II;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Menteri adalah Menteri Sosial."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1/rincian-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II USAHA PENGUMPULAN SUMBANGAN",
+    "judul": "USAHA PENGUMPULAN SUMBANGAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Pengumpulan sumbangan dilaksanakan berdasarkan izin dari Pejabat yang berwenang."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-2",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Usaha pengumpulan sumbangan dilakukan oleh organisasi dan berdasarkan sukarela tanpa paksaan langsung atau tidak langsung."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-3/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Persyaratan organisasi sebagaimana dimaksud dalam ayat (1), ditetapkan oleh Menteri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-3/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-3",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Tujuan pengumpulan sumbangan adalah untuk menunjang kegiatan dalam bidang :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "sosial;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "pendidikan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "kesehatan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "olah raga;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-d",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "e",
+        "label": "e.",
+        "judul": null,
+        "teks": [
+         "agama/kerokhanian;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-e",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "f",
+        "label": "f.",
+        "judul": null,
+        "teks": [
+         "kebudayaan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-f",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "g",
+        "label": "g.",
+        "judul": null,
+        "teks": [
+         "bidang kesejahteraan sosial lainnya; yang tidak bertentangan dengan peraturan perundang-undangan dan program Pemerintah dalam bidang kesejahteraan sosial."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4/rincian-g",
+        "urutan": 7
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-4",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pengumpulan sumbangan dapat diselenggarakan dengan cara :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "mengadakan pertunjukan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "mengadakan bazar;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "penjualan barang secara lelang;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "penjualan kartu undangan menghadiri suatu pertunjukan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "penjualan perangko amal;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "pengedaran daftar (les) derma;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "g",
+          "label": "g.",
+          "judul": null,
+          "teks": [
+           "penjualan kupon-kupon sumbangan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-g",
+          "urutan": 7
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "h",
+          "label": "h.",
+          "judul": null,
+          "teks": [
+           "penempatan kotak-kotak sumbangan di tempat-tempat umum;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-h",
+          "urutan": 8
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "i",
+          "label": "i.",
+          "judul": null,
+          "teks": [
+           "penjualan barang/bahan atau jasa dengan harga atau pembayaran yang melebihi harga yang sebenarnya;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-i",
+          "urutan": 9
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "j",
+          "label": "j.",
+          "judul": null,
+          "teks": [
+           "pengiriman blangko poswesel untuk meminta sumbangan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-j",
+          "urutan": 10
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "k",
+          "label": "k.",
+          "judul": null,
+          "teks": [
+           "permintaan secara langsung kepada yang bersangkutan tertulis atau lisan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1/rincian-k",
+          "urutan": 11
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Jenis cara pengumpulan sumbangan selain yang tersebut dalam ayat (1), ditetapkan oleh Menteri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-5",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pembiayaan usaha pengumpulan sumbangan sebanyak-banyaknya 10% (sepuluh persen) dari hasil pengumpulan sumbangan yang bersangkutan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-6/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Hasil pendapatan pengumpulan sumbangan tersebut dalam Pasal 5 demikian pula dengan jumlah uang yang disumbangkan, dengan izin Menteri Keuangan. dapat dibebaskan dari pajak dan pungutan-pungutan lainnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-6/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pelaksanaan ketentuan ayat (2) diatur lebih lanjut oleh Menteri Keuangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-6/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-6",
+      "urutan": 5
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III TATACARA PERMOHONAN IZIN",
+    "judul": "TATACARA PERMOHONAN IZIN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [
+       "Surat permohonan izin penyelenggaraan pengumpulan sumbangan diajukan oleh organisasi pemohon kepada :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Menteri,dalam hal pengumpulan sumbangan meliputi:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "seluruh wilayah Republik Indonesia;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "lebih dari satu wilayah Propinsi;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-1/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "satu wilayah Propinsi, tetapi pemohon berkedudukan di Propinsi lain."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-1/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Gubernur/Kepala Daerah Tingkat I, dalam hal pengumpulan sumbangan itu meliputi :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "seluruh wilayah Propinsi yang bersangkutan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "lebih dari satu wilayah Kabupaten/Kotamadya dari wilayah Propinsi yang bersangkutan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-2/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Bupati/Walikotamadya Kepala Daerah Tingkat II, dalam hal pengumpulan sumbangan diselenggarakan dalam wilayah Kabupaten/ Kotamadya yang bersangkutan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7/rincian-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-7",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [
+       "Surat Permohonan izin penyelenggaraan pengumpulan sumbangan sebagaimana dimaksuda dalam Pasal 7, harus dengan jelas memuat :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "Nama dan alamat organisasi pemohon;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "waktu pendirian;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "susunan pengurus;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "kegiatan sosial yang telah dilaksanakan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-d",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "e",
+        "label": "e.",
+        "judul": null,
+        "teks": [
+         "maksud dan tujuan pengumpulan sumbangan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-e",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "f",
+        "label": "f.",
+        "judul": null,
+        "teks": [
+         "usaha-usaha yang telah dilaksanakan untuk tujuan tersebut;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-f",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "g",
+        "label": "g.",
+        "judul": null,
+        "teks": [
+         "waktu penyelenggaraan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-g",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "h",
+        "label": "h.",
+        "judul": null,
+        "teks": [
+         "luas penyelenggaraan (wilayah, golongan);"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-h",
+        "urutan": 8
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "i",
+        "label": "i.",
+        "judul": null,
+        "teks": [
+         "cara penyelenggaraan dan penyaluran;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-i",
+        "urutan": 9
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "j",
+        "label": "j.",
+        "judul": null,
+        "teks": [
+         "rencana pelaksanaan proyek dan rencana pembiayaan secara terperinci."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8/rincian-j",
+        "urutan": 10
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-8",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Surat Permohonan izin pengumpulan sumbangan yang ditujukan kepada Menteri, harus disertai:"
+        ],
+        "teks_penutup": [
+         "berkedudukan;"
+        ],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Surat persetujuan Gubernur Kepala Daerah Tingkat I tempat organisasi pemohon"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "Bagi pemohon yang berkedudukan di Propinsi lain, disamping persetujuan sebagaimana dimaksud dalam huruf a harus disertai pula persetujuan Gubernur Kepala Daerah Tingkat I tempat pengumpulan sumbangan akan diselenggarakan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-1/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "Surat keterangan dari Instansi Kepolisian setempat, mengenai loyalitas para pengurusnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-1/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Surat permohonan izin pengumpulan sumbangan yang diajukan kepada Gubernur Kepala Daerah Tingkat I, harus disertai :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Surat persetujuan dari Bupati/Walikotamadya Kepala Daerah Tingkat II tempat organisasi pemohon berkedudukan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "Surat keterangan dari Instansi Kepolisian setempat, mengenai loyalitas dari para pengurusnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-2/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-9",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV PERIZINAN",
+    "judul": "PERIZINAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [
+       "Izin pengumpulan sumbangan hanya dapat diberikan kepada organisasi pemohon setelah memenuhi persyaratan sebagaimana yang diatur dalam Pasal 3, Pasal 4, dan Pasal 5."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-10",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Izin pengumpulan sumbangan diberikan dalam bentuk Surat Keputusan dan untuk jangka waktu selama-lamanya 3 (tiga) bulan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-11/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Apabila dianggap perlu izin dapat diperpanjang 1 (satu) kali untuk jangka waktu paling lama 1 (satu) bulan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-11/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-11",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Surat Keputusan Izin pengumpulan sumbangan memuat ketentuan- ketentuan yang mengatur tatacara penyelenggaraan, antara lain:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "batas wilayah;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "batas waktu;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12/ayat-1/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "wajib lapor kepada Kepala Pemerintahan setempat, Lurah, RT/RW setempat, tempat kegiatan pengumpulan sumbangan dilakukan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12/ayat-1/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Persyaratan-persyaratan penyelenggaraan selain tersebut ayat (1 ) diberikan oleh Pejabat pemberi izin berdasarkan kebutuhan, kondisi dan situasi daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-12",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Menteri setelah mengadakan koordinasi dan konsultasi dengan Menteri dalam Negeri mengatur dan mengawasi pelaksanaan pemberian izin pengumpulan sumbangan yang dikeluarkan oleh",
+       "Gubernur/Kepala Daerah Tingkat I dan Bupati/Walikotamadya Kepala Daerah Tingkat II."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-13",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemegang izin/penyelenggara pengumpulan sumbangan, wajib mempertanggungjawabkan usahanya serta penggunaannya kepada pemberi izin."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Pejabat pemberi izin berkewajiban membuat laporan berkala kepada Menteri secara hierarkis."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Tata cara pelaksanaan sebagaimana dimaksud dalam ayat (2) diatur oleh Menteri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-14/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-14",
+      "urutan": 5
+     }
+    ],
+    "dikutip": false,
+    "halaman": 5,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V PELAKSANAAN",
+    "judul": "PELAKSANAAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [
+       "Dalam menentukan kebijaksanaan di bidang pengumpulan sumbangan, Menteri mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-15",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Dalam rangka pelaksanaan pengumpulan sumbangan di dalam wilayah Propinsi, Gubernur/Kepala Daerah Tingkat I mengadakan musyawarah dengan Musyawarah Pimpinan Daerah (MUSPIDA) Tingkat I dan Kepala Kantor Wilayah Departemen Sosial."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-16",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Dalam rangka pelaksanaan pengumpulan sumbangan di dalam wilayah Kabupaten atau Kotamadya, Bupati/Kepala Daerah Tingkat II atau Kotamadya mengadakan musyawarah dengan Musyawarah Pimpinan Daerah (MUSPIDA) Tingkat II dan unsur Departemen Sosial setempat."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-17",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 6,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI USAHA PENERTIBAN",
+    "judul": "USAHA PENERTIBAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Usaha penertiban terhadap penyelenggaraan pengumpulan sumbangan meliputi tindakan preventif dan represif."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-18/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Usaha penertiban dilakukan oleh Pejabat yang secara fungsional berwenang dalam bidang tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-18/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-18",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Pejabat pemberi izin berkewajiban untuk melakukan usaha penertiban di dalam batas-batas kewenangannya."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-19",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pegawai-pegawai Departemen Sosial yang telah ditunjuk oleh Menteri sebagai Satuan Pengamanan Sosial melaksanakan tugas di bidang pengawasan terhadap pelaksanaan pengumpulan sumbangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-20/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Apabila Satuan Pengamanan Sosial sebagaimana dimaksud dalam ayat (1) mengetahui perbuatan yang menurut Undang-undang Nomor 9 Tahun 1961 dapat dipidana, maka ia harus segera melaporkan kepada Pejabat Penyidik yang ditetapkan berdasarkan Undang-undang untuk melakukan penyidikan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-20/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-20",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 6,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII KETENTUAN KHUSUS",
+    "judul": "KETENTUAN KHUSUS",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [
+       "Pengumpulan sumbangan yang diwajibkan oleh Hukum Agama, Hukum Adat, Adat Kebiasaan, atau yang diselenggarakan dalam lingkungan terbatas tidak memerlukan izin penyelenggaraan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-21",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [
+       "Pengumpulan sumbangan sebagaimana dimaksud dalam Pasal 21 yang tidak memerlukan izin penyelenggaraan ialah :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "Untuk melaksanakan kewajiban Hukum Agama;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-22/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "Untuk amal peribadatan yang dilakukan khusus di tempat-tempat ibadat;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-22/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "Untuk menjalankan Hukum Adat atau Adat Kebiasaan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-22/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "Dalam lingkungan suatu organisasi terhadap anggota-anggotanya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-22/rincian-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-22",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Berdasarkan pertimbangan kebutuhan yang sangat mendesak, Menteri dapat menunjuk sesuatu organisasi untuk melaksanakan pengumpulan sumbangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-23/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Organisasi sebagaimana dimaksud dalam ayat (1) wajib mempertanggung-jawabkan usaha serta penggunaannya kepada Menteri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-23/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-23",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 7,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-vii",
+    "urutan": 7
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VIII",
+    "label": "BAB VIII KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini diatur lebih lanjut oleh Menteri."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-24",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/pasal-25",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 7,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/bab-viii",
+    "urutan": 8
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 8,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 8,
+  "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 29 TAHUN 1980 TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 9,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "A.UMUM",
+    "judul": null,
+    "teks": [
+     "Bahwa usaha pengumpulan sumbangan, yaitu pengumpulan uang atau barang untuk keperluan pembangunan di bidang kesejahteraan sosial sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1961 (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273). adalah salah satu kegiatan kesejahteraan sosial yang diselenggarakan oleh, dari, dan untuk masyarakat dengan berlandaskan semangat kegotong-royongan, yang mempunyai tujuan untuk mewujudkan dan meningkatkan taraf kesejahteraan sosial, baik dalam kehidupan orang seorang maupun dalam kehidupan bersama di dalam masyarakat.",
+     "Agar usaha pengumpulan sumbangan sebagaimana tersebut di atas dapat bermanfaat, terarah dan berkembang, maka Pemerintah berkewajiban untuk :",
+     "Dalam pelaksanaan Peraturan Pemerintah ini koordinasi dimaksud dicerminkan pada masalah tatacara pengajuan permohonan izin, kebijaksanaan pemberian izin. dan masalah penertiban penyelenggaraan pengumlan sumbangan termasuk pengawasan penggunaannya."
+    ],
+    "teks_penutup": [
+     "Berdasarkan ketentuan Pasal 3 jo. Pasal 7 Undang-undang Nomor 6 Tahun 1974 (Lembaran Negara 1974 Nomor 53) usaha-usaha Pemerintah tersebut di atas merupakan sebagian dari tugas Departemen Sosial yang penyelenggaraannya dilakukan dengan koordinasi yang sesuai dengan alat-alat kelengkapan Pemerintah yang lain, baik di tingkat Pusat maupun di tingkat Daerah."
+    ],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "a.membina kesadaran dan tanggungjawab sosial serta memelihara semangat kegotong royongan masyarakat Indonesia, sehingga setiap Warga Negara Indonesia merasa berkewajiban untuk dan dapat ikut serta dalam kegiatan kesejahteraan sosial tersebut menurut kemampuan masing-masing;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/umum/rincian-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "melakukan usaha penertiban. pengamanan, dan pengawasan agar kegiatan-kegiatan kesejahteraan sosial tersebut dapat diselenggarakan dengan tertib, tanpa menimbulkan gangguan dan kegelisahan di dalam masyarakat, serta memperlancar pelaksanaan Operasi Tertib."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/umum/rincian-b",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 9,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "B.PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 1",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 2",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan organisasi kemasyarakatan Indonesia. dalam ketentuan ini ialah suatu organisasi kemasyarakatan yang berada di wilayah Negara Republik Indonesia, yang pembentukannya tidak bertentangan dengan ketentuan peraturan",
+         "perundang- undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 3",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan sumbangan dalam ketentuan ini, ialah sumbangan yang terbatas dalam bentuk barang/bahan atau uang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 4",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 5",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 6",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1/angka-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "cakupan": [
+       "1"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Untuk dapat melaksanakan pengumpulan sumbangan harus ada izin terlebih dahulu dari Pejabat yang berwenang, kecuali dalam hal-hal sebagaimana tersebut dalam Pasal 21, Pasal 22, dan Pasal 23. Hal ini dimaksudkan sebagai tindakan preventif, agar keamanan, ketertiban, dan keselamatan masyarakat tidak terganggu dari perbuatan orang-orang yang tidak bertanggungjawab."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 10,
+      "cakupan": [
+       "2"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Usaha pengumpulan sumbangan oleh organisasi dapat dilimpahkan kepada anggota-anggotanya atau kepada orang lain dalam bentuk surat tugas atau surat kuasa dari Pimpinan organisasi yang bersangkutan.",
+         "Yang dimaksud dengan paksaan, ialah usaha mendapatkan sumbangan yang dikaitkan langsung maupun tidak langsung dengan pelaksanaan tugas dan jabatan, misalnya dengan cara-cara mempengaruhi, menekan. memberikan janji-janji bohong dan sebagainya, sehingga sifat sukarela dan rasa ikhlas dari pihak penyumbang menjadi kabur. Sumbangan sukarela adalah sumbangan yang diberikan tanpa paksaan langsung atau tidak langsung."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-3/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-3/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "cakupan": [
+       "3"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Ketentuan pasal ini dimaksudkan untuk mengarahkan penggunaan hasil pengumpulan sumbangan dari masyarakat, sehingga perlu adanya penelitian sesuai atau tidaknya tujuan pengumpulan sumbangan itu dengan program Pemerintah yang sedang berjalan, atau dengan peraturan perundang-undangan yang berlaku, disamping mempertimbangkan perlu atau tidaknya sasaran yang direncanakan itu dengan kebutuhan masyarakat setempat di bidang kesejahteraan sosial dimaksud."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 10,
+      "cakupan": [
+       "4"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Perincian cara-cara penyelenggaraan pengumpulan sumbangan yang disebut dalam ayat ini terbatas pada cara-cara yang dilakukan oleh masyarakat pada dewasa ini. Izin untuk penyelenggaraan pengumpulan sumbangan tidak membebaskan penyelenggara dari kewajiban-kewajiban yang ditetapkan peraturan",
+         "perundang-undangan lain. misalnya untuk menyelenggarakan pertunjukkan amal, penyelenggara tidak terlepas dari kewajiban yang ditetapkan dan harus mengikuti ketentuan peraturan perundang-undangan tentang penyelenggaraan pertunjukan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-5/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Ketentuan ayat ini dimaksudkan untuk tidak menutup kemungkinan timbulnya cara-cara pengumpulan sumbangan yang lain, sesuai dengan perkembangan masyarakat dimasa-masa yang akan datang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-5/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "cakupan": [
+       "5"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-6/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Berdasarkan ketentuan perpajakan, maka hasil setiap usaha dikenakan pajak pendapatan. Mengingat bahwa tujuan pengumpulan sumbangan adalah untuk membiayai usaha kegiatan kesejahteraan sosial masyarakat, maka atas permohonan dari yang bersangkutan Menteri Keuangan dapat membebaskan dari pajak atau pungutan-pungutan lainnya, baik atas uang hasil sumbangan yang dikumpulkan itu, maupun atas sejumlah uang yang disumbangkan oleh penderma sebagai pengurangan pajak pendapatannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-6/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-6/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "6"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [
+       "Surat permohonan izin untuk menyelenggarakan pengumpulan sumbangan diajukan tanpa meterai kepada Pejabat pemberi izin."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "7"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "8"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-9/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-9/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "9"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "10"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1) dan ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-11/ayat-1-dan-ayat-2",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "11"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12/huruf-a",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12/huruf-b",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Menyadari bahwa sasaran usaha pengumpulan sumbangan adalah masyarakat dalam kedudukan sebagai penduduk atau warga dari pada satuan daerah administrasi pemerintahan yang terkecil, ialah warga Kelurahan, maka ketentuan ini dimaksudkan untuk mencegah beredarnya kegiatan pengumpulan sumbangan yang berlebihan di suatu tempat. Dalam pelaksanaannya, maka baik Lurah, Ketua RW. maupun Ketua RT. akan mengatur dan ikut mengawasi agar kegiatan pengumpulan sumbangan tidak menimbulkan hal-hal negatif terhadap warga/penduduk di wilayahnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12/huruf-c",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Pejabat pemberi izin dianggap mengetahui hal ikhwal yang menyangkut kehidupan dan penghidupan masyarakat, baik pada waktu lampau, waktu yang sedang berjalan, maupun masa yang akan datang, sehingga disamping pedoman yang telah diatur dalam ayat (1), kepada Pejabat pemberi izin diberikan wewenang untuk menambah persyaratan bagi penyelenggara pengumpulan sumbangan dengan tujuan untuk memperlancar usaha pembangunan yang sesuai dengan program Pemerintah, tanpa menggagu stabilitas politik, sosial dan ekonomi di dalam masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12/ayat-2",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "cakupan": [
+       "12"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Sesuai dengan ketentuan Pasal 3 yat (1) dan Pasal 7 ayat (1) Undang-undang Nomor 6 Tahun 1974 Menteri mempunyai tugas,antara lain, menentukan garis kebijaksanaan yang diperlukan untuk memelihara, membimbing, dan meningkatkan usaha kesejahteraan sosial.",
+       "Wewenang Menteri untuk mengatur dan mengawasi pelaksanaan pemberian izin dimaksud dalam pasal ini, adalah sebagai rangkaian pelaksanaan tugas tersebut dan untuk keseragaman dalam pelaksanaan pemberian izin pengumpulan sumbangan di seluruh wilayah Republik Indonesia.",
+       "Oleh sebab itu pejabat pemberi izin sebagaimana dimaksud dalam pasal ini, di dalam rangka pemberian sesuatu izin, terlebih dahulu mengadakan konsultasi dengan Menteri Sosial atau pejabat yang ditunjuk.",
+       "Wewenang Menteri untuk mengatur dan mengawasi pelaksanaan pemberian izin tersebut dilakukan setelah mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "cakupan": [
+       "13"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-13",
+      "urutan": 13
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Ketentuan ini dimaksudkan untuk menjamin agar hasil pengumpulan sumbangan yang diperoleh dari masyarakat benar-benar dipergunakan sebagaimana dimaksud dalam surat permohonan izinnya.",
+         "Laporan hasil pengumpulan sumbangan diberikan oleh penyelenggara kepada Pejabat pemberi izin selambat-lambatnya dalam jangka waktu 2 (dua) bulan, sedangkan laporan penggunaan hasil sumbangan diberikan sesuai dengan petunjuk dari Pejabat pemberi izin yang bersangkutan, selambat-lambatnya dalam",
+         "jangka waktu 4 (empat) bulan, terhitung setelah tanggal berakhirnya usaha pengumpulan sumbangan.",
+         "Dalam hal penyelenggara terlambat untuk memberikan laporan pertanggungjawaban, Pejabat pemberi izin dapat menugaskan pegawai-pegawai di bawah pimpinannya untuk melakukan pemeriksaan pembukuan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-14/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "cakupan": [
+       "14"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-14",
+      "urutan": 14
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [
+       "Ruang lingkup kegiatan, sasaran, dan tujuan pengumpulan sumbangan meliputi hampir seluruh tata kehidupan masyarakat, mencakup aspek-aspek pendidikan, kesehatan, agama/kerokhanian, tenaga kerja, kebudayaan, dan kegiatan kesejahteraan sosial lainnya yang menyangkut tugas dan wewenang berbagai Departemen/instansi Pemerintah. Oleh karena itu, Menteri selaku Pejabat pemberi izin dalam menentukan kebijaksanaan perizinan, khususnya dalam mengambil keputusan diizinkan atau ditolaknya sesuatu permohonan izin pengumpulan sumbangan, perlu mempertimbangkan permasalahan-permasalahan yang menyangkut bidang, tugas Departemen/Instansi Pemerintah yang lain, yang ada hubungannya dengan penyelenggaraan pengumpulan sumbangan tersebut. Untuk menentukan kebijaksanaan tersebut Menteri mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "15"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-15",
+      "urutan": 15
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Cukup jelas",
+       "Pasal 1 7",
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "16"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-16",
+      "urutan": 16
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Tindakan preventif meliputi pengawasan dan pengamanan, termasuk pemeriksaan sewaktu-waktu terhadap penyelenggaraan pengumpulan sumbangan.",
+         "Tindakan represif meliputi penyidikan dan penuntutan perkara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-18/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan Pejabat yang secara fungsional berwenang dalam bidang penertiban terhadap penyelenggaraan pengumpulan sumbanguan dalam ayat ini, ialah pegawai-pegawai yang pada umumnya ditugaskan untuk menyidik perbuatan-perbuatan yang menurut Undang-undang dapat dipidana (Polisi dan Jaksa), dan juga Pegawai yang oleh Undang-undang atau atas kuasa Undang-undang diberi wewenang kepolisian/penyidikan terbatas (Keputusan Presiden Republik Indonesia Nomor 372 Tahun 1962)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-18/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "18"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-18",
+      "urutan": 17
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "19"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-19",
+      "urutan": 18
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan Satuan Pengamanan Sosial dalam ayat ini adalah pegawai-pegawai Departemen Sosial yang berdasarkan persyaratan tertentu ditunjuk oleh Menteri Sosial dan mempunyai tugas yang bersifat preventif dan represif di bidang pengumpulan uang dan barang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-20/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan Pejabat Penyidik yang ditetapkan berdasarkan Undang-undang adalah Polisi Negara Republik Indonesia."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-20/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "20"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-20",
+      "urutan": 19
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [
+       "Pengumpulan sumbangan yang dimaksud dalam pasal ini adalah pengumpulan sumbangan yang dijiwai pengertian yang bersumber dari kaidah hukum tertentu atau norma-norma ikatan khusus, yang bersifat wajib atau keharusan yang disadari oleh mereka yang tunduk kepada hukum atau norma-norma yang mengikatnya.",
+       "Pelaksanaan pengumpulan sumbangan terbatas dalam lingkungannya diatur antara/dengan persetujuan mereka sendiri berdasarkan kaidah hukum, norma-norma yang berlaku, atau berdasarkan musyawarah.",
+       "Dengan demikian pengamanan dari gangguan orang-orang yang tidak bertanggungjawab dari luar lingkungan mereka dianggap cukup terpelihara.",
+       "Berdasarkan pengertian tersebut di atas, maka pengumpulan sumbangan dimaksud dalam pasal ini dipandang tidak memerlukan izin penyelenggaraan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "21"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-21",
+      "urutan": 20
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan melaksanakan kewajiban hukum agama, misalnya : pembayaran zakat dan zakat fitrah, bagi pemeluk Agama Islam, pembayaran persepuluhan bagi pemeluk Agama Kristen, yang pelaksanaannya diatur oleh Panitia khusus untuk keperluan tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-22/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud untuk amal peribadatan, misalnya pengumpulan sumbangan/derma di Mesjid, di Gereja, di Pura, dan tempat-tempat peribadatan lainnya, yang pelaksanaannya terbatas dalam lingkungan jema'ah di tempat-tempat peribadatan tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-22/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud untuk menjalankan adat kebiasaan, termasuk pula menjalankan hukum Adat, misalnya : pengumpulan sumbangan untuk biaya kematian. untuk biaya keselamatan desa, untuk mengatasi keadaan darurat akibat timbulnya wabah, kebakaran, taufan. banjir, dan becana alam lainnya, untuk keselamatan lingkungan, dan lain sebagainya, yang pelaksanaannya diatur secara gotong-royong dalam lingkungan terbatas. Pengertian lingkungan terbatas, ialah lingkungan kampung, desa, atau daerah yang termasuk/di bawah naungan hukum Adat atau Adat kebiasaan setempat, yang pelaksanannya dikoordinasikan oleh Kepala Kampung / Desa atau Ketua Adat setempat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-22/huruf-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d.",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan lingkungan suatu organisasi terhadap anggota-anggotanya",
+         "ialah lingkungan golongan masyarakat dalam ikatan suatu wadah kegiatan tertentu, misalnya suatu perkumpulan terhadap anggota-anggotanya, suatu rapat/pertemuan terhadap para hadirin, suatu kantor terhadap pegawai/karyawannya, suatu sekolah terhadap murid-muridnya, suatu kampung/desa terhadap Warga kampung/desanya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-22/huruf-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "22"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-22",
+      "urutan": 21
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan kebutuhan yang sangat mendesak ialah suatu kebutuhan untuk segera memberikan pertolongan/bantuan kepada masyarakat dalam suatu wilayah tertentu yang mengalami bencana alam dan atau musibah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-23/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-23/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "23"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-23",
+      "urutan": 22
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "24"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-24",
+      "urutan": 23
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Cukup jelas",
+       "TAMBAHAN LEMBTARAN NEGARA REPUBLIK INDONESIA NOMOR 3175"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "25"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal/pasal-25",
+      "urutan": 24
+     }
+    ],
+    "dikutip": false,
+    "halaman": 9,
+    "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 9,
+  "iri": "http://www.semanticweb.org/odh/data/pp-29-1980/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 28 Agustus 1980",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd",
+    "SOEHARTO"
+   ],
+   "halaman": 8,
+   "tempat": "Jakarta",
+   "tanggal": "1980-08-28",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "SOEHARTO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 28 Agustus 1980",
+    "MENTERI/SEKRETARIS NEGARA",
+    "REPUBLIK INDONESIA,",
+    "ttd",
+    "SUDHARMONO, SH"
+   ],
+   "halaman": 8,
+   "tempat": "Jakarta",
+   "tanggal": "1980-08-28",
+   "jabatan": "MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "SUDHARMONO, SH"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 1980,
+   "nomor": "49",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1980 NOMOR 49",
+   "halaman": 8
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 38,
+  "penutup": 251,
+  "penjelasan": 270,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "1980-08-28",
+ "ragam_lama_aktif": true,
+ "slug": "pp-29-1980",
+ "iri": "http://www.semanticweb.org/odh/data/pp-29-1980",
+ "catatan": []
+}

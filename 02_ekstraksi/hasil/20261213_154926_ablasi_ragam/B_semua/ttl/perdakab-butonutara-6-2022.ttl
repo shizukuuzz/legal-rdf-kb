@@ -1,0 +1,1016 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Sekretariat Daerah merupakan Sekretariat Daerah tipe B;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Sekretariat DPRD merupakan Sekretariat DPRD tipe C;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Inspektorat Daerah merupakan Inspektorat tipe C;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dinas Kependudukan dan Pencatatan Sipil tipe B menyelenggarakan urusan pemerintahan bidang kependudukan dan pencatatan sipil."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Dinas Lingkungan Hidup tipe C menyelenggarakan urusan pemerintahan bidang lingkungan hidup."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Dinas Ketahanan Pangan tipe B menyelenggarakan urusan pemerintahan bidang pangan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Dinas Pekerjaan Umum dan Penataan Ruang tipe C menyelenggarakan urusan pemerintahan bidang pekerjaan umum dan penataan ruang."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Dinas Pemberdayaan Masyarakat dan Desa tipe B menyelenggarakan urusan pemerintahan bidang pemberdayaan masyarakat dan desa."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Dinas Pemberdayaan Perempuan dan Perlindungan Anak tipe C menyelenggarakan urusan pemerintahan bidang pemberdayaan perempuan dan perlindungan anak."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu tipe B menyelenggarakan urusan pemerintahan bidang penanaman modal dan pelayanan terpadu satu pintu."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Dinas Pengendalian Penduduk dan Keluarga Berencana tipe C menyelenggarakan urusan pemerintahan bidang pengendalian penduduk dan keluarga berencana."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-17> a odh:Rincian ;
+    rdfs:label "17."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Dinas Pertanian Tipe C menyelenggarakan urusan pemerintahan bidang pertanian."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-18> a odh:Rincian ;
+    rdfs:label "18."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Dinas Perumahan dan Kawasan Pemukiman tipe C menyelenggarakan urusan pemerintahan bidang perumahan dan kawasan pemukiman."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-19> a odh:Rincian ;
+    rdfs:label "19."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Dinas Sosial tipe C menyelenggarakan urusan pemerintahan bidang sosial."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dinas Pemuda dan Olahraga tipe B menyelenggarakan urusan pemerintahan bidang kepemudaan dan olahraga."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-20> a odh:Rincian ;
+    rdfs:label "20."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Dinas Perhubungan Tipe C menyelenggarakan urusan pemerintahan bidang Perhubungan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-21> a odh:Rincian ;
+    rdfs:label "21."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Satuan Polisi Pamong Praja tipe A menyelenggarakan urusan pemerintahan bidang satuan polisi pamong praja dan urusan pemerintahan bidang pemadam kebakaran;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-22> a odh:Rincian ;
+    rdfs:label "22."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Dinas Transmigrasi tipe A menyelenggarakan urusan pemerintahan bidang transmigrasi."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-23> a odh:Rincian ;
+    rdfs:label "23."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Dinas Perpustakaan dan Kearsipan tipe C menyelenggarakan urusan pemerintahan bidang perpustakaan dan urusan pemerintahan bidang kearsipan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-24> a odh:Rincian ;
+    rdfs:label "24."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Dinas Pertanahan tipe C menyelenggarakan urusan pemerintahan bidang pertanahan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dinas Perikanan tipe B menyelenggarakan urusan pemerintahan bidang perikanan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dinas Kesehatan tipe B menyelenggarakan urusan pemerintahan bidang kesehatan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Dinas Komunikasi, Informatika dan Persandian tipe B menyelenggarakan urusan pemerintahan bidang komunikasi dan informatika dan urusan pemerintahan bidang persandian."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Dinas Perindustrian dan Perdagangan tipe A menyelenggarakan urusan pemerintahan bidang perindustrian dan urusan pemerintahan bidang perdagangan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Dinas Koperasi, Usaha Kecil Menengah dan Tenaga Kerja tipe B menyelenggarakan urusan pemerintahan bidang koperasi, usaha kecil dan menengah dan urusan pemerintahan bidang tenaga kerja."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Dinas Pendidikan tipe C menyelenggarakan urusan pemerintahan bidang pendidikan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Dinas Pariwisata dan Kebudayaan tipe A menyelenggarakan urusan pemerintahan bidang pariwisata dan urusan pemerintahan bidang kebudayaan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Badan Perencanaan Pembangunan Daerah tipe A melaksanakan Fungsi Penunjang Perencanaan dan Fungsi Penunjang penelitian dan pengembangan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Badan Keuangan Daerah tipe B melaksanakan Fungsi Penunjang keuangan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia tipe C melaksanakan fungsi penunjang kepegawaian, pendidikan dan pelatihan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Badan Penanggulangan Bencana Daerah melaksanakan Fungsi Penunjang sub urusan bencana."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Badan Kesatuan Bangsa dan Politik tipe A melaksanakan Fungsi Penunjang kesatuan bangsa dan politik."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "dihapus"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "dihapus"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "dihapus"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-3-2008,
+        data:perdakab-butonutara-56-2012 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 3 Tahun 2008 tentang Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat DPRD Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 56 Tahun 2012 tentang Perubahan Kedua atas Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2008 tentang Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat DPRD Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-4-2008,
+        data:perdakab-butonutara-4-2010 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 4 Tahun 2008 tentang Organisasi dan Tata Kerja Dinas Daerah Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 4 Tahun 2010 tentang Perubahan atas Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2008 tentang Organisasi dan Tata Kerja Dinas Daerah Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-18-2015,
+        data:perdakab-butonutara-5-2008 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 5 Tahun 2008 tentang Organisasi dan Tata Kerja Inspektorat, Bappeda dan Lembaga Teknis Daerah Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 18 Tahun 2015 tentang Perubahan Ketiga atas Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2008 tentang tentang Organisasi dan Tata Kerja Inspektorat, Bappeda dan Lembaga Teknis Daerah Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-50-2012,
+        data:perdakab-butonutara-6-2008 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 6 Tahun 2008 tentang Organisasi dan Tata Kerja Satuan Polisi Pamong Praja Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 50 Tahun 2012 tentang Perubahan atas Peraturan Daerah Nomor 6 Tahun 2008 tentang Organisasi dan Tata Kerja Satuan Polisi Pamong Praja Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-7-2008 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 7 Tahun 2008 tentang Organisasi dan Tata Kerja Kecamatan dan Kelurahan Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-3-2009 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 3 Tahun 2009 tentang Organisasi dan Tata Kerja Badan Ketahanan Pangan Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:perdakab-butonutara-5-2010 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 5 Tahun 2010 tentang Pembentukan Organisasi dan Tata Kerja Badan Pelaksana Penyuluhan Pertanian, Perikanan, Peternakan, Perkebunan dan Kehutanan Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujukPeraturan data:perdakab-butonutara-6-2010 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 6 Tahun 2010 tentang Pembentukan Organisasi dan Tata Kerja Badan Penanggulangan Bencana Daerah Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujukPeraturan data:perdakab-butonutara-48-2012 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 48 Tahun 2012 tentang Pembentukan Organisasi dan Tata Kerja Kantor Perpustakaan, Arsip dan Dokumentasi Daerah Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujukPeraturan data:perdakab-butonutara-57-2012 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 57 Tahun 2012 tentang Pembentukan Organisasi dan Tata Kerja Badan Pengelolaan Keuangan dan Aset Daerah Kabupaten Buton Utara; dan"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujukPeraturan data:perdakab-butonutara-9-2014 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "Peraturan Daerah Nomor 9 Tahun 2014 tentang Pembentukan Organisasi dan Tata Kerja KPHL Peropa'ea Gantara Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Semua ketentuan yang mengatur tentang Perangkat Daerah wajib mendasarkan dan menyesuaikan pengaturannya dengan Peraturan Daerah ini"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-18/ayat-6> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-14-2007 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 14 Tahun 2007 tentang Pembentukan Kabupaten Buton Utara di Provinsi Sulawesi Tenggara (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 4690);"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-23-2014,
+        data:uu-9-2015 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah kedua kalinya dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-4> a odh:ButirDasarHukum ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:pp-18-2016,
+        data:pp-72-2019 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 5887) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 72 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 187, Tambahan Lembaran Negara Republik Indonesia Nomor 6402);"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-5> a odh:ButirDasarHukum ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Peraturan Menteri Dalam Negeri Nomor 80 Tahun 2015 tentang Pembentukan Produk Hukum Daerah (Berita Negara Republik Indonesia Tahun 2015 Nomor 2036) sebagaimana telah diubah dengan Peraturan Menteri Dalam Negeri Nomor 120 Tahun 2018 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 80 Tahun 2015 tentang Pembentukan Produk Hukum Daerah (Berita Negara Republik Indonesia Tahun 2018 Nomor 157);"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "BUPATI BUTON UTARA"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-c> ;
+    odh:merujukPeraturan data:perdakab-butonutara-6-2016 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Daerah tentang Perubahan atas Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 3 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:perdakab-butonutara-6-2016 ;
+    odh:teks "PERATURAN DAERAH TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 3 ;
+    odh:teks """Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT DAERAH KABUPATEN BUTON UTARA
+dan
+BUPATI BUTON UTARA"""@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup> ;
+    odh:halamanSumber 8 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah Kabupaten Buton Utara."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+data:perdakab-butonutara-18-2015 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 18 Tahun 2015"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "18"^^xsd:string ;
+    odh:tahun 2015 .
+
+data:perdakab-butonutara-3-2008 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2008"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2008 .
+
+data:perdakab-butonutara-3-2009 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:perdakab-butonutara-4-2008 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2008"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "4"^^xsd:string ;
+    odh:tahun 2008 .
+
+data:perdakab-butonutara-4-2010 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2010"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "4"^^xsd:string ;
+    odh:tahun 2010 .
+
+data:perdakab-butonutara-48-2012 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 48 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "48"^^xsd:string ;
+    odh:tahun 2012 .
+
+data:perdakab-butonutara-5-2008 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2008"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "5"^^xsd:string ;
+    odh:tahun 2008 .
+
+data:perdakab-butonutara-5-2010 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2010"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "5"^^xsd:string ;
+    odh:tahun 2010 .
+
+data:perdakab-butonutara-50-2012 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 50 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "50"^^xsd:string ;
+    odh:tahun 2012 .
+
+data:perdakab-butonutara-56-2012 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 56 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "56"^^xsd:string ;
+    odh:tahun 2012 .
+
+data:perdakab-butonutara-57-2012 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 57 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "57"^^xsd:string ;
+    odh:tahun 2012 .
+
+data:perdakab-butonutara-6-2008 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2008"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "6"^^xsd:string ;
+    odh:tahun 2008 .
+
+data:perdakab-butonutara-6-2010 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2010"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "6"^^xsd:string ;
+    odh:tahun 2010 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-2> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-12> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 12 dihapus sehingga berbunyi sebagai berikut :"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI KETENTUAN LAIN-LAIN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "KETENTUAN LAIN-LAIN"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-16/ayat-1>,
+        <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-16/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 16 ayat (1) dan ayat (2) diubah sehingga berbunyi sebagai berikut :"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-ii> a odh:Pasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Peraturan Daerah ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa dalam rangka melaksanakan fungsi pemerintahan yang baik, perlu dibentuk kelembagaan yang representatif, efektif dan selaras dengan visi dan misi Pemerintah di Kabupaten Buton Utara;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-3/ayat-2> ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa untuk melaksanakan ketentuan Pasal 3 ayat (2) Peraturan Menteri Dalam Negeri Nomor 11 Tahun 2019 tentang Perangkat Daerah yang Melaksanakan Urusan Pemerintahan dibidang Kesatuan Bangsa dan Politik, perlu adanya penyesuaian kembali terhadap pembentukan dan susunan Badan Kesatuan Bangsa dan Politik;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:perdakab-butonutara-6-2016 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara, sebagian tidak sesuai lagi dengan kondisi dan perkembangan yang ada sehingga perlu diubah;"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penempatan/lembaran-daerah> a odh:LembaranDaerah ;
+    rdfs:label "LEMBARAN DAERAH KABUPATEN BUTON UTARA TAHUN 2022 NOMOR 6"@id ;
+    odh:nomorPenempatan "6"^^xsd:string ;
+    odh:tahunPenempatan 2022 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-ii> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2022-02-22"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup> ;
+    odh:jabatanPejabat "BUPATI BUTON UTARA"^^xsd:string ;
+    odh:namaPejabat "MUH. RIDWAN ZAKARIAH"^^xsd:string ;
+    odh:tanggal "2022-02-22"^^xsd:date ;
+    odh:teks """Ditetapkan di Buranga
+pada tanggal 22-2-2022
+BUPATI BUTON UTARA,
+MUH. RIDWAN ZAKARIAH"""@id ;
+    odh:tempat "Buranga"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup> ;
+    odh:jabatanPejabat "SEKRETARIS DAERAH KABUPATEN BUTON UTARA"^^xsd:string ;
+    odh:namaPejabat "MUH. HARDHY MUSLIM"^^xsd:string ;
+    odh:tanggal "2022-02-22"^^xsd:date ;
+    odh:teks """Diundangkan di Buranga
+Pada tanggal 22-2-2022
+SEKRETARIS DAERAH
+KABUPATEN BUTON UTARA,
+MUH. HARDHY MUSLIM"""@id ;
+    odh:tempat "Buranga"^^xsd:string .
+
+data:perdakab-butonutara-7-2008 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 7 Tahun 2008"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "7"^^xsd:string ;
+    odh:tahun 2008 .
+
+data:perdakab-butonutara-9-2014 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 9 Tahun 2014"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "9"^^xsd:string ;
+    odh:tahun 2014 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-18> a odh:UnitRujukan ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "18"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-18/ayat-6> a odh:UnitRujukan ;
+    rdfs:label "ayat (6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-18> ;
+    odh:nomor "6"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:perdakab-butonutara-6-2022 ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+data:pp-18-2016 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 18 Tahun 2016"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "18"^^xsd:string ;
+    odh:tahun 2016 .
+
+data:pp-72-2019 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 72 Tahun 2019"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "72"^^xsd:string ;
+    odh:tahun 2019 .
+
+data:uu-14-2007 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 14 Tahun 2007"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "14"^^xsd:string ;
+    odh:tahun 2007 .
+
+data:uu-23-2014 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 23 Tahun 2014"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "23"^^xsd:string ;
+    odh:tahun 2014 .
+
+data:uu-9-2015 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 9 Tahun 2015"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "9"^^xsd:string ;
+    odh:tahun 2015 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup> a odh:Penutup ;
+    odh:bagianDari data:perdakab-butonutara-6-2022 ;
+    odh:halamanSumber 8 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i> a odh:Pasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:perdakab-butonutara-6-2016 ;
+    odh:nomor "I"^^xsd:string ;
+    odh:teks "Beberapa ketentuan dalam Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara (Lembaran Daerah Kabupaten Buton Utara Tahun 2016 Nomor 6), diubah sehingga berbunyi sebagai berikut :"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dengan Peraturan Daerah ini dibentuk Perangkat Daerah dengan susunan sebagai berikut :"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Badan Daerah terdiri dari:"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:perdakab-butonutara-6-2022 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pada saat Peraturan Daerah ini mulai berlaku:"@id ;
+    odh:teksPenutup "dicabut dan dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Dinas Daerah, terdiri dari :"@id ;
+    odh:termasukPeraturan data:perdakab-butonutara-6-2022 ;
+    odh:urutan 4 .
+
+data:perdakab-butonutara-6-2022 a odh:PeraturanDaerahKabupatenKota ;
+    rdfs:label "Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2022"@id ;
+    odh:berdasarkan data:pp-18-2016,
+        data:pp-72-2019,
+        data:uu-14-2007,
+        data:uu-23-2014,
+        data:uu-9-2015,
+        data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penempatan/lembaran-daerah> ;
+    odh:idSumber "PERDAKAB-BUTONUTARA_6_Tahun_2022"^^xsd:string ;
+    odh:judul "PERATURAN DAERAH KABUPATEN BUTON UTARA NOMOR 6 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA"@id ;
+    odh:ketentuanPerubahan <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/pengundangan> ;
+    odh:mengubah data:perdakab-butonutara-6-2016 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:nomorRegister "NOREG PERATURAN DAERAH KABUPATEN BUTON UTARA PROVINSI SULAWESI TENGGARA TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA : (6/34/2022)"^^xsd:string ;
+    odh:tahun 2022 ;
+    odh:tentang "PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA"@id .
+

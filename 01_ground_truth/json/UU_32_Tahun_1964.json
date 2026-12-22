@@ -1,0 +1,3478 @@
+{
+  "id": "UU_32_Tahun_1964",
+  "jenis": "UU",
+  "nomor": "32",
+  "tahun": 1964,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964 TENTANG PERATURAN LALU-LINTAS DEVISA",
+  "id_judul": "UU_32_Tahun_1964/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/12",
+        "jenis": "frasa_pembuka",
+        "teks": "PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          12,
+          14
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/15",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          15,
+          15
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/16",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa dalam rangka penyusunan perekonomian pada taraf Nasional Demokratis menuju ke arah pembangunan Negara dan Masyarakat Sosialis Indonesia yang adil dan makmur berdasarkan Panca Sila sebagaimana digariskan dalam Manifesto Politik dan Deklarasi Ekonomi, perlu diganti peraturan-peraturan/ketentuan-ketentuan yang diwariskan dari kekuasaan Kolonial;",
+        "rentang_sumber": [
+          16,
+          57
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/58",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa devisa merupakan salah satu alat dan sumber pembiayaan yang penting untuk Negara dan oleh karena itu persoalan lalu-lintas devisa perlu diatur sebaik-baiknya untuk memperlancar lalu-lintas perdagangan/pembayaran dengan luar negeri dan untuk memperkuat kedudukan keuangan Negara dalam bidang devisa melalui pengerahan dana dan daya dari seluruh masyarakat;",
+        "rentang_sumber": [
+          58,
+          105
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/106",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa \"Deviezen Ordonnantie 1940\" dan \"Deviezen Verordening 1940\" menurut sifatnya dan maknanya bertentangan dengan peraturan devisa yang diperlukan pada tingkat Revolusi Indonesia dewasa ini, dan berhubung dengan itu perlu diganti dengan peraturan devisa baru untuk mencapai tujuan-tujuan tersebut di atas.",
+        "rentang_sumber": [
+          106,
+          146
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/147",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          147,
+          147
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/148",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 5 ayat 1, pasal 20 ayat 1, pasal 23 dan pasal 33 Undang-undang Dasar;",
+        "rentang_sumber": [
+          148,
+          163
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/164",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Ketetapan-ketetapan Majelis Permusyawaratan Rakyat Sementara No. I/MPRS/1960, No. II/MPRS/1960 dan No. IV/MPRS/ 1963;",
+        "rentang_sumber": [
+          164,
+          177
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/178",
+        "jenis": "persetujuan",
+        "teks": "Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong;",
+        "rentang_sumber": [
+          178,
+          184
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/185",
+        "jenis": "memutuskan",
+        "teks": "Memutuskan:",
+        "rentang_sumber": [
+          185,
+          185
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/186",
+        "jenis": "menetapkan",
+        "teks": "Mencabut : \"Deviezen Ordonnantie 1940\" (Staatsblad 1940 No. 205) dan \"Deviezen Verordening 1940\" (Staatsblad 1940 No. 291) kedua-duanya sebagaimana telah diubah dan ditambah;",
+        "rentang_sumber": [
+          186,
+          208
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/209",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: Undang-undang tentang Peraturan Lalu-Lintas Devisa sebagai berikut:",
+        "rentang_sumber": [
+          209,
+          216
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/3670",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, SUKARNO.",
+        "rentang_sumber": [
+          3670,
+          3673
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/3682",
+        "jenis": "pejabat",
+        "teks": "SEKRETARIS NEGARA, MOHD. ICHSAN [HALAMAN KOSONG]",
+        "rentang_sumber": [
+          3682,
+          3687
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_32_Tahun_1964/sumber/217",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN-KETENTUAN UMUM",
+      "rentang_sumber": [
+        217,
+        220
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/221",
+          "jenis": "pasal",
+          "label": "Pasal 1.",
+          "teks": "Dalam menjalankan Undang-undang ini dan peraturan yang didasarkan atasnya, maka yang diartikan dengan istilah:",
+          "rentang_sumber": [
+            221,
+            236
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/237",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Dewan adalah: Dewan Lalu-Lintas Devisa;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                237,
+                242
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/243",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Biro adalah: Biro Lalu-Lintas Devisa;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                243,
+                248
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/249",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Emas adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                249,
+                251
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/252",
+              "jenis": "teks",
+              "teks": "Mata uang emas, emas yang belum atau telah diolah, terkecuali emas yang berwujud perhiasan atau barang pakai;",
+              "rentang_sumber": [
+                252,
+                268
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/269",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Devisa adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                269,
+                271
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/272",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "saldo bank dalam valuta asing yang mempunyai catatan kurs resmi dari Bank Indonesia;",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    272,
+                    285
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/286",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "valuta asing lainnya, tidak termasuk uang logam, yang mempunyai catatan kurs dari Bank Indonesia.",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    286,
+                    300
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/272",
+                "UU_32_Tahun_1964/sumber/286"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/301",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Effek adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                301,
+                303
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/304",
+              "jenis": "teks",
+              "teks": "Tanda pencatatan dalam buku pinjaman atau daftar saham, obligasi, surat gadai, saham dan tanda keuntungan termasuk talon, kupon dan bukti deviden.",
+              "rentang_sumber": [
+                304,
+                324
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/325",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Bank Devisa adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                325,
+                328
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/329",
+              "jenis": "teks",
+              "teks": "Bank Indonesia dan Bank Negara lain, yang ditunjuk olehnya untuk menjual, membeli dan menyimpan devisa serta menyelenggarakan lalu-lintas pembayaran dengan luar negeri,",
+              "rentang_sumber": [
+                329,
+                350
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/351",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "a. Badan Hukum Indonesia adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                351,
+                356
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/357",
+              "jenis": "teks",
+              "teks": "Suatu badan hukum yang didirikan menurut hukum Indonesia dan disahkan oleh instansi yang berwajib menurut hukum itu, yayasan yang didirikan sesuai dengan hukum Indonesia, tidak termasuk badan hukum yang saham-sahamnya sebagian atau seluruhnya berada dalam tangan warga-negara asing atau badan hukum asing;",
+              "rentang_sumber": [
+                357,
+                398
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/399",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Badan Hukum Asing:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                399,
+                402
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/403",
+              "jenis": "teks",
+              "teks": "Suatu badan hukum yang tidak tercakup dalam sub a.",
+              "rentang_sumber": [
+                403,
+                411
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/412",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Impor adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                412,
+                414
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/415",
+              "jenis": "teks",
+              "teks": "Pemasukan barang dari luar Indonesia ke dalam peredaran.",
+              "rentang_sumber": [
+                415,
+                422
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/423",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Ekspor adalah:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                423,
+                425
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/426",
+              "jenis": "teks",
+              "teks": "Pengiriman barang ke luar Indonesia dari peredaran.",
+              "rentang_sumber": [
+                426,
+                432
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/433",
+              "jenis": "teks",
+              "teks": "Dengan ekspor juga diartikan:",
+              "rentang_sumber": [
+                433,
+                436
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/437",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "melaporkan barang untuk ekspor pada pegawai Bea dan Cukai yang bersangkutan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                437,
+                448
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/449",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "menyerahkan barang kepada seorang pengusaha pengangkutan untuk diangkut ke luar negeri-;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                449,
+                460
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/461",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "memasukkan barang kedalam sebuah alat pengangkutan atau memasangnya pada sebuah alat pengangkutan atau mempunyai persediaan barang di dalam pengangkutan yang langsung atau tidak langsung akan diberangkatkan ke luar negeri, jikalau tidak dapat dianggap bahwa barang itu dimasukkan untuk tinggal di dalam negeri;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                461,
+                503
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/504",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "menyiapkan sebuah alat pengangkutan untuk berangkat jikalau alat itu jelas dimaksudkan untuk diekspor;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                504,
+                517
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/518",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "tidak membongkar barang ditempat yang telah ditentukan dalam masa waktu yang telah ditetapkan yang mungkin diperpanjang dalam hal barang itu menurut dokumen-dokumen yang telah diserahkan pada Bea dan Cukai atau yang telah dibuat berdasarkan keterangan lisan oleh Bea dan Cukai, sedang diangkut dari satu tempat di Indonesia ketempat tujuan yang lain didalam wilayah Indonesia, kecuali jikalau yang berkepentingan membuktikan bahwa barang itu telah dibongkar ditempat yang lain di Indonesia ataupun bahwa barang itu dalam perjalanan ketempat itu telah hilang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                518,
+                597
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/237",
+            "UU_32_Tahun_1964/sumber/243",
+            "UU_32_Tahun_1964/sumber/249",
+            "UU_32_Tahun_1964/sumber/252",
+            "UU_32_Tahun_1964/sumber/269",
+            "UU_32_Tahun_1964/sumber/301",
+            "UU_32_Tahun_1964/sumber/304",
+            "UU_32_Tahun_1964/sumber/325",
+            "UU_32_Tahun_1964/sumber/329",
+            "UU_32_Tahun_1964/sumber/351",
+            "UU_32_Tahun_1964/sumber/357",
+            "UU_32_Tahun_1964/sumber/399",
+            "UU_32_Tahun_1964/sumber/403",
+            "UU_32_Tahun_1964/sumber/412",
+            "UU_32_Tahun_1964/sumber/415",
+            "UU_32_Tahun_1964/sumber/423",
+            "UU_32_Tahun_1964/sumber/426",
+            "UU_32_Tahun_1964/sumber/433",
+            "UU_32_Tahun_1964/sumber/437",
+            "UU_32_Tahun_1964/sumber/449",
+            "UU_32_Tahun_1964/sumber/461",
+            "UU_32_Tahun_1964/sumber/504",
+            "UU_32_Tahun_1964/sumber/518"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/221"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/598",
+      "jenis": "bab",
+      "label": "BAB II.",
+      "judul": "PENGUASAAN DEVISA OLEH NEGARA.",
+      "rentang_sumber": [
+        598,
+        603
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/604",
+          "jenis": "pasal",
+          "label": "Pasal 2.",
+          "teks": "Devisa yang berasal dari kekayaan alam dan usaha Indonesia dikuasai oleh Negara seperti ditetapkan dalam pasal 3, 7, 9, 10, 11, 12, 13, 14 dan 15 dari Undang-undang ini, dalam Peraturan Pemerintah untuk melaksanakan pasal yang tersebut terakhir dan dalam peraturan-peraturan pelaksanaan selanjutnya.",
+          "rentang_sumber": [
+            604,
+            648
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/604"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/649",
+      "jenis": "bab",
+      "label": "BAB III.",
+      "judul": "DANA DEVISA.",
+      "rentang_sumber": [
+        649,
+        652
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/653",
+          "jenis": "pasal",
+          "label": "Pasal 3.",
+          "rentang_sumber": [
+            653,
+            654
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/655",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Devisa yang diharuskan untuk diserahkan menurut pasal 9 ayat (1) dan pasal 10 merupakan Dana Devisa.",
+              "rentang_sumber": [
+                655,
+                671
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/672",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dana Devisa ditata-usahakan dan diurus oleh Bank Indonesia sebagai Bank Sentral.",
+              "rentang_sumber": [
+                672,
+                683
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/655",
+            "UU_32_Tahun_1964/sumber/672"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/653"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/684",
+      "jenis": "bab",
+      "label": "BAB IV.",
+      "judul": "DEWAN LALU-LINTAS DEVISA DAN BIRO LALU-LINTAS DEVISA.",
+      "rentang_sumber": [
+        684,
+        692
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/693",
+          "jenis": "pasal",
+          "label": "Pasal 4.",
+          "teks": "Agar devisa yang diperlukan guna pemeliharaan ekonomi masyarakat, peninggian tingkat hidup rakyat serta pembangunan Negara dalam arti materiil dan spiritual tersedia, maka wewenang pemupukan Dana Devisa dan pengaturan devisa lainnya dalam rangka suatu Anggaran Devisa ditugaskan pada suatu Dewan Lalu-Lintas Devisa yang diketuai oleh Perdana Menteri/Wakil-wakil Perdana Menteri, Menteri Koordinator Kompartimen Keuangan sebagai Wakil Ketua dan anggota-anggotanya terdiri dari Menteri Urusan Bank Sentral dan Menteri-menteri yang berkewajiban langsung dan ditetapkan lebih lanjut dengan Peraturan Pemerintah",
+          "rentang_sumber": [
+            693,
+            769
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/770",
+          "jenis": "pasal",
+          "label": "Pasal 5.",
+          "rentang_sumber": [
+            770,
+            771
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/772",
+              "jenis": "ayat",
+              "label": "(1)",
+              "rentang_sumber": [
+                772,
+                772
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/773",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Pelaksanaan tugas sehari-hari dari Dewan termaksud pada pasal 4 diatas diserahkan kepada Menteri Urusan Bank Sentral Gubernur Bank Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    773,
+                    792
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/793",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Sebagai alat pelaksanaan dalam hal ini di Jakarta diadakan suatu Biro Lalu-Lintas Devisa yang pimpinannya ada ditangan Menteri Urusan Bank Sentral Gubernur Bank Indonesia.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    793,
+                    817
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/773",
+                "UU_32_Tahun_1964/sumber/793"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/818",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Organisasi, tugas dan wewenang Biro selanjutnya ditetapkan oleh Menteri Urusan Bank Sentral Gubernur Bank Indonesia mengingat petunjuk-petunjuk dari Dewan.",
+              "rentang_sumber": [
+                818,
+                837
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/838",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Untuk menutup biaya-biaya yang diperlukan dapat dipungut retribusi yang besarnya dan cara memungutnya diatur oleh Dewan.",
+              "rentang_sumber": [
+                838,
+                854
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/772",
+            "UU_32_Tahun_1964/sumber/818",
+            "UU_32_Tahun_1964/sumber/838"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/855",
+          "jenis": "pasal",
+          "label": "Pasal 6.",
+          "teks": "Guna penyelenggaraan tugasnya seperti termaksud pada pasal 4 Pimpinan Biro dengan mengingat petunjuk-petunjuk Dewan berwenang untuk:",
+          "rentang_sumber": [
+            855,
+            872
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/873",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "memerintahkan setiap orang, badan hukum perseorangan, dan perserikatan orang lainnya yang berada di Indonesia supaya disampaikan kepadanya keterangan dan laporan mengenai transaksi dan lalu-lintas devisa dan lain-lainnya yang dianggap perlu.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                873,
+                903
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/904",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "memerintahkan diadakannya penyelidikan oleh satu atau beberapa orang ahli atau badan yang ditunjuk olehnya. Barangsiapa diminta bantunnya guna penyelidikan termaksud, wajib memberikannya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                904,
+                926
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/873",
+            "UU_32_Tahun_1964/sumber/904"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/693",
+        "UU_32_Tahun_1964/sumber/770",
+        "UU_32_Tahun_1964/sumber/855"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/927",
+      "jenis": "bab",
+      "label": "BAB V.",
+      "judul": "EKSPOR BARANG DAN PEMBERIAN JASA.",
+      "rentang_sumber": [
+        927,
+        933
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/934",
+          "jenis": "pasal",
+          "label": "Pasal 7.",
+          "rentang_sumber": [
+            934,
+            935
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/936",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Ekspor barang yang berada di dalam wilayah Indonesia keluar negeri atau penjualan barang yang berada di luar Indonesia dan berasal dari Indonesia yang belum dijual harus dilakukan dengan menuntut pembayaran dalam devisa menurut harga dan syarat yang ditentukan dan diumumkan oleh Pimpinan Biro.",
+              "rentang_sumber": [
+                936,
+                979
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/980",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penyerahan devisa kepada Dana Devisa yang caranya ditentukan di bawah ini berdasarkan atas harga termaksud dalam ayat (1). Harga ini dinamakan harga penyerahan.",
+              "rentang_sumber": [
+                980,
+                1003
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/936",
+            "UU_32_Tahun_1964/sumber/980"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1004",
+          "jenis": "pasal",
+          "label": "Pasal 8.",
+          "rentang_sumber": [
+            1004,
+            1005
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1006",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa hendak melakukan ekspor seperti termaksud dalam pasal 7 berkewajiban untuk menutup kontrak valuta dengan suatu bank devisa dan menyerahkan piutang itu kepada bank devisa, untuk diambil-alih atau ditagih pembayarannya.",
+              "rentang_sumber": [
+                1006,
+                1036
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1037",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kontrak-valuta termaksud dalam ayat (1) terbatas pada jumlah valuta asing yang dihitung berdasarkan harga penyerahan dan harus ditagih dalam valuta yang sama jenisnya serta menyebutkan jangka waktu penyerahan seperti telah ditentukan oleh Pimpinan Biro.",
+              "rentang_sumber": [
+                1037,
+                1071
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1072",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pada waktu mengirimkan barang ke luar negeri eksportir diwajibkan untuk menyampaikan kepada pejabat Bea dan Cukai setempat dari mana barang ekspor Indonesia akan dikirimkan keluar negeri suatu pemberitahuan tentang pengeluaran barang yang bentuknya ditetapkan oleh Pimpinan Biro.",
+              "rentang_sumber": [
+                1072,
+                1109
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1110",
+                  "jenis": "teks",
+                  "teks": "Pemberitahuan termaksud harus disusun sesederhana mungkin dan disampaikan dengan disertai kontrak-valuta sebagaimana termaksud dalam ayat (1)",
+                  "rentang_sumber": [
+                    1110,
+                    1125
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1110"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1006",
+            "UU_32_Tahun_1964/sumber/1037",
+            "UU_32_Tahun_1964/sumber/1072"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1126",
+          "jenis": "pasal",
+          "label": "Pasal 9.",
+          "rentang_sumber": [
+            1126,
+            1127
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1128",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa telah mengekspor barang berkewajiban untuk:",
+              "rentang_sumber": [
+                1128,
+                1134
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1135",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "menyerahkan dokumen yang dapat diperdagangkan dan yang membuktikan hak sipemegangnya atas barang yang diekspor kepada suatu bank devisa;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1135,
+                    1153
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1154",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "menjual jumlah valuta asing yang harus diserahkan kepada Dana Devisa kepada bank devisa, terkecuali yang mengekspor dapat membuktikan bahwa penjualan valuta asing termaksud belum atau tidak dapat dilakukan karena hal-hal di luar kekuasaannya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1154,
+                    1187
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1135",
+                "UU_32_Tahun_1964/sumber/1154"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1188",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Bank devisa berkewajiban untuk membeli valuta asing itu yang diajukan kepadanya dengan membayar nilai lawan dalam Rupiah yang ditentukan dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1188,
+                1210
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1128",
+            "UU_32_Tahun_1964/sumber/1188"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1211",
+          "jenis": "pasal",
+          "label": "Pasal 10.",
+          "rentang_sumber": [
+            1211,
+            1212
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1213",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pimpinan Biro mengingat petunjuk-petunjuk Dewan menentukan dalam hal pemberian jasa manakah oleh warga-negara Indonesia dan badan Hukum Indonesia kepada luar negeri harus dituntut pembayaran dalam devisa yang untuk sebagian atau seluruhnya harus diserahkan kepada Dana Devisa menurut syarat yang ditentukan oleh Pimpinan Biro.",
+              "rentang_sumber": [
+                1213,
+                1256
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1257",
+                  "jenis": "teks",
+                  "teks": "Penentuan demikian dapat pula dilakukan terhadap pemberian jasa oleh warga-negara asing atau badan hukum asing yang berada di Indonesia.",
+                  "rentang_sumber": [
+                    1257,
+                    1275
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1276",
+                  "jenis": "teks",
+                  "teks": "Pimpinan Biro dapat pula menunjuk sumber-sumber penerimaan devisa lainnya yang hasilnya harus diserahkan sebagian atau seluruhnya pada Dana Devisa.",
+                  "rentang_sumber": [
+                    1276,
+                    1294
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1257",
+                "UU_32_Tahun_1964/sumber/1276"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1295",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dalam hal seperti termaksud dalam ayat (1) Pimpinan Biro dapat menentukan, bahwa setelah jumlah valuta asing yang harus diserahkan kepada Dana Devisa tersedia untuk yang telah memberikan jasa, valuta asing itu harus dijual kepada bank devisa.",
+              "rentang_sumber": [
+                1295,
+                1331
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1332",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Bank devisa berkewajiban untuk membeli valuta asing itu dengan membayar nilai lawan rupiah yang ditentukan dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1332,
+                1350
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1213",
+            "UU_32_Tahun_1964/sumber/1295",
+            "UU_32_Tahun_1964/sumber/1332"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1351",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "rentang_sumber": [
+            1351,
+            1352
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1353",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Bank devisa yang telah membeli valuta asing seperti termaksud dalam pasal 9 ayat (2) dan pasal 10 ayat (3) berkewajiban untuk menyerahkannya kepada Bank Indonesia.",
+              "rentang_sumber": [
+                1353,
+                1378
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1379",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penggantian nilai lawan dalam Rupiah untuk devisa yang diserahkan kepada Bank Indonesia ditetapkan dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1379,
+                1395
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1353",
+            "UU_32_Tahun_1964/sumber/1379"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/934",
+        "UU_32_Tahun_1964/sumber/1004",
+        "UU_32_Tahun_1964/sumber/1126",
+        "UU_32_Tahun_1964/sumber/1211",
+        "UU_32_Tahun_1964/sumber/1351"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/1396",
+      "jenis": "bab",
+      "label": "BAB VI.",
+      "judul": "IMPOR BARANG DAN PENERIMAAN JASA DARI LUAR NEGERI ATAS BEBAN DANA DEVISA.",
+      "rentang_sumber": [
+        1396,
+        1409
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/1410",
+          "jenis": "pasal",
+          "label": "Pasal 12.",
+          "teks": "Impor barang dari luar negeri atas beban Dana Devisa hanya boleh diadakan jikalau untuk itu telah dikeluarkan izin umum atau khusus oleh Pimpinan Biro dengan syarat yang ditentukan olehnya.",
+          "rentang_sumber": [
+            1410,
+            1440
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1441",
+          "jenis": "pasal",
+          "label": "Pasal 13.",
+          "rentang_sumber": [
+            1441,
+            1442
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1443",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa telah mendapat izin untuk impor seperti dimaksud dalam pasal 12 berkewajiban untuk menutup kontrak-valuta dengan bank devisa untuk jumlah yang disediakan oleh Biro untuk impor barang tersebut dan harus berbunyi dalam valuta yang sama jenisnya serta menyebutkan jangka waktu pembayaran seperti telah ditentukan oleh Biro.",
+              "rentang_sumber": [
+                1443,
+                1489
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1490",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pada waktu pemasukan barang dari luar negeri importir diwajibkan untuk menyampaikan kepada pejabat Bea dan Cukai setempat di mana barang impor akan dimasukkan suatu pemberitahuan tentang pemasukan barang yang bentuknya ditetapkan oleh Biro. Pemberitahuan itu harus disusun sesederhana mungkin dan disampaikan dengan disertai izin sebagaimana termaksud dalam ayat (1).",
+              "rentang_sumber": [
+                1490,
+                1539
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1443",
+            "UU_32_Tahun_1964/sumber/1490"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/1540",
+          "jenis": "pasal",
+          "label": "Pasal 14.",
+          "rentang_sumber": [
+            1540,
+            1541
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1542",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pengeluaran devisa lainnya daripada yang termaksud dalam pasal 12 atas beban Dana Devisa Negara hanya boleh dilakukan berdasarkan izin umum atau khusus yang dikeluarkan oleh Biro.",
+              "rentang_sumber": [
+                1542,
+                1568
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1569",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Perjanjian-perjanjian yang akan mengakibatkan beban atas Dana Devisa harus disetujui lebih dahulu oleh Menteri Urusan Bank Sentral/Gubernur Bank Indonesia. Jika persetujuan tidak diberikan kewajiban membayar hanya dapat dipenuhi dari devisa yang dimaksudkan dalam Bab VII.",
+              "rentang_sumber": [
+                1569,
+                1604
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1542",
+            "UU_32_Tahun_1964/sumber/1569"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/1410",
+        "UU_32_Tahun_1964/sumber/1441",
+        "UU_32_Tahun_1964/sumber/1540"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/1605",
+      "jenis": "bab",
+      "label": "BAB VII.",
+      "judul": "PENGUASAAN DEVISA YANG TIDAK DIHARUSKAN UNTUK LANGSUNG DISERAHKAN KEPADA DANA DEVISA.",
+      "rentang_sumber": [
+        1605,
+        1617
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/1618",
+          "jenis": "pasal",
+          "label": "Pasal 15.",
+          "teks": "Segala sesuatu yang bertalian dengan penggunaan, pembebanan dan pemindahan hak atas devisa yang tidak diharuskan untuk langsung diserahkan kepada Dana Devisa menurut pasal 11 diatur berdasarkan rencana penggunaan devisa dengan Peraturan Pemerintah.",
+          "rentang_sumber": [
+            1618,
+            1651
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/1618"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/1652",
+      "jenis": "bab",
+      "label": "BAB VIII.",
+      "judul": "KEWAJIBAN MENDAFTAR DAN MENYIMPAN EFFEK.",
+      "rentang_sumber": [
+        1652,
+        1658
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/1659",
+          "jenis": "pasal",
+          "label": "Pasal 16.",
+          "rentang_sumber": [
+            1659,
+            1660
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1661",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Warga-negara Indonesia atau badan hukum Indonesia berkewajiban untuk menyimpan dalam simpanan terbuka effek yang berbunyi dalam mata uang lain daripada Rupiah, yang dimilikinya pada waktu peraturan ini mulai berlaku dan yang diperolehnya sesudah waktu itu, pada bank devisa Pemerintah atau pada korespondennya di luar negeri atas nama bank devisa Pemerintah bersangkutan.",
+              "rentang_sumber": [
+                1661,
+                1712
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1713",
+                  "jenis": "teks",
+                  "teks": "Penyimpanan ini harus dilakukan dalam batas waktu enam bulan sesudah peraturan ini berlaku atau tiga bulan sesudah effek diperolehnya.",
+                  "rentang_sumber": [
+                    1713,
+                    1731
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1713"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1732",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kewajiban tersebut dalam ayat (1) berlaku pula untuk warga-negara asing dan badan hukum asing untuk:",
+              "rentang_sumber": [
+                1732,
+                1747
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1748",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "effek yang berbunyi dalam mata uang Rupiah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1748,
+                    1755
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1756",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "effek yang berbunyi dalam mata uang lain daripada Rupiah, sekedar dimiliki sebelum Undang-undang ini berlaku.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1756,
+                    1771
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1748",
+                "UU_32_Tahun_1964/sumber/1756"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1772",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Bank tersebut dalam ayat (1) berkewajiban untuk mendaftarkan effek yang disimpan padanya menurut petunjuk Pimpinan Biro, dengan ketentuan bahwa effek yang diajukan untuk disimpan setelah lewatnya jangka waktu yang ditetapkan diatas, hanya dapat didaftarkan dengan izin Biro.",
+              "rentang_sumber": [
+                1772,
+                1809
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1810",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Dalam menjalankan ketentuan dalam ayat (1) ditentukan bahwa effek yang dikeluarkan sebelum 29 Desember 1949 oleh badan hukum di Indonesia baik yang berwarga-negara Indonesia maupun asing, dianggap sebagai effek yang harus disimpan dalam simpanan terbuka.",
+              "rentang_sumber": [
+                1810,
+                1845
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1846",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Biro berwenang untuk menentukan bilamana effek yang telah disimpan dapat dikembalikan kepada yang berhak.",
+              "rentang_sumber": [
+                1846,
+                1860
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1661",
+            "UU_32_Tahun_1964/sumber/1732",
+            "UU_32_Tahun_1964/sumber/1772",
+            "UU_32_Tahun_1964/sumber/1810",
+            "UU_32_Tahun_1964/sumber/1846"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/1659"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/1861",
+      "jenis": "bab",
+      "label": "BAB IX.",
+      "judul": "LARANGAN.",
+      "rentang_sumber": [
+        1861,
+        1863
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/1864",
+          "jenis": "pasal",
+          "label": "Pasal 17.",
+          "rentang_sumber": [
+            1864,
+            1865
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/1866",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Impor dan ekspor mata uang Rupiah dilarang terkecuali dengan izin Pimpinan Biro.",
+              "rentang_sumber": [
+                1866,
+                1878
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1879",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Ekspor dari benda yang berikut:",
+              "rentang_sumber": [
+                1879,
+                1884
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1885",
+                  "jenis": "teks",
+                  "teks": "emas uang kertas asing, effek yang berbunyi dalam mata uang Rupiah, dilarang terkecuali dengan izin umum atau khusus dari Biro.",
+                  "rentang_sumber": [
+                    1885,
+                    1904
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1885"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1905",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pimpinan Biro dengan mengingat petunjuk-petunjuk Dewan dapat membatasi jumlah uang kertas asing yang dapat diimpor.",
+              "rentang_sumber": [
+                1905,
+                1920
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1921",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Effek yang berbunyi dalam mata uang lain daripada rupiah dilarang diekspor oleh warga-negara Indonesia, terkecuali dengan izin umum atau khusus dari Biro.",
+              "rentang_sumber": [
+                1921,
+                1943
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/1944",
+                  "jenis": "teks",
+                  "teks": "Warga-negara asing atau badan hukum asing, dilarang untuk membeli dan memperoleh dengan cara dan dalam bentuk apapun juga effek yang berbunyi dalam mata uang Rupiah, terkecuali dengan izin umum atau khusus dari Biro.",
+                  "rentang_sumber": [
+                    1944,
+                    1976
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/1944"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/1977",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Warga-negara asing atau badan hukum asing dilarang untuk mengekspor effek termaksud dalam pasal 16 sub (2) (b), terkecuali dengan izin dari Biro.",
+              "rentang_sumber": [
+                1977,
+                1999
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2000",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Pimpinan Biro mengingat petunjuk-petunjuk Dewan dapat menentukan, bahwa warga-negara asing atau badan hukum asing tertentu dilarang untuk memperoleh kredit dari bank atau mengadakan pinjaman, termasuk mengeluarkan obligasi, saham, tanda pinjaman jangka panjang lainnya dan tanda pinjaman jangka pendek yang berbunyi dalam mata uang rupiah.",
+              "rentang_sumber": [
+                2000,
+                2044
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/1866",
+            "UU_32_Tahun_1964/sumber/1879",
+            "UU_32_Tahun_1964/sumber/1905",
+            "UU_32_Tahun_1964/sumber/1921",
+            "UU_32_Tahun_1964/sumber/1977",
+            "UU_32_Tahun_1964/sumber/2000"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/1864"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/2045",
+      "jenis": "bab",
+      "label": "BAB X.",
+      "judul": "KETENTUAN-KETENTUAN HUKUM PIDANA DEVISA DAN HUKUM ACARA PIDANA DEVISA.",
+      "rentang_sumber": [
+        2045,
+        2055
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/2056",
+          "jenis": "pasal",
+          "label": "Pasal 18.",
+          "teks": "Terkecuali jika suatu perbuatan dengan nyata dalam Undang- undang ini disebut kejahatan atau pelanggaran pidana, semua perbuatan yang bertentangan dengan Undang-undang ini dan peraturan yang didasarkan atasnya dipandang sebagai pelanggaran administratip, yang hanya dikenakan denda administratip atau pidana administratip lain menurut ketentuan yang dikeluarkan oleh Pimpinan Biro mengingat petunjuk-petunjuk Dewan. Denda ini setinggi-tingginya berjumlah dua puluh lima juta rupiah.",
+          "rentang_sumber": [
+            2056,
+            2116
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2117",
+          "jenis": "pasal",
+          "label": "Pasal 19.",
+          "rentang_sumber": [
+            2117,
+            2118
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2119",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dewan mempunyai hak interpretasi yang tertinggi tentang Undang-undang ini dan tentang peraturan yang didasarkan atasnya.",
+              "rentang_sumber": [
+                2119,
+                2134
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2135",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dewan berwenang mengusulkan kepada Menteri/Jaksa Agung agar terhadap sesuatu tindak pidana berdasarkan Undang-undang ini tidak akan dilakukan penuntutan. Usul tersebut disertai dengan alasan-alasan.",
+              "rentang_sumber": [
+                2135,
+                2158
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2159",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Jaksa dan Hakim dalam menjalankan tugas kewajibannya berdasarkan Undang-undang Pokok Kejaksaan dan Undang-undang Pokok Kekuasaan Kehakiman wajib mengingat pada ketentuan-ketentuan dalam ayat (1) dan (2).",
+              "rentang_sumber": [
+                2159,
+                2184
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2119",
+            "UU_32_Tahun_1964/sumber/2135",
+            "UU_32_Tahun_1964/sumber/2159"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2185",
+          "jenis": "pasal",
+          "label": "Pasal 20.",
+          "rentang_sumber": [
+            2185,
+            2186
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2187",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dengan tidak mengurangi ketentuan dalam ayat (6) maka pelanggaran pasal, 7, 8, 9, 10, 11, 16 dan 17 yang dibuat dengan sengaja dan dapat berakibat kerugian untuk negara yang meliputi jumlah yang besarnya lebih dari nilai lawan 88,8671 gram emas murni dalam valuta asing untuk tiap perbuatan, dinyatakan sebagai kejahatan.",
+              "rentang_sumber": [
+                2187,
+                2237
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2238",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Jika kerugian termaksud dalam ayat (1) besarnya tidak melebihi nilai lawan 8886,71 gram emas murni dalam valuta asing, maka pelanggar itu dikenakan pidana penjara selama-lamanya lima tahun dan/atau pidana denda setinggi-tingginya sepuluh juta rupiah.",
+              "rentang_sumber": [
+                2238,
+                2272
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2273",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Jika kerugian termaksud dalam ayat (1) besarnya melebihi nilai lawan 8886,71 gram emas murni dalam valuta asing maka pelanggar itu diberi pidana penjara selama-lamanya sepuluh tahun dan/atau pidana denda setinggi-tingginya seratusjuta rupiah.",
+              "rentang_sumber": [
+                2273,
+                2305
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2306",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Barang terhadap mana perbuatan tersebut dalam ayat (2) dan (3) dilakukan dapat dirampas untuk Negara.",
+              "rentang_sumber": [
+                2306,
+                2321
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2322",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Jika kerugian yang tersebut dalam ayat (1) tidak melampaui nilai lawan 88,8671 gram emas murni dalam valuta asing, maka perbuatan itu dinyatakan pelanggaran administratip.",
+              "rentang_sumber": [
+                2322,
+                2346
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2347",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Jikalau pelanggaran pasal 7, 8, dan 9 berupa tidak melaksanakan ekspor sebagian atau seluruhnya ataupun bersifat tidak mentaati jangka waktu yang ditetapkan untuk suatu perbuatan dalam penyelenggaraan ekspor, maka pelanggaran itu dipandang pelanggaran administratip.",
+              "rentang_sumber": [
+                2347,
+                2381
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2382",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Jika tindak pidana dilakukan tidak dengan sengaja, maka pidana tertingginya ditetapkan sepertiga dari pidana tertinggi apabila dengan sengaja.",
+              "rentang_sumber": [
+                2382,
+                2400
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2187",
+            "UU_32_Tahun_1964/sumber/2238",
+            "UU_32_Tahun_1964/sumber/2273",
+            "UU_32_Tahun_1964/sumber/2306",
+            "UU_32_Tahun_1964/sumber/2322",
+            "UU_32_Tahun_1964/sumber/2347",
+            "UU_32_Tahun_1964/sumber/2382"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2401",
+          "jenis": "pasal",
+          "label": "Pasal 21.",
+          "teks": "Pelanggaran pasal 12 dan 13 dinyatakan sebagai pelanggaran administratip.",
+          "rentang_sumber": [
+            2401,
+            2411
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2412",
+          "jenis": "pasal",
+          "label": "Pasal 22.",
+          "rentang_sumber": [
+            2412,
+            2413
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2414",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa setelah mendapat perintah seperti termaksud dalam pasal 6 sub a dengan sengaja tidak memenuhi perintah itu tanpa alasan yang sah ataupun dengan sengaja menyampaikan keterangan yang tidak benar dalam memenuhi perintah itu, dipidana dengan pidana penjara selama-lamanya satu tahun atau denda setinggi-tingginya satu juta rupiah.",
+              "rentang_sumber": [
+                2414,
+                2460
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2461",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Perbuatan ini merupakan kejahatan.",
+              "rentang_sumber": [
+                2461,
+                2465
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2414",
+            "UU_32_Tahun_1964/sumber/2461"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2466",
+          "jenis": "pasal",
+          "label": "Pasal 23.",
+          "rentang_sumber": [
+            2466,
+            2467
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2468",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa karena jabatannya atau pekerjaannya tersangkut dalam penyelenggaraan Undang-undang ini dan peraturan yang didasarkan atasnya wajib merahasiakan semua yang diketahuinya karena jabatan atau pekerjaan itu, kecuali jika ia harus memberikan keterangan justru karena jabatan atau pekerjaan itu terhadap pihak ketiga.",
+              "rentang_sumber": [
+                2468,
+                2508
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2509",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kewajiban ini berlaku pula untuk para ahli yang berhubung dengan penyelenggaraan Undang-undang dan peraturan yang didasarkan atasnya diminta memberikan nasehatnya atau yang diserahi melakukan sesuatu pekerjaan.",
+              "rentang_sumber": [
+                2509,
+                2535
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2468",
+            "UU_32_Tahun_1964/sumber/2509"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2536",
+          "jenis": "pasal",
+          "label": "Pasal 24.",
+          "rentang_sumber": [
+            2536,
+            2537
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2538",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barangsiapa dengan sengaja melanggar kewajiban untuk merahasiakan sebagaimana termaksud dalam pasal 23 dipidana dengan pidana penjara selama-lamanya satu tahun atau denda setinggi-tingginya satu juta rupiah.",
+              "rentang_sumber": [
+                2538,
+                2563
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2564",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Perbuatan tersebut di atas merupakan kejahatan.",
+              "rentang_sumber": [
+                2564,
+                2570
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2538",
+            "UU_32_Tahun_1964/sumber/2564"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2571",
+          "jenis": "pasal",
+          "label": "Pasal 25.",
+          "rentang_sumber": [
+            2571,
+            2572
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2573",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Jika suatu tindak pidana dilakukan oleh atau atas nama suatu badan hukum, suatu perseroan, suatu perserikatan orang lainnya atau suatu yayasan, maka tuntutan pidana dilakukan dan hukuman pidana serta tindakan tata-tertib dijatuhkan, baik terhadap badan hukum, perseroan, perserikatan atau yayasan itu mereka yang memberi perintah melakukan tindak pidana itu atau yang bertindak sebagai pemimpin dalam perbuatan atau kelalaian itu, maupun terhadap kedua-duanya.",
+              "rentang_sumber": [
+                2573,
+                2635
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2636",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Suatu tindak pidana dilakukan juga oleh atau atas nama suatu badan hukum, suatu perseroan, suatu perserikatan orang atau suatu yayasan, jika tindak pidana itu dilakukan oleh orang-orang yang baik berdasar hubungan kerja maupun berdasar hubungan lain, bertindak dalam lingkungan badan hukum, perseroan, perserikatan atau yayasan itu tak perduli apakah orang-orang itu masing-masing tersendiri melakukan tindak pidana itu atau pada mereka bersama ada anasir-anasir tindak pidana tersebut.",
+              "rentang_sumber": [
+                2636,
+                2702
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2703",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Jika suatu tuntutan pidana dilakukan terhadap suatu badan hukum, suatu perseroan, suatu perserikatan orang atau yayasan, maka badan hukum, perseroan, perserikatan atau yayasan itu pada waktu penuntutan itu diwakili oleh seorang pengurus, atau jika ada lebih dari seorang pengurus, oleh salah seorang dari mereka itu.",
+              "rentang_sumber": [
+                2703,
+                2748
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/2749",
+                  "jenis": "teks",
+                  "teks": "Wakil dapat diwakili oleh orang lain.",
+                  "rentang_sumber": [
+                    2749,
+                    2754
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/2755",
+                  "jenis": "teks",
+                  "teks": "Hakim dapat memerintahkan supaya seorang pengurus menghadap sendiri dipengadilan dan dapat pula memerintahkan supaya pengurus itu dibawa kemuka hakim.",
+                  "rentang_sumber": [
+                    2755,
+                    2773
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/2749",
+                "UU_32_Tahun_1964/sumber/2755"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2774",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Jika suatu tuntutan pidana dilakukan terhadap suatu badan hukum, suatu perseroan, suatu perserikatan orang atau suatu yayasan, maka segala panggilan untuk menghadap dan segala penyerahan surat-surat panggilan itu akan dilakukan kepada kepala pengurus atau di tempat tinggal kepala pengurus itu atau di tempat pengurus bersidang atau berkantor.",
+              "rentang_sumber": [
+                2774,
+                2821
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2573",
+            "UU_32_Tahun_1964/sumber/2636",
+            "UU_32_Tahun_1964/sumber/2703",
+            "UU_32_Tahun_1964/sumber/2774"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2822",
+          "jenis": "pasal",
+          "label": "Pasal 26.",
+          "rentang_sumber": [
+            2822,
+            2823
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2824",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Untuk penyidikan tindak pidana yang tersebut dalam Undang-undang ini disamping pegawai-pegawai yang pada umumnya diberi tugas menyidik tindak pidana, ditunjuk pula:",
+              "rentang_sumber": [
+                2824,
+                2845
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/2846",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "pegawai Bea dan Cukai,",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2846,
+                    2850
+                  ]
+                },
+                {
+                  "id": "UU_32_Tahun_1964/sumber/2851",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pegawai Biro yang ditunjuk oleh Dewan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2851,
+                    2857
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/2846",
+                "UU_32_Tahun_1964/sumber/2851"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2858",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pegawai penyidik tersebut di atas sewaktu-waktu berwenang untuk melakukan penyitaan, begitu juga untuk menuntut penyerahan supaya dapat disita daripada segala barang yang dapat dipakai untuk mendapatkan kebenaran atau yang dapat diperintahkan untuk dirampas, dimusnahkan atau dirusakkan supaya tidak dapat dipakai lagi.",
+              "rentang_sumber": [
+                2858,
+                2899
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2900",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Mereka sewaktu-waktu berwenang untuk menuntut pemeriksaan segala surat yang dianggap perlu untuk diperiksa guna melakukan tugasnya sebagaimana mestinya.",
+              "rentang_sumber": [
+                2900,
+                2918
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/2919",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Mereka sewaktu-waktu berwenang untuk memasuki semua tempat yang dianggap perlu guna melakukan tugasnya sebagaimana mestinya. Mereka berkuasa untuk menyuruh agar dikawani oleh orang-orang tertentu yang mereka tunjuk.",
+              "rentang_sumber": [
+                2919,
+                2946
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/2947",
+                  "jenis": "teks",
+                  "teks": "Jika dianggap perlu mereka memasuki tempat-tempat tersebut dengan bantuan polisi.",
+                  "rentang_sumber": [
+                    2947,
+                    2956
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/2947"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2824",
+            "UU_32_Tahun_1964/sumber/2858",
+            "UU_32_Tahun_1964/sumber/2900",
+            "UU_32_Tahun_1964/sumber/2919"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/2957",
+          "jenis": "pasal",
+          "label": "Pasal 27.",
+          "rentang_sumber": [
+            2957,
+            2958
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/2959",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Biro berwenang untuk memerintahkan penyerahan barang atau effek, yang diperoleh dengan jalan melanggar Undang-undang ini dan peraturan yang didasarkan atasnya atau dengan mana, ataupun tentang mana perbuatan itu telah dilakukan, atau yang merupakan pokok perbuatan sedemikian, dari yang melanggar, baik perseorangan maupun badan hukum.",
+              "rentang_sumber": [
+                2959,
+                3003
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3004",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Perintah ini dalam hal tindak pidana hanya dapat diberikan, jikalau diputuskan bahwa tidak akan diadakan tuntutan. Perintah termaksud diberikan dengan surat perintah tercatat.",
+              "rentang_sumber": [
+                3004,
+                3027
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3028",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Jikalau dalam batas waktu tiga bulan perintah ini tidak dipenuhi, maka Biro dapat menetapkan jumlah paksaan dalam mata uang rupiah yang harus dibayarkan kepadanya dalam batas waktu yang ditetapkan olehnya.",
+              "rentang_sumber": [
+                3028,
+                3058
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3059",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Jumlah paksaan yang tersebut dalam ayat (3) di atas dan denda administratip yang tersebut dalam pasal 18 dapat dipungut dengan surat paksa, yang dikeluarkan atas nama Pimpinan Biro dan dapat dilaksanakan menurut ketentuan mengenai surat paksa dalam Peraturan Pajak Berkohir.",
+              "rentang_sumber": [
+                3059,
+                3099
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/2959",
+            "UU_32_Tahun_1964/sumber/3004",
+            "UU_32_Tahun_1964/sumber/3028",
+            "UU_32_Tahun_1964/sumber/3059"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/2056",
+        "UU_32_Tahun_1964/sumber/2117",
+        "UU_32_Tahun_1964/sumber/2185",
+        "UU_32_Tahun_1964/sumber/2401",
+        "UU_32_Tahun_1964/sumber/2412",
+        "UU_32_Tahun_1964/sumber/2466",
+        "UU_32_Tahun_1964/sumber/2536",
+        "UU_32_Tahun_1964/sumber/2571",
+        "UU_32_Tahun_1964/sumber/2822",
+        "UU_32_Tahun_1964/sumber/2957"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/3100",
+      "jenis": "bab",
+      "label": "BAB XI.",
+      "judul": "KETENTUAN LAIN.",
+      "rentang_sumber": [
+        3100,
+        3103
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/3104",
+          "jenis": "pasal",
+          "label": "Pasal 28.",
+          "teks": "Tiap perjanjian yang diadakan dengan melanggar Undang- undang ini dan peraturan yang didasarkan atasnya adalah batal dalam arti yang dipakai dalam Kitab Undang-undang Perdata.",
+          "rentang_sumber": [
+            3104,
+            3129
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3130",
+          "jenis": "pasal",
+          "label": "Pasal 29.",
+          "rentang_sumber": [
+            3130,
+            3131
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3132",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dewan berwenang untuk mengeluarkan peraturan mengenai hal-hal yang belum diatur dalam Undang-undang ini yang dianggapnya perlu untuk mencapai maksud dan tujuan Undang-undang ini.",
+              "rentang_sumber": [
+                3132,
+                3155
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/3156",
+                  "jenis": "teks",
+                  "teks": "Peraturan termaksud dalam ayat (1) tidak boleh bertentangan dengan ketentuan dalam Undang-undang ini.",
+                  "rentang_sumber": [
+                    3156,
+                    3168
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/3156"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3132"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3169",
+          "jenis": "pasal",
+          "label": "Pasal 30.",
+          "teks": "Dalam menjalankan Undang-undang ini, Pimpinan Biro dengan mengingat petunjuk-petunjuk Dewan dapat:",
+          "rentang_sumber": [
+            3169,
+            3181
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3182",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "mengeluarkan peraturan khusus untuk Perwakilan diplomatik dan konsuler asing dan Perwakilan Perserikatan Bangsa-Bangsa serta Badan-badan International semacam itu berikut pegawai-pegawainya yang berstatus diplomatik atau konsuler.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                3182,
+                3207
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3208",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "mewajibkan warga-negara asing dan badan hukum asing tertentu yang diizinkan untuk berusaha di Indonesia untuk menyerahkan valuta asing ke dalam \"Dana Devisa Negara\" dalam menjalankan usahanya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                3208,
+                3234
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3182",
+            "UU_32_Tahun_1964/sumber/3208"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3235",
+          "jenis": "pasal",
+          "label": "Pasal 31.",
+          "rentang_sumber": [
+            3235,
+            3236
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3237",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Surat permohonan untuk mendapat izin berdasarkan Undang-undang ini atau peraturan pelaksanaannya dan juga surat izinnya adalah bebas dari ber meterai.",
+              "rentang_sumber": [
+                3237,
+                3257
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3258",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kalau satu dari dua pihak dalam melakukan sesuatu perbuatan telah mendapat izin atau pembebasan, maka pihak yang kedua tidak perlu meminta lagi izin atau pembebasan.",
+              "rentang_sumber": [
+                3258,
+                3283
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3284",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Dari semua ketentuan Undang-undang ini Dewan dapat memberikan pembebasan secara khusus atau umum dan dalam kedua hal dapat dietapkan syarat-syarat tertentu.",
+              "rentang_sumber": [
+                3284,
+                3305
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3306",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Dewan dapat mendelegasikan wewenang ini kepada Ketua Dewan atau salah seorang anggotanya.",
+              "rentang_sumber": [
+                3306,
+                3318
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3237",
+            "UU_32_Tahun_1964/sumber/3258",
+            "UU_32_Tahun_1964/sumber/3284",
+            "UU_32_Tahun_1964/sumber/3306"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3319",
+          "jenis": "pasal",
+          "label": "Pasal 32.",
+          "rentang_sumber": [
+            3319,
+            3320
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/3104",
+        "UU_32_Tahun_1964/sumber/3130",
+        "UU_32_Tahun_1964/sumber/3169",
+        "UU_32_Tahun_1964/sumber/3235",
+        "UU_32_Tahun_1964/sumber/3319"
+      ]
+    },
+    {
+      "id": "UU_32_Tahun_1964/sumber/3321",
+      "jenis": "bagian_khusus",
+      "label": "PERATURAN PERALIHAN.",
+      "rentang_sumber": [
+        3321,
+        3322
+      ],
+      "anak": [
+        {
+          "id": "UU_32_Tahun_1964/sumber/3323",
+          "jenis": "ayat",
+          "label": "(1)",
+          "teks": "Pada hari mulai berlakunya Undang-undang ini:",
+          "rentang_sumber": [
+            3323,
+            3329
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3330",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Lembaga Alat-alat Pembayaran Luar Negeri dilebur sebagai badan hukum dan segala aktiva dan pasivanya beralih kepada Biro;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                3330,
+                3347
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3348",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Segala aktiva dan pasiva \"Dana Devisen\" dijadikan Dana Devisa.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                3348,
+                3357
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3358",
+              "jenis": "teks",
+              "teks": "Hubungan kerja antara Lembaga Alat-alat Pembayaran Luar Negeri dan para pegawainya diambil-alih oleh Biro.",
+              "rentang_sumber": [
+                3358,
+                3371
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3330",
+            "UU_32_Tahun_1964/sumber/3348",
+            "UU_32_Tahun_1964/sumber/3358"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3372",
+          "jenis": "ayat",
+          "label": "(2)",
+          "teks": "Jikalau untuk sesuatu hal menurut Undang-undang ini diharuskan adanya suatu izin atau dari sesuatu kewajiban dapat diberikan pembebasan, maka izin atau pembebasan yang telah diberikan berdasarkan Deviezen-verordening 1940 dianggap sebagai berdasarkan Undang-undang ini.",
+          "rentang_sumber": [
+            3372,
+            3405
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3406",
+          "jenis": "ayat",
+          "label": "(3)",
+          "teks": "Segala peraturan pelaksanaan dari Deviezen-ordonnantie 1940 dan Deviezen-verordening 1940 sekedar mengatur lebih lanjut hal-hal yang ditentukan dalam Undang-undang ini tetap berlaku pada saat Undang-undang ini mulai berlaku, sampai ditarik kembali.",
+          "rentang_sumber": [
+            3406,
+            3436
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3437",
+          "jenis": "ayat",
+          "label": "(4)",
+          "teks": "Penggunaan, pembebasan dan pemindahan hak atas valuta asing termaksud dalam Pengumuman Pimpinan L.A.A. P.L.N. No. 3 tanggal 27 Mei 1963 dan S.K.B. Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dan Urusan Bank Sentral No. No. IE/IU/KB/32/12/SKB jo Kep. 26/UBS/64 dan Kep. 35/UBS/ No.",
+          "rentang_sumber": [
+            3437,
+            3479
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3480",
+              "jenis": "teks",
+              "teks": "Kep. 21/UBS/64 64 diperkenankan sampai pengumuman dan peraturan ini ditarik kembali.",
+              "rentang_sumber": [
+                3480,
+                3490
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3480"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3491",
+          "jenis": "ayat",
+          "label": "(5)",
+          "teks": "Terhadap perbuatan-perbuatan yang menurut Devizen-ordonnantie 1940 dan Deviezen-verordening 1940 merupakan tindak pidana dan tidak lagi demikian halnya menurut Undang-undang ini, berlaku peraturan yang tersebut terakhir.",
+          "rentang_sumber": [
+            3491,
+            3516
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3517",
+          "jenis": "ayat",
+          "label": "(6)",
+          "teks": "Bank Swasta yang telah ditunjuk sebagai bank devisa menjalankan funksinya selama masa peralihan yang ditetapkan oleh Bank Indonesia.",
+          "rentang_sumber": [
+            3517,
+            3535
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3536",
+          "jenis": "pasal",
+          "label": "Pasal 33.",
+          "rentang_sumber": [
+            3536,
+            3537
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3538",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pasal 1 ayat 1e sub f dari Undang-undang Tindak Pidana Ekonomi (Undang-undang No. 7 Drt tahun 1955) dihapuskan dan diganti hingga berbunyi sebagai berikut:",
+              "rentang_sumber": [
+                3538,
+                3562
+              ],
+              "anak": [
+                {
+                  "id": "UU_32_Tahun_1964/sumber/3563",
+                  "jenis": "teks",
+                  "teks": "\"Pasal 7, 8 dan 9 dari Undang-undang No. 32 tahun 1964 tentang \"Peraturan Lalu-Lintas Devisa 1964\", terkecuali jikalau pelanggaran itu berupa tidak melaksanakan ekspor sebagian atau seluruhnya ataupun tidak mentaati jangka waktu yang ditetapkan untuk suatu perbuatan dalam penyelenggaraan ekspor\".",
+                  "rentang_sumber": [
+                    3563,
+                    3602
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_32_Tahun_1964/sumber/3563"
+              ]
+            },
+            {
+              "id": "UU_32_Tahun_1964/sumber/3603",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Undang-undang No. 4 Prp tahun 1959 (Lembaran-Negara tahun 1959 No. 91). dan Peraturan Pemerintah No. 1 tahun 1964 (Lembaran-Negara tahun 1964 No. 2) ditarik kembali.",
+              "rentang_sumber": [
+                3603,
+                3628
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3538",
+            "UU_32_Tahun_1964/sumber/3603"
+          ]
+        },
+        {
+          "id": "UU_32_Tahun_1964/sumber/3629",
+          "jenis": "pasal",
+          "label": "Pasal 34.",
+          "teks": "PERATURAN PENUTUP.",
+          "rentang_sumber": [
+            3629,
+            3632
+          ],
+          "anak": [
+            {
+              "id": "UU_32_Tahun_1964/sumber/3633",
+              "jenis": "teks",
+              "teks": "Undang-undang ini dapat disebut Undang-undang Devisa 1964 dan mulai berlaku pada hari diundangkannya.",
+              "rentang_sumber": [
+                3633,
+                3645
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_32_Tahun_1964/sumber/3633"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_32_Tahun_1964/sumber/3323",
+        "UU_32_Tahun_1964/sumber/3372",
+        "UU_32_Tahun_1964/sumber/3406",
+        "UU_32_Tahun_1964/sumber/3437",
+        "UU_32_Tahun_1964/sumber/3491",
+        "UU_32_Tahun_1964/sumber/3517",
+        "UU_32_Tahun_1964/sumber/3536",
+        "UU_32_Tahun_1964/sumber/3629"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/3646",
+        "jenis": "penutup",
+        "teks": "Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia.",
+        "rentang_sumber": [
+          3646,
+          3661
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/3662",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 28 Desember 1964",
+        "rentang_sumber": [
+          3662,
+          3669
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/3674",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 28 Desember 1964.",
+        "rentang_sumber": [
+          3674,
+          3681
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_32_Tahun_1964/sumber/3696",
+        "jenis": "penjelasan_paragraf",
+        "teks": "PERATURAN LALU-LINTAS DEVISA.",
+        "rentang_sumber": [
+          3696,
+          3698
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/3699",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM.",
+        "rentang_sumber": [
+          3699,
+          3700
+        ],
+        "anak": [
+          {
+            "id": "UU_32_Tahun_1964/sumber/3701",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "Rezim devisa yang hingga kini berlaku di tanah air kita mulai diadakan pada pertengahan tahun 1940 oleh Pemerintah Hindia Belanda, dengan dikeluarkannya Deviezen-Ordonantie 1940 (Staatsblad 1940 No. 205, sebagaimana telah dirobah dan ditambah) serta Deviezen-Verordening 1940 (Staatsblad 1940 No. 291, sebagaimana telah dirobah dan ditambah), pengalaman selama lebih dari 20 tahun menunjukkan bahwa kedua peraturan ini merupakan suatu sumber rintangan-rintangan terhadap kelancaran dan perkembangan lalu-lintas perdagangan dan lalu-lintas pembayaran antara Indonesia dan luar negeri yang sangat merugikan dan menghambat pembangunan Negara.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3701,
+              3782
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3783",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "Deviezen-Ordonantie dan Deviezen-Verordening pada hakekatnya menetapkan cara dan sistim untuk menguasai seluruh penghasilan devisa serta seluruh kekayaan devisa dari pada penduduk devisa.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3783,
+              3805
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3806",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Cara dan sistim ini memuncak pada pengusaaan dari segala usaha, segala kegiatan dan segla hubungan disegala lapangan. yang dapat menimbulkan konsekwensi-konsekwensi finansiil terhadap luar negeri, dalam segala bentuknya dan segala detailnya.",
+            "rentang_sumber": [
+              3806,
+              3836
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3837",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "Meskipun cita-cita untuk menguasai seluruh penghasilan devisa untuk Negara pada hakekatnya dan pada akhirnya sesuai dengan cita-cita Sosialisme Indonesia, namun sistim dan cara dari pada Deviezen-ordonantie dan Deviezen-verordening, yang bersifat tidak konkrit dan berbelit-belit, telah menciptakan, khususnya bagi masyarakat yang bergerak di lapangan perdagangan internasional, suatu suasana yang penuh dengan perasaan takut dan kekhawatiran. Jelaslah bahwa suasana demikian melemahkan penggerakan potensi dan kekuatan Rakyat, khususnya mematikan inisiatip dari pihak produsen-produsen dan pengusaha-pengusaha kita dari kegiatan-kegiatan yang justru merupakan sumber-sumber bagi Negara untuk memupuk kekayaan devisa.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3837,
+              3922
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3923",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "Salah satu tekhinik yang dipakai dalam Deviezen-ordonantie dan Deviezen-verordening yang tidak dapat dipertahankan adalah pembagian masyarakat Indonesia dalam dua golongan, yaitu:",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3923,
+              3944
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/3945",
+                "jenis": "penjelasan_rincian",
+                "teks": "golongan \"penduduk-devisa\" dan",
+                "tingkat": 2,
+                "rentang_sumber": [
+                  3945,
+                  3947
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/3948",
+                "jenis": "penjelasan_rincian",
+                "teks": "golongan \"bukan penduduk-devisa\".",
+                "tingkat": 2,
+                "rentang_sumber": [
+                  3948,
+                  3950
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/3945",
+              "UU_32_Tahun_1964/sumber/3948"
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3951",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Oleh karena penarikan garis oleh Diviezen-ordonantie dan Deviezen-verordening dilakukan dengan tidak memandang kebangsaan atau kewarganegaraan, maka sesama warganegara, baik Indonesia maupun asing, dapat digolongkan sebagai \"penduduk devisa\" dan \"bukan penduduk devisa\".",
+            "rentang_sumber": [
+              3951,
+              3981
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/3982",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan demikian \"Deviezen-ordonnnatie menjalankan penguasaan terhadap segala hubungan-hubungan keuangan antara \"penduduk devisa\" dan \"bukan penduduk devisa\", sehingga juga untuk transaksi-transaksi yang semata-mata bergerak di dalam negeri dan tidak menyangkut soal-soal devisa biarpun dilakukan antara warga negara Indonesia harus dimintakan izin terlebih dahulu dari pembesar-pembesar devisa, jika salah satu pihak merupakan \"bukan penduduk devisa\".",
+            "rentang_sumber": [
+              3982,
+              4034
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4035",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pembagian masyarakat Indonesia dalam dua golongan, yaitu golongan \"penduduk-devisa\" dan golongan \"bukan penduduk Devisa\" sudah terang merupakan rintangan untuk menciptakan ekonomi nasional yang sehat. Oleh karena itu dalam kehendak kita untuk menyusun ekonomi yang bersifat nasional dan demokratis perlu pembagian masyarakat Indonesia dalam dua golongan dihapuskan. Untuk mencapai maksud itu perlu diambil kewarganegaraan sebagai kriterium, agar supaya kepentingan nasional dapat diperhatikan sepenuhnya dalam lalu-lintas perdagangan dengan luar negeri.",
+            "rentang_sumber": [
+              4035,
+              4102
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4103",
+            "jenis": "penjelasan_rincian",
+            "label": "5.",
+            "teks": "Selanjutnya sifat yang amat kaku dari Deviezen-ordonantie dan Deviezen-verordening sangat menghambat kelancaran dalam melaksanakan hubungan finansiil antara Indonesia dan luar negeri. Sifat yang amat kaku ini yang pada hakekatnya melarang segala- galanya, terkecuali jika diizinkan secara khusus atau umum, telah menimbulkan keharusan penetapan peraturan-peraturan penyelenggaraan yang jumlahnya demikian besarnya, sehingga keseluruhan ketetapan-ketetapan yang dikenal sebagai \"peraturan-peraturan devisa\" menjadi sangat kompleks dan sangat ruwet. Banyaknya dan berbelit-belitnya peraturan devisa itu dan kesimpangsiuran dalam interpretasi daripada peraturan-peraturan itu telah merupakan sumber rintangan-rintangan yang sangat menghambat kelancaran dalam pembangunan Negara dibidang perekonomian.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4103,
+              4192
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4193",
+            "jenis": "penjelasan_rincian",
+            "label": "6.",
+            "teks": "Dalam menghadapi masalah ekonomi, kita sadar bahwa sisa-sisa kelonial dan sisa feodal dan demikian pula sifat-sifat hubungan ekonomi dan perdagangan dengan dunia luar masih juga memberikan rintangan dalam pertumbuhan kearah sosialisme Indonesia.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4193,
+              4225
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4226",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam Deklarasi Ekonomi secara jelas dikemukakan hal-hal sebagai berikut:",
+            "rentang_sumber": [
+              4226,
+              4234
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4235",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam melanjutkan pertumbuhan-pertumbuhan di bidang sosial dan ekonomi, maka kita harus bertitik-pangkal pada modal yang sudah kita miliki ialah:",
+            "rentang_sumber": [
+              4235,
+              4253
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4254",
+            "jenis": "penjelasan_rincian",
+            "label": "a.",
+            "teks": "Aktivitas ekonomi Indonesia dewasa ini kurang lebih 80% sudah berada di tangan bangsa Indonesia. Dalam tahun 1950 boleh dikatakan aktivitas ekonomi di Indonesia sebagian terbesar masih dikuasai oleh bangsa asing, sehingga baik Pemerintah maupun rakyat, tidak dapat mengadakan perencanaan secara pokok bagi pertumbuhan ekonomi secara revolusioner.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4254,
+              4300
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4301",
+            "jenis": "penjelasan_rincian",
+            "label": "b.",
+            "teks": "Pada waktu-waktu belakangan ini Pemerintah sudah mulai dapat secara aktif aktivitas ekonominya dalam arti konsepsionil, organisatoris dan strukturil.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4301,
+              4319
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4320",
+            "jenis": "penjelasan_rincian",
+            "label": "c.",
+            "teks": "Meskipun demikian kita belum dapat berkembang secara mendalam oleh karena perhatian Pemerintah dan kekuatan rakyat masih dititik-beratkan kepada penyusunan alat-alat Revolusi yang baru pada waktu sekarang ini dapat dikatakan lengkap.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4320,
+              4350
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4351",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Oleh karena itu boleh dikatakan bahwa baru sekarang kita dapat menggerakkan segala usaha dan perhatian rakyat dan Pemerintah untuk menanggulangi persoalan ekonomi secara konsepsionil, organisatoris dan strukturil dalam arti keseluruhannya.",
+            "rentang_sumber": [
+              4351,
+              4380
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4381",
+            "jenis": "penjelasan_rincian",
+            "label": "7.",
+            "teks": "Oleh karena itu maka diperlukan suatu approach yang lebih realistis dan ketentuan-ketentuan yang tegas dan sederhana dalam mengatur lalu-lintas devisa antara Indonesia dan luar negeri, dengan memegang teguh pada prinsip-prinsip reasionalisasi selaras pula dengan prinsip-prinsip demokrasi nasional. Dalam hal ini dapat dinyatakan bahwa di samping pengusaan devisa dengan jalan mengharuskan penytorannya dalam Dana Devisa dapat juga dipakai pengusasaan dengan menetapkan cara pemakaiannya, suatu cara yang dalam keadaan tertentu dapat berjalan dengan lebih effisen.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4381,
+              4454
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4455",
+            "jenis": "penjelasan_rincian",
+            "label": "8.",
+            "teks": "Rasionalisasi berarti pula bahwa pengawasan harus ditujukan kepada sumber devisa yang terpenting. Bagi Negara kita, lalu-lintas perdagangan merupakan komponen yang terpenting; lebih dari 90% dari volume lalu-lintas pembayaran dengan luar negeri merupakan lalu-lintas perdagangan.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4455,
+              4489
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4490",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berhubung dengan itu pengawasan lalu-lintas pembayaran berarti terutama pengawasan terhadap lalu-lintas perdagangan dengan luar negeri. Dalam hubungan ini harus diawasi bahwa penerimaan devisa dari ekspor yang harus diterima oleh Negara. memang mengalir ke dalam kas Negara untuk merupakan Dana Devisa. Jumlah yang harus diterima ini harus ditentukan secara konkrit oleh Negara, supaya baik yang berwajib menyerahkan devisa (eksportir) maupun badan-badan pengawasa Pemerintah yang bersangkutan secara mudah dan secara mutlak dapat mengetahui tentang pemenuhan kewajiban itu. Syak-wasangka dari pihak badan-badan pengawas di atas atapun perasaan khawatir akan menyalahi peraturan-peraturan dari pihak ekspotir, dengan demikian dapat ditiadakan.",
+            "rentang_sumber": [
+              4490,
+              4584
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4585",
+            "jenis": "penjelasan_rincian",
+            "label": "9.",
+            "teks": "Pengeluaran devisa atas beban Dana Devisa untuk impor hanya dapat dilakukan menurut cara dan ketentuan yang ditetapkan oleh Pemerintah. Dalam hubungan ini baik Pemerintah maupun badan Pemerintah yang ditugaskan harus menetapkan secara konkrit nilai yang dipandang layak olehnya bagi barang-barang yang diizinkan untuk dibeli dari luar negari.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4585,
+              4632
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4633",
+            "jenis": "penjelasan_rincian",
+            "label": "10.",
+            "teks": "Pengawasan terhadap penerimaan devisa dibidang jasa dapat dibatasi pada pos-pos yang terpenting saja. Pada umumnya dapat ditentukan bahwa devisa yang diterima dibidang jasa harus diserahkan kepada Negara, jika penerimaan devisa itu secara langsung dimungkinkan karena adanya peralatan atau fasilitas-fasilitas yang dimiliki atau dikurangi oleh perusahaan perkapalan asing. Penerimaan devisa oleh perseorangan berdasarkan jasa individual tidak perlu diawasi.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4633,
+              4690
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4691",
+            "jenis": "penjelasan_rincian",
+            "label": "11.",
+            "teks": "Pengawasan harus dilakukan terhadap pengeluaran devisa untuk jasa atas beban Dana Devisa, karena layak atau tidak layak pengeluaran itu seperti juga hanya dengan impor barang harus dipertimbangkan oleh Pemerintah dengan mengingat keperluan akan jasa itu dalam rangka kepentingan Negara dipelbagai bidang.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4691,
+              4732
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4733",
+            "jenis": "penjelasan_rincian",
+            "label": "12.",
+            "teks": "Pengawasan terhadap lalu-lintas modal perlu diadakan untuk menghindarkan pemindahan (pelarian) modal keluar negeri. Pemindahan modal keluar negeri dapat dilakukan dalam bentuk investasi dana-dana di luar negeri oleh warganegara Indonesia.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4733,
+              4762
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4763",
+            "jenis": "penjelasan_rincian",
+            "label": "13.",
+            "teks": "Pendirian bahwa penerimaan devisa Negara meliputi jumlah-jumlah yang memang secara konkrit diwajibkan oleh Pemerintah untuk diserahkan kepada Dana Devisa, berarti bahwa pemilikan devisa tidak lagi terbatas pada Negara saja. Di samping devisa yang merupakan Dana Devisa terdapat pula devisa yang dimiliki oleh masyarakat Indonesia, baik warga-negara Indonesia maupun warganegara asing, yang tidak diharuskan untuk diserahkan langsung kepada Dana Devisa.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4763,
+              4822
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4823",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam pada itu perlu pula diadakan penertiban tentang cara penggunaan devisa yang termaksud dan penguasaannya oleh Negara letak pada cara pemakaiannya seperti telah dinyatakan di atas sub 7.",
+            "rentang_sumber": [
+              4823,
+              4850
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4851",
+            "jenis": "penjelasan_rincian",
+            "label": "14.",
+            "teks": "Dari uraian di atas dapat disimpulkan, bahwa perinsip- prinsip yang dianut dalam Undang-undang ini fundamental sangat berlainan dengan prinsip-prinsip yang diletakkan dalam Deviezen- ordonnatie dan Deviezen-verordening.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4851,
+              4877
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4878",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sebagai konsekwensi yang logis pada pertentangan ini maka banyak hal-hal yang dalam Deviezen-ordonnantie dan Deviezen-verordening merupakan larangan kini harus ditinggalkan.",
+            "rentang_sumber": [
+              4878,
+              4897
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4898",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan demikian, dalam sistim lalu-lintas devisa baru banyak perbuatan yang dengan sengaja tidak dilarang atau diharuskan memakai izin, misalnya:",
+            "rentang_sumber": [
+              4898,
+              4916
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4917",
+            "jenis": "penjelasan_paragraf",
+            "teks": "memiliki devisa, memiliki emas, mewakili warganegara Indonesia yang tidak menjadi \"penduduk-devisa\", mempunyai rekening bank di luar negeri, mengadakan perjanjian dengan \"bukan penduduk-devisa\", menerima undangan dari \"bukan penduduk-devisa\" untuk berkunjung ke luar negeri.",
+            "rentang_sumber": [
+              4917,
+              4948
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4949",
+            "jenis": "penjelasan_rincian",
+            "label": "15.",
+            "teks": "Berhubung dengan uraian di atas berbagai perbuatan yang dahulu semuanya merupakan tindak pidana kini untuk sebagian dapat dikesampingkan, hal mana akan menciptakan suatu suasana yang sehat guna perkembangan ekonomi nasional kita.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4949,
+              4980
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/4981",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sebagian lain dari perbuatan yang dahulu dipandang bersifat pidana kini dianggap sebagai pelanggaran administratip, terkecuali jika pelanggaran itu dengan nyata mengakibatkan kerugian terhadap Negara.",
+            "rentang_sumber": [
+              4981,
+              5004
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5005",
+            "jenis": "penjelasan_rincian",
+            "label": "16.",
+            "teks": "Perlu ditegaskan, bahwa peraturan ini mewujudkan struktur dari pada lalu-lintas devisa antara Indonesia dengan luar negeri, yang merupakan suatu landasan untuk suatu politik devisa Pemerintah.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              5005,
+              5030
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5031",
+            "jenis": "penjelasan_rincian",
+            "label": "17.",
+            "teks": "Akhirnya perlu dijelaskan bahwa ketentuan dalam Undang- undang ini tidak mengurangi ketentuan-ketentuan termaktub dalam perjanjian karya antara perusahan-perusahaan minyak Negara dan perusahaan-perusahaan minyak asing, yang telah disahkan dengan Undang-undang.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              5031,
+              5060
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_32_Tahun_1964/sumber/3701",
+          "UU_32_Tahun_1964/sumber/3783",
+          "UU_32_Tahun_1964/sumber/3806",
+          "UU_32_Tahun_1964/sumber/3837",
+          "UU_32_Tahun_1964/sumber/3923",
+          "UU_32_Tahun_1964/sumber/3951",
+          "UU_32_Tahun_1964/sumber/3982",
+          "UU_32_Tahun_1964/sumber/4035",
+          "UU_32_Tahun_1964/sumber/4103",
+          "UU_32_Tahun_1964/sumber/4193",
+          "UU_32_Tahun_1964/sumber/4226",
+          "UU_32_Tahun_1964/sumber/4235",
+          "UU_32_Tahun_1964/sumber/4254",
+          "UU_32_Tahun_1964/sumber/4301",
+          "UU_32_Tahun_1964/sumber/4320",
+          "UU_32_Tahun_1964/sumber/4351",
+          "UU_32_Tahun_1964/sumber/4381",
+          "UU_32_Tahun_1964/sumber/4455",
+          "UU_32_Tahun_1964/sumber/4490",
+          "UU_32_Tahun_1964/sumber/4585",
+          "UU_32_Tahun_1964/sumber/4633",
+          "UU_32_Tahun_1964/sumber/4691",
+          "UU_32_Tahun_1964/sumber/4733",
+          "UU_32_Tahun_1964/sumber/4763",
+          "UU_32_Tahun_1964/sumber/4823",
+          "UU_32_Tahun_1964/sumber/4851",
+          "UU_32_Tahun_1964/sumber/4878",
+          "UU_32_Tahun_1964/sumber/4898",
+          "UU_32_Tahun_1964/sumber/4917",
+          "UU_32_Tahun_1964/sumber/4949",
+          "UU_32_Tahun_1964/sumber/4981",
+          "UU_32_Tahun_1964/sumber/5005",
+          "UU_32_Tahun_1964/sumber/5031"
+        ]
+      },
+      {
+        "id": "UU_32_Tahun_1964/sumber/5061",
+        "jenis": "penjelasan_bagian",
+        "label": "II.PASAL DEMI PASAL",
+        "rentang_sumber": [
+          5061,
+          5063
+        ],
+        "anak": [
+          {
+            "id": "UU_32_Tahun_1964/sumber/5064",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 1 sub 1 dan 2.",
+            "rentang_sumber": [
+              5064,
+              5069
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5070",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5070,
+              5071
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5072",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 1 sub 3.",
+            "rentang_sumber": [
+              5072,
+              5075
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5076",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Yang dimaksudkan dengan mata uang emas ialah mata uang emas yang menurut Undang-undang Keuangan yang berlaku di negara yang bersangkutan merupakan uang emas yang sah; Jika tidak, maka barang yang berupa mata uang emas masuk golongan barang pakai atau barang perhiasan.",
+            "rentang_sumber": [
+              5076,
+              5116
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5117",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 1 sub 4.",
+            "rentang_sumber": [
+              5117,
+              5120
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5121",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan sengaja bermacam-macam uang asing yang tidak dipakai untuk pembayaran internasional tidak dipandang devisa seperti juga halnya dengan mata uang asing logam bukan emas.",
+            "rentang_sumber": [
+              5121,
+              5144
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5145",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 1 sub 5 s/d 8.",
+            "rentang_sumber": [
+              5145,
+              5150
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5151",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5151,
+              5152
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5153",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pasal 1 sub 9.",
+            "rentang_sumber": [
+              5153,
+              5156
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5157",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Arti ekspor dalam kalimat kesatu diperluas dalam kalimat kedua. Pemerintah akan mengadakan tindakan-tindakan agar pengluasan ini tidak menimbulkan ekses-ekses dalam pelaksanaannya.",
+            "rentang_sumber": [
+              5157,
+              5177
+            ]
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5178",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2.",
+            "teks": "Yang dapat dikuasai oleh Negara Republik Indonesia dengan sendirinya hanya devisa yang ada hubungannya dengan Negara atau rakyat kita. Jadi misalnya uang US. $ yang dipegang oleh orang Amerika di negaranya dari usahanya di sana, atau uang US. $ yang merupakan hasil ekspor dari Sudan, adalah di luar penguasaan negara kita. Inilah yang dimaksudkan dengan perumusan \"yang berasal dari kekayaan alam dan usaha Indonesia\". Siapa yang mengusahakan, bangsa asing atau bangsa Indonesia, untuk ini tidak dibedakan.",
+            "rentang_sumber": [
+              5178,
+              5255
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5256",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Ke dalam batas-batasnya mana yang dikuasai dirumuskan dengan lebih teliti dalam pasal-pasal selanjutnya. Harus diinsafi, bahwa \"penguasaan\" tidak perlu senantiasa bersifat \"pemilikan\".",
+                "rentang_sumber": [
+                  5256,
+                  5277
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/5278",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Bahkan dalam banyak hal penguasaan secara pengaturan pemakaiannya adalah lebih efisien dari pada pemilikan, dengan effek sosial yang sama.",
+                "rentang_sumber": [
+                  5278,
+                  5296
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5256",
+              "UU_32_Tahun_1964/sumber/5278"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/604"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5297",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5297,
+              5300
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/653"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5301",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4.",
+            "teks": "Dianggap perlu, bahwa pemupukan devisa negara yang diperlukan guna pemeliharaan ekonomi masyarakat, peninggian tingkat hidup rakyat serta pembangunan Negara ditugaskan kepada instansi yang tinggi. Dalam hal ini tugas itu diberikan kepada Dewan yang terdiri dari Menteri-menteri, diketuai oleh Perdana Menteri/Wakil-wakil Perdana Menteri dan Menteri Koordinator Kompartemen Keuangan sebagai Wakil-Ketua.",
+            "rentang_sumber": [
+              5301,
+              5351
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5352",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Pada permulaan dalam masa transisi ini barangkali belum mungkin untuk menetapkan dan mentaati suatu Anggaran Devisa yang rigid, akan tetapi kita harus berusaha keras untuk mencapai taraf itu.",
+                "rentang_sumber": [
+                  5352,
+                  5379
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5352"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/693"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5380",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5380,
+              5383
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/770"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5384",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6.",
+            "teks": "Jika terhadap suatu bank diperintahkan diadakannya penyelidikan oleh satu atau beberapa orang ahli atau badan, maka diindahkan ketentuan dalam Undang-undang No. 23 Prp tahun 1960.",
+            "rentang_sumber": [
+              5384,
+              5410
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5411",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Pasal 7 ayat (1) dan (2).",
+                "rentang_sumber": [
+                  5411,
+                  5416
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/5417",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dengan pasal ini ditentukan secara konkrit harga yang dikehendaki oleh Negara dalam ekspor barang dari Indonesia. Dengan penetapan demikian eksportir dapat mengetahui dengan jelas berapa besarnya jumlah devisa yang ia harus serahkan kepada Dana Devisa, sebaliknya Pemerintah secara mudah dan secara mutlak dapat mengetahui tentang pemenuhan kewajiban eksportir.",
+                "rentang_sumber": [
+                  5417,
+                  5464
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/5465",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dengan cara penetapan harga demikian eskpor akan diperlancar karena tidak tergantung lagi pada perumusan yang abstrak \"de ter plaatse van levering geldende marktwaarde\" seperti ditentukan dalam pasal 15 ayat (1) dari Deviezen-verordening dahulu.",
+                "rentang_sumber": [
+                  5465,
+                  5497
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5411",
+              "UU_32_Tahun_1964/sumber/5417",
+              "UU_32_Tahun_1964/sumber/5465"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/855"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5498",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5498,
+              5501
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1004"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5502",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9.",
+            "teks": "Dokumen-dokumen yang dimaksudkan di sini adalah antara lain: Konosemen, wesel, paktur.",
+            "rentang_sumber": [
+              5502,
+              5514
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1126"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5515",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10.",
+            "teks": "Lihat penjelasan Umum.",
+            "rentang_sumber": [
+              5515,
+              5519
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1211"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5520",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5520,
+              5523
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1351"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5524",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12.",
+            "teks": "Pelaksanaan impor atas beban Dana Devisa diatur menurut rencana impor yang disesuaikan dengan kebutuhan pembangunan ekonomi yang urgent dalam rangka penetapan Anggaran Devisa untuk melaksanakan prinsip berdiri di atas kaki sendiri dibidang ekonomi.",
+            "rentang_sumber": [
+              5524,
+              5558
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1410"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5559",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5559,
+              5562
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1441"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5563",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5563,
+              5566
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1540"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5567",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15.",
+            "teks": "Dalam Peraturan Pemerintah diatur cara-cara penguasaan yang lain dari pemasukan dalam Dana Devisa. Penguasaan ditujukan pada pemakaiannya dan meliputi juga overprice, discount, komisi dan sebagainya.",
+            "rentang_sumber": [
+              5567,
+              5593
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1618"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5594",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16.",
+            "teks": "Kewajiban ini telah ada dalam Devizen-verordening 1940. Barangsiapa telah memenuhi kewajiban ini berdasarkan peraturan lama tidak perlu mengulanginya.",
+            "rentang_sumber": [
+              5594,
+              5613
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1659"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5614",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17.",
+            "teks": "Izin ini dapat berupa peraturan umum yang memperkenankan impor dan ekspor Rupiah dalam batas-batas tertentu dan dengan syarat-syarat tertentu, misalnya untuk memungkinkan melakukan pembayaran-pembayaran pada waktu masuk diwilayah Indonesia. Izin ini dapat bersifat khusus atau insidentil.",
+            "rentang_sumber": [
+              5614,
+              5651
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/1864"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5652",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18.",
+            "teks": "Sistim ini sangat berlainan dengan sistim yang dipakai dalam Deviezen-ordonnantie 1940. Dalam Deviezen-ordonantie dinyatakan dapat dipidana semua perbuatan-perbuatan yang bertentangan dengan peraturan-peraturan yang dikeluarkan berdasarkan Ordonnantie tersebut (yang dimaksudkan ialah peraturan-peraturan dalam Deviezen-verordening dan dalam surat-surat edaran L.A.A.P.L.N.).",
+            "rentang_sumber": [
+              5652,
+              5691
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5692",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Ini yang disebut suatu \"Banket-norm\". Sebelum dirumuskan persis apa perbuatannya yang terlarang atau diharuskan, telah dinyatakan dapat dipidana.",
+                "rentang_sumber": [
+                  5692,
+                  5709
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/5710",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Tidak dibedakan juga apakah peraturan-peraturan itu bersifat penting dan essensiil ataukah hanya bersifat detail dan administratip saja, misalnya berapa lembar dari suatu formulir harus dibuat dan sebagainya. Semua itu dapat dipindana. Dalam sistim baru dinyatakan dengan jelas tindak mana yang diancam dengan pidana dan dipandang \"strafwaardig\". Jika tidak dinyatakan bahwa suatu tindak bersifat pidana, maka tindak itu masuk lapangan hukum administratip cq perdata.",
+                "rentang_sumber": [
+                  5710,
+                  5772
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5692",
+              "UU_32_Tahun_1964/sumber/5710"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2056"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5773",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19.",
+            "teks": "Sebagian besar dari hukum devisa merupakan hukum administratip yang dilaksanakan di luar pengadilan pidana dan perdata. Dalam keadaan demikian dirasakan perlu bahwa interpretasi tertinggi dalam soal-soal devisa berada di tangan Dewan yang mempunyai tanggung-jawab dalam bidang tersebut dan juga berada dalam posisi yang terbaik untuk mempertimbangkan seluruh aspek finansiil, moneter dan ekonomi dari perundang- undangan devisa.",
+            "rentang_sumber": [
+              5773,
+              5830
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5831",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Ada kemungkinan bahwa suatu tindak pidana dalam lapangan devisa oleh fihak kejaksaan diberi arti yang berlebih-lebihan, jauh di luar proporsi kalau ditinjau dalam hubungan neraca pembayaran dan lalu-lintas pembayaran luar negeri seluruhnya.",
+                "rentang_sumber": [
+                  5831,
+                  5862
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/5863",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dewan dan alat-alatnya berada dalam posisi untuk meninjau hubungan dan \"scope\" ini dengan lebih saksama. Juga ada kemungkinan bahwa dengan dihukumnya suatu perbuatan timbul akibat-akibat lain dalam masyarakat (perdagangan) yang lebih merugikan bagi devisa Negara, sehingga menuntut berarti lebih merugikan dari pada tidak menuntut. Oleh karena itu kepada Dewan diberi wewenang untuk dalam hal-hal yang demikian mengusulkan kepada Menteri/Jaksa Agung untuk tidak menuntut.",
+                "rentang_sumber": [
+                  5863,
+                  5925
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5831",
+              "UU_32_Tahun_1964/sumber/5863"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2117"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/5926",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20.",
+            "teks": "Sesuai dengan sistim yang dijelaskan di atas mengenai pasal 18 maka dalam pasal 20 s/d 24 ditetapkan dengan teliti tindak mana yang dipandang tindak pidana, yaitu tindak yang paling merugikan saja untuk Negara dan masyarakat.",
+            "rentang_sumber": [
+              5926,
+              5962
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/5963",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Yang terpenting ialah yang biasa disebut smokkel (penyelundupan) dalam ekspor. Yaitu mengangkut barang keluar Indonesia dari peredaran dengan tidak menghiraukan pasal-pasal 7, 8, dan 9 sehingga hasil devisanya sama sekali tidak dapat dikuasai oleh Negara. Kalau ini dilakukan dengan sengaja sedang kerugian yang dapat diderita oleh Negara besarnya melebihi suatu jumlah valuta asing yang merupakan nilai lawan 8886.71 gram emas murni, yaitu pada dewasa ini misalnya US$ 10.000, DM. 40.000 atau pada umumnya Nilai Transaksi Rupiah (devisa) 2.500.000,-, pidana penjara 10 tahun, atau denda Rp. 100. juta. Kalau jumlahnya sama dengan nilai lawan 88,8671 gram emas murni (devisa ini Nilai Trasaksi Rupiah 25.000,-) ke bawah, maka tindaknya dipandang administratip.",
+                "rentang_sumber": [
+                  5963,
+                  6071
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6072",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Jika semua peraturan ekspor ditaati tetapi ekspornya sebagian atau seluruhnya tidak dilangsungkan atau suatu jangka waktu tidak ditepati, tindak ini hanya merupakan pelanggaran administratip oleh karena barang ekspornya tidak hilang dan masih tersedia untuk diekspor lagi.",
+                "rentang_sumber": [
+                  6072,
+                  6107
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6108",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Pelanggaran dalam pemberian jasa ke luar negeri, hanya mungkin kalau Dewan telah menetapkan jasa-jasa mana yang taripnya harus dibayar dalam devisa dan sampai mana hasilnya harus diserahkan kepada Dana Devisa.",
+                "rentang_sumber": [
+                  6108,
+                  6137
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6138",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dalam hal ini dapat dicatat bahwa industri jasa-jasa kita belum begitu berkembang sehingga dapat menghasilkan jumlah- jumlah devisa yang besar.",
+                "rentang_sumber": [
+                  6138,
+                  6157
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/5963",
+              "UU_32_Tahun_1964/sumber/6072",
+              "UU_32_Tahun_1964/sumber/6108",
+              "UU_32_Tahun_1964/sumber/6138"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2185"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6158",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21.",
+            "teks": "Dalam hal impor, soalnya adalah berlainan. Kalau ekspor smokkel yang berhasil berarti kehilangan devisa untuk Negara, maka impor secara selundup tidak membebani Dana Devisa, sebab tanpa izin tidak mungkin (diam-diam) devisa dikeluarkan dari Dana Devisa. Maka dari itu pelanggaran pasal 12 hanya merupakan pelanggaran administratip.",
+            "rentang_sumber": [
+              6158,
+              6204
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/6205",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Jika peraturan-peraturan Bea dan Cukai yang diselundupi dalam peraturan-peraturan itu sendiri telah cukup peraturan- peraturan pidana yang menjaganya.",
+                "rentang_sumber": [
+                  6205,
+                  6222
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/6205"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2401"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6223",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6223,
+              6226
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2412"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6227",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6227,
+              6230
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2466"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6231",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6231,
+              6234
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2536"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6235",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25.",
+            "teks": "Peraturan-peraturan ini mengenai soal pertanggungan-jawab jika suatu tindak dilakukan oleh suatu badan hukum. Pada umumnya peraturan-peraturan ini sesuai dengan peraturan-peraturan dalam Undang-undang tindak pidana ekonomi (Undang-undang No. 7 Drt tahun 1955).",
+            "rentang_sumber": [
+              6235,
+              6267
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2571"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6268",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6268,
+              6271
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2822"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6272",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6272,
+              6275
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/2957"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6276",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28.",
+            "teks": "Mengadakan perjanjian atau membuat kontrak yang tidak atau belum disetujui oleh Menteri Urusan Bank Sentral cq Biro cq. Bank Indonesia tidak dengan sendirinya merupakan tindak pidana.",
+            "rentang_sumber": [
+              6276,
+              6303
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/6304",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Akibatnya bahwa dalam perkara perdata perjanjian itu akan diabaikan oleh hakim dan juga bahwa Dana Devisa dan Negara tidak terikat oleh Perjanjian semacam itu.",
+                "rentang_sumber": [
+                  6304,
+                  6327
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/6304"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/3104"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6328",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6328,
+              6331
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/3130"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6332",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6332,
+              6335
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/3169"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6336",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31.",
+            "rentang_sumber": [
+              6336,
+              6337
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/6338",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat 1 :",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  6338,
+                  6342
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6343",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat 2 :",
+                "teks": "Cukup jelas. Selainnya dari itu perlu dicatat bahwa perbuatan-perbuatan yang membutuhkan izin adalah jauh lebih sedikit dari pada menurut Deviezen-ordonantie.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  6343,
+                  6365
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6366",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat 3:",
+                "teks": "Pembebasan umum dapat berbentuk peraturan khusus yang menyimpang dari Undang-undang ini. Misalnya untuk pengeluaran atau pemasukan barang pindahan, barang hadiah dan sebagainya. Sekalipun formilnya juga merupakan ekspor dan impor Dewan dapat mengeluarkan peraturan khusus yang merupakan pembebasan-pembebasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  6366,
+                  6404
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6405",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat 4.",
+                "teks": "Dalam prakteknya delegasi ini akan dilakukan kepada Menteri Urusan Bank Sentral yang dapat mendelegasikan lagi kepada Bank Indonesia dan/atau Biro.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  6405,
+                  6426
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/6338",
+              "UU_32_Tahun_1964/sumber/6343",
+              "UU_32_Tahun_1964/sumber/6366",
+              "UU_32_Tahun_1964/sumber/6405"
+            ],
+            "rujukan": "UU_32_Tahun_1964/sumber/3235"
+          },
+          {
+            "id": "UU_32_Tahun_1964/sumber/6427",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32 s/d 34.",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              6427,
+              6432
+            ],
+            "anak": [
+              {
+                "id": "UU_32_Tahun_1964/sumber/6433",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Mengetahui :",
+                "rentang_sumber": [
+                  6433,
+                  6434
+                ]
+              },
+              {
+                "id": "UU_32_Tahun_1964/sumber/6435",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Sekretaris Negara, MOHD. ICHSAN.",
+                "rentang_sumber": [
+                  6435,
+                  6438
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_32_Tahun_1964/sumber/6433",
+              "UU_32_Tahun_1964/sumber/6435"
+            ],
+            "rujukan_semua": [
+              "UU_32_Tahun_1964/sumber/3319",
+              "UU_32_Tahun_1964/sumber/3536",
+              "UU_32_Tahun_1964/sumber/3629"
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_32_Tahun_1964/sumber/5064",
+          "UU_32_Tahun_1964/sumber/5070",
+          "UU_32_Tahun_1964/sumber/5072",
+          "UU_32_Tahun_1964/sumber/5076",
+          "UU_32_Tahun_1964/sumber/5117",
+          "UU_32_Tahun_1964/sumber/5121",
+          "UU_32_Tahun_1964/sumber/5145",
+          "UU_32_Tahun_1964/sumber/5151",
+          "UU_32_Tahun_1964/sumber/5153",
+          "UU_32_Tahun_1964/sumber/5157",
+          "UU_32_Tahun_1964/sumber/5178",
+          "UU_32_Tahun_1964/sumber/5297",
+          "UU_32_Tahun_1964/sumber/5301",
+          "UU_32_Tahun_1964/sumber/5380",
+          "UU_32_Tahun_1964/sumber/5384",
+          "UU_32_Tahun_1964/sumber/5498",
+          "UU_32_Tahun_1964/sumber/5502",
+          "UU_32_Tahun_1964/sumber/5515",
+          "UU_32_Tahun_1964/sumber/5520",
+          "UU_32_Tahun_1964/sumber/5524",
+          "UU_32_Tahun_1964/sumber/5559",
+          "UU_32_Tahun_1964/sumber/5563",
+          "UU_32_Tahun_1964/sumber/5567",
+          "UU_32_Tahun_1964/sumber/5594",
+          "UU_32_Tahun_1964/sumber/5614",
+          "UU_32_Tahun_1964/sumber/5652",
+          "UU_32_Tahun_1964/sumber/5773",
+          "UU_32_Tahun_1964/sumber/5926",
+          "UU_32_Tahun_1964/sumber/6158",
+          "UU_32_Tahun_1964/sumber/6223",
+          "UU_32_Tahun_1964/sumber/6227",
+          "UU_32_Tahun_1964/sumber/6231",
+          "UU_32_Tahun_1964/sumber/6235",
+          "UU_32_Tahun_1964/sumber/6268",
+          "UU_32_Tahun_1964/sumber/6272",
+          "UU_32_Tahun_1964/sumber/6276",
+          "UU_32_Tahun_1964/sumber/6328",
+          "UU_32_Tahun_1964/sumber/6332",
+          "UU_32_Tahun_1964/sumber/6336",
+          "UU_32_Tahun_1964/sumber/6427"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG NO. 32 TAHUN 1964 TENTANG",
+    "id_judul": "UU_32_Tahun_1964/sumber/3688"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_32_Tahun_1964/sumber/1",
+    "UU_32_Tahun_1964/sumber/12",
+    "UU_32_Tahun_1964/sumber/15",
+    "UU_32_Tahun_1964/sumber/16",
+    "UU_32_Tahun_1964/sumber/58",
+    "UU_32_Tahun_1964/sumber/106",
+    "UU_32_Tahun_1964/sumber/147",
+    "UU_32_Tahun_1964/sumber/148",
+    "UU_32_Tahun_1964/sumber/164",
+    "UU_32_Tahun_1964/sumber/178",
+    "UU_32_Tahun_1964/sumber/185",
+    "UU_32_Tahun_1964/sumber/186",
+    "UU_32_Tahun_1964/sumber/209",
+    "UU_32_Tahun_1964/sumber/217",
+    "UU_32_Tahun_1964/sumber/598",
+    "UU_32_Tahun_1964/sumber/649",
+    "UU_32_Tahun_1964/sumber/684",
+    "UU_32_Tahun_1964/sumber/927",
+    "UU_32_Tahun_1964/sumber/1396",
+    "UU_32_Tahun_1964/sumber/1605",
+    "UU_32_Tahun_1964/sumber/1652",
+    "UU_32_Tahun_1964/sumber/1861",
+    "UU_32_Tahun_1964/sumber/2045",
+    "UU_32_Tahun_1964/sumber/3100",
+    "UU_32_Tahun_1964/sumber/3321",
+    "UU_32_Tahun_1964/sumber/3646",
+    "UU_32_Tahun_1964/sumber/3662",
+    "UU_32_Tahun_1964/sumber/3670",
+    "UU_32_Tahun_1964/sumber/3674",
+    "UU_32_Tahun_1964/sumber/3682",
+    "UU_32_Tahun_1964/sumber/3688",
+    "UU_32_Tahun_1964/sumber/3696",
+    "UU_32_Tahun_1964/sumber/3699",
+    "UU_32_Tahun_1964/sumber/5061"
+  ]
+}

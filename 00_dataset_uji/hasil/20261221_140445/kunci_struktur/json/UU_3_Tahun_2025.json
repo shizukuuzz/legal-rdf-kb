@@ -1,0 +1,2940 @@
+{
+  "id": "UU_3_Tahun_2025",
+  "jenis": "UU",
+  "nomor": "3",
+  "tahun": 2025,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA",
+  "id_judul": "UU_3_Tahun_2025/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/20",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          20,
+          28
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/29",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          29,
+          29
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/30",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa tujuan nasional Indonesia adalah untuk melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut serta melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial;",
+        "rentang_sumber": [
+          30,
+          64
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/65",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa pertahanan negara adalah segala usaha untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah Negara Kesatuan Republik Indonesia, dan keselamatan segenap bangsa dari ancaman militer serta ancaman bersenjata terhadap keutuhan bangsa dan negara;",
+        "rentang_sumber": [
+          65,
+          97
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/98",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa Tentara Nasional Indonesia sebagai alat pertahanan Negara Kesatuan Republik Indonesia, bertugas melaksanakan kebijakan pertahanan negara untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah, melindungi keselamatan bangsa, menjalankan operasi militer untuk perang dan operasi militer selain perang, serta ikut secara aktif dalam tugas memelihara perdamaian dunia;",
+        "rentang_sumber": [
+          98,
+          143
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/144",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa Tentara Nasional Indonesia dibangun dan dikembangkan secara profesional sesuai kepentingan politik negara, mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan, dengan dukungan anggaran belanja negara yang dikelola secara transparan dan akuntabel;",
+        "rentang_sumber": [
+          144,
+          189
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/190",
+        "jenis": "menimbang",
+        "label": "e.",
+        "teks": "bahwa beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu disesuaikan dengan perkembangan organisasi dan kelembagaan serta peraturan perundang-undangan;",
+        "rentang_sumber": [
+          190,
+          213
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/214",
+        "jenis": "menimbang",
+        "label": "f.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, dan huruf e, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia;",
+        "rentang_sumber": [
+          214,
+          246
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/247",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          247,
+          247
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/248",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 20, Pasal 21, Pasal 30 ayat (2), ayat (3), dan ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          248,
+          268
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/269",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4169);",
+        "rentang_sumber": [
+          269,
+          292
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/293",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439);",
+        "rentang_sumber": [
+          293,
+          317
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/318",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          318,
+          329
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/330",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          330,
+          330
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/331",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA.",
+        "rentang_sumber": [
+          331,
+          344
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1727",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd. PRABOWO SUBIANTO",
+        "rentang_sumber": [
+          1727,
+          1732
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/1741",
+        "jenis": "pejabat",
+        "teks": "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI",
+        "rentang_sumber": [
+          1741,
+          1748
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_3_Tahun_2025/sumber/345",
+      "jenis": "pasal",
+      "label": "Pasal I",
+      "rentang_sumber": [
+        345,
+        346
+      ],
+      "anak": [
+        {
+          "id": "UU_3_Tahun_2025/sumber/347",
+          "jenis": "teks",
+          "teks": "Beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439) diubah sebagai berikut:",
+          "rentang_sumber": [
+            347,
+            376
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/377",
+          "jenis": "butir_perubahan",
+          "label": "1.",
+          "teks": "Ketentuan ayat (2) Pasal 3 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            377,
+            387
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/388",
+              "jenis": "pasal",
+              "label": "Pasal 3",
+              "rentang_sumber": [
+                388,
+                389
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/390",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam pengerahan dan penggunaan kekuatan militer, TNI berkedudukan di bawah Presiden.",
+                  "rentang_sumber": [
+                    390,
+                    401
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/402",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Kebijakan dan strategi pertahanan serta dukungan administrasi yang berkaitan dengan aspek perencanaan strategis TNI, berada di dalam koordinasi Kementerian Pertahanan.",
+                  "rentang_sumber": [
+                    402,
+                    422
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/390",
+                "UU_3_Tahun_2025/sumber/402"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/388"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/423",
+          "jenis": "butir_perubahan",
+          "label": "2.",
+          "teks": "Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            423,
+            431
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/432",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "rentang_sumber": [
+                432,
+                433
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/434",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Tugas pokok TNI adalah menegakkan kedaulatan Negara, mempertahankan keutuhan Wilayah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, serta melindungi segenap bangsa dan seluruh tumpah darah Indonesia dari Ancaman dan gangguan terhadap keutuhan bangsa dan Negara.",
+                  "rentang_sumber": [
+                    434,
+                    477
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/478",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Tugas pokok sebagaimana dimaksud pada ayat (1) dilakukan dengan:",
+                  "rentang_sumber": [
+                    478,
+                    487
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/488",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "operasi militer untuk perang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        488,
+                        492
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/493",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "operasi militer selain perang, yaitu untuk:",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        493,
+                        499
+                      ],
+                      "dikutip": true,
+                      "anak": [
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/500",
+                          "jenis": "rincian",
+                          "label": "1.",
+                          "teks": "mengatasi gerakan separatis bersenjata;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            500,
+                            504
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/505",
+                          "jenis": "rincian",
+                          "label": "2.",
+                          "teks": "mengatasi pemberontakan bersenjata;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            505,
+                            508
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/509",
+                          "jenis": "rincian",
+                          "label": "3.",
+                          "teks": "mengatasi aksi terorisme;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            509,
+                            512
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/513",
+                          "jenis": "rincian",
+                          "label": "4.",
+                          "teks": "mengamankan Wilayah perbatasan;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            513,
+                            516
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/517",
+                          "jenis": "rincian",
+                          "label": "5.",
+                          "teks": "mengamankan objek vital nasional yang bersifat strategis;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            517,
+                            524
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/525",
+                          "jenis": "rincian",
+                          "label": "6.",
+                          "teks": "melaksanakan tugas perdamaian dunia sesuai dengan kebijakan politik luar negeri;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            525,
+                            535
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/536",
+                          "jenis": "rincian",
+                          "label": "7.",
+                          "teks": "mengamankan Presiden dan Wakil Presiden beserta keluarganya;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            536,
+                            543
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/544",
+                          "jenis": "rincian",
+                          "label": "8.",
+                          "teks": "memberdayakan Wilayah pertahanan dan kekuatan pendukungnya secara dini sesuai dengan sistem pertahanan semesta;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            544,
+                            557
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/558",
+                          "jenis": "rincian",
+                          "label": "9.",
+                          "teks": "membantu tugas pemerintahan di daerah;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            558,
+                            563
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/564",
+                          "jenis": "rincian",
+                          "label": "10.",
+                          "teks": "membantu Kepolisian Negara Republik Indonesia dalam rangka tugas keamanan dan ketertiban masyarakat yang diatur dalam Undang-Undang;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            564,
+                            580
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/581",
+                          "jenis": "rincian",
+                          "label": "11.",
+                          "teks": "membantu mengamankan tamu negara setingkat kepala negara dan perwakilan pemerintah asing yang sedang berada di Indonesia;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            581,
+                            597
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/598",
+                          "jenis": "rincian",
+                          "label": "12.",
+                          "teks": "membantu menanggulangi akibat bencana alam, pengungsian, dan pemberian bantuan kemanusiaan;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            598,
+                            608
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/609",
+                          "jenis": "rincian",
+                          "label": "13.",
+                          "teks": "membantu pencarian dan pertolongan dalam kecelakaan;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            609,
+                            615
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/616",
+                          "jenis": "rincian",
+                          "label": "14.",
+                          "teks": "membantu Pemerintah dalam pengamanan pelayaran dan penerbangan terhadap pembajakan, perompakan, dan penyelundupan;",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            616,
+                            628
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/629",
+                          "jenis": "rincian",
+                          "label": "15.",
+                          "teks": "membantu dalam upaya menanggulangi Ancaman pertahanan siber; dan",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            629,
+                            637
+                          ],
+                          "dikutip": true
+                        },
+                        {
+                          "id": "UU_3_Tahun_2025/sumber/638",
+                          "jenis": "rincian",
+                          "label": "16.",
+                          "teks": "membantu dalam melindungi dan menyelamatkan Warga Negara serta kepentingan nasional di luar negeri.",
+                          "tingkat": 2,
+                          "rentang_sumber": [
+                            638,
+                            651
+                          ],
+                          "dikutip": true
+                        }
+                      ],
+                      "urutan_anak": [
+                        "UU_3_Tahun_2025/sumber/500",
+                        "UU_3_Tahun_2025/sumber/505",
+                        "UU_3_Tahun_2025/sumber/509",
+                        "UU_3_Tahun_2025/sumber/513",
+                        "UU_3_Tahun_2025/sumber/517",
+                        "UU_3_Tahun_2025/sumber/525",
+                        "UU_3_Tahun_2025/sumber/536",
+                        "UU_3_Tahun_2025/sumber/544",
+                        "UU_3_Tahun_2025/sumber/558",
+                        "UU_3_Tahun_2025/sumber/564",
+                        "UU_3_Tahun_2025/sumber/581",
+                        "UU_3_Tahun_2025/sumber/598",
+                        "UU_3_Tahun_2025/sumber/609",
+                        "UU_3_Tahun_2025/sumber/616",
+                        "UU_3_Tahun_2025/sumber/629",
+                        "UU_3_Tahun_2025/sumber/638"
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_3_Tahun_2025/sumber/488",
+                    "UU_3_Tahun_2025/sumber/493"
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/652",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pelaksanaan operasi militer untuk perang sebagaimana dimaksud pada ayat (2) huruf a dilaksanakan berdasarkan kebijakan dan keputusan politik Negara.",
+                  "rentang_sumber": [
+                    652,
+                    671
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/672",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Pelaksanaan operasi militer selain perang sebagaimana dimaksud pada ayat (2) huruf b diatur lebih lanjut dengan Peraturan Pemerintah atau Peraturan Presiden, kecuali untuk ayat (2) huruf b angka 10.",
+                  "rentang_sumber": [
+                    672,
+                    701
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/434",
+                "UU_3_Tahun_2025/sumber/478",
+                "UU_3_Tahun_2025/sumber/652",
+                "UU_3_Tahun_2025/sumber/672"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/432"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/702",
+          "jenis": "butir_perubahan",
+          "label": "3.",
+          "teks": "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            702,
+            710
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/711",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                711,
+                712
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/713",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Angkatan Darat bertugas:",
+                  "rentang_sumber": [
+                    713,
+                    716
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/717",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "melaksanakan tugas TNI matra darat di bidang pertahanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        717,
+                        725
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/726",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "melaksanakan tugas TNI dalam menjaga Wilayah pertahanan di darat termasuk perbatasan dengan negara lain;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        726,
+                        740
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/741",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra darat; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        741,
+                        752
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/753",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "melaksanakan pemberdayaan Wilayah pertahanan di darat.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        753,
+                        759
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_3_Tahun_2025/sumber/717",
+                    "UU_3_Tahun_2025/sumber/726",
+                    "UU_3_Tahun_2025/sumber/741",
+                    "UU_3_Tahun_2025/sumber/753"
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/760",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan lebih lanjut mengenai tugas Angkatan Darat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    760,
+                    776
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/713",
+                "UU_3_Tahun_2025/sumber/760"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/711"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/777",
+          "jenis": "butir_perubahan",
+          "label": "4.",
+          "teks": "Ketentuan Pasal 9 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            777,
+            785
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/786",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "rentang_sumber": [
+                786,
+                787
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/788",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Angkatan Laut bertugas:",
+                  "rentang_sumber": [
+                    788,
+                    791
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/792",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "melaksanakan tugas TNI matra laut di bidang pertahanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        792,
+                        800
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/801",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "menegakkan hukum dan menjaga keamanan di Wilayah laut sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        801,
+                        820
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/821",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "melaksanakan tugas diplomasi Angkatan Laut dalam rangka mendukung kebijakan politik luar negeri yang ditetapkan oleh Pemerintah;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        821,
+                        837
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/838",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra laut; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        838,
+                        849
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/850",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "melaksanakan pemberdayaan Wilayah pertahanan laut.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        850,
+                        855
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_3_Tahun_2025/sumber/792",
+                    "UU_3_Tahun_2025/sumber/801",
+                    "UU_3_Tahun_2025/sumber/821",
+                    "UU_3_Tahun_2025/sumber/838",
+                    "UU_3_Tahun_2025/sumber/850"
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/856",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan lebih lanjut mengenai tugas Angkatan Laut sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    856,
+                    872
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/788",
+                "UU_3_Tahun_2025/sumber/856"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/786"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/873",
+          "jenis": "butir_perubahan",
+          "label": "5.",
+          "teks": "Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            873,
+            881
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/882",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "rentang_sumber": [
+                882,
+                883
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/884",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Angkatan Udara bertugas:",
+                  "rentang_sumber": [
+                    884,
+                    887
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/888",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "melaksanakan tugas TNI matra udara di bidang pertahanan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        888,
+                        896
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/897",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "menegakkan hukum dan menjaga keamanan di ruang udara sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        897,
+                        916
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/917",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra udara; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        917,
+                        928
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/929",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "melaksanakan pemberdayaan Wilayah pertahanan udara.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        929,
+                        934
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_3_Tahun_2025/sumber/888",
+                    "UU_3_Tahun_2025/sumber/897",
+                    "UU_3_Tahun_2025/sumber/917",
+                    "UU_3_Tahun_2025/sumber/929"
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/935",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketentuan lebih lanjut mengenai tugas Angkatan Udara sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    935,
+                    951
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/884",
+                "UU_3_Tahun_2025/sumber/935"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/882"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/952",
+          "jenis": "butir_perubahan",
+          "label": "6.",
+          "teks": "Ketentuan Pasal 47 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            952,
+            960
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/961",
+              "jenis": "pasal",
+              "label": "Pasal 47",
+              "rentang_sumber": [
+                961,
+                962
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/963",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Prajurit dapat menduduki jabatan pada kementerian/lembaga yang membidangi koordinator bidang politik dan keamanan negara, pertahanan negara termasuk dewan pertahanan nasional, kesekretariatan negara yang menangani urusan kesekretariatan presiden dan kesekretariatan militer presiden, intelijen negara, siber dan/atau sandi negara, lembaga ketahanan nasional, pencarian dan pertolongan, narkotika nasional, pengelola perbatasan, penanggulangan bencana, penanggulangan terorisme, keamanan laut, Kejaksaan Republik Indonesia, dan Mahkamah Agung.",
+                  "rentang_sumber": [
+                    963,
+                    1022
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1023",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Selain menduduki jabatan pada kementerian/lembaga sebagaimana dimaksud pada ayat (1), Prajurit dapat menduduki jabatan sipil lain setelah mengundurkan diri atau pensiun dari dinas aktif keprajuritan.",
+                  "rentang_sumber": [
+                    1023,
+                    1048
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1049",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) didasarkan atas permintaan pimpinan kementerian/lembaga serta tunduk pada ketentuan administrasi yang berlaku dalam lingkungan kementerian dan lembaga.",
+                  "rentang_sumber": [
+                    1049,
+                    1076
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1077",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Pengangkatan dan pemberhentian jabatan tertentu bagi Prajurit sebagaimana dimaksud pada ayat (1) dilakukan sesuai kebutuhan organisasi kementerian dan lembaga.",
+                  "rentang_sumber": [
+                    1077,
+                    1096
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1097",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Pembinaan karir Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Panglima melalui koordinasi dengan pimpinan kementerian dan lembaga.",
+                  "rentang_sumber": [
+                    1097,
+                    1119
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1120",
+                  "jenis": "ayat",
+                  "label": "(6)",
+                  "teks": "Ketentuan lebih lanjut mengenai Prajurit yang menduduki jabatan tertentu pada kementerian dan lembaga sebagaimana dimaksud pada ayat (1), ayat (3), dan ayat (4) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1120,
+                    1147
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/963",
+                "UU_3_Tahun_2025/sumber/1023",
+                "UU_3_Tahun_2025/sumber/1049",
+                "UU_3_Tahun_2025/sumber/1077",
+                "UU_3_Tahun_2025/sumber/1097",
+                "UU_3_Tahun_2025/sumber/1120"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/961"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/1148",
+          "jenis": "butir_perubahan",
+          "label": "7.",
+          "teks": "Ketentuan Pasal 53 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            1148,
+            1156
+          ],
+          "kutipan": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/1157",
+              "jenis": "pasal",
+              "label": "Pasal 53",
+              "rentang_sumber": [
+                1157,
+                1158
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1159",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Prajurit melaksanakan dinas keprajuritan sampai dengan batas usia pensiun.",
+                  "rentang_sumber": [
+                    1159,
+                    1168
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1169",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Batas usia pensiun Prajurit sebagaimana dimaksud pada ayat (1) diatur dengan ketentuan sebagai berikut:",
+                  "rentang_sumber": [
+                    1169,
+                    1183
+                  ],
+                  "dikutip": true,
+                  "anak": [
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/1184",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "bintara dan tamtama paling tinggi 55 (lima puluh lima) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1184,
+                        1194
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/1195",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "perwira sampai dengan pangkat kolonel paling tinggi 58 (lima puluh delapan) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1195,
+                        1207
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/1208",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "perwira tinggi bintang 1 (satu) paling tinggi 60 (enam puluh) tahun;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1208,
+                        1219
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/1220",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "perwira tinggi bintang 2 (dua) paling tinggi 61 (enam puluh satu) tahun; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1220,
+                        1233
+                      ],
+                      "dikutip": true
+                    },
+                    {
+                      "id": "UU_3_Tahun_2025/sumber/1234",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "perwira tinggi bintang 3 (tiga) paling tinggi 62 (enam puluh dua) tahun.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1234,
+                        1246
+                      ],
+                      "dikutip": true
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_3_Tahun_2025/sumber/1184",
+                    "UU_3_Tahun_2025/sumber/1195",
+                    "UU_3_Tahun_2025/sumber/1208",
+                    "UU_3_Tahun_2025/sumber/1220",
+                    "UU_3_Tahun_2025/sumber/1234"
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1247",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Khusus bagi Prajurit yang menduduki jabatan fungsional dapat melaksanakan masa dinas keprajuritan yang ditetapkan dengan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1247,
+                    1264
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1265",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Khusus untuk perwira tinggi bintang 4 (empat), batas usia pensiun paling tinggi 63 (enam puluh tiga) tahun dan dapat diperpanjang maksimal 2 (dua) kali sesuai dengan kebutuhan yang ditetapkan dengan Keputusan Presiden.",
+                  "rentang_sumber": [
+                    1265,
+                    1297
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1298",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Ketentuan mengenai perpanjangan sebagaimana dimaksud pada ayat (4) yaitu 1 (satu) kali perpanjangan untuk 1 (satu) tahun.",
+                  "rentang_sumber": [
+                    1298,
+                    1315
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1316",
+                  "jenis": "ayat",
+                  "label": "(6)",
+                  "teks": "Khusus bagi perwira yang telah memasuki usia pensiun dan memenuhi persyaratan dapat direkrut sebagai perwira komponen cadangan dalam rangka mobilisasi.",
+                  "rentang_sumber": [
+                    1316,
+                    1336
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1337",
+                  "jenis": "ayat",
+                  "label": "(7)",
+                  "teks": "Ketentuan lebih lanjut mengenai masa dinas keprajuritan dan perekrutan perwira yang telah memasuki usia pensiun untuk menjadi perwira komponen cadangan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    1337,
+                    1370
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/1159",
+                "UU_3_Tahun_2025/sumber/1169",
+                "UU_3_Tahun_2025/sumber/1247",
+                "UU_3_Tahun_2025/sumber/1265",
+                "UU_3_Tahun_2025/sumber/1298",
+                "UU_3_Tahun_2025/sumber/1316",
+                "UU_3_Tahun_2025/sumber/1337"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/1157"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_3_Tahun_2025/sumber/347",
+        "UU_3_Tahun_2025/sumber/377",
+        "UU_3_Tahun_2025/sumber/423",
+        "UU_3_Tahun_2025/sumber/702",
+        "UU_3_Tahun_2025/sumber/777",
+        "UU_3_Tahun_2025/sumber/873",
+        "UU_3_Tahun_2025/sumber/952",
+        "UU_3_Tahun_2025/sumber/1148"
+      ]
+    },
+    {
+      "id": "UU_3_Tahun_2025/sumber/1371",
+      "jenis": "pasal",
+      "label": "Pasal II",
+      "rentang_sumber": [
+        1371,
+        1372
+      ],
+      "anak": [
+        {
+          "id": "UU_3_Tahun_2025/sumber/1373",
+          "jenis": "rincian",
+          "label": "1.",
+          "teks": "Pada saat Undang-Undang ini mulai berlaku, ketentuan tentang usia pensiun sebagaimana dimaksud dalam Pasal 53 diatur sebagai berikut:",
+          "tingkat": 1,
+          "rentang_sumber": [
+            1373,
+            1391
+          ],
+          "anak": [
+            {
+              "id": "UU_3_Tahun_2025/sumber/1392",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "bintara dan tamtama:",
+              "tingkat": 2,
+              "rentang_sumber": [
+                1392,
+                1395
+              ],
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1396",
+                  "jenis": "rincian",
+                  "label": "1)",
+                  "teks": "yang berusia 52 (lima puluh dua) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 53 (lima puluh tiga) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1396,
+                    1418
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1419",
+                  "jenis": "rincian",
+                  "label": "2)",
+                  "teks": "yang berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 54 (lima puluh empat) tahun; dan",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1419,
+                    1442
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1443",
+                  "jenis": "rincian",
+                  "label": "3)",
+                  "teks": "yang belum berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 55 (lima puluh lima) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1443,
+                    1466
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/1396",
+                "UU_3_Tahun_2025/sumber/1419",
+                "UU_3_Tahun_2025/sumber/1443"
+              ]
+            },
+            {
+              "id": "UU_3_Tahun_2025/sumber/1467",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "perwira tinggi bintang 1 (satu):",
+              "tingkat": 2,
+              "rentang_sumber": [
+                1467,
+                1472
+              ],
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1473",
+                  "jenis": "rincian",
+                  "label": "1)",
+                  "teks": "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1473,
+                    1495
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1496",
+                  "jenis": "rincian",
+                  "label": "2)",
+                  "teks": "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1496,
+                    1519
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1520",
+                  "jenis": "rincian",
+                  "label": "3)",
+                  "teks": "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1520,
+                    1542
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/1473",
+                "UU_3_Tahun_2025/sumber/1496",
+                "UU_3_Tahun_2025/sumber/1520"
+              ]
+            },
+            {
+              "id": "UU_3_Tahun_2025/sumber/1543",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "perwira tinggi bintang 2 (dua):",
+              "tingkat": 2,
+              "rentang_sumber": [
+                1543,
+                1548
+              ],
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1549",
+                  "jenis": "rincian",
+                  "label": "1)",
+                  "teks": "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1549,
+                    1571
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1572",
+                  "jenis": "rincian",
+                  "label": "2)",
+                  "teks": "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1572,
+                    1595
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1596",
+                  "jenis": "rincian",
+                  "label": "3)",
+                  "teks": "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 61 (enam puluh satu) tahun; dan",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1596,
+                    1620
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/1549",
+                "UU_3_Tahun_2025/sumber/1572",
+                "UU_3_Tahun_2025/sumber/1596"
+              ]
+            },
+            {
+              "id": "UU_3_Tahun_2025/sumber/1621",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "perwira tinggi bintang 3 (tiga):",
+              "tingkat": 2,
+              "rentang_sumber": [
+                1621,
+                1626
+              ],
+              "anak": [
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1627",
+                  "jenis": "rincian",
+                  "label": "1)",
+                  "teks": "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1627,
+                    1648
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1649",
+                  "jenis": "rincian",
+                  "label": "2)",
+                  "teks": "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun; dan",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1649,
+                    1671
+                  ]
+                },
+                {
+                  "id": "UU_3_Tahun_2025/sumber/1672",
+                  "jenis": "rincian",
+                  "label": "3)",
+                  "teks": "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 62 (enam puluh dua) tahun.",
+                  "tingkat": 3,
+                  "rentang_sumber": [
+                    1672,
+                    1695
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_3_Tahun_2025/sumber/1627",
+                "UU_3_Tahun_2025/sumber/1649",
+                "UU_3_Tahun_2025/sumber/1672"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_3_Tahun_2025/sumber/1392",
+            "UU_3_Tahun_2025/sumber/1467",
+            "UU_3_Tahun_2025/sumber/1543",
+            "UU_3_Tahun_2025/sumber/1621"
+          ]
+        },
+        {
+          "id": "UU_3_Tahun_2025/sumber/1696",
+          "jenis": "rincian",
+          "label": "2.",
+          "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+          "tingkat": 1,
+          "rentang_sumber": [
+            1696,
+            1703
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_3_Tahun_2025/sumber/1373",
+        "UU_3_Tahun_2025/sumber/1696"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1704",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          1704,
+          1718
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1719",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 26 Maret 2025",
+        "rentang_sumber": [
+          1719,
+          1726
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1733",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 26 Maret 2025",
+        "rentang_sumber": [
+          1733,
+          1740
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1749",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR 35",
+        "rentang_sumber": [
+          1749,
+          1756
+        ]
+      }
+    ],
+    "autentikasi": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1757",
+        "jenis": "autentikasi",
+        "teks": "Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Deputi Bidang Perundang-undangan dan Administrasi Hukum, Lydia Silvanna Djaman",
+        "rentang_sumber": [
+          1757,
+          1774
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/3177",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7104",
+        "rentang_sumber": [
+          3177,
+          3183
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_3_Tahun_2025/sumber/1796",
+        "jenis": "penjelasan_bagian",
+        "label": "I. UMUM",
+        "rentang_sumber": [
+          1796,
+          1797
+        ],
+        "anak": [
+          {
+            "id": "UU_3_Tahun_2025/sumber/1798",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Untuk mewujudkan tujuan nasional sebagai amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 diperlukan upaya bersama segenap bangsa Indonesia dalam mempertahankan kelangsungan hidup berbangsa dan bernegara. Upaya bersama dimaksud diwujudkan dalam peran, fungsi, dan tugas tiap-tiap komponen bangsa serta dilaksanakan secara sungguh-sungguh untuk Pertahanan Negara.",
+            "rentang_sumber": [
+              1798,
+              1842
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/1843",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pertahanan Negara merupakan salah satu bentuk upaya bangsa Indonesia dalam mencapai tujuan nasional. Hakikat Pertahanan Negara adalah keikutsertaan tiap-tiap Warga Negara sebagai perwujudan hak dan kewajiban dalam usaha Pertahanan Negara. Usaha Pertahanan Negara juga dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta, yaitu TNI sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung. TNI sebagai kekuatan utama bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan Negara.",
+            "rentang_sumber": [
+              1843,
+              1907
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/1908",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam menghadapi kompleksitas tantangan Pertahanan Negara seperti tantangan geopolitik, stabilitas pertahanan nasional dan internasional, Ancaman Militer, nonmiliter, dan hibrida (terorisme dan perang siber) perlu dilakukan penguatan terhadap tugas dan fungsi TNI. Selain itu, dalam rangka mendukung optimalisasi pencapaian tugas dan fungsi, kementerian/lembaga tertentu dapat melibatkan Prajurit sesuai dengan kekhususannya. Selanjutnya, dalam rangka pemenuhan kebutuhan organisasi TNI perlu dilakukan peninjauan terhadap batas usia pensiun Prajurit yang merupakan tindak lanjut Putusan Mahkamah Konstitusi Nomor 62/PUU-XIX/2021 tentang Pengujian Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia terkait masa dinas Prajurit TNI.",
+            "rentang_sumber": [
+              1908,
+              1996
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/1997",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Untuk itu, Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu dilakukan perubahan, khususnya terhadap substansi yang mengatur:",
+            "rentang_sumber": [
+              1997,
+              2015
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/2016",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "kedudukan TNI;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              2016,
+              2018
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/2019",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "tugas TNI;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              2019,
+              2021
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/2022",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "penempatan Prajurit pada kementerian/lembaga; dan",
+            "tingkat": 1,
+            "rentang_sumber": [
+              2022,
+              2027
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/2028",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "usia masa dinas keprajuritan TNI.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              2028,
+              2033
+            ]
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/2034",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Perubahan Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia tersebut tetap mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan.",
+            "rentang_sumber": [
+              2034,
+              2066
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_3_Tahun_2025/sumber/1798",
+          "UU_3_Tahun_2025/sumber/1843",
+          "UU_3_Tahun_2025/sumber/1908",
+          "UU_3_Tahun_2025/sumber/1997",
+          "UU_3_Tahun_2025/sumber/2016",
+          "UU_3_Tahun_2025/sumber/2019",
+          "UU_3_Tahun_2025/sumber/2022",
+          "UU_3_Tahun_2025/sumber/2028",
+          "UU_3_Tahun_2025/sumber/2034"
+        ]
+      },
+      {
+        "id": "UU_3_Tahun_2025/sumber/2067",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          2067,
+          2070
+        ],
+        "anak": [
+          {
+            "id": "UU_3_Tahun_2025/sumber/2071",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal I",
+            "rentang_sumber": [
+              2071,
+              2072
+            ],
+            "anak": [
+              {
+                "id": "UU_3_Tahun_2025/sumber/2073",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 1",
+                "rentang_sumber": [
+                  2073,
+                  2074
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/2075",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 3",
+                    "rentang_sumber": [
+                      2075,
+                      2076
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2077",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud dengan “berkedudukan di bawah Presiden” adalah keberadaan TNI di bawah kekuasaan Presiden.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2077,
+                          2092
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2093",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Yang dimaksud dengan “berada di dalam koordinasi Kementerian Pertahanan” adalah segala sesuatu yang berkaitan dengan perencanaan strategis TNI yang meliputi aspek pengelolaan Pertahanan Negara, kebijakan penganggaran, pengadaan, pemeliharaan, dan/atau perawatan, perekrutan, pengelolaan sumber daya nasional, serta pembinaan teknologi industri pertahanan yang diperlukan oleh TNI dan komponen pertahanan lainnya. Adapun pembinaan kekuatan TNI yang berkaitan dengan pendidikan, latihan, penyiapan kekuatan, dan doktrin militer berada pada Panglima dengan dibantu Kepala Staf Angkatan.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2093,
+                          2164
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/2077",
+                      "UU_3_Tahun_2025/sumber/2093"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/388"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/2075"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/2165",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 2",
+                "rentang_sumber": [
+                  2165,
+                  2166
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/2167",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 7",
+                    "rentang_sumber": [
+                      2167,
+                      2168
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2169",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud dengan “menegakkan kedaulatan Negara” adalah mempertahankan kekuasaan Negara untuk melaksanakan pemerintahan sendiri yang bebas dari Ancaman.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2169,
+                          2188
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2189",
+                            "jenis": "penjelasan_paragraf",
+                            "teks": "Yang dimaksud dengan “mempertahankan keutuhan Wilayah” adalah menjaga kesatuan Wilayah kekuasaan Negara dengan segala isinya, di darat, laut, dan udara yang batas-batasnya ditetapkan dengan Undang-Undang.",
+                            "rentang_sumber": [
+                              2189,
+                              2213
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2214",
+                            "jenis": "penjelasan_paragraf",
+                            "teks": "Yang dimaksud dengan “melindungi segenap bangsa dan seluruh tumpah darah” adalah melindungi jiwa, kemerdekaan, dan harta benda setiap Warga Negara.",
+                            "rentang_sumber": [
+                              2214,
+                              2233
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2234",
+                            "jenis": "penjelasan_paragraf",
+                            "teks": "Ancaman dan gangguan terhadap keutuhan bangsa dan Negara, antara lain:",
+                            "rentang_sumber": [
+                              2234,
+                              2243
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2244",
+                            "jenis": "penjelasan_rincian",
+                            "label": "a.",
+                            "teks": "agresi berupa penggunaan kekuatan bersenjata oleh negara lain terhadap kedaulatan Negara, keutuhan Wilayah, dan keselamatan segenap bangsa atau dalam bentuk dan cara, antara lain:",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2244,
+                              2268
+                            ],
+                            "dikutip": true,
+                            "anak": [
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2269",
+                                "jenis": "penjelasan_rincian",
+                                "label": "1.",
+                                "teks": "invasi berupa kekuatan bersenjata;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2269,
+                                  2273
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2274",
+                                "jenis": "penjelasan_rincian",
+                                "label": "2.",
+                                "teks": "bombardemen berupa penggunaan senjata lainnya;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2274,
+                                  2279
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2280",
+                                "jenis": "penjelasan_rincian",
+                                "label": "3.",
+                                "teks": "blokade pelabuhan, pantai, ruang udara, atau seluruh Wilayah Negara Kesatuan Republik Indonesia;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2280,
+                                  2292
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2293",
+                                "jenis": "penjelasan_rincian",
+                                "label": "4.",
+                                "teks": "serangan bersenjata negara lain terhadap unsur satuan darat, laut, dan udara;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2293,
+                                  2304
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2305",
+                                "jenis": "penjelasan_rincian",
+                                "label": "5.",
+                                "teks": "keberadaan atau tindakan unsur kekuatan bersenjata asing dalam Wilayah Negara Kesatuan Republik Indonesia yang bertentangan dengan ketentuan atau perjanjian yang telah disepakati;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2305,
+                                  2327
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2328",
+                                "jenis": "penjelasan_rincian",
+                                "label": "6.",
+                                "teks": "tindakan suatu Negara yang mengijinkan penggunaan wilayahnya oleh negara lain untuk melakukan agresi atau invasi terhadap Negara Kesatuan Republik Indonesia;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2328,
+                                  2348
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2349",
+                                "jenis": "penjelasan_rincian",
+                                "label": "7.",
+                                "teks": "pengiriman kelompok bersenjata atau tentara bayaran untuk melakukan tindakan kekerasan di Wilayah Negara Kesatuan Republik Indonesia; dan",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2349,
+                                  2366
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2367",
+                                "jenis": "penjelasan_rincian",
+                                "label": "8.",
+                                "teks": "Ancaman lain yang ditetapkan oleh Presiden;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2367,
+                                  2373
+                                ],
+                                "dikutip": true
+                              }
+                            ],
+                            "urutan_anak": [
+                              "UU_3_Tahun_2025/sumber/2269",
+                              "UU_3_Tahun_2025/sumber/2274",
+                              "UU_3_Tahun_2025/sumber/2280",
+                              "UU_3_Tahun_2025/sumber/2293",
+                              "UU_3_Tahun_2025/sumber/2305",
+                              "UU_3_Tahun_2025/sumber/2328",
+                              "UU_3_Tahun_2025/sumber/2349",
+                              "UU_3_Tahun_2025/sumber/2367"
+                            ]
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2374",
+                            "jenis": "penjelasan_rincian",
+                            "label": "b.",
+                            "teks": "pelanggaran Wilayah yang dilakukan oleh negara lain;",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2374,
+                              2381
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2382",
+                            "jenis": "penjelasan_rincian",
+                            "label": "c.",
+                            "teks": "pemberontakan bersenjata, yaitu suatu gerakan bersenjata yang melawan Pemerintah yang sah;",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2382,
+                              2393
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2394",
+                            "jenis": "penjelasan_rincian",
+                            "label": "d.",
+                            "teks": "sabotase dari pihak tertentu untuk merusak instalasi penting dan objek vital nasional;",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2394,
+                              2406
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2407",
+                            "jenis": "penjelasan_rincian",
+                            "label": "e.",
+                            "teks": "spionase yang dilakukan oleh negara lain untuk mencari dan mendapatkan rahasia militer;",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2407,
+                              2419
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2420",
+                            "jenis": "penjelasan_rincian",
+                            "label": "f.",
+                            "teks": "aksi teror bersenjata yang dilakukan oleh teroris internasional atau bekerja sama dengan teroris dalam negeri atau oleh teroris dalam negeri;",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2420,
+                              2440
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2441",
+                            "jenis": "penjelasan_rincian",
+                            "label": "g.",
+                            "teks": "Ancaman keamanan di Wilayah laut atau ruang udara, yang dilakukan pihak tertentu, dapat berupa:",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2441,
+                              2455
+                            ],
+                            "dikutip": true,
+                            "anak": [
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2456",
+                                "jenis": "penjelasan_rincian",
+                                "label": "1.",
+                                "teks": "pembajakan atau perompakan;",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2456,
+                                  2459
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2460",
+                                "jenis": "penjelasan_rincian",
+                                "label": "2.",
+                                "teks": "penyelundupan senjata, amunisi, dan bahan peledak atau bahan lain yang dapat membahayakan keselamatan bangsa; dan",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2460,
+                                  2475
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2476",
+                                "jenis": "penjelasan_rincian",
+                                "label": "3.",
+                                "teks": "penangkapan ikan secara ilegal atau pencurian kekayaan di laut; dan",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2476,
+                                  2486
+                                ],
+                                "dikutip": true
+                              }
+                            ],
+                            "urutan_anak": [
+                              "UU_3_Tahun_2025/sumber/2456",
+                              "UU_3_Tahun_2025/sumber/2460",
+                              "UU_3_Tahun_2025/sumber/2476"
+                            ]
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2487",
+                            "jenis": "penjelasan_rincian",
+                            "label": "h.",
+                            "teks": "konflik komunal yang terjadi antarkelompok masyarakat yang dapat membahayakan keselamatan bangsa.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2487,
+                              2498
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_3_Tahun_2025/sumber/2189",
+                          "UU_3_Tahun_2025/sumber/2214",
+                          "UU_3_Tahun_2025/sumber/2234",
+                          "UU_3_Tahun_2025/sumber/2244",
+                          "UU_3_Tahun_2025/sumber/2374",
+                          "UU_3_Tahun_2025/sumber/2382",
+                          "UU_3_Tahun_2025/sumber/2394",
+                          "UU_3_Tahun_2025/sumber/2407",
+                          "UU_3_Tahun_2025/sumber/2420",
+                          "UU_3_Tahun_2025/sumber/2441",
+                          "UU_3_Tahun_2025/sumber/2487"
+                        ]
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2499",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2499,
+                          2500
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2501",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Yang dimaksud dengan “operasi militer untuk perang” adalah segala bentuk pengerahan dan penggunaan kekuatan TNI, untuk melawan kekuatan militer negara lain yang melakukan agresi terhadap Indonesia, dan/atau dalam konflik bersenjata dengan suatu negara lain atau lebih, yang didahului dengan adanya pernyataan perang dan tunduk pada hukum perang internasional.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2501,
+                              2550
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2551",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2551,
+                              2552
+                            ],
+                            "dikutip": true,
+                            "anak": [
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2553",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 1",
+                                "teks": "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi separatis bersenjata.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2553,
+                                  2570
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2571",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 2",
+                                "teks": "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi pemberontakan bersenjata.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2571,
+                                  2588
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2589",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 3",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2589,
+                                  2592
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2593",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 4",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2593,
+                                  2596
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2597",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 5",
+                                "teks": "Yang dimaksud dengan “objek vital nasional yang bersifat strategis” adalah objek yang menyangkut hajat hidup orang banyak, harkat dan martabat bangsa, serta kepentingan nasional yang ditentukan oleh keputusan Pemerintah.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2597,
+                                  2627
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2628",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 6",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2628,
+                                  2631
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2632",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 7",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2632,
+                                  2635
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2636",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 8",
+                                "teks": "Yang dimaksud dengan “memberdayakan Wilayah pertahanan” adalah:",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2636,
+                                  2644
+                                ],
+                                "dikutip": true,
+                                "anak": [
+                                  {
+                                    "id": "UU_3_Tahun_2025/sumber/2645",
+                                    "jenis": "penjelasan_rincian",
+                                    "label": "a.",
+                                    "teks": "membantu Pemerintah menyiapkan potensi nasional menjadi kekuatan pertahanan yang dipersiapkan secara dini meliputi Wilayah pertahanan beserta kekuatan pendukungnya, untuk melaksanakan operasi militer untuk perang, yang pelaksanaannya didasarkan pada kepentingan Pertahanan Negara sesuai dengan sistem pertahanan semesta;",
+                                    "tingkat": 4,
+                                    "rentang_sumber": [
+                                      2645,
+                                      2681
+                                    ],
+                                    "dikutip": true
+                                  },
+                                  {
+                                    "id": "UU_3_Tahun_2025/sumber/2682",
+                                    "jenis": "penjelasan_rincian",
+                                    "label": "b.",
+                                    "teks": "membantu Pemerintah menyelenggarakan pelatihan dasar kemiliteran secara wajib bagi Warga Negara sesuai dengan peraturan perundang-undangan; dan",
+                                    "tingkat": 4,
+                                    "rentang_sumber": [
+                                      2682,
+                                      2698
+                                    ],
+                                    "dikutip": true
+                                  },
+                                  {
+                                    "id": "UU_3_Tahun_2025/sumber/2699",
+                                    "jenis": "penjelasan_rincian",
+                                    "label": "c.",
+                                    "teks": "membantu Pemerintah memberdayakan rakyat sebagai kekuatan pendukung.",
+                                    "tingkat": 4,
+                                    "rentang_sumber": [
+                                      2699,
+                                      2706
+                                    ],
+                                    "dikutip": true
+                                  }
+                                ],
+                                "urutan_anak": [
+                                  "UU_3_Tahun_2025/sumber/2645",
+                                  "UU_3_Tahun_2025/sumber/2682",
+                                  "UU_3_Tahun_2025/sumber/2699"
+                                ]
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2707",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 9",
+                                "teks": "Yang dimaksud dengan “membantu tugas pemerintahan di daerah” adalah membantu pelaksanaan fungsi Pemerintah dalam situasi dan kondisi yang memerlukan sarana, alat, dan kemampuan TNI untuk menyelesaikan permasalahan yang sedang dihadapi, antara lain membantu mengatasi akibat bencana alam, merehabilitasi infrastruktur, serta mengatasi masalah akibat pemogokan dan konflik komunal.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2707,
+                                  2755
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2756",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 10",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2756,
+                                  2759
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2760",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 11",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2760,
+                                  2763
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2764",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 12",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2764,
+                                  2767
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2768",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 13",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2768,
+                                  2771
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2772",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 14",
+                                "teks": "Cukup jelas.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2772,
+                                  2775
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2776",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 15",
+                                "teks": "Yang dimaksud dengan “membantu dalam upaya menanggulangi Ancaman pertahanan siber” adalah TNI berperan serta dalam upaya menanggulangi Ancaman siber pada sektor pertahanan (cyber defense).",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2776,
+                                  2801
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2802",
+                                "jenis": "penjelasan_rincian",
+                                "label": "Angka 16",
+                                "teks": "Yang dimaksud dengan “membantu” adalah TNI berperan serta.",
+                                "tingkat": 3,
+                                "rentang_sumber": [
+                                  2802,
+                                  2811
+                                ],
+                                "dikutip": true
+                              }
+                            ],
+                            "urutan_anak": [
+                              "UU_3_Tahun_2025/sumber/2553",
+                              "UU_3_Tahun_2025/sumber/2571",
+                              "UU_3_Tahun_2025/sumber/2589",
+                              "UU_3_Tahun_2025/sumber/2593",
+                              "UU_3_Tahun_2025/sumber/2597",
+                              "UU_3_Tahun_2025/sumber/2628",
+                              "UU_3_Tahun_2025/sumber/2632",
+                              "UU_3_Tahun_2025/sumber/2636",
+                              "UU_3_Tahun_2025/sumber/2707",
+                              "UU_3_Tahun_2025/sumber/2756",
+                              "UU_3_Tahun_2025/sumber/2760",
+                              "UU_3_Tahun_2025/sumber/2764",
+                              "UU_3_Tahun_2025/sumber/2768",
+                              "UU_3_Tahun_2025/sumber/2772",
+                              "UU_3_Tahun_2025/sumber/2776",
+                              "UU_3_Tahun_2025/sumber/2802"
+                            ]
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_3_Tahun_2025/sumber/2501",
+                          "UU_3_Tahun_2025/sumber/2551"
+                        ]
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2812",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2812,
+                          2815
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2816",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (4)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2816,
+                          2819
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/2169",
+                      "UU_3_Tahun_2025/sumber/2499",
+                      "UU_3_Tahun_2025/sumber/2812",
+                      "UU_3_Tahun_2025/sumber/2816"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/432"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/2167"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/2820",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 3",
+                "rentang_sumber": [
+                  2820,
+                  2821
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/2822",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 8",
+                    "rentang_sumber": [
+                      2822,
+                      2823
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2824",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2824,
+                          2825
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2826",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2826,
+                              2829
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2830",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Yang dimaksud dengan “menjaga Wilayah pertahanan di darat” adalah segala upaya, pekerjaan, dan kegiatan untuk menjamin tegaknya kedaulatan Negara, keutuhan Wilayah, dan keselamatan bangsa dari segala bentuk Ancaman, dan gangguan dari dan/atau di Wilayah darat.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2830,
+                              2866
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2867",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2867,
+                              2870
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2871",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2871,
+                              2874
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_3_Tahun_2025/sumber/2826",
+                          "UU_3_Tahun_2025/sumber/2830",
+                          "UU_3_Tahun_2025/sumber/2867",
+                          "UU_3_Tahun_2025/sumber/2871"
+                        ]
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2875",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2875,
+                          2878
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/2824",
+                      "UU_3_Tahun_2025/sumber/2875"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/711"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/2822"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/2879",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 4",
+                "rentang_sumber": [
+                  2879,
+                  2880
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/2881",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 9",
+                    "rentang_sumber": [
+                      2881,
+                      2882
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/2883",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          2883,
+                          2884
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2885",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2885,
+                              2888
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2889",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di Wilayah laut” adalah segala bentuk kegiatan yang berhubungan dengan penegakan hukum di laut sesuai dengan kewenangan TNI Angkatan Laut (constabulary function) yang berlaku secara universal dan sesuai dengan ketentuan perundang-undangan yang berlaku untuk mengatasi Ancaman tindakan kekerasan, Ancaman navigasi, serta pelanggaran hukum di Wilayah laut.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2889,
+                              2944
+                            ],
+                            "dikutip": true,
+                            "anak": [
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2945",
+                                "jenis": "penjelasan_paragraf",
+                                "teks": "Menegakkan hukum yang dilaksanakan oleh TNI Angkatan Laut di laut, terbatas dalam lingkup pengejaran, penghentian, penangkapan, penyelidikan, dan penyidikan perkara yang selanjutnya diserahkan kepada Kejaksaan Republik Indonesia.",
+                                "rentang_sumber": [
+                                  2945,
+                                  2971
+                                ],
+                                "dikutip": true
+                              },
+                              {
+                                "id": "UU_3_Tahun_2025/sumber/2972",
+                                "jenis": "penjelasan_paragraf",
+                                "teks": "Penegakan hukum di laut dilakukan oleh kapal perang Republik Indonesia dan kapal Angkatan Laut serta kewenangannya dilakukan oleh perwira TNI Angkatan Laut sesuai dengan ketentuan peraturan perundang-undangan.",
+                                "rentang_sumber": [
+                                  2972,
+                                  2998
+                                ],
+                                "dikutip": true
+                              }
+                            ],
+                            "urutan_anak": [
+                              "UU_3_Tahun_2025/sumber/2945",
+                              "UU_3_Tahun_2025/sumber/2972"
+                            ]
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/2999",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Yang dimaksud dengan “diplomasi Angkatan Laut” adalah fungsi diplomasi sesuai dengan kebijakan politik luar negeri yang melekat pada peran Angkatan Laut secara universal sesuai dengan kebiasaan internasional, serta sudah menjadi sifat dasar dari setiap kapal perang suatu negara yang berada di negara lain memiliki kekebalan diplomatik dan kedaulatan penuh.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              2999,
+                              3049
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3050",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3050,
+                              3053
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3054",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf e",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3054,
+                              3057
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_3_Tahun_2025/sumber/2885",
+                          "UU_3_Tahun_2025/sumber/2889",
+                          "UU_3_Tahun_2025/sumber/2999",
+                          "UU_3_Tahun_2025/sumber/3050",
+                          "UU_3_Tahun_2025/sumber/3054"
+                        ]
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3058",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3058,
+                          3061
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/2883",
+                      "UU_3_Tahun_2025/sumber/3058"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/786"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/2881"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/3062",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 5",
+                "rentang_sumber": [
+                  3062,
+                  3063
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/3064",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 10",
+                    "rentang_sumber": [
+                      3064,
+                      3065
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3066",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3066,
+                          3067
+                        ],
+                        "dikutip": true,
+                        "anak": [
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3068",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf a",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3068,
+                              3071
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3072",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf b",
+                            "teks": "Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di ruang udara” adalah segala upaya dan kegiatan untuk menjamin terciptanya kondisi ruang udara yang aman serta bebas dari Ancaman kekerasan, Ancaman navigasi, serta pelanggaran hukum di ruang udara.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3072,
+                              3110
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3111",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf c",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3111,
+                              3114
+                            ],
+                            "dikutip": true
+                          },
+                          {
+                            "id": "UU_3_Tahun_2025/sumber/3115",
+                            "jenis": "penjelasan_rincian",
+                            "label": "Huruf d",
+                            "teks": "Cukup jelas.",
+                            "tingkat": 2,
+                            "rentang_sumber": [
+                              3115,
+                              3118
+                            ],
+                            "dikutip": true
+                          }
+                        ],
+                        "urutan_anak": [
+                          "UU_3_Tahun_2025/sumber/3068",
+                          "UU_3_Tahun_2025/sumber/3072",
+                          "UU_3_Tahun_2025/sumber/3111",
+                          "UU_3_Tahun_2025/sumber/3115"
+                        ]
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3119",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3119,
+                          3122
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/3066",
+                      "UU_3_Tahun_2025/sumber/3119"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/882"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/3064"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/3123",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 6",
+                "rentang_sumber": [
+                  3123,
+                  3124
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/3125",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 47",
+                    "rentang_sumber": [
+                      3125,
+                      3126
+                    ],
+                    "dikutip": true,
+                    "anak": [
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3127",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (1)",
+                        "teks": "Yang dimaksud dengan “jabatan pada Kejaksaan Republik Indonesia” adalah jabatan pada Kejaksaan Republik Indonesia di bidang pidana militer.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3127,
+                          3146
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3147",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (2)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3147,
+                          3150
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3151",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (3)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3151,
+                          3154
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3155",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (4)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3155,
+                          3158
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3159",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (5)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3159,
+                          3162
+                        ],
+                        "dikutip": true
+                      },
+                      {
+                        "id": "UU_3_Tahun_2025/sumber/3163",
+                        "jenis": "penjelasan_rincian",
+                        "label": "Ayat (6)",
+                        "teks": "Cukup jelas.",
+                        "tingkat": 1,
+                        "rentang_sumber": [
+                          3163,
+                          3166
+                        ],
+                        "dikutip": true
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_3_Tahun_2025/sumber/3127",
+                      "UU_3_Tahun_2025/sumber/3147",
+                      "UU_3_Tahun_2025/sumber/3151",
+                      "UU_3_Tahun_2025/sumber/3155",
+                      "UU_3_Tahun_2025/sumber/3159",
+                      "UU_3_Tahun_2025/sumber/3163"
+                    ],
+                    "rujukan": "UU_3_Tahun_2025/sumber/961"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/3125"
+                ]
+              },
+              {
+                "id": "UU_3_Tahun_2025/sumber/3167",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 7",
+                "rentang_sumber": [
+                  3167,
+                  3168
+                ],
+                "kutipan": [
+                  {
+                    "id": "UU_3_Tahun_2025/sumber/3169",
+                    "jenis": "penjelasan_pasal",
+                    "label": "Pasal 53",
+                    "teks": "Cukup jelas.",
+                    "rentang_sumber": [
+                      3169,
+                      3172
+                    ],
+                    "dikutip": true,
+                    "rujukan": "UU_3_Tahun_2025/sumber/1157"
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_3_Tahun_2025/sumber/3169"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_3_Tahun_2025/sumber/2073",
+              "UU_3_Tahun_2025/sumber/2165",
+              "UU_3_Tahun_2025/sumber/2820",
+              "UU_3_Tahun_2025/sumber/2879",
+              "UU_3_Tahun_2025/sumber/3062",
+              "UU_3_Tahun_2025/sumber/3123",
+              "UU_3_Tahun_2025/sumber/3167"
+            ],
+            "rujukan": "UU_3_Tahun_2025/sumber/345"
+          },
+          {
+            "id": "UU_3_Tahun_2025/sumber/3173",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal II",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              3173,
+              3176
+            ],
+            "rujukan": "UU_3_Tahun_2025/sumber/1371"
+          }
+        ],
+        "urutan_anak": [
+          "UU_3_Tahun_2025/sumber/2071",
+          "UU_3_Tahun_2025/sumber/3173"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA",
+    "id_judul": "UU_3_Tahun_2025/sumber/1775"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_3_Tahun_2025/sumber/1",
+    "UU_3_Tahun_2025/sumber/20",
+    "UU_3_Tahun_2025/sumber/29",
+    "UU_3_Tahun_2025/sumber/30",
+    "UU_3_Tahun_2025/sumber/65",
+    "UU_3_Tahun_2025/sumber/98",
+    "UU_3_Tahun_2025/sumber/144",
+    "UU_3_Tahun_2025/sumber/190",
+    "UU_3_Tahun_2025/sumber/214",
+    "UU_3_Tahun_2025/sumber/247",
+    "UU_3_Tahun_2025/sumber/248",
+    "UU_3_Tahun_2025/sumber/269",
+    "UU_3_Tahun_2025/sumber/293",
+    "UU_3_Tahun_2025/sumber/318",
+    "UU_3_Tahun_2025/sumber/330",
+    "UU_3_Tahun_2025/sumber/331",
+    "UU_3_Tahun_2025/sumber/345",
+    "UU_3_Tahun_2025/sumber/1371",
+    "UU_3_Tahun_2025/sumber/1704",
+    "UU_3_Tahun_2025/sumber/1719",
+    "UU_3_Tahun_2025/sumber/1727",
+    "UU_3_Tahun_2025/sumber/1733",
+    "UU_3_Tahun_2025/sumber/1741",
+    "UU_3_Tahun_2025/sumber/1749",
+    "UU_3_Tahun_2025/sumber/1757",
+    "UU_3_Tahun_2025/sumber/1775",
+    "UU_3_Tahun_2025/sumber/1796",
+    "UU_3_Tahun_2025/sumber/2067",
+    "UU_3_Tahun_2025/sumber/3177"
+  ]
+}

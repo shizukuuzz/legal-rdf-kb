@@ -1,0 +1,1995 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kementerian Negara yang selanjutnya disebut Kementerian adalah perangkat pemerintah yang membidangi urusan tertentu dalam pemerintahan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Menteri Negara yang selanjutnya disebut Menteri adalah pembantu Presiden yang memimpin Kementerian."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Urusan Pemerintahan adalah setiap urusan sebagaimana dimaksud dalam ketentuan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pembentukan Kementerian adalah pembentukan Kementerian dengan nomenklatur tertentu setelah Presiden mengucapkan sumpah/janji."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Pengubahan Kementerian adalah pengubahan nomenklatur Kementerian dengan cara menggabungkan, memisahkan, dan/atau mengganti nomenklatur Kementerian yang sudah terbentuk."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Pembubaran Kementerian adalah menghapus Kementerian yang sudah terbentuk."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "efisiensi dan efektivitas;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "cakupan tugas dan proporsionalitas beban tugas;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas; dan/atau"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "perkembangan lingkungan global."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "efisiensi dan efektivitas;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "perubahan dan/atau perkembangan tugas dan fungsi;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "cakupan tugas dan proporsionalitas beban tugas;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "peningkatan kinerja dan beban kerja pemerintah;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "kebutuhan penanganan urusan tertentu dalam pemerintahan secara mandiri; dan/atau"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "kebutuhan penyesuaian peristilahan yang berkembang."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Apabila dalam waktu 7 (tujuh) hari kerja sebagaimana dimaksud pada ayat (2) Dewan Perwakilan Rakyat belum menyampaikan pertimbangannya, Dewan Perwakilan Rakyat dianggap sudah memberikan pertimbangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pejabat negara lainnya sesuai dengan peraturan perundang-undangan;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "komisaris atau direksi pada perusahaan negara atau perusahaan swasta; atau"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "meninggal dunia; atau"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "berakhir masa jabatan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "mengundurkan diri atas permintaan sendiri secara tertulis;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara berturut-turut;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "dinyatakan bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "melanggar ketentuan larangan rangkap jabatan sebagaimana dimaksud dalam Pasal 23; atau"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "alasan lain yang ditetapkan oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Presiden memberhentikan sementara Menteri yang didakwa melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai hubungan fungsional antara Menteri dan lembaga pemerintah nonkementerian sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengawasan atas pelaksanaan tugas di bidangnya; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pelaksanaan kegiatan teknis dari pusat sampai ke daerah."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan dan penetapan kebijakan di bidangnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidangnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengawasan atas pelaksanaan tugas di bidangnya."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pemimpin, yaitu Menteri;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pembantu pemimpin, yaitu sekretariat jenderal;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksana tugas pokok, yaitu direktorat jenderal;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengawas, yaitu inspektorat jenderal;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pendukung, yaitu badan dan/atau pusat; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pelaksana tugas pokok di daerah dan/atau perwakilan luar negeri sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pemimpin, yaitu Menteri;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pembantu pemimpin, yaitu sekretariat jenderal;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksana, yaitu direktorat jenderal;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengawas, yaitu inspektorat jenderal; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pendukung, yaitu badan dan/atau pusat."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pemimpin, yaitu Menteri;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pembantu pemimpin, yaitu sekretariat Kementerian;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksana, yaitu deputi; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengawas, yaitu inspektorat."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/dasar-hukum/butir-u1> a odh:ButirDasarHukum ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-17>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-20>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-21>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-4> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:teks "Pasal 4, Pasal 17, Pasal 20, dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Kementerian Negara;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "UNDANG-UNDANG TENTANG KEMENTERIAN NEGARA."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks """Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+dan
+PRESIDEN REPUBLIK INDONESIA"""@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan> ;
+    odh:halamanSumber 13 ;
+    odh:teks "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-1> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-10> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-10> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"Wakil Menteri\" adalah pejabat karir dan bukan merupakan anggota kabinet."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-11> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-11> ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-12> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12> ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-13> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-14> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14> ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-15> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-15> ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-16> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-16> ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-17> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-17> ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-18> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18> ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-19> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19> ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-2> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-2> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-20> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-20> ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-21> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-21> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-1> ;
+    odh:teks "Menteri dalam ketentuan ini adalah pejabat negara sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-b> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-f> ;
+    odh:teks "Orang yang dipidana penjara karena alasan politik dan telah mendapatkan rehabilitasi dikecualikan dari ketentuan ini."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-23> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-24> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24> ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-25> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25> ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 25 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-26> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-26> ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 26 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-27> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-27> ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Nomenklatur kementerian yang berlaku selama ini, seperti Departemen dan Kementerian Negara, diakui berdasarkan undang-undang ini dan tetap menjalankan tugas dan fungsinya sampai terbentuknya kementerian berdasarkan ketentuan dalam undang-undang ini."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 27 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-28> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-28> ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 28 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-3> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-3> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"berada di bawah\" dalam ketentuan ini adalah kedudukan kementerian dalam struktur pemerintahan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-4> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-5> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-6> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-6> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-7> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-7> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-b> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-d> ;
+    odh:teks "Pelaksanaan urusan kementerian di daerah yang dimaksud adalah kegiatan teknis yang berskala provinsi/kabupaten/kota yang dilaksanakan oleh dinas provinsi/kabupaten/kota disertai penyerahan keuangannya."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> ;
+    odh:teks "Kementerian yang menangani urusan tertentu dapat membentuk perwakilan di luar negeri sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "I. UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-17>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-17>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-4> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:teks """Penyelenggara negara mempunyai peran yang penting dalam mewujudkan tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Tujuan negara adalah untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Oleh karena itu, sejak proklamasi kemerdekaan pada tanggal 17 Agustus 1945, Pemerintah Negara Republik Indonesia bertekad menjalankan fungsi pemerintahan negara ke arah tujuan yang dicita-citakan.
+Pasal 4 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bahwa Presiden Republik Indonesia memegang kekuasaan pemerintahan menurut Undang-Undang Dasar. Dalam menjalankan kekuasaan pemerintahan, Presiden dibantu oleh menteri-menteri negara yang diangkat dan diberhentikan oleh Presiden.
+Menteri-menteri negara tersebut membidangi urusan tertentu dalam pemerintahan yang pembentukan, pengubahan, dan pembubaran kementeriannya diatur dalam undang-undang sebagaimana dimaksud dalam Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Pasal 17 ini menegaskan bahwa kekuasaan Presiden tidak tak terbatas karenanya dikehendaki setiap pembentukan, pengubahan, dan pembubaran kementerian negara haruslah berdasarkan undang-undang.
+Undang-undang ini sama sekali tidak mengurangi apalagi menghilangkan hak Presiden dalam menyusun kementerian negara yang akan membantunya dalam menyelenggarakan urusan pemerintahan. Sebaliknya, undang-undang ini justru dimaksudkan untuk memudahkan Presiden dalam menyusun kementerian negara karena secara jelas dan tegas mengatur kedudukan, tugas, fungsi, dan susunan organisasi kementerian negara.
+Pengaturan mengenai kementerian negara tidak didekati melalui pemberian nama tertentu pada setiap kementerian. Akan tetapi, undang-undang ini melakukan pendekatan melalui urusan-urusan pemerintahan yang harus dijalankan Presiden secara menyeluruh dalam rangka pencapaian tujuan negara. Urusan-urusan pemerintahan tersebut adalah urusan pemerintahan yang nomenklatur kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah.
+Dalam melaksanakan urusan-urusan tersebut tidak berarti satu urusan dilaksanakan oleh satu kementerian. Akan tetapi satu kementerian bisa melaksanakan lebih dari satu urusan sesuai dengan tugas yang diberikan oleh Presiden.
+Undang-undang ini juga mengatur tentang persyaratan pengangkatan dan pemberhentian menteri. Pengaturan persyaratan pengangkatan menteri tidak dimaksudkan untuk membatasi hak Presiden dalam memilih seorang Menteri, sebaliknya menekankan bahwa seorang Menteri yang diangkat memiliki integritas dan kepribadian yang baik. Namun demikian Presiden diharapkan juga memperhatikan kompetensi dalam bidang tugas kementerian, memiliki pengalaman kepemimpinan, dan sanggup bekerjasama sebagai pembantu Presiden.
+Undang-undang ini disusun dalam rangka membangun sistem pemerintahan presidensial yang efektif dan efisien, yang menitikberatkan pada peningkatan pelayanan publik yang prima. Oleh karena itu, menteri dilarang merangkap jabatan sebagai pejabat negara lainnya, komisaris dan direksi pada perusahaan, dan pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah. Bahkan diharapkan seorang menteri dapat melepaskan tugas dan jabatan-jabatan lainnya termasuk jabatan dalam partai politik. Kesemuanya itu dalam rangka meningkatkan profesionalisme, pelaksanaan urusan kementerian yang lebih fokus kepada tugas pokok dan fungsinya yang lebih bertanggung jawab.
+Undang-undang ini juga dimaksudkan untuk melakukan reformasi birokrasi dengan membatasi jumlah kementerian paling banyak 34 (tiga puluh empat). Artinya, jumlah kementerian tidak dimungkinkan melebihi jumlah tersebut dan diharapkan akan terjadi pengurangan."""@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penutup/autentikasi> a odh:Autentikasi ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penutup> ;
+    odh:halamanSumber 12 ;
+    odh:teks """Salinan sesuai dengan aslinya
+SEKRETARIAT NEGARA RI
+Kepala Biro Peraturan Perundang-undangan
+Bidang Politik dan Kesejahteraan Rakyat,
+Wisnu Setiawan"""@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penutup> ;
+    odh:halamanSumber 12 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Fungsi"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "Fungsi"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Tugas"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "Tugas"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-ix> a odh:Bab ;
+    rdfs:label "BAB IX KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "IX"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Pemberhentian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-v> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "Pemberhentian"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII HUBUNGAN KEMENTERIAN DENGAN PEMERINTAH DAERAH"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "HUBUNGAN KEMENTERIAN DENGAN PEMERINTAH DAERAH"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII KETENTUAN PERALIHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "KETENTUAN PERALIHAN"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Dalam hal terdapat beban kerja yang membutuhkan penanganan secara khusus, Presiden dapat mengangkat wakil Menteri pada Kementerian tertentu."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tugas, fungsi, dan susunan organisasi Kementerian diatur dengan Peraturan Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Presiden membentuk Kementerian sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3)."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14> ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Jumlah keseluruhan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling banyak 34 (tiga puluh empat)."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14> ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Pembentukan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling lama 14 (empat belas) hari kerja sejak Presiden mengucapkan sumpah/janji."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat diubah oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pengubahan sebagai akibat pemisahan atau penggabungan Kementerian dilakukan dengan pertimbangan Dewan Perwakilan Rakyat."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pertimbangan sebagaimana dimaksud pada ayat (1) diberikan Dewan Perwakilan Rakyat paling lama 7 (tujuh) hari kerja sejak surat Presiden diterima."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kesatu> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kementerian berkedudukan di Ibu Kota Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-20> a odh:Pasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12> ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat dibubarkan oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-21> a odh:Pasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat dibubarkan oleh Presiden dengan meminta pertimbangan Dewan Perwakilan Rakyat, kecuali Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan harus dengan persetujuan Dewan Perwakilan Rakyat."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Menteri diangkat oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "warga negara Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bertakwa kepada Tuhan Yang Maha Esa;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "setia kepada Pancasila sebagai dasar negara, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, dan cita-cita proklamasi kemerdekaan;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "sehat jasmani dan rohani;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "memiliki integritas dan kepribadian yang baik; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "tidak pernah dipidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Hubungan fungsional antara Kementerian dan lembaga pemerintah nonkementerian dilaksanakan secara sinergis sebagai satu sistem pemerintahan dalam Negara Kesatuan Republik Indonesia sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Lembaga pemerintah nonkementerian berkedudukan di bawah Presiden dan bertanggung jawab kepada Presiden melalui Menteri yang mengoordinasikan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-26> a odh:Pasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-vii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Hubungan antara Kementerian dan pemerintah daerah dilaksanakan dalam kerangka sistem pemerintahan Negara Kesatuan Republik Indonesia dengan memperhatikan prinsip-prinsip penyelenggaraan otonomi daerah sesuai peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-27> a odh:Pasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-viii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Kementerian yang sudah ada pada saat berlakunya Undang-Undang ini tetap menjalankan tugasnya sampai dengan terbentuknya Kementerian berdasarkan ketentuan dalam Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kesatu> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Kementerian berada di bawah dan bertanggung jawab kepada Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setiap Menteri membidangi urusan tertentu dalam pemerintahan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "urusan pemerintahan yang nomenklatur Kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Setiap urusan pemerintahan sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3) tidak harus dibentuk dalam satu Kementerian tersendiri."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kesatu> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Kementerian mempunyai tugas menyelenggarakan urusan tertentu dalam pemerintahan untuk membantu Presiden dalam menyelenggarakan pemerintahan negara."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengawasan atas pelaksanaan tugas di bidangnya;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pelaksanaan bimbingan teknis dan supervisi atas pelaksanaan urusan Kementerian di daerah; dan"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan kegiatan teknis yang berskala nasional."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan sebagaimana dimaksud dalam Pasal 5 ayat (2) juga memiliki unsur pelaksana tugas pokok di daerah."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa Presiden sebagai pemegang kekuasaan pemerintahan menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam menjalankan tugasnya dibantu oleh menteri-menteri negara yang membidangi urusan tertentu di bidang pemerintahan;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa setiap menteri memimpin kementerian negara untuk menyelenggarakan urusan tertentu dalam pemerintahan guna mencapai tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-17/ayat-4> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa sesuai ketentuan Pasal 17 ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam undang-undang;"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 166"@id ;
+    odh:nomorPenempatan "166"^^xsd:string ;
+    odh:tahunPenempatan 2008 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penempatan/tambahan-lembaran-negara> a odh:TambahanLembaranNegara ;
+    rdfs:label "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4916"@id ;
+    odh:nomorPenempatan "4916"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-28> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Disahkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-39-2008/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "DR. H. SUSILO BAMBANG YUDHOYONO"^^xsd:string ;
+    odh:teks """Disahkan di Jakarta
+pada tanggal 6 Nopember 2008
+PRESIDEN REPUBLIK INDONESIA,
+DR. H. SUSILO BAMBANG YUDHOYONO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-39-2008/penutup> ;
+    odh:jabatanPejabat "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "ANDI MATTALATTA"^^xsd:string ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 6 Nopember 2008
+MENTERI HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ANDI MATTALATTA"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-17/ayat-4> a odh:UnitRujukan ;
+    rdfs:label "ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-17> ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-21> a odh:UnitRujukan ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "21"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II KEDUDUKAN DAN URUSAN PEMERINTAHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KEDUDUKAN DAN URUSAN PEMERINTAHAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Kedudukan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "Kedudukan"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Pembubaran Kementerian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Pembubaran Kementerian"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-v> a odh:Bab ;
+    rdfs:label "BAB V PENGANGKATAN DAN PEMBERHENTIAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "PENGANGKATAN DAN PEMBERHENTIAN"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Pengangkatan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-v> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Pengangkatan"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12> ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat diubah oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Menteri berhenti dari jabatannya karena:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-28> a odh:Pasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ix> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Undang-Undang ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-a> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf a meliputi urusan luar negeri, dalam negeri, dan pertahanan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-4> a odh:UnitRujukan ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Urusan Pemerintahan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "Urusan Pemerintahan"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III TUGAS, FUNGSI, DAN SUSUNAN ORGANISASI"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "TUGAS, FUNGSI, DAN SUSUNAN ORGANISASI"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Susunan Organisasi"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "Susunan Organisasi"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV PEMBENTUKAN, PENGUBAHAN, DAN PEMBUBARAN KEMENTERIAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "PEMBENTUKAN, PENGUBAHAN, DAN PEMBUBARAN KEMENTERIAN"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Pengubahan Kementerian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "Pengubahan Kementerian"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Untuk kepentingan sinkronisasi dan koordinasi urusan Kementerian, Presiden dapat membentuk Kementerian koordinasi."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22> a odh:Pasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kesatu> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Urusan tertentu dalam pemerintahan sebagaimana dimaksud pada ayat (1) terdiri atas:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:uu-39-2008 ;
+    odh:halamanSumber 13 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-17> a odh:UnitRujukan ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "17"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pembentukan Kementerian sebagaimana dimaksud pada ayat (1) dengan mempertimbangkan:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24> a odh:Pasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kedua> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25> a odh:Pasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-vi> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "25"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-c> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf c meliputi urusan perencanaan pembangunan nasional, aparatur negara, kesekretariatan negara, badan usaha milik negara, pertanahan, kependudukan, lingkungan hidup, ilmu pengetahuan, teknologi, investasi, koperasi, usaha kecil dan menengah, pariwisata, pemberdayaan perempuan, pemuda, olahraga, perumahan, dan pembangunan kawasan atau daerah tertinggal."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penutup> a odh:Penutup ;
+    odh:bagianDari data:uu-39-2008 ;
+    odh:halamanSumber 12 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Pembentukan Kementerian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "Pembentukan Kementerian"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 6 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Presiden membentuk Kementerian luar negeri, dalam negeri, dan pertahanan, sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23> a odh:Pasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kesatu> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Menteri dilarang merangkap jabatan sebagai:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Menteri diberhentikan dari jabatannya oleh Presiden karena:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-b> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf b meliputi urusan agama, hukum, keuangan, keamanan, hak asasi manusia, pendidikan, kebudayaan, kesehatan, sosial, ketenagakerjaan, industri, perdagangan, pertambangan, energi, pekerjaan umum, transmigrasi, transportasi, informasi, komunikasi, pertanian, perkebunan, kehutanan, peternakan, kelautan, dan perikanan."@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) terdiri atas unsur:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) terdiri atas unsur:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-i> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Undang-Undang ini yang dimaksud dengan:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pengubahan sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Untuk dapat diangkat menjadi Menteri, seseorang harus memenuhi persyaratan:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Susunan organisasi Kementerian yang menangani urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) terdiri atas unsur:"@id ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:uu-39-2008 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22> ;
+    odh:nomor "22"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:uu-39-2008 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 2 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "II. PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan> ;
+    odh:halamanSumber 15 ;
+    odh:termasukPeraturan data:uu-39-2008 ;
+    odh:urutan 3 .
+
+data:uu-39-2008 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 39 Tahun 2008"@id ;
+    odh:berdasarkan data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/uu-39-2008/penempatan/lembaran-negara>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/penempatan/tambahan-lembaran-negara> ;
+    odh:idSumber "UU_39_Tahun_2008"^^xsd:string ;
+    odh:judul "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA"@id ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/uu-39-2008/peristiwa/pengundangan> ;
+    odh:nomor "39"^^xsd:string ;
+    odh:tahun 2008 ;
+    odh:tentang "KEMENTERIAN NEGARA"@id .
+

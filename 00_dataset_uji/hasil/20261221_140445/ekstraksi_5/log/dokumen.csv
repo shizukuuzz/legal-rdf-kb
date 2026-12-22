@@ -1,0 +1,6 @@
+dokumen,iri,kelas,nomor,tahun,buku,bab,bagian,paragraf,pasal,ayat,rincian,kutipan_perubahan,unit_dalam_kutipan,butir_menimbang,butir_mengingat,penjelasan_pasal,penjelasan_pasal_tak_terkait,peristiwa,penempatan,rujukan_unit,rujukan_dalam,rujukan_antar,rujukan_luar,rujukan_tak_terselesaikan,triple,catatan
+PERPRES_178_Tahun_2024,http://www.semanticweb.org/odh/data/perpres-178-2024,PeraturanPresiden,178,2024,0,8,10,0,48,38,69,0,0,1,3,0,0,2,1,19,16,0,3,0,1579,
+PP_135_Tahun_2000,http://www.semanticweb.org/odh/data/pp-135-2000,PeraturanPemerintah,135,2000,0,3,0,0,19,43,74,0,0,1,2,0,0,2,1,18,10,0,8,0,1310,
+PP_29_Tahun_1980,http://www.semanticweb.org/odh/data/pp-29-1980,PeraturanPemerintah,29,1980,0,8,0,0,25,22,56,0,0,3,4,24,0,2,1,27,21,0,6,0,1632,
+PP_4_Tahun_2022,http://www.semanticweb.org/odh/data/pp-4-2022,PeraturanPemerintah,4,2022,0,0,0,0,2,0,16,9,138,4,4,12,1,2,0,97,54,0,39,4,1915,IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-a-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/pp-4-2022/penjelasan/umum/rincian-b-2 | penjelasan Pasal 34 tidak menemukan Pasal di batang tubuh
+UU_3_Tahun_2025,http://www.semanticweb.org/odh/data/uu-3-2025,UndangUndang,3,2025,0,0,0,0,2,0,29,7,153,6,3,9,0,2,2,41,35,0,5,1,1959,

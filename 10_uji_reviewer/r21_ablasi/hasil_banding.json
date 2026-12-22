@@ -1,0 +1,1030 @@
+{
+ "per_cq": {
+  "CQ10a": {
+   "pertanyaan_berubah": 4,
+   "f1_naik": 4,
+   "f1_turun": 0,
+   "butir_benar_tambah": 6,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ10b": {
+   "pertanyaan_berubah": 1,
+   "f1_naik": 1,
+   "f1_turun": 0,
+   "butir_benar_tambah": 1,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ11a": {
+   "pertanyaan_berubah": 2,
+   "f1_naik": 2,
+   "f1_turun": 0,
+   "butir_benar_tambah": 2,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ11b": {
+   "pertanyaan_berubah": 2,
+   "f1_naik": 2,
+   "f1_turun": 0,
+   "butir_benar_tambah": 2,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ12": {
+   "pertanyaan_berubah": 10,
+   "f1_naik": 10,
+   "f1_turun": 0,
+   "butir_benar_tambah": 10,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ2": {
+   "pertanyaan_berubah": 4,
+   "f1_naik": 3,
+   "f1_turun": 1,
+   "butir_benar_tambah": 3,
+   "butir_benar_hilang": 1,
+   "butir_salah_baru": 1,
+   "butir_salah_hilang": 2
+  },
+  "CQ4": {
+   "pertanyaan_berubah": 1,
+   "f1_naik": 0,
+   "f1_turun": 1,
+   "butir_benar_tambah": 0,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 2,
+   "butir_salah_hilang": 0
+  },
+  "CQ5": {
+   "pertanyaan_berubah": 2,
+   "f1_naik": 0,
+   "f1_turun": 2,
+   "butir_benar_tambah": 0,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ6": {
+   "pertanyaan_berubah": 56,
+   "f1_naik": 56,
+   "f1_turun": 0,
+   "butir_benar_tambah": 0,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ7": {
+   "pertanyaan_berubah": 25,
+   "f1_naik": 25,
+   "f1_turun": 0,
+   "butir_benar_tambah": 0,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  },
+  "CQ9": {
+   "pertanyaan_berubah": 3,
+   "f1_naik": 3,
+   "f1_turun": 0,
+   "butir_benar_tambah": 3,
+   "butir_benar_hilang": 0,
+   "butir_salah_baru": 0,
+   "butir_salah_hilang": 0
+  }
+ },
+ "rincian": [
+  {
+   "cq": "CQ2",
+   "id_peraturan": "PERDAKAB-BUTONUTARA_6_Tahun_2016",
+   "pertanyaan": "Berapa jumlah Bab, Pasal, dan ayat PERATURAN DAERAH KABUPATEN BUTON UTARA NOMOR 6 TAHUN 2016?",
+   "f1_A": "1.0",
+   "f1_B": "0.6667",
+   "benar_tambah": [],
+   "benar_hilang": [
+    "Ayat=14"
+   ],
+   "salah_baru": [
+    "Ayat=16"
+   ],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ2",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Berapa jumlah Bab, Pasal, dan ayat PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.8",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "Ayat=33"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (4) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (5) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 3 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 3 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 4 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 4 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 5 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 5 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 5 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 5 ayat (4) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 8 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 8 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 8 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 8 ayat (4) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 10 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 10 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 10 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 10 ayat (4) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (4) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (5) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (6) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 12 ayat (1) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 12 ayat (2) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Apa bunyi Pasal 12 ayat (3) PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "PERMA_4_Tahun_2012",
+   "pertanyaan": "Kapan PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=2012 07 30"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ10a",
+   "id_peraturan": "UU_20_Tahun_2003",
+   "pertanyaan": "Peraturan apa yang dicabut oleh UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 20 TAHUN 2003?",
+   "f1_A": "0.6667",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "perppu 48 1960"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "UU_22_Tahun_1961",
+   "pertanyaan": "Kapan UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 22 TAHUN 1961 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=1961 12 04"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ10a",
+   "id_peraturan": "UU_2_Tahun_1989",
+   "pertanyaan": "Peraturan apa yang dicabut oleh UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 1989?",
+   "f1_A": "0.75",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "undangundang 14 1965",
+    "undangundang 19 1965"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ2",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Berapa jumlah Bab, Pasal, dan ayat UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.6667",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "Ayat=73"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": [
+    "Ayat=67"
+   ]
+  },
+  {
+   "cq": "CQ4",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Pasal apa saja di Bab XI UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "1.0",
+   "f1_B": "0.8333",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [
+    "33",
+    "34"
+   ],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ5",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa bunyi Pasal 32 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "1.0",
+   "f1_B": "0.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ5",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa bunyi Pasal 34 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "1.0",
+   "f1_B": "0.9375",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ7",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa penjelasan Pasal 31 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.9388",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ7",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa penjelasan Pasal 32 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ7",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa penjelasan Pasal 33 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ7",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Apa penjelasan Pasal 34 UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ10a",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Peraturan apa yang dicabut oleh UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.0",
+   "f1_B": "0.6667",
+   "benar_tambah": [
+    "peraturanpemerintah 1 1964",
+    "perppu 4 1959"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ10b",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Peraturan apa yang diubah oleh UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "undangundang 7 1955"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "UU_32_Tahun_1964",
+   "pertanyaan": "Kapan UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1964 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=1964 12 28"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ11a",
+   "id_peraturan": "UU_39_Tahun_2008",
+   "pertanyaan": "Kapan, di mana, dan oleh siapa UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 ditetapkan?",
+   "f1_A": "0.8",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=2008 11 06"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ11b",
+   "id_peraturan": "UU_39_Tahun_2008",
+   "pertanyaan": "Kapan, di mana, dan oleh siapa UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 diundangkan?",
+   "f1_A": "0.8",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=2008 11 06"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "UU_39_Tahun_2008",
+   "pertanyaan": "Kapan UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=2008 11 06"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ2",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Berapa jumlah Bab, Pasal, dan ayat UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.6667",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "Ayat=27"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": [
+    "Ayat=3"
+   ]
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (3) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 2 ayat (4) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 9 ayat (3) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (3) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 11 ayat (4) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 12 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 12 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 16 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 16 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 16 ayat (3) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 18 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 18 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 18 ayat (3) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 19 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.8817",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 19 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 20 ayat (1) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ6",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa bunyi Pasal 20 ayat (2) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ9",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Apa dasar hukum (Mengingat) UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973?",
+   "f1_A": "0.8",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "lainnya 448 1925"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "UU_5_Tahun_1973",
+   "pertanyaan": "Kapan UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=1973 07 16"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  },
+  {
+   "cq": "CQ12",
+   "id_peraturan": "UU_9_Tahun_2006",
+   "pertanyaan": "Kapan UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2006 mulai berlaku?",
+   "f1_A": "0.0",
+   "f1_B": "1.0",
+   "benar_tambah": [
+    "tanggal=2006 07 14"
+   ],
+   "benar_hilang": [],
+   "salah_baru": [],
+   "salah_hilang": []
+  }
+ ]
+}

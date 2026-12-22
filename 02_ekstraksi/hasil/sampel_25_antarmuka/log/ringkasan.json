@@ -1,0 +1,32 @@
+{
+ "run": "sampel_25_antarmuka",
+ "dokumen": 25,
+ "triple_gabungan": 49657,
+ "triple_jumlah_per_dokumen": 50103,
+ "statistik_kategori_per_dokumen_dijumlah": {
+  "metadata": 152,
+  "struktur": 34268,
+  "teks": 4576,
+  "rujukan dalam peraturan": 937,
+  "rujukan antarperaturan": 173,
+  "rujukan ke luar korpus": 1740,
+  "rujukan tak terselesaikan": 24,
+  "perubahan dan pencabutan": 55,
+  "penjelasan": 1366,
+  "peristiwa dan penempatan": 617,
+  "penetapan kelas": 6195
+ },
+ "rujukan_status": {
+  "luar": 179,
+  "dalam": 954,
+  "tak_terselesaikan": 42,
+  "antar": 125
+ },
+ "relasi": {
+  "berdasarkan": 88,
+  "mencabut": 28,
+  "mulaiBerlaku": 25,
+  "mengubah": 17
+ },
+ "peraturan_luar_korpus": 99
+}

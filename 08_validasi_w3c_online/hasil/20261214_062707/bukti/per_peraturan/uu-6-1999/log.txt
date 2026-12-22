@@ -1,0 +1,22 @@
+Bukti validasi W3C RDF Validator untuk: uu-6-1999
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\uu-6-1999.ttl
+Triple Turtle      : 277  | triple RDF/XML dibaca ulang rdflib: 277
+Jumlah kiriman     : 1 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:38:51
+  HTTP                   : 200 (percobaan ke-1, 1.2 detik)
+  ukuran RDF/XML         : 31.3 KB
+  triple dikirim (rdflib): 277
+  triple menurut W3C     : 277
+  dokumen dikembalikan W3C dibaca ulang: 277 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 661022e451de4db71488eceb074d9e153ec55b7d50e599d06d4bafe66ea3b7a3
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 277 triple; Turtle asal: 277 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

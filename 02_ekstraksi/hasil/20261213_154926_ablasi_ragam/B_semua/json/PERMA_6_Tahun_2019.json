@@ -1,0 +1,2742 @@
+{
+ "id": "PERMA_6_Tahun_2019",
+ "meta": {
+  "id": "PERMA_6_Tahun_2019",
+  "jenis": "PERMA",
+  "nomor": "6",
+  "tahun": "2019",
+  "jumlah_halaman": "18",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 6 TAHUN 2019 TENTANG PERINTAH PENANGGUHAN SEMENTARA",
+ "identitas": {
+  "kode": "perma",
+  "kelas": "PeraturanMA",
+  "daerah": null,
+  "nomor": "6",
+  "tahun": 2019,
+  "tentang": "PERINTAH PENANGGUHAN SEMENTARA"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan, Mahkamah Agung telah mengeluarkan Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa dengan berlakunya Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual maka Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara tidak sesuai lagi dengan perkembangan dan kebutuhan hukum;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk kelancaran penyelesaian permohonan perintah penangguhan sementara sebagaimana dimaksud dalam huruf b, Mahkamah Agung perlu mengatur kembali"
+      ],
+      "teks_penutup": [
+       "syarat dan tata cara permohonan, tata cara pemeriksaan serta penerbitan perintah penangguhan sementara;"
+      ],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Mahkamah Agung tentang Perintah Penangguhan Sementara;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 3 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3327) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5077);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia (*Agreement Establishing the World Trade Organization*), yang mencakup Persetujuan TRIPs (*Agreement on Trade Related Aspects of Intellectual Property Rights*) Lembaran Negara Republik Indonesia Tahun 1994 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3564);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4661);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "5",
+      "label": "5.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "6",
+      "label": "6.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor 4045);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "7",
+      "label": "7.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 32 Tahun 2000 tentang Tata Letak Sirkuit Terpadu (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 4046);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "8",
+      "label": "8.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "9",
+      "label": "9.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "10",
+      "label": "10.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 13 Tahun 2016 tentang Paten (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5922);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "11",
+      "label": "11.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis (Lembaran Negara Republik Indonesia"
+      ],
+      "teks_penutup": [
+       "Tahun 2016 Nomor 252, Tambahan Lembaran Negara Republik Indonesia Nomor 5953);"
+      ],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "12",
+      "label": "12.",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 6059);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "13",
+      "label": "13.",
+      "judul": null,
+      "teks": [
+       "Peraturan Mahkamah Agung Nomor 1 Tahun 2019 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik (Berita Negara Republik Indonesia Tahun 2019 Nomor 894);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-13",
+      "urutan": 13
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/memutuskan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN MAHKAMAH AGUNG TENTANG PERINTAH PENANGGUHAN SEMENTARA."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/menetapkan",
+    "urutan": 6
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Peraturan Mahkamah Agung ini yang dimaksud dengan:"
+      ],
+      "teks_penutup": [
+       "Aplikasi Direktorat Jenderal Bea dan Cukai dengan portal khusus."
+      ],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Hak Kekayaan Intelektual yang selanjutnya disingkat HKI adalah hak eksklusif yang diberikan oleh negara berdasarkan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan Landas Kontinen yang di dalamnya berlaku Undang-Undang Kepabeanan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Kawasan Pabean adalah kawasan dengan batas-batas tertentu di pelabuhan laut, bandar udara atau tempat lain yang ditetapkan untuk lalu lintas barang yang sepenuhnya berada di bawah pengawasan Direktorat Jenderal Bea dan Cukai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Impor adalah kegiatan memasukkan barang ke dalam Daerah Pabean."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Ekspor adalah kegiatan mengeluarkan barang dari Daerah Pabean."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Penegahan Barang yang selanjutnya disebut Penegahan adalah tindakan administratif oleh Pejabat Bea dan Cukai untuk menunda pengeluaran, pemuatan dan pengangkutan barang Impor atau Ekspor sampai dipenuhinya kewajiban pabean."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "7",
+        "label": "7.",
+        "judul": null,
+        "teks": [
+         "Penangguhan Sementara adalah penundaan untuk sementara waktu terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari hasil pelanggaran HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "8",
+        "label": "8.",
+        "judul": null,
+        "teks": [
+         "Pemilik atau Pemegang HKI adalah pemilik atau pemegang HKI yang dilindungi di Indonesia berdasarkan peraturan perundang-undangan di bidang HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "9",
+        "label": "9.",
+        "judul": null,
+        "teks": [
+         "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "10",
+        "label": "10.",
+        "judul": null,
+        "teks": [
+         "Hakim adalah hakim niaga yang melakukan pemeriksaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "11",
+        "label": "11.",
+        "judul": null,
+        "teks": [
+         "Permohonan adalah permintaan kepada Pengadilan untuk menerbitkan Penetapan Perintah Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-11",
+        "urutan": 11
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "12",
+        "label": "12.",
+        "judul": null,
+        "teks": [
+         "Pemohon adalah Pemilik atau Pemegang HKI yang mengajukan Permohonan Perintah Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-12",
+        "urutan": 12
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "13",
+        "label": "13.",
+        "judul": null,
+        "teks": [
+         "Termohon adalah orang yang menguasai barang Impor atau Ekspor yang dimintakan Permohonan Perintah Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-13",
+        "urutan": 13
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "14",
+        "label": "14.",
+        "judul": null,
+        "teks": [
+         "Perintah Penangguhan Sementara adalah perintah tertulis dari Hakim dalam bentuk penetapan yang memerintahkan Pejabat Bea dan Cukai untuk menangguhkan sementara waktu pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang berdasarkan bukti yang cukup diduga merupakan atau berasal dari hasil pelanggaran HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-14",
+        "urutan": 14
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "15",
+        "label": "15.",
+        "judul": null,
+        "teks": [
+         "Perintah Penangguhan Sementara Karena Jabatan adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang berasal dari Penegahan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-15",
+        "urutan": 15
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "16",
+        "label": "16.",
+        "judul": null,
+        "teks": [
+         "Perintah Penangguhan Sementara Yudisial adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang bukan berasal dari Penegahan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-16",
+        "urutan": 16
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "17",
+        "label": "17.",
+        "judul": null,
+        "teks": [
+         "Jaminan Biaya Operasional adalah jaminan pembayaran sebesar Rp100.000.000,00 (seratus juta rupiah) dalam bentuk jaminan bank atau jaminan dari perusahaan asuransi yang digunakan untuk membayar biaya pemeriksaan, biaya pembongkaran, biaya penimbunan, biaya pengangkutan *(handling cost)*, biaya sewa container dan/atau biaya lain yang berkaitan dengan kegiatan operasional yang timbul akibat adanya Penegahan dan/atau Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-17",
+        "urutan": 17
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "18",
+        "label": "18.",
+        "judul": null,
+        "teks": [
+         "Jaminan atas Barang adalah jaminan pembayaran sejumlah uang sebesar nilai harga barang yang menjadi objek Penangguhan Sementara dalam bentuk bank garansi untuk membayar kerugian yang timbul akibat Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-18",
+        "urutan": 18
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "19",
+        "label": "19.",
+        "judul": null,
+        "teks": [
+         "Panjar Biaya Perkara adalah biaya yang harus dibayar oleh Pemohon sesuai dengan Keputusan Ketua Pengadilan setempat tentang Panjar Biaya Perkara untuk membayar biaya proses berperkara dan pemeriksaan fisik barang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-19",
+        "urutan": 19
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "20",
+        "label": "20.",
+        "judul": null,
+        "teks": [
+         "Eksaminer adalah orang yang memahami dan berkompeten mengenai keaslian dari barang, nama dagang, tampilan produk, kemasan, rute distribusi dan pemasaran serta jumlah produk yang dipasarkan dalam suatu wilayah berupa merek dan indikasi geografis, hak cipta, paten, desain industri, varietas tanaman dan desain tata letak sirkuit terpadu yang ditunjuk oleh Pemilik atau Pemegang HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-20",
+        "urutan": 20
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "21",
+        "label": "21.",
+        "judul": null,
+        "teks": [
+         "Sistem Aplikasi Penangguhan Sementara adalah sistem pendaftaran Permohonan Penangguhan Sementara melalui daring *(online)* yang terkoneksi dengan Sistem"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-21",
+        "urutan": 21
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "22",
+        "label": "22.",
+        "judul": null,
+        "teks": [
+         "Perekaman *(Recordation)* adalah kegiatan memasukkan data HKI oleh Pejabat Bea dan Cukai ke dalam *database* kepabeanan Direktorat Jenderal Bea dan Cukai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-22",
+        "urutan": 22
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "23",
+        "label": "23.",
+        "judul": null,
+        "teks": [
+         "Panitera Pengganti adalah panitera pengganti pengadilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-23",
+        "urutan": 23
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "24",
+        "label": "24.",
+        "judul": null,
+        "teks": [
+         "Juru Sita adalah juru sita Pengadilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-24",
+        "urutan": 24
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "25",
+        "label": "25.",
+        "judul": null,
+        "teks": [
+         "Pejabat Bea dan Cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-25",
+        "urutan": 25
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "26",
+        "label": "26.",
+        "judul": null,
+        "teks": [
+         "Orang adalah orang perseorangan, badan hukum dan badan usaha."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-26",
+        "urutan": 26
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "27",
+        "label": "27.",
+        "judul": null,
+        "teks": [
+         "Pemberitahuan adalah pemberitahuan yang dilakukan melalui surat tercatat dan/atau sistem elektronik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-27",
+        "urutan": 27
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "28",
+        "label": "28.",
+        "judul": null,
+        "teks": [
+         "Hari adalah hari kerja."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-28",
+        "urutan": 28
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN",
+    "judul": "RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Ruang Lingkup",
+      "judul": "Ruang Lingkup",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "2",
+        "label": "Pasal 2",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Ruang lingkup pengaturan dalam Peraturan Mahkamah Agung ini meliputi syarat dan tata cara permohonan, tata cara pemeriksaan, serta penerbitan penetapan perintah penangguhan sementara terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari pelanggaran HKI."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "HKI sebagaimana dimaksud pada ayat (1) meliputi:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "merek dan indikasi geografis;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "hak cipta dan hak terkait;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "paten dan paten sederhana;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "desain industri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "desain tata letak sirkuit terpadu; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "varietas tanaman."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-f",
+            "urutan": 6
+           }
+          ],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Pemohon dapat mengajukan permohonan Perintah Penangguhan Sementara berdasarkan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "pemberitahuan Pejabat Bea dan Cukai dalam hal Perintah Penangguhan Sementara Karena Jabatan; atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "inisiatif Pemohon dalam hal Perintah Penangguhan Sementara Yudisial."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-b",
+            "urutan": 2
+           }
+          ],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Persyaratan Perintah Penangguhan Sementara Karena Jabatan",
+      "judul": "Persyaratan Perintah Penangguhan Sementara Karena Jabatan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "3",
+        "label": "Pasal 3",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Permohonan Perintah Penangguhan Sementara Karena Jabatan harus dilengkapi dengan dokumen sebagai berikut:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "bukti kepemilikan Hak Cipta dan Hak Merek yang cukup;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "data yang memuat spesifikasi dan karakteristik barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "hasil Perekaman (*Recordation*) Hak Cipta dan Hak Merek berikut perpanjangannya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "ringkasan mengenai barang Impor atau Ekspor yang merupakan atau berasal dari pelanggaran Hak Cipta dan Hak Merek;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "surat Pemberitahuan Dugaan Pelanggaran Hak Cipta dan Hak Merek dari Direktorat Jenderal Bea dan Cukai;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "bukti yang cukup adanya pelanggaran Hak Cipta dan Hak Merek;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "bukti pembayaran Jaminan Biaya Operasional;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-h",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "i",
+            "label": "i.",
+            "judul": null,
+            "teks": [
+             "surat keterangan dari Pemohon mengenai besarnya Jaminan atas Barang yang akan ditangguhkan sementara yang dihitung berdasarkan nilai pabean, bea masuk dan pajak; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-i",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "j",
+            "label": "j.",
+            "judul": null,
+            "teks": [
+             "surat permohonan izin pemeriksaan fisik barang impor atau ekspor yang dimintakan Penangguhan Sementara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-j",
+            "urutan": 10
+           }
+          ],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi materai yang cukup sesuai dengan peraturan perundang-undangan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Persyaratan Perintah Penangguhan Sementara Yudisial",
+      "judul": "Persyaratan Perintah Penangguhan Sementara Yudisial",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "4",
+        "label": "Pasal 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Permohonan Perintah Penangguhan Sementara Yudisial harus dilengkapi dengan dokumen sebagai berikut:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "bukti kepemilikan HKI yang cukup;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "data yang memuat spesifikasi dan karakteristik barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "perincian dan keterangan yang jelas mengenai barang Impor atau Ekspor yang dimintakan Penangguhan Sementara, agar dengan cepat dapat dikenali oleh Pejabat Bea dan Cukai yang terdiri atas nama importir atau eksportir dan dilengkapi dengan nomor surat muatan angkutan laut (*bill of lading*) dan/atau nomor surat muatan angkutan udara (*airway bill*) dan/atau nomor kontainer dan/atau nomor sarana pengangkutan dan/atau perkiraan jenis dan jumlah barang dan/atau pelabuhan tujuan dan negara asal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "bukti yang cukup adanya pelanggaran HKI;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "surat Pernyataan Kesanggupan Membayar Jaminan Biaya Operasional;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "surat keterangan dari perusahaan penilai (*appraisal*) independen yang tersumpah mengenai besarnya nilai barang yang akan ditangguhkan sementara sebagai dasar pembayaran Jaminan atas Barang; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "bukti pembayaran Jaminan atas Barang yang akan ditangguhkan sementara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-h",
+            "urutan": 8
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi meterai yang cukup sesuai dengan ketentuan peraturan perundang-undangan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "5",
+        "label": "Pasal 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Permohonan sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dibuat oleh Pemohon atau kuasanya secara tertulis dalam rangkap 3 (tiga) atau secara elektronik dan ditujukan kepada Ketua Pengadilan di daerah hukumnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Panitera Pengadilan mendaftarkan permohonan ke dalam buku register Permohonan Penangguhan Sementara, setelah Pemohon membayar Panjar Biaya Perkara dan uang Jaminan atas Barang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 7,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III PEMERIKSAAN PERMOHONAN",
+    "judul": "PEMERIKSAAN PERMOHONAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Setelah permohonan didaftarkan dalam buku register, Panitera Pengadilan segera menyampaikan surat permohonan kepada Ketua Pengadilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Ketua Pengadilan menunjuk seorang Hakim untuk memeriksa permohonan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Hakim yang ditunjuk oleh Ketua Pengadilan sebagaimana dimaksud pada ayat (2) menetapkan hari sidang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Penyampaian surat permohonan kepada Ketua Pengadilan, penunjukan Hakim dan penetapan hari sidang sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dilakukan pada Hari yang sama dengan pendaftaran permohonan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Pemohon atau kuasanya harus hadir pada saat hari sidang yang telah ditetapkan sebagaimana dimaksud pada ayat (4)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemeriksaan Permohonan dilakukan tanpa memanggil dan tanpa dihadiri Termohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Hakim mendengarkan keterangan Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Hakim mempelajari, memeriksa dan mempertimbangkan bukti permulaan yang cukup terkait kepemilikan dan dugaan pelanggaran HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Hakim mempertimbangkan besarnya jumlah uang Jaminan atas Barang sebanding dengan nilai barang yang ditangguhkan sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+    "judul": "PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Hakim memberikan penetapan Penangguhan Sementara paling lambat 2 (dua) hari setelah pendaftaran permohonan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Hakim mengabulkan atau menolak Permohonan Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Dalam hal Hakim mengabulkan Permohonan, di dalam penetapan memuat amar:"
+        ],
+        "teks_penutup": [
+         "Cukai paling lama 2 (dua) hari sejak menerima penetapan;"
+        ],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "mengabulkan Permohonan Pemohon;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "menangguhkan sementara pengeluaran barang dari Kawasan Pabean selama 10 (sepuluh) Hari terhitung sejak tanggal diterimanya Penetapan oleh Pejabat Bea dan Cukai;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "memerintahkan kepada Pejabat Bea dan Cukai setempat untuk melaksanakan Penetapan Perintah Penangguhan Sementara;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "memerintahkan Pemohon untuk segera mengajukan permohonan pemeriksaan bersama kepada Bea dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "menyatakan uang jaminan tetap berada pada Kepaniteraan Pengadilan sampai dengan Penetapan akhir; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "menangguhkan biaya perkara sampai dengan Penetapan akhir."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-f",
+          "urutan": 6
+         }
+        ],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [
+       "Dalam hal Hakim menolak permohonan, di dalam penetapan memuat amar:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "menolak permohonan Pemohon;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "mengembalikan uang Jaminan atas Barang kepada Pemohon; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "membebankan biaya perkara kepada Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-c",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA",
+    "judul": "TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pengadilan menyampaikan Penetapan Perintah Penangguhan sementara kepada Pejabat Bea dan Cukai pada kantor pabean setempat secara elektronik pada hari yang sama dengan pengucapan Penetapan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Salinan Penetapan disampaikan juga kepada direktur yang melakukan pengawasan di bidang HKI pada Direktorat Jenderal Bea dan Cukai secara elektronik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pemohon menyerahkan Jaminan Biaya Operasional sejumlah Rp100.000.000,00 (seratus juta rupiah) berupa jaminan bank atau jaminan dari perusahaan asuransi kepada Pejabat Bea dan Cukai yang menangani perbendaharaan pada Kantor Pabean yang mengawasi barang diduga melanggar HKI dalam hal penangguhan sementara yudisial."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Setelah menerima pemberitahuan sebagaimana dimaksud pada ayat (1) dan jaminan operasional, Pejabat Bea dan Cukai segera melakukan penundaan sementara pengeluaran atas barang sesuai dengan ketentuan kepabeanan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Pejabat Bea dan Cukai harus memberitahukan secara tertulis atau melalui sistem elektronik kepada importir, eksportir, pemilik atau pemegang hak dan Direktorat Jenderal Kekayaan Intelektual mengenai adanya Penetapan Perintah Penangguhan Sementara paling lambat 1 (satu) hari setelah menerima Penetapan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "6",
+        "label": "(6)",
+        "judul": null,
+        "teks": [
+         "Direktorat Jenderal Bea dan Cukai harus dan segera memberitahukan secara tertulis atau melalui sistem elektronik kepada Ketua Pengadilan tentang pelaksanaan Penetapan Perintah Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+    "judul": "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemohon setelah menerima Penetapan Perintah Penangguhan Sementara harus mengajukan Permohonan jadwal pemeriksaan fisik barang Impor atau Ekspor kepada Kantor Pabean yang mengawasi barang diduga melanggar HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Kantor Pabean yang mengawasi barang diduga melanggar HKI harus menentukan hari pemeriksaan bersama atas barang paling lambat 2 (dua) Hari setelah menerima permohonan dari Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Hari pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus diberitahukan oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI kepada Pemohon, Termohon, Ketua Pengadilan dan Direktorat Jenderal HKI paling lambat 2 (dua) Hari setelah menerima Penetapan Penangguhan Sementara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus telah dilaksanakan paling lama 5 (lima) Hari sejak Penetapan Penangguhan Sementara diterima oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemeriksaan barang dipimpin Hakim dibantu oleh panitera pengganti bersama-sama dengan Pejabat Bea dan Cukai, Pejabat Direktorat Jenderal HKI, Pemohon dan Termohon atau kuasanya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Dalam pemeriksaan barang, Hakim mendengarkan keterangan Pemohon (Pemilik/Pemegang Hak/Eksaminer) dan Termohon atau kuasanya, Pejabat Bea dan Cukai, dan/atau Pejabat Direktorat Jenderal HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pemeriksaan barang sebagaimana dimaksud pada ayat (1) dilakukan untuk identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak Pemohon yang diduga telah dilanggar oleh Termohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Pelaksanaan pemeriksaan bersama sebagaimana dimaksud pada ayat (3) dibuat berita acara yang ditandatangani oleh Hakim dan Panitera Pengganti."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA",
+    "judul": "JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 8 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari terhitung sejak Penetapan Penangguhan Sementara diterima oleh Pejabat Bea dan Cukai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Atas permintaan Pemohon karena proses pemeriksaan bersama belum selesai, Hakim dapat memberikan perpanjangan jangka waktu penangguhan untuk paling",
+         "lama 10 (sepuluh) hari terhitung sejak berakhirnya masa penangguhan tahap pertama berdasarkan alasan dan syarat yang dapat diterima oleh Hakim."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Perpanjangan Perintah Penangguhan Sementara diajukan oleh Pemohon paling lambat 3 (tiga) Hari sebelum berakhirnya jangka waktu Penangguhan Sementara tahap pertama."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Hakim dapat menerbitkan penetapan perpanjangan Perintah Penangguhan Sementara dan perpanjangan uang jaminan paling lambat 2 (dua) Hari sebelum berakhirnya Perintah Penangguhan Sementara tahap pertama."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-vii",
+    "urutan": 7
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VIII",
+    "label": "BAB VIII HASIL PEMERIKSAAN BARANG",
+    "judul": "HASIL PEMERIKSAAN BARANG",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Hakim menerbitkan penetapan penghentian Perintah Penangguhan Sementara apabila berdasarkan hasil pemeriksaan bersama, tidak ditemukan pelanggaran HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penetapan penghentian Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (1) memuat pula perintah agar uang jaminan atas barang diserahkan kepada Termohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Termohon dapat mengajukan gugatan ganti rugi atas dasar perbuatan melanggar hukum kepada Pemohon, dalam hal Termohon menderita kerugian melebihi nilai jaminan atas barang yang diserahkan oleh Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Hakim menerbitkan penetapan yang menguatkan Perintah Penangguhan Sementara apabila berdasarkan pemeriksaan bersama, terjadi pelanggaran HKI."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Penetapan yang menguatkan Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (4) memuat pula perintah agar uang Jaminan atas Barang dikembalikan kepada Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "6",
+        "label": "(6)",
+        "judul": null,
+        "teks": [
+         "Hakim dengan penetapan mengubah jumlah nilai jaminan, dalam hal uang jaminan yang disetorkan oleh Pemohon berbeda dengan nilai barang yang ditangguhkan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 15,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-viii",
+    "urutan": 8
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IX",
+    "label": "BAB IX UPAYA HUKUM DAN LANGKAH HUKUM",
+    "judul": "UPAYA HUKUM DAN LANGKAH HUKUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Penetapan Perintah Penangguhan Sementara bersifat final dan mengikat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penetapan Perintah Penangguhan Sementara tidak dapat diajukan upaya hukum banding, kasasi maupun peninjauan kembali."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Penegahan bukan merupakan objek dalam sengketa Tata Usaha Negara dan praperadilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-ix",
+    "urutan": 9
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "X",
+    "label": "BAB X BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA",
+    "judul": "BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pejabat Bea dan Cukai harus mengakhiri tindakan Penangguhan Sementara dalam hal:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Hakim tidak memperpanjang jangka waktu Penangguhan Sementara sebagaimana dimaksud dalam Pasal 13 ayat (2); dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 16,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "Hakim menerbitkan penetapan yang mencabut Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 14 ayat (1)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 16,
+          "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Termohon dapat mengajukan permohonan kepada Ketua Pengadilan untuk mengakhiri Penangguhan Sementara terhadap barang cepat rusak dengan menyerahkan uang jaminan atas barang yang nilainya sama dengan nilai jaminan yang dibayarkan Pemohon."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pejabat Bea dan Cukai dapat mengajukan Permohonan sebagaimana dimaksud pada ayat (2) dalam pelaksanaan tugasnya tanpa menyerahkan uang Jaminan atas Barang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-x",
+    "urutan": 10
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "XI",
+    "label": "BAB XI TINDAKAN HUKUM LANJUTAN",
+    "judul": "TINDAKAN HUKUM LANJUTAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran HKI sebagaimana dimaksud dalam Pasal 14 ayat (4) dan ayat (5), Pemohon dapat melakukan tindakan hukum sesuai dengan ketentuan peraturan perundang-undangan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-17",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 17,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-xi",
+    "urutan": 11
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "XII",
+    "label": "BAB XII KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Pada saat Peraturan Mahkamah Agung ini mulai berlaku, Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara, dicabut dan dinyatakan tidak berlaku."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-18",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Peraturan Mahkamah Agung ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/pasal-19",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 17,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii",
+    "urutan": 12
+   }
+  ],
+  "dikutip": false,
+  "halaman": 4,
+  "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Mahkamah Agung ini dengan penempatannya dalam Berita Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 17,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/penutup/rumusan",
+    "urutan": 1
+   },
+   {
+    "jenis": "Autentikasi",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "SALINAN SESUAI DENGAN ASLINYA",
+     "KEPALA BIRO HUKUM DAN HUMAS",
+     "BADAN URUSAN ADMINISTRASI",
+     "MAHKAMAH AGUNG",
+     "REPUBLIK INDONESIA,",
+     "TTD",
+     "ABDULLAH"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 18,
+    "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/penutup/autentikasi",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 17,
+  "iri": "http://www.semanticweb.org/odh/data/perma-6-2019/penutup",
+  "urutan": 3
+ },
+ "penjelasan": null,
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 9 Desember 2019",
+    "KETUA MAHKAMAH AGUNG",
+    "REPUBLIK INDONESIA,",
+    "TTD",
+    "MUHAMMAD HATTA ALI"
+   ],
+   "halaman": 17,
+   "tempat": "Jakarta",
+   "tanggal": "2019-12-09",
+   "jabatan": "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA",
+   "nama": "MUHAMMAD HATTA ALI"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 10 Desember 2019",
+    "DIREKTUR JENDERAL",
+    "PERATURAN PERUNDANG-UNDANGAN",
+    "KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA",
+    "REPUBLIK INDONESIA,",
+    "TTD",
+    "WIDODO EKATJAHJANA"
+   ],
+   "halaman": 18,
+   "tempat": "Jakarta",
+   "tanggal": "2019-12-10",
+   "jabatan": "DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "WIDODO EKATJAHJANA"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "BeritaNegara",
+   "slug": "berita-negara",
+   "tahun": 2019,
+   "nomor": "1589",
+   "teks": "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 1589",
+   "halaman": 18
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 60,
+  "penutup": 343,
+  "penjelasan": null,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2019-12-10",
+ "ragam_lama_aktif": true,
+ "slug": "perma-6-2019",
+ "iri": "http://www.semanticweb.org/odh/data/perma-6-2019",
+ "catatan": []
+}

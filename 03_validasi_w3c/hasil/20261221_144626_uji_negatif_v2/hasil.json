@@ -1,0 +1,30 @@
+{
+ "dokumen": "uu-15-2006.ttl",
+ "run": "D:/dataset ontology hukum/project riset/paket 50 peraturan fix/eksperimen_ijodas_rdf/02_ekstraksi/hasil/20261213_154926",
+ "literal_diubah_pada": [
+  "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2",
+  "http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks"
+ ],
+ "K0_utuh": {
+  "galat_riot": 0,
+  "triple_riot": 2940,
+  "triple_turtle": 2940,
+  "himpunan_sama": true,
+  "lolos": true
+ },
+ "K1_satu_triple_dibuang": {
+  "galat_riot": 0,
+  "triple_riot": 2939,
+  "triple_turtle": 2940,
+  "himpunan_sama": false,
+  "lolos": false
+ },
+ "K2_satu_literal_diubah": {
+  "galat_riot": 0,
+  "triple_riot": 2940,
+  "triple_turtle": 2940,
+  "himpunan_sama": false,
+  "lolos": false
+ },
+ "uji_negatif_v2_berhasil": true
+}

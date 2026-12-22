@@ -1,0 +1,161 @@
+@prefix odh:    <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+
+# Kosakata RDF untuk triple dokumen peraturan (revisi IJODAS).
+# Hanya RDF Schema: rdfs:Class, rdf:Property, rdfs:subClassOf, rdfs:subPropertyOf,
+# rdfs:domain, rdfs:range, rdfs:label, rdfs:comment. Tidak ada aksioma OWL.
+# Nama kelas dan properti mengikuti ontologi dokumen hukum v0.9 (namespace odh:).
+
+<http://www.semanticweb.org/odh/ontologi-dokumen-hukum> dct:title "Kosakata RDF dokumen peraturan (RDFS)"@id ;
+    dct:description "Kosakata RDFS untuk mengubah dokumen peraturan Indonesia menjadi triple RDF secara berbasis aturan."@id ;
+    dct:created "2026-12-13"^^xsd:date .
+
+# ------------------------------------------------------------------ peraturan
+odh:PeraturanPerundangUndangan a rdfs:Class ; rdfs:label "Peraturan Perundang-undangan"@id ;
+    rdfs:subClassOf schema:Legislation .
+odh:UndangUndangDasar a rdfs:Class ; rdfs:label "Undang-Undang Dasar"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:KetetapanMPR a rdfs:Class ; rdfs:label "Ketetapan MPR"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:UndangUndang a rdfs:Class ; rdfs:label "Undang-Undang"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:Perppu a rdfs:Class ; rdfs:label "Peraturan Pemerintah Pengganti Undang-Undang"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanPemerintah a rdfs:Class ; rdfs:label "Peraturan Pemerintah"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanPresiden a rdfs:Class ; rdfs:label "Peraturan Presiden"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanDaerah a rdfs:Class ; rdfs:label "Peraturan Daerah"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanDaerahProvinsi a rdfs:Class ; rdfs:label "Peraturan Daerah Provinsi"@id ; rdfs:subClassOf odh:PeraturanDaerah .
+odh:PeraturanDaerahKabupatenKota a rdfs:Class ; rdfs:label "Peraturan Daerah Kabupaten/Kota"@id ; rdfs:subClassOf odh:PeraturanDaerah .
+odh:PeraturanMA a rdfs:Class ; rdfs:label "Peraturan Mahkamah Agung"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanMenteri a rdfs:Class ; rdfs:label "Peraturan Menteri"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanKepalaDaerah a rdfs:Class ; rdfs:label "Peraturan Gubernur/Bupati/Wali Kota"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:KeputusanPresiden a rdfs:Class ; rdfs:label "Keputusan Presiden"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:InstruksiPresiden a rdfs:Class ; rdfs:label "Instruksi Presiden"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:KeputusanMenteri a rdfs:Class ; rdfs:label "Keputusan Menteri"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+odh:PeraturanLainnya a rdfs:Class ; rdfs:label "Peraturan lainnya"@id ; rdfs:subClassOf odh:PeraturanPerundangUndangan .
+
+# ------------------------------------------------------------------ unit dokumen
+odh:UnitPeraturan a rdfs:Class ; rdfs:label "Unit peraturan"@id ; rdfs:subClassOf schema:CreativeWork ;
+    rdfs:comment "Bagian dari dokumen peraturan: zona, unit struktur, unit penjelasan."@id .
+odh:UnitRujukan a rdfs:Class ; rdfs:label "Unit yang dirujuk dari peraturan di luar korpus"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# zona
+odh:Pembukaan a rdfs:Class ; rdfs:label "Pembukaan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:BatangTubuh a rdfs:Class ; rdfs:label "Batang Tubuh"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Penutup a rdfs:Class ; rdfs:label "Penutup"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Penjelasan a rdfs:Class ; rdfs:label "Penjelasan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Lampiran a rdfs:Class ; rdfs:label "Lampiran"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# pembukaan
+odh:FrasaPembuka a rdfs:Class ; rdfs:label "Frasa pembuka"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:JabatanPembentuk a rdfs:Class ; rdfs:label "Jabatan pembentuk"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Konsiderans a rdfs:Class ; rdfs:label "Konsiderans (Menimbang)"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:ButirKonsiderans a rdfs:Class ; rdfs:label "Butir konsiderans"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:DasarHukum a rdfs:Class ; rdfs:label "Dasar hukum (Mengingat)"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:ButirDasarHukum a rdfs:Class ; rdfs:label "Butir dasar hukum"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Persetujuan a rdfs:Class ; rdfs:label "Persetujuan bersama"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Memutuskan a rdfs:Class ; rdfs:label "Memutuskan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Menetapkan a rdfs:Class ; rdfs:label "Menetapkan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# batang tubuh
+odh:Buku a rdfs:Class ; rdfs:label "Buku"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Bab a rdfs:Class ; rdfs:label "Bab"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:BagianKhusus a rdfs:Class ; rdfs:label "Bagian bertajuk selain Bab"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Bagian a rdfs:Class ; rdfs:label "Bagian"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Paragraf a rdfs:Class ; rdfs:label "Paragraf"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Pasal a rdfs:Class ; rdfs:label "Pasal"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Ayat a rdfs:Class ; rdfs:label "Ayat"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Rincian a rdfs:Class ; rdfs:label "Rincian (huruf/angka)"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:KutipanPerubahan a rdfs:Class ; rdfs:label "Kutipan bunyi baru pada peraturan perubahan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# penutup
+odh:RumusanPenutup a rdfs:Class ; rdfs:label "Rumusan perintah pengundangan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:Autentikasi a rdfs:Class ; rdfs:label "Autentikasi salinan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# penjelasan
+odh:JudulPenjelasan a rdfs:Class ; rdfs:label "Judul penjelasan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:PenjelasanUmum a rdfs:Class ; rdfs:label "Penjelasan umum"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:PenjelasanPasalDemiPasal a rdfs:Class ; rdfs:label "Penjelasan pasal demi pasal"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:PenjelasanPasal a rdfs:Class ; rdfs:label "Penjelasan pasal"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:PenjelasanUnit a rdfs:Class ; rdfs:label "Penjelasan ayat/huruf/angka"@id ; rdfs:subClassOf odh:UnitPeraturan .
+odh:PenjelasanLain a rdfs:Class ; rdfs:label "Bagian lain penjelasan"@id ; rdfs:subClassOf odh:UnitPeraturan .
+
+# ------------------------------------------------------------------ peristiwa dan penempatan
+odh:Peristiwa a rdfs:Class ; rdfs:label "Peristiwa"@id ; rdfs:subClassOf schema:Event .
+odh:PeristiwaPenetapan a rdfs:Class ; rdfs:label "Penetapan/pengesahan"@id ; rdfs:subClassOf odh:Peristiwa .
+odh:PeristiwaPengundangan a rdfs:Class ; rdfs:label "Pengundangan"@id ; rdfs:subClassOf odh:Peristiwa .
+odh:PeristiwaMulaiBerlaku a rdfs:Class ; rdfs:label "Mulai berlaku"@id ; rdfs:subClassOf odh:Peristiwa .
+
+odh:Penempatan a rdfs:Class ; rdfs:label "Penempatan dalam lembaran/berita"@id .
+odh:LembaranNegara a rdfs:Class ; rdfs:label "Lembaran Negara"@id ; rdfs:subClassOf odh:Penempatan .
+odh:TambahanLembaranNegara a rdfs:Class ; rdfs:label "Tambahan Lembaran Negara"@id ; rdfs:subClassOf odh:Penempatan .
+odh:BeritaNegara a rdfs:Class ; rdfs:label "Berita Negara"@id ; rdfs:subClassOf odh:Penempatan .
+odh:LembaranDaerah a rdfs:Class ; rdfs:label "Lembaran Daerah"@id ; rdfs:subClassOf odh:Penempatan .
+odh:TambahanLembaranDaerah a rdfs:Class ; rdfs:label "Tambahan Lembaran Daerah"@id ; rdfs:subClassOf odh:Penempatan .
+odh:BeritaDaerah a rdfs:Class ; rdfs:label "Berita Daerah"@id ; rdfs:subClassOf odh:Penempatan .
+
+# ------------------------------------------------------------------ properti objek
+odh:bagianDari a rdf:Property ; rdfs:label "bagian dari"@id ; rdfs:subPropertyOf schema:isPartOf ;
+    rdfs:comment "Induk langsung sebuah unit (unit lain atau dokumen peraturan)."@id ;
+    rdfs:domain odh:UnitPeraturan .
+odh:termasukPeraturan a rdf:Property ; rdfs:label "termasuk peraturan"@id ; rdfs:subPropertyOf schema:isPartOf ;
+    rdfs:comment "Dokumen peraturan tempat unit itu berada."@id ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range odh:PeraturanPerundangUndangan .
+odh:merujuk a rdf:Property ; rdfs:label "merujuk unit"@id ; rdfs:subPropertyOf schema:citation ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range odh:UnitPeraturan .
+odh:merujukPeraturan a rdf:Property ; rdfs:label "merujuk peraturan"@id ; rdfs:subPropertyOf schema:citation ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range odh:PeraturanPerundangUndangan .
+odh:berdasarkan a rdf:Property ; rdfs:label "berdasarkan (dasar hukum)"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:PeraturanPerundangUndangan .
+odh:mencabut a rdf:Property ; rdfs:label "mencabut"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:PeraturanPerundangUndangan .
+odh:mengubah a rdf:Property ; rdfs:label "mengubah"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:PeraturanPerundangUndangan .
+odh:ketentuanPencabutan a rdf:Property ; rdfs:label "unit yang memuat pencabutan"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:UnitPeraturan .
+odh:ketentuanPerubahan a rdf:Property ; rdfs:label "unit yang memuat perubahan"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:UnitPeraturan .
+odh:menjelaskan a rdf:Property ; rdfs:label "menjelaskan"@id ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range odh:UnitPeraturan .
+odh:memilikiPeristiwa a rdf:Property ; rdfs:label "memiliki peristiwa"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:Peristiwa .
+odh:ditempatkanDalam a rdf:Property ; rdfs:label "ditempatkan dalam"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range odh:Penempatan .
+odh:bersumberDari a rdf:Property ; rdfs:label "bersumber dari unit"@id ;
+    rdfs:comment "Unit tempat sebuah peristiwa dinyatakan."@id ;
+    rdfs:domain odh:Peristiwa ; rdfs:range odh:UnitPeraturan .
+
+# ------------------------------------------------------------------ properti data
+odh:judul a rdf:Property ; rdfs:label "judul peraturan"@id ; rdfs:subPropertyOf schema:name ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range rdf:langString .
+odh:tentang a rdf:Property ; rdfs:label "tentang"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range rdf:langString .
+odh:tahun a rdf:Property ; rdfs:label "tahun"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range xsd:integer .
+odh:nomor a rdf:Property ; rdfs:label "nomor"@id ; rdfs:range xsd:string .
+odh:idSumber a rdf:Property ; rdfs:label "id berkas sumber"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range xsd:string .
+odh:diLuarKorpus a rdf:Property ; rdfs:label "di luar korpus"@id ; rdfs:range xsd:boolean .
+odh:nomorRegister a rdf:Property ; rdfs:label "nomor register"@id ;
+    rdfs:domain odh:PeraturanPerundangUndangan ; rdfs:range xsd:string .
+
+odh:urutan a rdf:Property ; rdfs:label "urutan"@id ; rdfs:domain odh:UnitPeraturan ; rdfs:range xsd:integer .
+odh:judulUnit a rdf:Property ; rdfs:label "judul unit"@id ; rdfs:domain odh:UnitPeraturan ; rdfs:range rdf:langString .
+odh:teks a rdf:Property ; rdfs:label "teks"@id ; rdfs:subPropertyOf schema:text ;
+    rdfs:range rdf:langString .
+odh:teksPenutup a rdf:Property ; rdfs:label "teks penutup sesudah rincian"@id ; rdfs:subPropertyOf schema:text ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range rdf:langString .
+odh:dikutip a rdf:Property ; rdfs:label "bagian dari kutipan perubahan"@id ; rdfs:domain odh:UnitPeraturan ; rdfs:range xsd:boolean .
+odh:halamanSumber a rdf:Property ; rdfs:label "halaman sumber"@id ; rdfs:domain odh:UnitPeraturan ; rdfs:range xsd:integer .
+odh:teksRujukan a rdf:Property ; rdfs:label "teks rujukan yang tidak terselesaikan"@id ;
+    rdfs:domain odh:UnitPeraturan ; rdfs:range xsd:string .
+
+odh:tanggal a rdf:Property ; rdfs:label "tanggal"@id ; rdfs:subPropertyOf schema:startDate ;
+    rdfs:domain odh:Peristiwa ; rdfs:range xsd:date .
+odh:tempat a rdf:Property ; rdfs:label "tempat"@id ; rdfs:domain odh:Peristiwa ; rdfs:range xsd:string .
+odh:jabatanPejabat a rdf:Property ; rdfs:label "jabatan pejabat"@id ; rdfs:domain odh:Peristiwa ; rdfs:range xsd:string .
+odh:namaPejabat a rdf:Property ; rdfs:label "nama pejabat"@id ; rdfs:domain odh:Peristiwa ; rdfs:range xsd:string .
+odh:caraMulaiBerlaku a rdf:Property ; rdfs:label "cara mulai berlaku"@id ;
+    rdfs:domain odh:PeristiwaMulaiBerlaku ; rdfs:range rdf:langString .
+odh:tahunPenempatan a rdf:Property ; rdfs:label "tahun penempatan"@id ; rdfs:domain odh:Penempatan ; rdfs:range xsd:integer .
+odh:nomorPenempatan a rdf:Property ; rdfs:label "nomor penempatan"@id ; rdfs:domain odh:Penempatan ; rdfs:range xsd:string .

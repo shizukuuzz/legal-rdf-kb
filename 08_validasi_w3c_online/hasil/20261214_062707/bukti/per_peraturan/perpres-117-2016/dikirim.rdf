@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">12.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Badan Nasional Penanggulangan Terorisme; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 5</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Susunan keanggotaan Komite TPPU terdiri atas:
+Ketua : Menteri Koordinator Bidang Politik, Hukum, dan Keamanan;
+Wakil Ketua : Menteri Koordinator Bidang Perekonomian;
+Sekretaris : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;
+Anggota :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Perdagangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-23">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">23.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Penindakan dan Pembinaan Kemampuan, Badan Nasional Penanggulangan Terorisme;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">8.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Bea dan Cukai, Kementerian Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPresiden"/>
+    <rdfs:label xml:lang="id">Peraturan Presiden Nomor 117 Tahun 2016</rdfs:label>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-8-2010"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:idSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PERPRES_117_Tahun_2016</odh:idSumber>
+    <odh:judul xml:lang="id">PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 117 TAHUN 2016 TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG</odh:judul>
+    <odh:ketentuanPerubahan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/mulai-berlaku"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/penetapan"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/pengundangan"/>
+    <odh:mengubah rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">117</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</odh:tahun>
+    <odh:tentang xml:lang="id">PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG</odh:tentang>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Bidang Koordinasi Hukum dan Hak Asasi Manusia, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/frasa-pembuka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">DENGAN RAHMAT TUHAN YANG MAHA ESA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">10.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Kepolisian Negara Republik Indonesia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">7.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:teks xml:lang="id">Gubernur Bank Indonesia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Gubernur Bank Indonesia Bidang Sistem Pembayaran dan Pengelolaan Uang Rupiah, Bank Indonesia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-18">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">18.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:teks xml:lang="id">Jaksa Agung Muda Tindak Pidana Umum, Kejaksaan Agung;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">9.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Pajak, Kementerian Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">12.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Kerja Sama Multilateral, Kementerian Luar Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">11.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:teks xml:lang="id">Sekretaris Jenderal, Kementerian Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012/pasal-8"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Hukum dan Hak Asasi Manusia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/penutup/rumusan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:teks xml:lang="id">Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/mulai-berlaku">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-ii"/>
+    <odh:caraMulaiBerlaku xml:lang="id">pada tanggal diundangkan</odh:caraMulaiBerlaku>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2016-12-30</odh:tanggal>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Bidang Pengawasan, Kementerian Koperasi, dan Usaha Kecil dan Menengah;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 8</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Dalam melaksanakan tugas dan fungsinya, Komite TPPU dibantu oleh Tim Pelaksana dengan susunan keanggotaan sebagai berikut:
+Ketua : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;
+Wakil Ketua : Deputi Bidang Koordinasi Keamanan dan Ketertiban Masyarakat, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;
+Anggota :</odh:teks>
+    <odh:teksPenutup xml:lang="id">dan</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">9.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Jaksa Agung;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">11.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Badan Intelijen Negara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-20">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">20.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Badan Reserse Kriminal, Kepolisian Negara Republik Indonesia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-8-2010"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 8 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia</odh:teks>
+    <odh:teksPenutup xml:lang="id">Tahun 2010 Nomor 122, Tambahan Lembaran Negara Republik Indonesia Nomor 5164);</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012/pasal-5"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 5 diubah sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-14">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">14.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Administrasi Hukum Umum, Kementerian Hukum dan Hak Asasi Manusia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Bidang Pembiayaan, Kementerian Koperasi dan Usaha Kecil dan Menengah;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/pengundangan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan"/>
+    <rdfs:label xml:lang="id">Diundangkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YASONNA H. LAOLY</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2016-12-30</odh:tanggal>
+    <odh:teks xml:lang="id">Diundangkan di Jakarta
+pada tanggal 30 Desember 2016
+MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,
+ttd
+YASONNA H. LAOLY</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-19">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">19.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19</odh:nomor>
+    <odh:teks xml:lang="id">Jaksa Agung Muda Tindak Pidana Khusus, Kejaksaan Agung;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/jabatan-pembentuk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">PRESIDEN REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">7.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Eksekutif Pengawas Perbankan, Otoritas Jasa Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 4</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bahwa untuk meningkatkan efektivitas koordinasi antarlembaga dalam pencegahan dan pemberantasan tindak pidana pencucian uang, perlu memperluas keanggotaan Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Badan Pengawas Perdagangan Berjangka Komoditi, Kementerian Perdagangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-16">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">16.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Politik dan Pemerintahan Umum, Kementerian Dalam Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-a"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:teks xml:lang="id">Beberapa ketentuan dalam Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21), diubah sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-21">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">21.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Densus 88 Anti Teror, Kepolisian Negara Republik Indonesia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/penetapan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan"/>
+    <rdfs:label xml:lang="id">Ditetapkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PRESIDEN REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JOKO WIDODO</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2016-12-30</odh:tanggal>
+    <odh:teks xml:lang="id">Ditetapkan di Jakarta
+pada tanggal 30 Desember 2016
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+JOKO WIDODO</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Bidang Koordinasi Kerja Sama Ekonomi Internasional, Kementerian Koordinator Bidang Perekonomian;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Luar Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Dalam Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-8-2010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 8 Tahun 2010</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">13.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:teks xml:lang="id">Kepala Badan Narkotika Nasional.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">8.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Ketua Dewan Komisioner Otoritas Jasa Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-22">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">22.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22</odh:nomor>
+    <odh:teks xml:lang="id">Deputi III Bidang Kontra Intelijen, Badan Intelijen Negara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-24">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">24.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24</odh:nomor>
+    <odh:teks xml:lang="id">Deputi Bidang Pemberantasan, Badan Narkotika Nasional.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">15.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Imigrasi, Kementerian Hukum dan Hak Asasi Manusia;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/menetapkan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan"/>
+    <rdfs:label xml:lang="id">Menetapkan:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-6-2012"/>
+    <odh:teks xml:lang="id">PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans"/>
+    <rdfs:label xml:lang="id">Menimbang:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-17">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">17.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Kependudukan dan Pencatatan Sipil, Kementerian Dalam Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">13.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Hukum dan Perjanjian Internasional, Kementerian Luar Negeri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar"/>
+    <rdfs:label xml:lang="id">Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1945</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">10.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:teks xml:lang="id">Direktur Jenderal Kekayaan Negara, Kementerian Keuangan;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum"/>
+    <rdfs:label xml:lang="id">Mengingat:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Menteri Koperasi dan Usaha Kecil dan Menengah;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/penutup">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">ayat (1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-4"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/memutuskan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan"/>
+    <rdfs:label xml:lang="id">MEMUTUSKAN:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:teks xml:lang="id">MEMUTUSKAN:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perpres-117-2016"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+</rdf:RDF>

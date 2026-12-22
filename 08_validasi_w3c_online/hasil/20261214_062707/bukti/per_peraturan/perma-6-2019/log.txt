@@ -1,0 +1,33 @@
+Bukti validasi W3C RDF Validator untuk: perma-6-2019
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\perma-6-2019.ttl
+Triple Turtle      : 1629  | triple RDF/XML dibaca ulang rdflib: 1629
+Jumlah kiriman     : 2 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:29:22
+  HTTP                   : 200 (percobaan ke-1, 1.9 detik)
+  ukuran RDF/XML         : 108.1 KB
+  triple dikirim (rdflib): 998
+  triple menurut W3C     : 998
+  dokumen dikembalikan W3C dibaca ulang: 998 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : d3251b33c2d50334e7ae446507ace84da35101a1272932bb1bdcf557270246df
+
+Bagian 2:
+  waktu respons disimpan : 2026-12-14 06:29:29
+  HTTP                   : 200 (percobaan ke-1, 1.6 detik)
+  ukuran RDF/XML         : 70.0 KB
+  triple dikirim (rdflib): 631
+  triple menurut W3C     : 631
+  dokumen dikembalikan W3C dibaca ulang: 631 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 35121b52f9c06b81bae938e72b92a0c89a09aa50bd70e6e6328f9a0db2334cb6
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 1629 triple; Turtle asal: 1629 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

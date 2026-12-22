@@ -1,0 +1,979 @@
+{
+ "id": "PERPRES_117_Tahun_2016",
+ "meta": {
+  "id": "PERPRES_117_Tahun_2016",
+  "jenis": "PERPRES",
+  "nomor": "117",
+  "tahun": "2016",
+  "jumlah_halaman": "6",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 117 TAHUN 2016 TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG",
+ "identitas": {
+  "kode": "perpres",
+  "kelas": "PeraturanPresiden",
+  "daerah": null,
+  "nomor": "117",
+  "tahun": 2016,
+  "tentang": "PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk meningkatkan efektivitas koordinasi antarlembaga dalam pencegahan dan pemberantasan tindak pidana pencucian uang, perlu memperluas keanggotaan Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 8 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia"
+      ],
+      "teks_penutup": [
+       "Tahun 2010 Nomor 122, Tambahan Lembaran Negara Republik Indonesia Nomor 5164);"
+      ],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/memutuskan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/menetapkan",
+    "urutan": 6
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Beberapa ketentuan dalam Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21), diubah sebagai berikut:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 5 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "5",
+          "label": "Pasal 5",
+          "judul": null,
+          "teks": [
+           "Susunan keanggotaan Komite TPPU terdiri atas:",
+           "Ketua : Menteri Koordinator Bidang Politik, Hukum, dan Keamanan;",
+           "Wakil Ketua : Menteri Koordinator Bidang Perekonomian;",
+           "Sekretaris : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;",
+           "Anggota :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "1",
+            "label": "1.",
+            "judul": null,
+            "teks": [
+             "Menteri Luar Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "2",
+            "label": "2.",
+            "judul": null,
+            "teks": [
+             "Menteri Dalam Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "3",
+            "label": "3.",
+            "judul": null,
+            "teks": [
+             "Menteri Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "4",
+            "label": "4.",
+            "judul": null,
+            "teks": [
+             "Menteri Hukum dan Hak Asasi Manusia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "5",
+            "label": "5.",
+            "judul": null,
+            "teks": [
+             "Menteri Perdagangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "6",
+            "label": "6.",
+            "judul": null,
+            "teks": [
+             "Menteri Koperasi dan Usaha Kecil dan Menengah;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "7",
+            "label": "7.",
+            "judul": null,
+            "teks": [
+             "Gubernur Bank Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "8",
+            "label": "8.",
+            "judul": null,
+            "teks": [
+             "Ketua Dewan Komisioner Otoritas Jasa Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "9",
+            "label": "9.",
+            "judul": null,
+            "teks": [
+             "Jaksa Agung;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-9",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "10",
+            "label": "10.",
+            "judul": null,
+            "teks": [
+             "Kepala Kepolisian Negara Republik Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-10",
+            "urutan": 10
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "11",
+            "label": "11.",
+            "judul": null,
+            "teks": [
+             "Kepala Badan Intelijen Negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-11",
+            "urutan": 11
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "12",
+            "label": "12.",
+            "judul": null,
+            "teks": [
+             "Kepala Badan Nasional Penanggulangan Terorisme; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-12",
+            "urutan": 12
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "13",
+            "label": "13.",
+            "judul": null,
+            "teks": [
+             "Kepala Badan Narkotika Nasional."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-13",
+            "urutan": 13
+           }
+          ],
+          "dikutip": true,
+          "halaman": 2,
+          "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "8",
+          "label": "Pasal 8",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugas dan fungsinya, Komite TPPU dibantu oleh Tim Pelaksana dengan susunan keanggotaan sebagai berikut:",
+           "Ketua : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;",
+           "Wakil Ketua : Deputi Bidang Koordinasi Keamanan dan Ketertiban Masyarakat, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;",
+           "Anggota :"
+          ],
+          "teks_penutup": [
+           "dan"
+          ],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "1",
+            "label": "1.",
+            "judul": null,
+            "teks": [
+             "Deputi Bidang Koordinasi Hukum dan Hak Asasi Manusia, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "2",
+            "label": "2.",
+            "judul": null,
+            "teks": [
+             "Deputi Bidang Koordinasi Kerja Sama Ekonomi Internasional, Kementerian Koordinator Bidang Perekonomian;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "3",
+            "label": "3.",
+            "judul": null,
+            "teks": [
+             "Deputi Gubernur Bank Indonesia Bidang Sistem Pembayaran dan Pengelolaan Uang Rupiah, Bank Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "4",
+            "label": "4.",
+            "judul": null,
+            "teks": [
+             "Kepala Badan Pengawas Perdagangan Berjangka Komoditi, Kementerian Perdagangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "5",
+            "label": "5.",
+            "judul": null,
+            "teks": [
+             "Deputi Bidang Pembiayaan, Kementerian Koperasi dan Usaha Kecil dan Menengah;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "6",
+            "label": "6.",
+            "judul": null,
+            "teks": [
+             "Deputi Bidang Pengawasan, Kementerian Koperasi, dan Usaha Kecil dan Menengah;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "7",
+            "label": "7.",
+            "judul": null,
+            "teks": [
+             "Kepala Eksekutif Pengawas Perbankan, Otoritas Jasa Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "8",
+            "label": "8.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Bea dan Cukai, Kementerian Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "9",
+            "label": "9.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Pajak, Kementerian Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-9",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "10",
+            "label": "10.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Kekayaan Negara, Kementerian Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-10",
+            "urutan": 10
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "11",
+            "label": "11.",
+            "judul": null,
+            "teks": [
+             "Sekretaris Jenderal, Kementerian Keuangan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-11",
+            "urutan": 11
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "12",
+            "label": "12.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Kerja Sama Multilateral, Kementerian Luar Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-12",
+            "urutan": 12
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "13",
+            "label": "13.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Hukum dan Perjanjian Internasional, Kementerian Luar Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-13",
+            "urutan": 13
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "14",
+            "label": "14.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Administrasi Hukum Umum, Kementerian Hukum dan Hak Asasi Manusia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-14",
+            "urutan": 14
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "15",
+            "label": "15.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Imigrasi, Kementerian Hukum dan Hak Asasi Manusia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-15",
+            "urutan": 15
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "16",
+            "label": "16.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Politik dan Pemerintahan Umum, Kementerian Dalam Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-16",
+            "urutan": 16
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "17",
+            "label": "17.",
+            "judul": null,
+            "teks": [
+             "Direktur Jenderal Kependudukan dan Pencatatan Sipil, Kementerian Dalam Negeri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-17",
+            "urutan": 17
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "18",
+            "label": "18.",
+            "judul": null,
+            "teks": [
+             "Jaksa Agung Muda Tindak Pidana Umum, Kejaksaan Agung;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-18",
+            "urutan": 18
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "19",
+            "label": "19.",
+            "judul": null,
+            "teks": [
+             "Jaksa Agung Muda Tindak Pidana Khusus, Kejaksaan Agung;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-19",
+            "urutan": 19
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "20",
+            "label": "20.",
+            "judul": null,
+            "teks": [
+             "Kepala Badan Reserse Kriminal, Kepolisian Negara Republik Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-20",
+            "urutan": 20
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "21",
+            "label": "21.",
+            "judul": null,
+            "teks": [
+             "Kepala Densus 88 Anti Teror, Kepolisian Negara Republik Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-21",
+            "urutan": 21
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "22",
+            "label": "22.",
+            "judul": null,
+            "teks": [
+             "Deputi III Bidang Kontra Intelijen, Badan Intelijen Negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-22",
+            "urutan": 22
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "23",
+            "label": "23.",
+            "judul": null,
+            "teks": [
+             "Deputi Penindakan dan Pembinaan Kemampuan, Badan Nasional Penanggulangan Terorisme;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-23",
+            "urutan": 23
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "24",
+            "label": "24.",
+            "judul": null,
+            "teks": [
+             "Deputi Bidang Pemberantasan, Badan Narkotika Nasional."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-24",
+            "urutan": 24
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [
+     "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 6,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 6,
+    "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 6,
+  "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016/penutup",
+  "urutan": 3
+ },
+ "penjelasan": null,
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 30 Desember 2016",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd",
+    "JOKO WIDODO"
+   ],
+   "halaman": 6,
+   "tempat": "Jakarta",
+   "tanggal": "2016-12-30",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "JOKO WIDODO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 30 Desember 2016",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,",
+    "ttd",
+    "YASONNA H. LAOLY"
+   ],
+   "halaman": 6,
+   "tempat": "Jakarta",
+   "tanggal": "2016-12-30",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "YASONNA H. LAOLY"
+  }
+ ],
+ "penempatan": [],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 40,
+  "penutup": 124,
+  "penjelasan": null,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2016-12-30",
+ "ragam_lama_aktif": false,
+ "slug": "perpres-117-2016",
+ "iri": "http://www.semanticweb.org/odh/data/perpres-117-2016",
+ "catatan": []
+}

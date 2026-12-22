@@ -1,0 +1,21 @@
+dokumen,iri,kelas,nomor,tahun,buku,bab,bagian,paragraf,pasal,ayat,rincian,kutipan_perubahan,unit_dalam_kutipan,butir_menimbang,butir_mengingat,penjelasan_pasal,penjelasan_pasal_tak_terkait,peristiwa,penempatan,rujukan_unit,rujukan_dalam,rujukan_antar,rujukan_luar,rujukan_tak_terselesaikan,triple,catatan
+PERDAKAB-BUTONUTARA_6_Tahun_2016,http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016,PeraturanDaerahKabupatenKota,6,2016,0,8,0,0,17,16,71,0,0,1,4,17,0,2,1,18,9,0,2,7,1374,
+PERDAKAB-BUTONUTARA_6_Tahun_2022,http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022,PeraturanDaerahKabupatenKota,6,2022,0,0,0,0,2,0,3,3,59,4,5,0,0,2,1,9,3,5,1,0,889,
+PERMA_4_Tahun_2012,http://www.semanticweb.org/odh/data/perma-4-2012,PeraturanMA,4,2012,0,9,0,0,14,33,15,0,0,3,6,0,0,1,0,21,8,0,13,0,846,
+PERMA_6_Tahun_2019,http://www.semanticweb.org/odh/data/perma-6-2019,PeraturanMA,6,2019,0,12,3,0,19,51,65,0,0,4,13,0,0,2,1,38,27,0,11,0,1629,
+PERPRES_117_Tahun_2016,http://www.semanticweb.org/odh/data/perpres-117-2016,PeraturanPresiden,117,2016,0,0,0,0,2,0,2,2,41,2,3,0,0,2,0,4,3,0,1,0,564,
+PP_35_Tahun_2020,http://www.semanticweb.org/odh/data/pp-35-2020,PeraturanPemerintah,35,2020,0,0,0,0,2,0,18,13,293,1,4,42,0,2,0,166,155,2,8,1,3295,
+UU_13_Tahun_2006,http://www.semanticweb.org/odh/data/uu-13-2006,UndangUndang,13,2006,0,7,7,0,46,57,64,0,0,4,2,46,0,2,2,77,52,0,25,0,2485,
+UU_15_Tahun_2006,http://www.semanticweb.org/odh/data/uu-15-2006,UndangUndang,15,2006,0,11,14,0,40,84,74,0,0,4,1,40,0,2,2,81,70,0,9,2,2940,
+UU_16_Tahun_1997,http://www.semanticweb.org/odh/data/uu-16-1997,UndangUndang,16,1997,0,12,8,0,42,42,67,0,0,4,1,43,1,2,2,38,34,0,2,2,2347,IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2 | penjelasan Pasal 14 tidak menemukan Pasal di batang tubuh
+UU_20_Tahun_2003,http://www.semanticweb.org/odh/data/uu-20-2003,UndangUndang,20,2003,0,22,27,0,77,203,90,0,0,5,1,77,0,2,0,144,139,0,3,2,5251,IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-20-2003/penjelasan/umum/rincian-1-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-20-2003/penjelasan/umum/rincian-2-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-20-2003/penjelasan/umum/rincian-3-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-20-2003/penjelasan/umum/rincian-4-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-20-2003/penjelasan/umum/rincian-5-2
+UU_22_Tahun_1961,http://www.semanticweb.org/odh/data/uu-22-1961,UndangUndang,22,1961,0,10,0,0,37,80,40,0,0,2,3,37,0,2,2,35,34,0,0,1,2188,
+UU_2_Tahun_1989,http://www.semanticweb.org/odh/data/uu-2-1989,UndangUndang,2,1989,0,20,4,0,59,105,62,0,0,5,1,59,0,2,2,49,44,0,3,2,3581,
+UU_31_Tahun_2014,http://www.semanticweb.org/odh/data/uu-31-2014,UndangUndang,31,2014,0,0,0,0,2,0,39,27,302,4,3,34,0,2,0,139,51,79,6,3,3533,
+UU_32_Tahun_1964,http://www.semanticweb.org/odh/data/uu-32-1964,UndangUndang,32,1964,0,11,0,0,34,73,53,0,0,3,2,30,0,2,0,72,70,0,1,1,1905,IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-32-1964/pasal-1/rincian-b-2 | IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-32-1964/penjelasan/umum-2
+UU_39_Tahun_2008,http://www.semanticweb.org/odh/data/uu-39-2008,UndangUndang,39,2008,0,9,10,0,28,27,64,0,0,4,1,28,0,2,2,43,36,0,7,0,1752,
+UU_5_Tahun_1973,http://www.semanticweb.org/odh/data/uu-5-1973,UndangUndang,5,1973,0,10,0,0,22,27,26,0,0,3,3,22,1,2,0,33,14,0,8,11,1323,penjelasan Pasal 15 tidak menemukan Pasal di batang tubuh
+UU_61_Tahun_2024,http://www.semanticweb.org/odh/data/uu-61-2024,UndangUndang,61,2024,0,0,0,0,2,0,9,5,22,4,2,6,0,2,2,32,9,17,6,0,585,
+UU_6_Tahun_1999,http://www.semanticweb.org/odh/data/uu-6-1999,UndangUndang,6,1999,0,0,0,0,2,0,0,0,0,4,2,2,0,2,2,8,3,0,5,0,277,
+UU_9_Tahun_2006,http://www.semanticweb.org/odh/data/uu-9-2006,UndangUndang,9,2006,0,8,17,0,46,66,79,0,0,4,1,46,0,2,2,43,38,0,4,1,2829,
+UU_9_Tahun_2011,http://www.semanticweb.org/odh/data/uu-9-2011,UndangUndang,9,2011,0,0,0,0,2,0,14,11,188,3,1,21,0,2,2,48,19,21,4,4,2134,

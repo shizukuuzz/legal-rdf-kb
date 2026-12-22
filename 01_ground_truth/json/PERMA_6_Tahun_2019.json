@@ -1,0 +1,2218 @@
+{
+  "id": "PERMA_6_Tahun_2019",
+  "jenis": "PERMA",
+  "nomor": "6",
+  "tahun": 2019,
+  "judul": "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 6 TAHUN 2019 TENTANG PERINTAH PENANGGUHAN SEMENTARA",
+  "id_judul": "PERMA_6_Tahun_2019/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/14",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          14,
+          24
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/25",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          25,
+          25
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/26",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan, Mahkamah Agung telah mengeluarkan Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara;",
+        "rentang_sumber": [
+          26,
+          77
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/78",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa dengan berlakunya Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual maka Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara tidak sesuai lagi dengan perkembangan dan kebutuhan hukum;",
+        "rentang_sumber": [
+          78,
+          124
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/125",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa untuk kelancaran penyelesaian permohonan perintah penangguhan sementara sebagaimana dimaksud dalam huruf b, Mahkamah Agung perlu mengatur kembali",
+        "rentang_sumber": [
+          125,
+          143
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/144",
+        "jenis": "menimbang",
+        "teks": "syarat dan tata cara permohonan, tata cara pemeriksaan serta penerbitan perintah penangguhan sementara;",
+        "rentang_sumber": [
+          144,
+          156
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/157",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Mahkamah Agung tentang Perintah Penangguhan Sementara;",
+        "rentang_sumber": [
+          157,
+          179
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/180",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          180,
+          180
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/181",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 3 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);",
+        "rentang_sumber": [
+          181,
+          243
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/244",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3327) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5077);",
+        "rentang_sumber": [
+          244,
+          306
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/307",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia (Agreement Establishing the World Trade Organization), yang mencakup Persetujuan TRIPs (Agreement on Trade Related Aspects of Intellectual Property Rights) Lembaran Negara Republik Indonesia Tahun 1994 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3564);",
+        "rentang_sumber": [
+          307,
+          353
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/354",
+        "jenis": "mengingat",
+        "label": "4.",
+        "teks": "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4661);",
+        "rentang_sumber": [
+          354,
+          410
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/411",
+        "jenis": "mengingat",
+        "label": "5.",
+        "teks": "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);",
+        "rentang_sumber": [
+          411,
+          435
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/436",
+        "jenis": "mengingat",
+        "label": "6.",
+        "teks": "Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor 4045);",
+        "rentang_sumber": [
+          436,
+          459
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/460",
+        "jenis": "mengingat",
+        "label": "7.",
+        "teks": "Undang-Undang Nomor 32 Tahun 2000 tentang Tata Letak Sirkuit Terpadu (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 4046);",
+        "rentang_sumber": [
+          460,
+          485
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/486",
+        "jenis": "mengingat",
+        "label": "8.",
+        "teks": "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);",
+        "rentang_sumber": [
+          486,
+          509
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/510",
+        "jenis": "mengingat",
+        "label": "9.",
+        "teks": "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599);",
+        "rentang_sumber": [
+          510,
+          533
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/534",
+        "jenis": "mengingat",
+        "label": "10.",
+        "teks": "Undang-Undang Nomor 13 Tahun 2016 tentang Paten (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5922);",
+        "rentang_sumber": [
+          534,
+          556
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/557",
+        "jenis": "mengingat",
+        "label": "11.",
+        "teks": "Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis (Lembaran Negara Republik Indonesia",
+        "rentang_sumber": [
+          557,
+          571
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/572",
+        "jenis": "mengingat",
+        "teks": "Tahun 2016 Nomor 252, Tambahan Lembaran Negara Republik Indonesia Nomor 5953);",
+        "rentang_sumber": [
+          572,
+          582
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/583",
+        "jenis": "mengingat",
+        "label": "12.",
+        "teks": "Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 6059);",
+        "rentang_sumber": [
+          583,
+          621
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/622",
+        "jenis": "mengingat",
+        "label": "13.",
+        "teks": "Peraturan Mahkamah Agung Nomor 1 Tahun 2019 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik (Berita Negara Republik Indonesia Tahun 2019 Nomor 894);",
+        "rentang_sumber": [
+          622,
+          646
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/647",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          647,
+          647
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/648",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN MAHKAMAH AGUNG TENTANG PERINTAH PENANGGUHAN SEMENTARA.",
+        "rentang_sumber": [
+          648,
+          655
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3043",
+        "jenis": "pejabat",
+        "teks": "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA, TTD MUHAMMAD HATTA ALI",
+        "rentang_sumber": [
+          3043,
+          3051
+        ]
+      },
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3060",
+        "jenis": "pejabat",
+        "teks": "DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, TTD WIDODO EKATJAHJANA",
+        "rentang_sumber": [
+          3060,
+          3074
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/656",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        656,
+        659
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/660",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Peraturan Mahkamah Agung ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            660,
+            669
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/670",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Hak Kekayaan Intelektual yang selanjutnya disingkat HKI adalah hak eksklusif yang diberikan oleh negara berdasarkan peraturan perundang-undangan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                670,
+                687
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/688",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan Landas Kontinen yang di dalamnya berlaku Undang-Undang Kepabeanan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                688,
+                720
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/721",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Kawasan Pabean adalah kawasan dengan batas-batas tertentu di pelabuhan laut, bandar udara atau tempat lain yang ditetapkan untuk lalu lintas barang yang sepenuhnya berada di bawah pengawasan Direktorat Jenderal Bea dan Cukai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                721,
+                753
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/754",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Impor adalah kegiatan memasukkan barang ke dalam Daerah Pabean.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                754,
+                763
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/764",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Ekspor adalah kegiatan mengeluarkan barang dari Daerah Pabean.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                764,
+                772
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/773",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Penegahan Barang yang selanjutnya disebut Penegahan adalah tindakan administratif oleh Pejabat Bea dan Cukai untuk menunda pengeluaran, pemuatan dan pengangkutan barang Impor atau Ekspor sampai dipenuhinya kewajiban pabean.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                773,
+                801
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/802",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Penangguhan Sementara adalah penundaan untuk sementara waktu terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari hasil pelanggaran HKI.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                802,
+                827
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/828",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Pemilik atau Pemegang HKI adalah pemilik atau pemegang HKI yang dilindungi di Indonesia berdasarkan peraturan perundang-undangan di bidang HKI.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                828,
+                847
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/848",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                848,
+                862
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/863",
+              "jenis": "rincian",
+              "label": "10.",
+              "teks": "Hakim adalah hakim niaga yang melakukan pemeriksaan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                863,
+                870
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/871",
+              "jenis": "rincian",
+              "label": "11.",
+              "teks": "Permohonan adalah permintaan kepada Pengadilan untuk menerbitkan Penetapan Perintah Penangguhan Sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                871,
+                882
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/883",
+              "jenis": "rincian",
+              "label": "12.",
+              "teks": "Pemohon adalah Pemilik atau Pemegang HKI yang mengajukan Permohonan Perintah Penangguhan Sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                883,
+                895
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/896",
+              "jenis": "rincian",
+              "label": "13.",
+              "teks": "Termohon adalah orang yang menguasai barang Impor atau Ekspor yang dimintakan Permohonan Perintah Penangguhan Sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                896,
+                911
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/912",
+              "jenis": "rincian",
+              "label": "14.",
+              "teks": "Perintah Penangguhan Sementara adalah perintah tertulis dari Hakim dalam bentuk penetapan yang memerintahkan Pejabat Bea dan Cukai untuk menangguhkan sementara waktu pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang berdasarkan bukti yang cukup diduga merupakan atau berasal dari hasil pelanggaran HKI.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                912,
+                954
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/955",
+              "jenis": "rincian",
+              "label": "15.",
+              "teks": "Perintah Penangguhan Sementara Karena Jabatan adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang berasal dari Penegahan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                955,
+                974
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/975",
+              "jenis": "rincian",
+              "label": "16.",
+              "teks": "Perintah Penangguhan Sementara Yudisial adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang bukan berasal dari Penegahan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                975,
+                994
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/995",
+              "jenis": "rincian",
+              "label": "17.",
+              "teks": "Jaminan Biaya Operasional adalah jaminan pembayaran sebesar Rp100.000.000,00 (seratus juta rupiah) dalam bentuk jaminan bank atau jaminan dari perusahaan asuransi yang digunakan untuk membayar biaya pemeriksaan, biaya pembongkaran, biaya penimbunan, biaya pengangkutan (handling cost), biaya sewa container dan/atau biaya lain yang berkaitan dengan kegiatan operasional yang timbul akibat adanya Penegahan dan/atau Penangguhan Sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                995,
+                1048
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1049",
+              "jenis": "rincian",
+              "label": "18.",
+              "teks": "Jaminan atas Barang adalah jaminan pembayaran sejumlah uang sebesar nilai harga barang yang menjadi objek Penangguhan Sementara dalam bentuk bank garansi untuk membayar kerugian yang timbul akibat Penangguhan Sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1049,
+                1078
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1079",
+              "jenis": "rincian",
+              "label": "19.",
+              "teks": "Panjar Biaya Perkara adalah biaya yang harus dibayar oleh Pemohon sesuai dengan Keputusan Ketua Pengadilan setempat tentang Panjar Biaya Perkara untuk membayar biaya proses berperkara dan pemeriksaan fisik barang.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1079,
+                1108
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1109",
+              "jenis": "rincian",
+              "label": "20.",
+              "teks": "Eksaminer adalah orang yang memahami dan berkompeten mengenai keaslian dari barang, nama dagang, tampilan produk, kemasan, rute distribusi dan pemasaran serta jumlah produk yang dipasarkan dalam suatu wilayah berupa merek dan indikasi geografis, hak cipta, paten, desain industri, varietas tanaman dan desain tata letak sirkuit terpadu yang ditunjuk oleh Pemilik atau Pemegang HKI.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1109,
+                1162
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1163",
+              "jenis": "rincian",
+              "label": "21.",
+              "teks": "Sistem Aplikasi Penangguhan Sementara adalah sistem pendaftaran Permohonan Penangguhan Sementara melalui daring (online) yang terkoneksi dengan Sistem Aplikasi Direktorat Jenderal Bea dan Cukai dengan portal khusus.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1163,
+                1189
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1190",
+              "jenis": "rincian",
+              "label": "22.",
+              "teks": "Perekaman (Recordation) adalah kegiatan memasukkan data HKI oleh Pejabat Bea dan Cukai ke dalam database kepabeanan Direktorat Jenderal Bea dan Cukai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1190,
+                1211
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1212",
+              "jenis": "rincian",
+              "label": "23.",
+              "teks": "Panitera Pengganti adalah panitera pengganti pengadilan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1212,
+                1218
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1219",
+              "jenis": "rincian",
+              "label": "24.",
+              "teks": "Juru Sita adalah juru sita Pengadilan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1219,
+                1225
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1226",
+              "jenis": "rincian",
+              "label": "25.",
+              "teks": "Pejabat Bea dan Cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1226,
+                1246
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1247",
+              "jenis": "rincian",
+              "label": "26.",
+              "teks": "Orang adalah orang perseorangan, badan hukum dan badan usaha.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1247,
+                1256
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1257",
+              "jenis": "rincian",
+              "label": "27.",
+              "teks": "Pemberitahuan adalah pemberitahuan yang dilakukan melalui surat tercatat dan/atau sistem elektronik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1257,
+                1268
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1269",
+              "jenis": "rincian",
+              "label": "28.",
+              "teks": "Hari adalah hari kerja.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1269,
+                1273
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/670",
+            "PERMA_6_Tahun_2019/sumber/688",
+            "PERMA_6_Tahun_2019/sumber/721",
+            "PERMA_6_Tahun_2019/sumber/754",
+            "PERMA_6_Tahun_2019/sumber/764",
+            "PERMA_6_Tahun_2019/sumber/773",
+            "PERMA_6_Tahun_2019/sumber/802",
+            "PERMA_6_Tahun_2019/sumber/828",
+            "PERMA_6_Tahun_2019/sumber/848",
+            "PERMA_6_Tahun_2019/sumber/863",
+            "PERMA_6_Tahun_2019/sumber/871",
+            "PERMA_6_Tahun_2019/sumber/883",
+            "PERMA_6_Tahun_2019/sumber/896",
+            "PERMA_6_Tahun_2019/sumber/912",
+            "PERMA_6_Tahun_2019/sumber/955",
+            "PERMA_6_Tahun_2019/sumber/975",
+            "PERMA_6_Tahun_2019/sumber/995",
+            "PERMA_6_Tahun_2019/sumber/1049",
+            "PERMA_6_Tahun_2019/sumber/1079",
+            "PERMA_6_Tahun_2019/sumber/1109",
+            "PERMA_6_Tahun_2019/sumber/1163",
+            "PERMA_6_Tahun_2019/sumber/1190",
+            "PERMA_6_Tahun_2019/sumber/1212",
+            "PERMA_6_Tahun_2019/sumber/1219",
+            "PERMA_6_Tahun_2019/sumber/1226",
+            "PERMA_6_Tahun_2019/sumber/1247",
+            "PERMA_6_Tahun_2019/sumber/1257",
+            "PERMA_6_Tahun_2019/sumber/1269"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/660"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/1274",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN",
+      "rentang_sumber": [
+        1274,
+        1281
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1282",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Ruang Lingkup",
+          "rentang_sumber": [
+            1282,
+            1285
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1286",
+              "jenis": "pasal",
+              "label": "Pasal 2",
+              "rentang_sumber": [
+                1286,
+                1287
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1288",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Ruang lingkup pengaturan dalam Peraturan Mahkamah Agung ini meliputi syarat dan tata cara permohonan, tata cara pemeriksaan, serta penerbitan penetapan perintah penangguhan sementara terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari pelanggaran HKI.",
+                  "rentang_sumber": [
+                    1288,
+                    1328
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1329",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "HKI sebagaimana dimaksud pada ayat (1) meliputi:",
+                  "rentang_sumber": [
+                    1329,
+                    1336
+                  ],
+                  "anak": [
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1337",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "merek dan indikasi geografis;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1337,
+                        1341
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1342",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "hak cipta dan hak terkait;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1342,
+                        1347
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1348",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "paten dan paten sederhana;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1348,
+                        1352
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1353",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "desain industri;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1353,
+                        1355
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1356",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "desain tata letak sirkuit terpadu; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1356,
+                        1362
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1363",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "varietas tanaman.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1363,
+                        1365
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "PERMA_6_Tahun_2019/sumber/1337",
+                    "PERMA_6_Tahun_2019/sumber/1342",
+                    "PERMA_6_Tahun_2019/sumber/1348",
+                    "PERMA_6_Tahun_2019/sumber/1353",
+                    "PERMA_6_Tahun_2019/sumber/1356",
+                    "PERMA_6_Tahun_2019/sumber/1363"
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1366",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pemohon dapat mengajukan permohonan Perintah Penangguhan Sementara berdasarkan:",
+                  "rentang_sumber": [
+                    1366,
+                    1374
+                  ],
+                  "anak": [
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1375",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "pemberitahuan Pejabat Bea dan Cukai dalam hal Perintah Penangguhan Sementara Karena Jabatan; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1375,
+                        1388
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1389",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "inisiatif Pemohon dalam hal Perintah Penangguhan Sementara Yudisial.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1389,
+                        1397
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "PERMA_6_Tahun_2019/sumber/1375",
+                    "PERMA_6_Tahun_2019/sumber/1389"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/1288",
+                "PERMA_6_Tahun_2019/sumber/1329",
+                "PERMA_6_Tahun_2019/sumber/1366"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1286"
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1398",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Persyaratan Perintah Penangguhan Sementara Karena Jabatan",
+          "rentang_sumber": [
+            1398,
+            1405
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1406",
+              "jenis": "pasal",
+              "label": "Pasal 3",
+              "rentang_sumber": [
+                1406,
+                1407
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1408",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Permohonan Perintah Penangguhan Sementara Karena Jabatan harus dilengkapi dengan dokumen sebagai berikut:",
+                  "rentang_sumber": [
+                    1408,
+                    1420
+                  ],
+                  "anak": [
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1421",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "bukti kepemilikan Hak Cipta dan Hak Merek yang cukup;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1421,
+                        1430
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1431",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "data yang memuat spesifikasi dan karakteristik barang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1431,
+                        1438
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1439",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "hasil Perekaman (Recordation) Hak Cipta dan Hak Merek berikut perpanjangannya;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1439,
+                        1449
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1450",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "ringkasan mengenai barang Impor atau Ekspor yang merupakan atau berasal dari pelanggaran Hak Cipta dan Hak Merek;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1450,
+                        1467
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1468",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "surat Pemberitahuan Dugaan Pelanggaran Hak Cipta dan Hak Merek dari Direktorat Jenderal Bea dan Cukai;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1468,
+                        1483
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1484",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "bukti yang cukup adanya pelanggaran Hak Cipta dan Hak Merek;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1484,
+                        1494
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1495",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1495,
+                        1508
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1509",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "bukti pembayaran Jaminan Biaya Operasional;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1509,
+                        1514
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1515",
+                      "jenis": "rincian",
+                      "label": "i.",
+                      "teks": "surat keterangan dari Pemohon mengenai besarnya Jaminan atas Barang yang akan ditangguhkan sementara yang dihitung berdasarkan nilai pabean, bea masuk dan pajak; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1515,
+                        1538
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1539",
+                      "jenis": "rincian",
+                      "label": "j.",
+                      "teks": "surat permohonan izin pemeriksaan fisik barang impor atau ekspor yang dimintakan Penangguhan Sementara.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1539,
+                        1552
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "PERMA_6_Tahun_2019/sumber/1421",
+                    "PERMA_6_Tahun_2019/sumber/1431",
+                    "PERMA_6_Tahun_2019/sumber/1439",
+                    "PERMA_6_Tahun_2019/sumber/1450",
+                    "PERMA_6_Tahun_2019/sumber/1468",
+                    "PERMA_6_Tahun_2019/sumber/1484",
+                    "PERMA_6_Tahun_2019/sumber/1495",
+                    "PERMA_6_Tahun_2019/sumber/1509",
+                    "PERMA_6_Tahun_2019/sumber/1515",
+                    "PERMA_6_Tahun_2019/sumber/1539"
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1553",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi materai yang cukup sesuai dengan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1553,
+                    1568
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/1408",
+                "PERMA_6_Tahun_2019/sumber/1553"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1406"
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1569",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Persyaratan Perintah Penangguhan Sementara Yudisial",
+          "rentang_sumber": [
+            1569,
+            1575
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1576",
+              "jenis": "pasal",
+              "label": "Pasal 4",
+              "rentang_sumber": [
+                1576,
+                1577
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1578",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Permohonan Perintah Penangguhan Sementara Yudisial harus dilengkapi dengan dokumen sebagai berikut:",
+                  "rentang_sumber": [
+                    1578,
+                    1589
+                  ],
+                  "anak": [
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1590",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "bukti kepemilikan HKI yang cukup;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1590,
+                        1595
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1596",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "data yang memuat spesifikasi dan karakteristik barang;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1596,
+                        1603
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1604",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "perincian dan keterangan yang jelas mengenai barang Impor atau Ekspor yang dimintakan Penangguhan Sementara, agar dengan cepat dapat dikenali oleh Pejabat Bea dan Cukai yang terdiri atas nama importir atau eksportir dan dilengkapi dengan nomor surat muatan angkutan laut (bill of lading) dan/atau nomor surat muatan angkutan udara (airway bill) dan/atau nomor kontainer dan/atau nomor sarana pengangkutan dan/atau perkiraan jenis dan jumlah barang dan/atau pelabuhan tujuan dan negara asal;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1604,
+                        1673
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1674",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "bukti yang cukup adanya pelanggaran HKI;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1674,
+                        1680
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1681",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1681,
+                        1694
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1695",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "surat Pernyataan Kesanggupan Membayar Jaminan Biaya Operasional;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1695,
+                        1702
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1703",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "surat keterangan dari perusahaan penilai (appraisal) independen yang tersumpah mengenai besarnya nilai barang yang akan ditangguhkan sementara sebagai dasar pembayaran Jaminan atas Barang; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1703,
+                        1727
+                      ]
+                    },
+                    {
+                      "id": "PERMA_6_Tahun_2019/sumber/1728",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "bukti pembayaran Jaminan atas Barang yang akan ditangguhkan sementara.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1728,
+                        1737
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "PERMA_6_Tahun_2019/sumber/1590",
+                    "PERMA_6_Tahun_2019/sumber/1596",
+                    "PERMA_6_Tahun_2019/sumber/1604",
+                    "PERMA_6_Tahun_2019/sumber/1674",
+                    "PERMA_6_Tahun_2019/sumber/1681",
+                    "PERMA_6_Tahun_2019/sumber/1695",
+                    "PERMA_6_Tahun_2019/sumber/1703",
+                    "PERMA_6_Tahun_2019/sumber/1728"
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1738",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi meterai yang cukup sesuai dengan ketentuan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1738,
+                    1754
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/1578",
+                "PERMA_6_Tahun_2019/sumber/1738"
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1755",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "rentang_sumber": [
+                1755,
+                1756
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1757",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Permohonan sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dibuat oleh Pemohon atau kuasanya secara tertulis dalam rangkap 3 (tiga) atau secara elektronik dan ditujukan kepada Ketua Pengadilan di daerah hukumnya.",
+                  "rentang_sumber": [
+                    1757,
+                    1788
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1789",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Panitera Pengadilan mendaftarkan permohonan ke dalam buku register Permohonan Penangguhan Sementara, setelah Pemohon membayar Panjar Biaya Perkara dan uang Jaminan atas Barang.",
+                  "rentang_sumber": [
+                    1789,
+                    1811
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/1757",
+                "PERMA_6_Tahun_2019/sumber/1789"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1576",
+            "PERMA_6_Tahun_2019/sumber/1755"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/1282",
+        "PERMA_6_Tahun_2019/sumber/1398",
+        "PERMA_6_Tahun_2019/sumber/1569"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/1812",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "PEMERIKSAAN PERMOHONAN",
+      "rentang_sumber": [
+        1812,
+        1815
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1816",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "rentang_sumber": [
+            1816,
+            1817
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1818",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Setelah permohonan didaftarkan dalam buku register, Panitera Pengadilan segera menyampaikan surat permohonan kepada Ketua Pengadilan.",
+              "rentang_sumber": [
+                1818,
+                1833
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1834",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Ketua Pengadilan menunjuk seorang Hakim untuk memeriksa permohonan.",
+              "rentang_sumber": [
+                1834,
+                1842
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1843",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Hakim yang ditunjuk oleh Ketua Pengadilan sebagaimana dimaksud pada ayat (2) menetapkan hari sidang.",
+              "rentang_sumber": [
+                1843,
+                1857
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1858",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Penyampaian surat permohonan kepada Ketua Pengadilan, penunjukan Hakim dan penetapan hari sidang sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dilakukan pada Hari yang sama dengan pendaftaran permohonan.",
+              "rentang_sumber": [
+                1858,
+                1888
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1889",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Pemohon atau kuasanya harus hadir pada saat hari sidang yang telah ditetapkan sebagaimana dimaksud pada ayat (4).",
+              "rentang_sumber": [
+                1889,
+                1906
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1818",
+            "PERMA_6_Tahun_2019/sumber/1834",
+            "PERMA_6_Tahun_2019/sumber/1843",
+            "PERMA_6_Tahun_2019/sumber/1858",
+            "PERMA_6_Tahun_2019/sumber/1889"
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1907",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "rentang_sumber": [
+            1907,
+            1908
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1909",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemeriksaan Permohonan dilakukan tanpa memanggil dan tanpa dihadiri Termohon.",
+              "rentang_sumber": [
+                1909,
+                1918
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1919",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Hakim mendengarkan keterangan Pemohon.",
+              "rentang_sumber": [
+                1919,
+                1923
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1924",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Hakim mempelajari, memeriksa dan mempertimbangkan bukti permulaan yang cukup terkait kepemilikan dan dugaan pelanggaran HKI.",
+              "rentang_sumber": [
+                1924,
+                1939
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1940",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Hakim mempertimbangkan besarnya jumlah uang Jaminan atas Barang sebanding dengan nilai barang yang ditangguhkan sementara.",
+              "rentang_sumber": [
+                1940,
+                1955
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1909",
+            "PERMA_6_Tahun_2019/sumber/1919",
+            "PERMA_6_Tahun_2019/sumber/1924",
+            "PERMA_6_Tahun_2019/sumber/1940"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/1816",
+        "PERMA_6_Tahun_2019/sumber/1907"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/1956",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        1956,
+        1961
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/1962",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "rentang_sumber": [
+            1962,
+            1963
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1964",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Hakim memberikan penetapan Penangguhan Sementara paling lambat 2 (dua) hari setelah pendaftaran permohonan.",
+              "rentang_sumber": [
+                1964,
+                1977
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1978",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Hakim mengabulkan atau menolak Permohonan Pemohon.",
+              "rentang_sumber": [
+                1978,
+                1984
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/1985",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Dalam hal Hakim mengabulkan Permohonan, di dalam penetapan memuat amar:",
+              "rentang_sumber": [
+                1985,
+                1995
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/1996",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "mengabulkan Permohonan Pemohon;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1996,
+                    1999
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2000",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "menangguhkan sementara pengeluaran barang dari Kawasan Pabean selama 10 (sepuluh) Hari terhitung sejak tanggal diterimanya Penetapan oleh Pejabat Bea dan Cukai;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2000,
+                    2021
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2022",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "memerintahkan kepada Pejabat Bea dan Cukai setempat untuk melaksanakan Penetapan Perintah Penangguhan Sementara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2022,
+                    2035
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2036",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "memerintahkan Pemohon untuk segera mengajukan permohonan pemeriksaan bersama kepada Bea dan Cukai paling lama 2 (dua) hari sejak menerima penetapan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2036,
+                    2056
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2057",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "menyatakan uang jaminan tetap berada pada Kepaniteraan Pengadilan sampai dengan Penetapan akhir; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2057,
+                    2070
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2071",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "menangguhkan biaya perkara sampai dengan Penetapan akhir.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2071,
+                    2078
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/1996",
+                "PERMA_6_Tahun_2019/sumber/2000",
+                "PERMA_6_Tahun_2019/sumber/2022",
+                "PERMA_6_Tahun_2019/sumber/2036",
+                "PERMA_6_Tahun_2019/sumber/2057",
+                "PERMA_6_Tahun_2019/sumber/2071"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/1964",
+            "PERMA_6_Tahun_2019/sumber/1978",
+            "PERMA_6_Tahun_2019/sumber/1985"
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2079",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "teks": "Dalam hal Hakim menolak permohonan, di dalam penetapan memuat amar:",
+          "rentang_sumber": [
+            2079,
+            2090
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2091",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "menolak permohonan Pemohon;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2091,
+                2094
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2095",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "mengembalikan uang Jaminan atas Barang kepada Pemohon; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2095,
+                2103
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2104",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "membebankan biaya perkara kepada Pemohon.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2104,
+                2109
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2091",
+            "PERMA_6_Tahun_2019/sumber/2095",
+            "PERMA_6_Tahun_2019/sumber/2104"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/1962",
+        "PERMA_6_Tahun_2019/sumber/2079"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2110",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        2110,
+        2116
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2117",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "rentang_sumber": [
+            2117,
+            2118
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2119",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pengadilan menyampaikan Penetapan Perintah Penangguhan sementara kepada Pejabat Bea dan Cukai pada kantor pabean setempat secara elektronik pada hari yang sama dengan pengucapan Penetapan.",
+              "rentang_sumber": [
+                2119,
+                2143
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2144",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Salinan Penetapan disampaikan juga kepada direktur yang melakukan pengawasan di bidang HKI pada Direktorat Jenderal Bea dan Cukai secara elektronik.",
+              "rentang_sumber": [
+                2144,
+                2164
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2165",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pemohon menyerahkan Jaminan Biaya Operasional sejumlah Rp100.000.000,00 (seratus juta rupiah) berupa jaminan bank atau jaminan dari perusahaan asuransi kepada Pejabat Bea dan Cukai yang menangani perbendaharaan pada Kantor Pabean yang mengawasi barang diduga melanggar HKI dalam hal penangguhan sementara yudisial.",
+              "rentang_sumber": [
+                2165,
+                2205
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2206",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Setelah menerima pemberitahuan sebagaimana dimaksud pada ayat (1) dan jaminan operasional, Pejabat Bea dan Cukai segera melakukan penundaan sementara pengeluaran atas barang sesuai dengan ketentuan kepabeanan.",
+              "rentang_sumber": [
+                2206,
+                2232
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2233",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Pejabat Bea dan Cukai harus memberitahukan secara tertulis atau melalui sistem elektronik kepada importir, eksportir, pemilik atau pemegang hak dan Direktorat Jenderal Kekayaan Intelektual mengenai adanya Penetapan Perintah Penangguhan Sementara paling lambat 1 (satu) hari setelah menerima Penetapan.",
+              "rentang_sumber": [
+                2233,
+                2271
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2272",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Direktorat Jenderal Bea dan Cukai harus dan segera memberitahukan secara tertulis atau melalui sistem elektronik kepada Ketua Pengadilan tentang pelaksanaan Penetapan Perintah Penangguhan Sementara.",
+              "rentang_sumber": [
+                2272,
+                2296
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2119",
+            "PERMA_6_Tahun_2019/sumber/2144",
+            "PERMA_6_Tahun_2019/sumber/2165",
+            "PERMA_6_Tahun_2019/sumber/2206",
+            "PERMA_6_Tahun_2019/sumber/2233",
+            "PERMA_6_Tahun_2019/sumber/2272"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2117"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2297",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        2297,
+        2303
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2304",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "rentang_sumber": [
+            2304,
+            2305
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2306",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemohon setelah menerima Penetapan Perintah Penangguhan Sementara harus mengajukan Permohonan jadwal pemeriksaan fisik barang Impor atau Ekspor kepada Kantor Pabean yang mengawasi barang diduga melanggar HKI.",
+              "rentang_sumber": [
+                2306,
+                2332
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2333",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kantor Pabean yang mengawasi barang diduga melanggar HKI harus menentukan hari pemeriksaan bersama atas barang paling lambat 2 (dua) Hari setelah menerima permohonan dari Pemohon.",
+              "rentang_sumber": [
+                2333,
+                2358
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2359",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Hari pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus diberitahukan oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI kepada Pemohon, Termohon, Ketua Pengadilan dan Direktorat Jenderal HKI paling lambat 2 (dua) Hari setelah menerima Penetapan Penangguhan Sementara.",
+              "rentang_sumber": [
+                2359,
+                2399
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2400",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus telah dilaksanakan paling lama 5 (lima) Hari sejak Penetapan Penangguhan Sementara diterima oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI.",
+              "rentang_sumber": [
+                2400,
+                2431
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2306",
+            "PERMA_6_Tahun_2019/sumber/2333",
+            "PERMA_6_Tahun_2019/sumber/2359",
+            "PERMA_6_Tahun_2019/sumber/2400"
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2432",
+          "jenis": "pasal",
+          "label": "Pasal 12",
+          "rentang_sumber": [
+            2432,
+            2433
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2434",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemeriksaan barang dipimpin Hakim dibantu oleh panitera pengganti bersama-sama dengan Pejabat Bea dan Cukai, Pejabat Direktorat Jenderal HKI, Pemohon dan Termohon atau kuasanya.",
+              "rentang_sumber": [
+                2434,
+                2457
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2458",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dalam pemeriksaan barang, Hakim mendengarkan keterangan Pemohon (Pemilik/Pemegang Hak/Eksaminer) dan Termohon atau kuasanya, Pejabat Bea dan Cukai, dan/atau Pejabat Direktorat Jenderal HKI.",
+              "rentang_sumber": [
+                2458,
+                2480
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2481",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pemeriksaan barang sebagaimana dimaksud pada ayat (1) dilakukan untuk identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak Pemohon yang diduga telah dilanggar oleh Termohon.",
+              "rentang_sumber": [
+                2481,
+                2510
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2511",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Pelaksanaan pemeriksaan bersama sebagaimana dimaksud pada ayat (3) dibuat berita acara yang ditandatangani oleh Hakim dan Panitera Pengganti.",
+              "rentang_sumber": [
+                2511,
+                2529
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2434",
+            "PERMA_6_Tahun_2019/sumber/2458",
+            "PERMA_6_Tahun_2019/sumber/2481",
+            "PERMA_6_Tahun_2019/sumber/2511"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2304",
+        "PERMA_6_Tahun_2019/sumber/2432"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2530",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        2530,
+        2536
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2537",
+          "jenis": "pasal",
+          "label": "Pasal 13",
+          "rentang_sumber": [
+            2537,
+            2538
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2539",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 8 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari terhitung sejak Penetapan Penangguhan Sementara diterima oleh Pejabat Bea dan Cukai.",
+              "rentang_sumber": [
+                2539,
+                2567
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2568",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Atas permintaan Pemohon karena proses pemeriksaan bersama belum selesai, Hakim dapat memberikan perpanjangan jangka waktu penangguhan untuk paling lama 10 (sepuluh) hari terhitung sejak berakhirnya masa penangguhan tahap pertama berdasarkan alasan dan syarat yang dapat diterima oleh Hakim.",
+              "rentang_sumber": [
+                2568,
+                2606
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2607",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Perpanjangan Perintah Penangguhan Sementara diajukan oleh Pemohon paling lambat 3 (tiga) Hari sebelum berakhirnya jangka waktu Penangguhan Sementara tahap pertama.",
+              "rentang_sumber": [
+                2607,
+                2627
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2628",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Hakim dapat menerbitkan penetapan perpanjangan Perintah Penangguhan Sementara dan perpanjangan uang jaminan paling lambat 2 (dua) Hari sebelum berakhirnya Perintah Penangguhan Sementara tahap pertama.",
+              "rentang_sumber": [
+                2628,
+                2652
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2539",
+            "PERMA_6_Tahun_2019/sumber/2568",
+            "PERMA_6_Tahun_2019/sumber/2607",
+            "PERMA_6_Tahun_2019/sumber/2628"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2537"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2653",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "HASIL PEMERIKSAAN BARANG",
+      "rentang_sumber": [
+        2653,
+        2657
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2658",
+          "jenis": "pasal",
+          "label": "Pasal 14",
+          "rentang_sumber": [
+            2658,
+            2659
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2660",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Hakim menerbitkan penetapan penghentian Perintah Penangguhan Sementara apabila berdasarkan hasil pemeriksaan bersama, tidak ditemukan pelanggaran HKI.",
+              "rentang_sumber": [
+                2660,
+                2676
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2677",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penetapan penghentian Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (1) memuat pula perintah agar uang jaminan atas barang diserahkan kepada Termohon.",
+              "rentang_sumber": [
+                2677,
+                2698
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2699",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Termohon dapat mengajukan gugatan ganti rugi atas dasar perbuatan melanggar hukum kepada Pemohon, dalam hal Termohon menderita kerugian melebihi nilai jaminan atas barang yang diserahkan oleh Pemohon.",
+              "rentang_sumber": [
+                2699,
+                2726
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2727",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Hakim menerbitkan penetapan yang menguatkan Perintah Penangguhan Sementara apabila berdasarkan pemeriksaan bersama, terjadi pelanggaran HKI.",
+              "rentang_sumber": [
+                2727,
+                2742
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2743",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Penetapan yang menguatkan Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (4) memuat pula perintah agar uang Jaminan atas Barang dikembalikan kepada Pemohon.",
+              "rentang_sumber": [
+                2743,
+                2765
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2766",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Hakim dengan penetapan mengubah jumlah nilai jaminan, dalam hal uang jaminan yang disetorkan oleh Pemohon berbeda dengan nilai barang yang ditangguhkan.",
+              "rentang_sumber": [
+                2766,
+                2787
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2660",
+            "PERMA_6_Tahun_2019/sumber/2677",
+            "PERMA_6_Tahun_2019/sumber/2699",
+            "PERMA_6_Tahun_2019/sumber/2727",
+            "PERMA_6_Tahun_2019/sumber/2743",
+            "PERMA_6_Tahun_2019/sumber/2766"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2658"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2788",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "UPAYA HUKUM DAN LANGKAH HUKUM",
+      "rentang_sumber": [
+        2788,
+        2794
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2795",
+          "jenis": "pasal",
+          "label": "Pasal 15",
+          "rentang_sumber": [
+            2795,
+            2796
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2797",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penetapan Perintah Penangguhan Sementara bersifat final dan mengikat.",
+              "rentang_sumber": [
+                2797,
+                2805
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2806",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penetapan Perintah Penangguhan Sementara tidak dapat diajukan upaya hukum banding, kasasi maupun peninjauan kembali.",
+              "rentang_sumber": [
+                2806,
+                2820
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2821",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Penegahan bukan merupakan objek dalam sengketa Tata Usaha Negara dan praperadilan.",
+              "rentang_sumber": [
+                2821,
+                2832
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2797",
+            "PERMA_6_Tahun_2019/sumber/2806",
+            "PERMA_6_Tahun_2019/sumber/2821"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2795"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2833",
+      "jenis": "bab",
+      "label": "BAB X",
+      "judul": "BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        2833,
+        2838
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2839",
+          "jenis": "pasal",
+          "label": "Pasal 16",
+          "rentang_sumber": [
+            2839,
+            2840
+          ],
+          "anak": [
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2841",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pejabat Bea dan Cukai harus mengakhiri tindakan Penangguhan Sementara dalam hal:",
+              "rentang_sumber": [
+                2841,
+                2852
+              ],
+              "anak": [
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2853",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Hakim tidak memperpanjang jangka waktu Penangguhan Sementara sebagaimana dimaksud dalam Pasal 13 ayat (2); dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2853,
+                    2868
+                  ]
+                },
+                {
+                  "id": "PERMA_6_Tahun_2019/sumber/2869",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Hakim menerbitkan penetapan yang mencabut Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 14 ayat (1).",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2869,
+                    2884
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERMA_6_Tahun_2019/sumber/2853",
+                "PERMA_6_Tahun_2019/sumber/2869"
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2885",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Termohon dapat mengajukan permohonan kepada Ketua Pengadilan untuk mengakhiri Penangguhan Sementara terhadap barang cepat rusak dengan menyerahkan uang jaminan atas barang yang nilainya sama dengan nilai jaminan yang dibayarkan Pemohon.",
+              "rentang_sumber": [
+                2885,
+                2915
+              ]
+            },
+            {
+              "id": "PERMA_6_Tahun_2019/sumber/2916",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pejabat Bea dan Cukai dapat mengajukan Permohonan sebagaimana dimaksud pada ayat (2) dalam pelaksanaan tugasnya tanpa menyerahkan uang Jaminan atas Barang.",
+              "rentang_sumber": [
+                2916,
+                2937
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_6_Tahun_2019/sumber/2841",
+            "PERMA_6_Tahun_2019/sumber/2885",
+            "PERMA_6_Tahun_2019/sumber/2916"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2839"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2938",
+      "jenis": "bab",
+      "label": "BAB XI",
+      "judul": "TINDAKAN HUKUM LANJUTAN",
+      "rentang_sumber": [
+        2938,
+        2942
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2943",
+          "jenis": "pasal",
+          "label": "Pasal 17",
+          "teks": "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran HKI sebagaimana dimaksud dalam Pasal 14 ayat (4) dan ayat (5), Pemohon dapat melakukan tindakan hukum sesuai dengan ketentuan peraturan perundang-undangan.",
+          "rentang_sumber": [
+            2943,
+            2976
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2943"
+      ]
+    },
+    {
+      "id": "PERMA_6_Tahun_2019/sumber/2977",
+      "jenis": "bab",
+      "label": "BAB XII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2977,
+        2980
+      ],
+      "anak": [
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/2981",
+          "jenis": "pasal",
+          "label": "Pasal 18",
+          "teks": "Pada saat Peraturan Mahkamah Agung ini mulai berlaku, Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara, dicabut dan dinyatakan tidak berlaku.",
+          "rentang_sumber": [
+            2981,
+            3006
+          ]
+        },
+        {
+          "id": "PERMA_6_Tahun_2019/sumber/3007",
+          "jenis": "pasal",
+          "label": "Pasal 19",
+          "teks": "Peraturan Mahkamah Agung ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            3007,
+            3017
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_6_Tahun_2019/sumber/2981",
+        "PERMA_6_Tahun_2019/sumber/3007"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3018",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Mahkamah Agung ini dengan penempatannya dalam Berita Negara Republik Indonesia.",
+        "rentang_sumber": [
+          3018,
+          3034
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3035",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di Jakarta pada tanggal 9 Desember 2019",
+        "rentang_sumber": [
+          3035,
+          3042
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3052",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 10 Desember 2019",
+        "rentang_sumber": [
+          3052,
+          3059
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3075",
+        "jenis": "lembaran",
+        "teks": "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 1589",
+        "rentang_sumber": [
+          3075,
+          3082
+        ]
+      }
+    ],
+    "autentikasi": [
+      {
+        "id": "PERMA_6_Tahun_2019/sumber/3083",
+        "jenis": "autentikasi",
+        "teks": "SALINAN SESUAI DENGAN ASLINYA KEPALA BIRO HUKUM DAN HUMAS BADAN URUSAN ADMINISTRASI MAHKAMAH AGUNG REPUBLIK INDONESIA, TTD ABDULLAH",
+        "rentang_sumber": [
+          3083,
+          3100
+        ]
+      }
+    ]
+  },
+  "penjelasan": null,
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PERMA_6_Tahun_2019/sumber/1",
+    "PERMA_6_Tahun_2019/sumber/14",
+    "PERMA_6_Tahun_2019/sumber/25",
+    "PERMA_6_Tahun_2019/sumber/26",
+    "PERMA_6_Tahun_2019/sumber/78",
+    "PERMA_6_Tahun_2019/sumber/125",
+    "PERMA_6_Tahun_2019/sumber/144",
+    "PERMA_6_Tahun_2019/sumber/157",
+    "PERMA_6_Tahun_2019/sumber/180",
+    "PERMA_6_Tahun_2019/sumber/181",
+    "PERMA_6_Tahun_2019/sumber/244",
+    "PERMA_6_Tahun_2019/sumber/307",
+    "PERMA_6_Tahun_2019/sumber/354",
+    "PERMA_6_Tahun_2019/sumber/411",
+    "PERMA_6_Tahun_2019/sumber/436",
+    "PERMA_6_Tahun_2019/sumber/460",
+    "PERMA_6_Tahun_2019/sumber/486",
+    "PERMA_6_Tahun_2019/sumber/510",
+    "PERMA_6_Tahun_2019/sumber/534",
+    "PERMA_6_Tahun_2019/sumber/557",
+    "PERMA_6_Tahun_2019/sumber/572",
+    "PERMA_6_Tahun_2019/sumber/583",
+    "PERMA_6_Tahun_2019/sumber/622",
+    "PERMA_6_Tahun_2019/sumber/647",
+    "PERMA_6_Tahun_2019/sumber/648",
+    "PERMA_6_Tahun_2019/sumber/656",
+    "PERMA_6_Tahun_2019/sumber/1274",
+    "PERMA_6_Tahun_2019/sumber/1812",
+    "PERMA_6_Tahun_2019/sumber/1956",
+    "PERMA_6_Tahun_2019/sumber/2110",
+    "PERMA_6_Tahun_2019/sumber/2297",
+    "PERMA_6_Tahun_2019/sumber/2530",
+    "PERMA_6_Tahun_2019/sumber/2653",
+    "PERMA_6_Tahun_2019/sumber/2788",
+    "PERMA_6_Tahun_2019/sumber/2833",
+    "PERMA_6_Tahun_2019/sumber/2938",
+    "PERMA_6_Tahun_2019/sumber/2977",
+    "PERMA_6_Tahun_2019/sumber/3018",
+    "PERMA_6_Tahun_2019/sumber/3035",
+    "PERMA_6_Tahun_2019/sumber/3043",
+    "PERMA_6_Tahun_2019/sumber/3052",
+    "PERMA_6_Tahun_2019/sumber/3060",
+    "PERMA_6_Tahun_2019/sumber/3075",
+    "PERMA_6_Tahun_2019/sumber/3083"
+  ]
+}

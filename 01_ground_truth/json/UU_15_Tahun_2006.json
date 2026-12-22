@@ -1,0 +1,4453 @@
+{
+  "id": "UU_15_Tahun_2006",
+  "jenis": "UU",
+  "nomor": "15",
+  "tahun": 2006,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN",
+  "id_judul": "UU_15_Tahun_2006/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/12",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          12,
+          20
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/21",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          21,
+          21
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/22",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa keuangan negara merupakan salah satu unsur pokok dalam penyelenggaraan pemerintahan negara dan mempunyai manfaat yang sangat penting guna mewujudkan tujuan negara untuk mencapai masyarakat yang adil, makmur dan sejahtera sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          22,
+          63
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/64",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa untuk tercapainya tujuan negara sebagaimana dimaksud pada huruf a, pengelolaan dan tanggung jawab keuangan negara memerlukan suatu lembaga pemeriksa yang bebas, mandiri, dan profesional untuk menciptakan pemerintahan yang bersih dan bebas dari korupsi, kolusi, dan nepotisme;",
+        "rentang_sumber": [
+          64,
+          101
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/102",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan sudah tidak sesuai dengan perkembangan sistem ketatanegaraan, baik pada pemerintahan pusat maupun pemerintahan daerah;",
+        "rentang_sumber": [
+          102,
+          126
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/127",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Badan Pemeriksa Keuangan;",
+        "rentang_sumber": [
+          127,
+          147
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/148",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          148,
+          148
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/149",
+        "jenis": "mengingat",
+        "label": "Pasal",
+        "teks": "20, Pasal 21, Pasal 23e, Pasal 23f, dan Pasal 23g Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          149,
+          166
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/167",
+        "jenis": "persetujuan",
+        "teks": "Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          167,
+          178
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/179",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          179,
+          179
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/180",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN.",
+        "rentang_sumber": [
+          180,
+          185
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/3988",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA ttd. DR. H. SUSILO BAMBANG YUDHOYONO",
+        "rentang_sumber": [
+          3988,
+          3996
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/4004",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. HAMID AWALUDIN",
+        "rentang_sumber": [
+          4004,
+          4014
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_15_Tahun_2006/sumber/186",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        186,
+        189
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/190",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Undang-Undang ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            190,
+            197
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/198",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Badan Pemeriksa Keuangan, yang selanjutnya disingkat BPK, adalah lembaga negara yang bertugas untuk memeriksa pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                198,
+                228
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/229",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Dewan Perwakilan Rakyat, yang selanjutnya disingkat DPR, adalah Dewan Perwakilan Rakyat sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                229,
+                249
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/250",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Dewan Perwakilan Daerah, yang selanjutnya disingkat DPD, adalah Dewan Perwakilan Daerah sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                250,
+                271
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/272",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                272,
+                295
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/296",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Pemerintah Daerah adalah Gubernur, Bupati/Walikota dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                296,
+                309
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/310",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Dewan Perwakilan Rakyat Daerah, yang selanjutnya disingkat DPRD, adalah Dewan Perwakilan Rakyat Daerah Provinsi, Kabupaten/Kota sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                310,
+                335
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/336",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Keuangan Negara adalah semua hak dan kewajiban negara yang dapat dinilai dengan uang, serta segala sesuatu baik berupa uang maupun berupa barang yang dapat dijadikan milik negara berhubung dengan pelaksanaan hak den kewajiban tersebut.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                336,
+                370
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/371",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Pengelolaan Keuangan Negara adalah keseluruhan kegiatan pejabat pengelola keuangan negara sesuai dengan kedudukan den kewenangannya, yang meliputi perencanaan, pelaksanaan, pengawasan, den pertanggungjawaban.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                371,
+                393
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/394",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Pemeriksaan adalah proses identifikasi masalah, analisis, dan evaluasi yang dilakukan secara independen, objektif, dan profesional berdasarkan standar pemeriksaan, untuk menilai kebenaran, kecermatan, kredibilitas, dan keandalan informasi mengenai pengelolaan dan tanggung jawab keuangan negara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                394,
+                427
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/428",
+              "jenis": "rincian",
+              "label": "10.",
+              "teks": "Pemeriksa adalah orang yang melaksanakan tugas pemeriksaan pengelolaan dan tanggung jawab keuangan negara untuk dan atas nama BPK.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                428,
+                446
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/447",
+              "jenis": "rincian",
+              "label": "11.",
+              "teks": "Tanggung Jawab Keuangan Negara adalah kewajiban Pemerintah dan lembaga negara lainnya untuk melaksanakan pengelolaan keuangan negara secara tertib, taat pada peraturan perundang-undangan, efisien, ekonomis, efektif, dan transparan dengan memperhatikan rasa keadilan dan kepatutan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                447,
+                480
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/481",
+              "jenis": "rincian",
+              "label": "12.",
+              "teks": "Bendahara adalah setiap orang atau badan yang diberi tugas untuk dan atas nama negara/daerah, menerima, menyimpan, dan membayar/menyerahkan, uang atau surat berharga atau barang-barang negara/daerah.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                481,
+                506
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/507",
+              "jenis": "rincian",
+              "label": "13.",
+              "teks": "Standar Pemeriksaan adalah patokan untuk melakukan pemeriksaan pengelolaan dan tanggung jawab keuangan negara yang meliputi standar umum, standar pelaksanaan pemeriksaan, dan standar pelaporan yang wajib dipedomani oleh BPK dan/atau pemeriksa.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                507,
+                537
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/538",
+              "jenis": "rincian",
+              "label": "14.",
+              "teks": "Hasil Pemeriksaan adalah hasil akhir dari proses penilaian kebenaran, kepatuhan, kecermatan, kredibilitas, dan keandalan data/informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang dilakukan secara independen, objektif dan profesional berdasarkan Standar Pemeriksaan, yang dituangkan dalam laporan hasil pemeriksaan sebagai keputusan BPK.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                538,
+                579
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/580",
+              "jenis": "rincian",
+              "label": "15.",
+              "teks": "Kerugian Negara/Daerah adalah kekurangan uang, surat berharga, dan barang, yang nyata dan pasti jumlahnya sebagai akibat perbuatan melawan hukum baik sengaja maupun lalai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                580,
+                603
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/604",
+              "jenis": "rincian",
+              "label": "16.",
+              "teks": "Ganti Kerugian adalah sejumlah uang atau barang yang dapat dinilai dengan uang yang harus dikembalikan kepada negara/daerah oleh seseorang atau badan yang telah melakukan perbuatan melawan hukum baik sengaja maupun lalai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                604,
+                635
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/636",
+              "jenis": "rincian",
+              "label": "17.",
+              "teks": "Peraturan BPK adalah aturan hukum yang dikeluarkan oleh BPK yang mengikat secara umum dan dimuat dalam Lembaran Negara Republik Indonesia.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                636,
+                656
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/198",
+            "UU_15_Tahun_2006/sumber/229",
+            "UU_15_Tahun_2006/sumber/250",
+            "UU_15_Tahun_2006/sumber/272",
+            "UU_15_Tahun_2006/sumber/296",
+            "UU_15_Tahun_2006/sumber/310",
+            "UU_15_Tahun_2006/sumber/336",
+            "UU_15_Tahun_2006/sumber/371",
+            "UU_15_Tahun_2006/sumber/394",
+            "UU_15_Tahun_2006/sumber/428",
+            "UU_15_Tahun_2006/sumber/447",
+            "UU_15_Tahun_2006/sumber/481",
+            "UU_15_Tahun_2006/sumber/507",
+            "UU_15_Tahun_2006/sumber/538",
+            "UU_15_Tahun_2006/sumber/580",
+            "UU_15_Tahun_2006/sumber/604",
+            "UU_15_Tahun_2006/sumber/636"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/190"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/657",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "KEDUDUKAN DAN KEANGGOTAAN",
+      "rentang_sumber": [
+        657,
+        661
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/662",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Kedudukan",
+          "rentang_sumber": [
+            662,
+            664
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/665",
+              "jenis": "pasal",
+              "label": "Pasal 2",
+              "teks": "BPK merupakan satu lembaga negara yang bebas dan mandiri dalam memeriksa pengelolaan dan tanggungjawab keuangan negara.",
+              "rentang_sumber": [
+                665,
+                682
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/683",
+              "jenis": "pasal",
+              "label": "Pasal 3",
+              "rentang_sumber": [
+                683,
+                684
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/685",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK berkedudukan di Ibukota negara.",
+                  "rentang_sumber": [
+                    685,
+                    690
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/691",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "BPK memiliki perwakilan disetiap provinsi.",
+                  "rentang_sumber": [
+                    691,
+                    696
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/697",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pembentukan perwakilan sebagaimana dimaksud pada ayat (2) ditetapkan dengan keputusan BPK dengan mempertimbangkan kemampuan keuangan negara.",
+                  "rentang_sumber": [
+                    697,
+                    713
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/685",
+                "UU_15_Tahun_2006/sumber/691",
+                "UU_15_Tahun_2006/sumber/697"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/665",
+            "UU_15_Tahun_2006/sumber/683"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/714",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Keanggotaan",
+          "rentang_sumber": [
+            714,
+            716
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/717",
+              "jenis": "pasal",
+              "label": "Pasal 4",
+              "rentang_sumber": [
+                717,
+                718
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/719",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK mempunyai 9 (sembilan) orang anggota, yang keanggotaannya diresmikan dengan Keputusan Presiden.",
+                  "rentang_sumber": [
+                    719,
+                    731
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/732",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Susunan BPK terdiri atas seorang Ketua merangkap anggota, seorang Wakil Ketua merangkap anggota, dan 7 (tujuh) orang anggota.",
+                  "rentang_sumber": [
+                    732,
+                    750
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/751",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Keputusan Presiden sebagaimana dimaksud pada ayat (1) diterbitkan paling lambat 30 (tiga puluh) hari sejak anggota BPK terpilih diajukan oleh DPR.",
+                  "rentang_sumber": [
+                    751,
+                    772
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/719",
+                "UU_15_Tahun_2006/sumber/732",
+                "UU_15_Tahun_2006/sumber/751"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/773",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "rentang_sumber": [
+                773,
+                774
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/775",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota BPK memegang jabatan selama 5 (lima) tahun dan sesudahnya dapat dipilih kembali untuk 1 (satu) kali masa jabatan,",
+                  "rentang_sumber": [
+                    775,
+                    794
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/795",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "BPK memberitahukan kepada DPR dengan tembusan kepada Presiden tentang akan berakhirnya masa jabatan anggota BPK paling lambat 6 (enam) bulan sebelum berakhirnya masa jabatan anggota tersebut.",
+                  "rentang_sumber": [
+                    795,
+                    821
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/775",
+                "UU_15_Tahun_2006/sumber/795"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/717",
+            "UU_15_Tahun_2006/sumber/773"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/662",
+        "UU_15_Tahun_2006/sumber/714"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/822",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "TUGAS DAN WEWENANG",
+      "rentang_sumber": [
+        822,
+        826
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/827",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Tugas",
+          "rentang_sumber": [
+            827,
+            829
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/830",
+              "jenis": "pasal",
+              "label": "Pasal 6",
+              "rentang_sumber": [
+                830,
+                831
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/832",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara yang dilakukan oleh Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara.",
+                  "rentang_sumber": [
+                    832,
+                    873
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/874",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pelaksanaan pemeriksaan BPK sebagaimana dimaksud pada ayat (1), dilakukan berdasarkan undang-undang tentang pemeriksaan pengelolaan dan tanggung jawab keuangan negara.",
+                  "rentang_sumber": [
+                    874,
+                    893
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/894",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Pemeriksaan BPK mencakup pemeriksaan keuangan, pemeriksaan kinerja, dan pemeriksaan dengan tujuan tertentu.",
+                  "rentang_sumber": [
+                    894,
+                    906
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/907",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Dalam hal pemeriksaan dilaksanakan oleh akuntan publik berdasarkan ketentuan undang-undang, laporan hasil pemeriksaan tersebut wajib disampaikan kepada BPK dan dipublikasikan.",
+                  "rentang_sumber": [
+                    907,
+                    927
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/928",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Dalam melaksanakan pemeriksaan pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud pada ayat (1), BPK melakukan pembahasan atas temuan pemeriksaan dengan objek yang diperiksa sesuai dengan standar pemeriksaan keuangan negara.",
+                  "rentang_sumber": [
+                    928,
+                    958
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/959",
+                  "jenis": "ayat",
+                  "label": "(6)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan tugas BPK sebagaimana dimaksud pada ayat (1) diatur dengan peraturan BPK.",
+                  "rentang_sumber": [
+                    959,
+                    977
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/832",
+                "UU_15_Tahun_2006/sumber/874",
+                "UU_15_Tahun_2006/sumber/894",
+                "UU_15_Tahun_2006/sumber/907",
+                "UU_15_Tahun_2006/sumber/928",
+                "UU_15_Tahun_2006/sumber/959"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/978",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "rentang_sumber": [
+                978,
+                979
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/980",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK menyerahkan hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya.",
+                  "rentang_sumber": [
+                    980,
+                    999
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1000",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "DPR, DPD, dan DPRD menindaklanjuti hasil pemeriksaan sebagaimana dimaksud pada ayat (1) sesuai dengan peraturan tata tertib masing-masing lembaga perwakilan.",
+                  "rentang_sumber": [
+                    1000,
+                    1020
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1021",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penyerahan hasil pemeriksaan BPK kepada DPRD dilakukan oleh Anggota BPK atau pejabat yang ditunjuk.",
+                  "rentang_sumber": [
+                    1021,
+                    1035
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1036",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Tata cara penyerahan hasil pemeriksaan BPK kepada DPR, DPD, dan DPRD diatur bersama oleh BPK dengan masing-masing lembaga perwakilan sesuai dengan kewenangannya.",
+                  "rentang_sumber": [
+                    1036,
+                    1058
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1059",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara yang telah diserahkan kepada DPR, DPD, dan DPRD dinyatakan terbuka untuk umum.",
+                  "rentang_sumber": [
+                    1059,
+                    1080
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/980",
+                "UU_15_Tahun_2006/sumber/1000",
+                "UU_15_Tahun_2006/sumber/1021",
+                "UU_15_Tahun_2006/sumber/1036",
+                "UU_15_Tahun_2006/sumber/1059"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/1081",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                1081,
+                1082
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1083",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Untuk keperluan tindak lanjut hasil pemeriksaan sebagaimana dimaksud dalam Pasal 7 ayat (1), BPK menyerahkan pula hasil pemeriksaan secara tertulis kepada Presiden, Gubernur, Bupati/Walikota sesuai dengan kewenangannya.",
+                  "rentang_sumber": [
+                    1083,
+                    1110
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1111",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Tindak lanjut hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diberitahukan secara tertulis oleh Presiden, Gubernur, Bupati/Walikota kepada BPK.",
+                  "rentang_sumber": [
+                    1111,
+                    1129
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1130",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Apabila dalam pemeriksaan ditemukan unsur pidana, BPK melaporkan hal tersebut kepada instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan paling lama 1 (satu) bulan sejak diketahui adanya unsur pidana tersebut.",
+                  "rentang_sumber": [
+                    1130,
+                    1160
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1161",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Laporan BPK sebagaimana dimaksud pada ayat (3) dijadikan dasar penyidikan oleh pejabat penyidik yang berwenang sesuai dengan peraturan perundang-undangan.",
+                  "rentang_sumber": [
+                    1161,
+                    1180
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1181",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "BPK memantau pelaksanaan tindak lanjut hasil pemeriksaan yang dilakukan. oleh pejabat sebagaimana dimaksud pada ayat (1), dan hasilnya diberitahukan secara tertulis kepada DPR, DPD, dan DPRD, serta Pemerintah.",
+                  "rentang_sumber": [
+                    1181,
+                    1209
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1083",
+                "UU_15_Tahun_2006/sumber/1111",
+                "UU_15_Tahun_2006/sumber/1130",
+                "UU_15_Tahun_2006/sumber/1161",
+                "UU_15_Tahun_2006/sumber/1181"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/830",
+            "UU_15_Tahun_2006/sumber/978",
+            "UU_15_Tahun_2006/sumber/1081"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/1210",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Wewenang",
+          "rentang_sumber": [
+            1210,
+            1212
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/1213",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "rentang_sumber": [
+                1213,
+                1214
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1215",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Dalam melaksanakan tugasnya, BPK berwenang:",
+                  "rentang_sumber": [
+                    1215,
+                    1220
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1221",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "menentukan objek pemeriksaan, merencanakan dan melaksanakan pemeriksaan, menentukan waktu dan metode pemeriksaan serta menyusun dan menyajikan laporan pemeriksaan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1221,
+                        1239
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1240",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "meminta keterangan dan/atau dokumen yang wajib diberikan oleh setiap orang, unit organisasi Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1240,
+                        1281
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1282",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "melakukan pemeriksaan di tempat penyimpanan uang dan barang milik negara, di tempat pelaksanaan kegiatan, pembukuan dan tata usaha keuangan negara, serta pemeriksaan terhadap perhitungan-perhitungan, surat-surat, bukti-bukti, rekening koran, pertanggungjawaban, dan daftar lainnya yang berkaitan dengan pengelolaan keuangan negara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1282,
+                        1320
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1321",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "menetapkan jenis dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang wajib disampaikan kepada BPK;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1321,
+                        1339
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1340",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "menetapkan standar pemeriksaan keuangan negara setelah konsultasi dengan Pemerintah Pusat/Pemerintah Daerah yang wajib digunakan dalam pemeriksaan pengelolaan dan tanggung jawab keuangan negara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1340,
+                        1362
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1363",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "menetapkan kode etik pemeriksaan pengelolaan dan tanggung jawab keuangan negara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1363,
+                        1373
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1374",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "menggunakan tenaga ahli dan/atau tenaga pemeriksa di luar BPK yang bekerja untuk dan atas nama BPK;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1374,
+                        1390
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1391",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "membina jabatan fungsional Pemeriksa;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1391,
+                        1395
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1396",
+                      "jenis": "rincian",
+                      "label": "i.",
+                      "teks": "memberi pertimbangan atas Standar Akuntansi Pemerintahan; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1396,
+                        1403
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1404",
+                      "jenis": "rincian",
+                      "label": "j.",
+                      "teks": "memberi pertimbangan atas rancangan sistem pengendalian intern Pemerintah Pusat/Pemerintah Daerah sebelum ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1404,
+                        1420
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/1221",
+                    "UU_15_Tahun_2006/sumber/1240",
+                    "UU_15_Tahun_2006/sumber/1282",
+                    "UU_15_Tahun_2006/sumber/1321",
+                    "UU_15_Tahun_2006/sumber/1340",
+                    "UU_15_Tahun_2006/sumber/1363",
+                    "UU_15_Tahun_2006/sumber/1374",
+                    "UU_15_Tahun_2006/sumber/1391",
+                    "UU_15_Tahun_2006/sumber/1396",
+                    "UU_15_Tahun_2006/sumber/1404"
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1421",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang diminta oleh BPK sebagaimanadimaksud pada ayat (1) huruf d hanya dipergunakan untuk pemeriksaan.",
+                  "rentang_sumber": [
+                    1421,
+                    1446
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1215",
+                "UU_15_Tahun_2006/sumber/1421"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/1447",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "rentang_sumber": [
+                1447,
+                1448
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1449",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK menilai dan/atau menetapkan jumlah kerugian negara yang diakibatkan oleh perbuatan melawan hukum baik sengaja maupun lalai yang dilakukan oleh bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan lembaga atau badan lain yang menyelenggarakan pengelolaan keuangan negara.",
+                  "rentang_sumber": [
+                    1449,
+                    1488
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1489",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penilaian kerugian keuangan negara dan/atau penetapan pihak yang berkewajiban membayar ganti kerugian sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan BPK.",
+                  "rentang_sumber": [
+                    1489,
+                    1510
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1511",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Untuk menjamin pelaksanaan pembayaran ganti kerugian, BPK berwenang memantau:",
+                  "rentang_sumber": [
+                    1511,
+                    1520
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1521",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "penyelesaian ganti kerugian negara/daerah yang ditetapkan oleh Pemerintah terhadap pegawai negeri bukan bendahara dan pejabat lain;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1521,
+                        1537
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1538",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "pelaksanaan pengenaan ganti kerugian negara/daerah kepada bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan Lembaga atau badan lain yang mengelola keuangan negara yang telah ditetapkan oleh BPK; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1538,
+                        1568
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/1569",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "pelaksanaan pengenaan ganti kerugian negara/daerah yang ditetapkan berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1569,
+                        1585
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/1521",
+                    "UU_15_Tahun_2006/sumber/1538",
+                    "UU_15_Tahun_2006/sumber/1569"
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1586",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Hasil pemantauan sebagaimana dimaksud pada ayat (3) diberitahukan secara tertulis kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya.",
+                  "rentang_sumber": [
+                    1586,
+                    1604
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1449",
+                "UU_15_Tahun_2006/sumber/1489",
+                "UU_15_Tahun_2006/sumber/1511",
+                "UU_15_Tahun_2006/sumber/1586"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/1605",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "teks": "BPK dapat memberikan:",
+              "rentang_sumber": [
+                1605,
+                1609
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1610",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "pendapat kepada DPR, DPD, DPRD, Pemerintah Pusat/Pemerintah Daerah, Lembaga Negara Lain, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, Yayasan dan lembaga atau badan lain, yang diperlukan karena sifat pekerjaannya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1610,
+                    1645
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1646",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pertimbangan atas penyelesaian kerugian negara/daerah yang ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah; dan/atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1646,
+                    1658
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1659",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "keterangan ahli dalam proses peradilan mengenai kerugian negara/daerah.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1659,
+                    1667
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1610",
+                "UU_15_Tahun_2006/sumber/1646",
+                "UU_15_Tahun_2006/sumber/1659"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/1668",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "teks": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan wewenang sebagaimana dimaksud dalam Pasal 9 ayat (1), Pasal 10, den Pasal 11 diatur dengan Peraturan BPK.",
+              "rentang_sumber": [
+                1668,
+                1693
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/1213",
+            "UU_15_Tahun_2006/sumber/1447",
+            "UU_15_Tahun_2006/sumber/1605",
+            "UU_15_Tahun_2006/sumber/1668"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/827",
+        "UU_15_Tahun_2006/sumber/1210"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/1694",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PEMILIHAN DAN PEMBERHENTIAN",
+      "rentang_sumber": [
+        1694,
+        1698
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/1699",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Pemilihan Anggota",
+          "rentang_sumber": [
+            1699,
+            1702
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/1703",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "teks": "Untuk dapat dipilih sebagai Anggota BPK, calon harus memenuhi syarat-syarat sebagai berikut:",
+              "rentang_sumber": [
+                1703,
+                1716
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1717",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "warganegara Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1717,
+                    1719
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1720",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "beriman dan bertakwa kepada Tuhan Yang Maha Esa;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1720,
+                    1728
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1729",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "berdomisili di Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1729,
+                    1732
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1733",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "memiliki integritas moral dan kejujuran;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1733,
+                    1738
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1739",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "setia terhadap Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1739,
+                    1756
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1757",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "berpendidikan paling rendah S1 atau yang setara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1757,
+                    1764
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1765",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "tidak pernah dijatuhi pidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan hukuman 5 (lima) tahun atau lebih;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1765,
+                    1792
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1793",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "sehat jasmani dan rohani;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1793,
+                    1797
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1798",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "paling rendah berusia 35 (tiga puluh lima) tahun;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1798,
+                    1806
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1807",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "paling singkat telah 2 (dua) tahun meninggalkan jabatan sebagai pejabat di lingkungan pengelola keuangan negara; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1807,
+                    1823
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1824",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "tidak sedang dinyatakan pailit berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1824,
+                    1837
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1717",
+                "UU_15_Tahun_2006/sumber/1720",
+                "UU_15_Tahun_2006/sumber/1729",
+                "UU_15_Tahun_2006/sumber/1733",
+                "UU_15_Tahun_2006/sumber/1739",
+                "UU_15_Tahun_2006/sumber/1757",
+                "UU_15_Tahun_2006/sumber/1765",
+                "UU_15_Tahun_2006/sumber/1793",
+                "UU_15_Tahun_2006/sumber/1798",
+                "UU_15_Tahun_2006/sumber/1807",
+                "UU_15_Tahun_2006/sumber/1824"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/1838",
+              "jenis": "pasal",
+              "label": "Pasal 14",
+              "rentang_sumber": [
+                1838,
+                1839
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1840",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD.",
+                  "rentang_sumber": [
+                    1840,
+                    1849
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1850",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pertimbangan DPD sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis yang memuat semua nama calon secara lengkap, dan diserahkan kepada DPR dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diterimanya surat permintaan pertimbangan dari Pimpinan DPR.",
+                  "rentang_sumber": [
+                    1850,
+                    1889
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1890",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Calon Anggota BPK diumumkan oleh DPR kepada publik untuk memperoleh masukan dan masyarakat.",
+                  "rentang_sumber": [
+                    1890,
+                    1903
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1904",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "DPR memulai proses pemilihan Anggota BPK terhitung sejak tanggal diteri manya surat pemberitahuan dari BPK sebagaimana dimaksud dalam Pasal 5 ayat (2) dan harus menyelesaikan pemilihan anggota BPK yang baru, paling lama 1 (satu) bulan sebelum berakhirnya masa jabatan Anggota BPK yang lama.",
+                  "rentang_sumber": [
+                    1904,
+                    1947
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1948",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemilihan anggota BPK sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Tata Tertib DPR.",
+                  "rentang_sumber": [
+                    1948,
+                    1968
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1840",
+                "UU_15_Tahun_2006/sumber/1850",
+                "UU_15_Tahun_2006/sumber/1890",
+                "UU_15_Tahun_2006/sumber/1904",
+                "UU_15_Tahun_2006/sumber/1948"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/1703",
+            "UU_15_Tahun_2006/sumber/1838"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/1969",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Pemilihan Pimpinan",
+          "rentang_sumber": [
+            1969,
+            1972
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/1973",
+              "jenis": "pasal",
+              "label": "Pasal 15",
+              "rentang_sumber": [
+                1973,
+                1974
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1975",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pimpinan BPK terdiri atas seorang ketua dan seorang wakil ketua.",
+                  "rentang_sumber": [
+                    1975,
+                    1985
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/1986",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketua dan Wakil Ketua BPK dipilih dari dan oleh Anggota BPK dalam sidang Anggota BPK dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diresmikannya keanggotaan BPK oleh Presiden.",
+                  "rentang_sumber": [
+                    1986,
+                    2017
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2018",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Sidang Anggota BPK untuk pemilihan pimpinan BPK sebagaimana dimaksud pada ayat (2) dipimpin oleh Anggota BPK tertua.",
+                  "rentang_sumber": [
+                    2018,
+                    2035
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2036",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Pemilihan Ketua dan Wakil Ketua sebagaimana dimaksud pada ayat (2) dan ayat (3) dilakukan secara musyawarah untuk mencapai mufakat, dan apabila mufakat tidak dicapai, pemilihan dilakukan dengan cara pemungutan suara.",
+                  "rentang_sumber": [
+                    2036,
+                    2066
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2067",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemilihan Ketua dan Wakil Ketua serta pembagian tugas dan wewenang Ketua, Wakil Ketua, dan Anggota BPK diatur dengan peraturan BPK.",
+                  "rentang_sumber": [
+                    2067,
+                    2093
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/1975",
+                "UU_15_Tahun_2006/sumber/1986",
+                "UU_15_Tahun_2006/sumber/2018",
+                "UU_15_Tahun_2006/sumber/2036",
+                "UU_15_Tahun_2006/sumber/2067"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2094",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "rentang_sumber": [
+                2094,
+                2095
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2096",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota BPK sebelum memangku jabatannya wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung.",
+                  "rentang_sumber": [
+                    2096,
+                    2114
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2115",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketua dan Wakil Ketua BPK terpilih wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung.",
+                  "rentang_sumber": [
+                    2115,
+                    2134
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2135",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Apabila Ketua Mahkamah Agung berhalangan, sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) dipandu oleh Wakil Ketua Mahkamah Agung.",
+                  "rentang_sumber": [
+                    2135,
+                    2157
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2158",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) berbunyi sebagai berikut:",
+                  "rentang_sumber": [
+                    2158,
+                    2172
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2173",
+                      "jenis": "teks",
+                      "teks": "\"Demi Allah Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk menjadi Anggota (Ketua/Wakil Ketua) BPK langsung atau tidak langsung dengan rupa atau dalih apapun tidak memberikan atau menjanjikan sesuatu kepada siapapun juga.",
+                      "rentang_sumber": [
+                        2173,
+                        2203
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2204",
+                      "jenis": "teks",
+                      "teks": "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak akan menerima langsung ataupun tidak langsung dari siapapun juga sesuatu janji atau pemberian.",
+                      "rentang_sumber": [
+                        2204,
+                        2232
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2233",
+                      "jenis": "teks",
+                      "teks": "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan memenuhi kewajiban Anggota (Ketua/Wakil Ketua) BPK dengan sebaik-baiknya dan dengan penuh rasa tanggungjawab berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan peraturan perundang-undangan lain yang berkenaan dengan tugas dan kewajiban tersebut.",
+                      "rentang_sumber": [
+                        2233,
+                        2271
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2272",
+                      "jenis": "teks",
+                      "teks": "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan setia terhadap Negara Kesatuan Republik Indonesia dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945\".",
+                      "rentang_sumber": [
+                        2272,
+                        2292
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/2173",
+                    "UU_15_Tahun_2006/sumber/2204",
+                    "UU_15_Tahun_2006/sumber/2233",
+                    "UU_15_Tahun_2006/sumber/2272"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2096",
+                "UU_15_Tahun_2006/sumber/2115",
+                "UU_15_Tahun_2006/sumber/2135",
+                "UU_15_Tahun_2006/sumber/2158"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/1973",
+            "UU_15_Tahun_2006/sumber/2094"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/2293",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Pemberhentian",
+          "rentang_sumber": [
+            2293,
+            2295
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/2296",
+              "jenis": "pasal",
+              "label": "Pasal 17",
+              "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPR dapat liberhentikan dengan hormat atau tidak dengan hormat dari keanggotaan BPR.",
+              "rentang_sumber": [
+                2296,
+                2314
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2315",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan dengan hormat dari jabatannya dengan Keputusan Presiden atas usul BPK karena:",
+              "rentang_sumber": [
+                2315,
+                2334
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2335",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "meninggal dunia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2335,
+                    2337
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2338",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "mengundurkan diri atas permintaan sendiri yang diajukan kepada Ketua atau Wakil Ketua BPK;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2338,
+                    2351
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2352",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "telah berusia 67 (enam puluh tujuh) tahun;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2352,
+                    2359
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2360",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "telah berakhir masa jabatannya; atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2360,
+                    2365
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2366",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "sakit jasmani atau rohani secara terus-menerus atau berhalangan tetap yang dibuktikan dengan surat keterangan dokter.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2366,
+                    2381
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2335",
+                "UU_15_Tahun_2006/sumber/2338",
+                "UU_15_Tahun_2006/sumber/2352",
+                "UU_15_Tahun_2006/sumber/2360",
+                "UU_15_Tahun_2006/sumber/2366"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2382",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan tidak dengan hormat dari keanggotaannya atas usul BPK atau DPR karena:",
+              "rentang_sumber": [
+                2382,
+                2401
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2402",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "dipidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2402,
+                    2427
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2428",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "melanggar kode etik BPK;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2428,
+                    2432
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2433",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "tidak melaksanakan tugas dan kewajibannya selama 1 (satu) bulan berturut-turut tanpa alasan yang sah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2433,
+                    2447
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2448",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "melanggar sumpah atau janji jabatan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2448,
+                    2453
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2454",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "melanggar larangan sebagaimana dimaksud dalam Pasal 28; atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2454,
+                    2462
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2463",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "tidak lagi memenuhi syarat sebagai anggota BPK sebagaimana dimaksud dalam Pasal 13 huruf a, huruf c, dan huruf e.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2463,
+                    2482
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2402",
+                "UU_15_Tahun_2006/sumber/2428",
+                "UU_15_Tahun_2006/sumber/2433",
+                "UU_15_Tahun_2006/sumber/2448",
+                "UU_15_Tahun_2006/sumber/2454",
+                "UU_15_Tahun_2006/sumber/2463"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2483",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "rentang_sumber": [
+                2483,
+                2484
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2485",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan sementara dari jabatannya oleh BPK melalui Rapat Pleno apabila ditetapkan sebagai tersangka dalam tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih.",
+                  "rentang_sumber": [
+                    2485,
+                    2517
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2518",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPK yang terbukti tidak melakukan tindak pidana sebagaimana dimaksud pada ayat (1), berhak mendapatkan rehabilitasi dan diangkat kembali menjadi Ketua, Wakil Ketua, atau Anggota BPK.",
+                  "rentang_sumber": [
+                    2518,
+                    2548
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2485",
+                "UU_15_Tahun_2006/sumber/2518"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2549",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "rentang_sumber": [
+                2549,
+                2550
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2551",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pemberhentian tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 huruf b, huruf c, huruf d, huruf e, atau huruf f dilakukan setelah yang bersangkutan diberi kesempatan untuk membela diri di hadapan Majelis Kehormatan Kode Etik BPK.",
+                  "rentang_sumber": [
+                    2551,
+                    2587
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2588",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pemberhentian Ketua, Wakil Ketua, dan/atau Anggota BPK sebagaimana dimaksud pada ayat (1) diresmikan dengan Keputusan Presiden atas usul BPK atau DPR.",
+                  "rentang_sumber": [
+                    2588,
+                    2609
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2551",
+                "UU_15_Tahun_2006/sumber/2588"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2610",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "rentang_sumber": [
+                2610,
+                2611
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2612",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Apabila Anggota BPK diberhentikan sebagaimana dimaksud dalam Pasal 18 atau Pasal 19 diadakan pengangkatan penggantian antar waktu Anggota BPK sesuai dengan syarat-syarat dan tata cara sebagaimana dimaksud dalam Pasal 13 dan Pasal 14 dan diresmikan dengan Keputusan Presiden.",
+                  "rentang_sumber": [
+                    2612,
+                    2650
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2651",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Pengangkatan Anggota BPK sebagaimana dimaksud pada ayat (1) dilakukan dalam waktu paling lama 6 (enam) bulan terhitung sejak tanggal pemberhentian Anggota BPK sebagaimana dimaksud dalam Pasal 18 atau Pasal 19.",
+                  "rentang_sumber": [
+                    2651,
+                    2681
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2682",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Sebelum memangku jabatannya, Anggota BPK yang diangkat sebagaimana dimaksud pada ayat (1) mengucapkan sumpah/janji yang pengucapannya dipandu oleh Ketua/Wakil Ketua BPK dengan bunyi sumpah/janji sebagaimana dimaksud dalam Pasal 16 ayat (4).",
+                  "rentang_sumber": [
+                    2682,
+                    2713
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2714",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Anggota BPK pengganti melanjutkan sisa masa jabatan Anggota BPK yang digantikannya.",
+                  "rentang_sumber": [
+                    2714,
+                    2725
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2726",
+                  "jenis": "ayat",
+                  "label": "(5)",
+                  "teks": "Penggantian Anggota BPK antarwaktu tidak dilakukan apabila sisa masa jabatan anggota yang akan diganti kurang dari 6 (enam) bulan dari masa jabatan sebagaimana dimaksud dalam Pasal 5 ayat (1).",
+                  "rentang_sumber": [
+                    2726,
+                    2755
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2612",
+                "UU_15_Tahun_2006/sumber/2651",
+                "UU_15_Tahun_2006/sumber/2682",
+                "UU_15_Tahun_2006/sumber/2714",
+                "UU_15_Tahun_2006/sumber/2726"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/2296",
+            "UU_15_Tahun_2006/sumber/2315",
+            "UU_15_Tahun_2006/sumber/2382",
+            "UU_15_Tahun_2006/sumber/2483",
+            "UU_15_Tahun_2006/sumber/2549",
+            "UU_15_Tahun_2006/sumber/2610"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/1699",
+        "UU_15_Tahun_2006/sumber/1969",
+        "UU_15_Tahun_2006/sumber/2293"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/2756",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "HAK KEUANGAN/ADMINISTRATIF DAN PROTOKOLER, TINDAKAN KEPOLISIAN, KEKEBALAN, SERTA LARANGAN",
+      "rentang_sumber": [
+        2756,
+        2766
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/2767",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Hak Keuangan/Administratif dan Protokoler",
+          "rentang_sumber": [
+            2767,
+            2772
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/2773",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "teks": "Hak keuangan/administratif dan kedudukan protokoler Ketua, Wakil Ketua, dan Anggota BPK diatur sesuai gan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                2773,
+                2790
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/2773"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/2791",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Tindakan Kepolisian",
+          "rentang_sumber": [
+            2791,
+            2794
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/2795",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "teks": "Tindakan kepolisian terhadap Anggota BPK guna pemeriksaan suatu perkara dilakukan dengan perintah Jaksa Agung setelah terlebih dahulu mendapat persetujuan tertulis Presiden.",
+              "rentang_sumber": [
+                2795,
+                2817
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2818",
+              "jenis": "pasal",
+              "label": "Pasal 25",
+              "rentang_sumber": [
+                2818,
+                2819
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2820",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota BPK dapat dikenakan tindakan kepolisian tanpa menunggu perintah Jaksa Agung atau persetujuan tertulis Presiden, apabila:",
+                  "rentang_sumber": [
+                    2820,
+                    2836
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2837",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "tertangkap tangan melakukan suatu tindak pidana; atau",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2837,
+                        2844
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/2845",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "disangka telah melakukan tindak pidana kejahatan yang diancam dengan pidana mati.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        2845,
+                        2856
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/2837",
+                    "UU_15_Tahun_2006/sumber/2845"
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2857",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Tindakan kepolisian sebagaimana dimaksud pada ayat (1), dalam waktu 1 X 24 (satu kali dua puluh empat) jam harus dilaporkan kepada Jaksa Agung yang berkewajiban untuk memberitahukan penahanan tersebut kepada Presiden, DPR, dan BPK.",
+                  "rentang_sumber": [
+                    2857,
+                    2891
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2820",
+                "UU_15_Tahun_2006/sumber/2857"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/2795",
+            "UU_15_Tahun_2006/sumber/2818"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/2892",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Kekebalan",
+          "rentang_sumber": [
+            2892,
+            2894
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/2895",
+              "jenis": "pasal",
+              "label": "Pasal 26",
+              "rentang_sumber": [
+                2895,
+                2896
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2897",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Anggota BPK tidak dapat dituntut di muka pengadilan karena menjalankan tugas, kewajiban, dan wewenangnya menurut Undang-Undang ini.",
+                  "rentang_sumber": [
+                    2897,
+                    2914
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2915",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam melaksanakan tugas dan wewenangnya, Anggota BPK, Pemeriksa, dan pihak lain yang bekerja untuk dan atas nama BPK diberikan perlindungan hukum dan jaminan keamanan oleh instansi yang berwenang.",
+                  "rentang_sumber": [
+                    2915,
+                    2943
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2897",
+                "UU_15_Tahun_2006/sumber/2915"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/2944",
+              "jenis": "pasal",
+              "label": "Pasal 27",
+              "teks": "Dalam hal terjadi gugatan pihak lain dalam pelaksanaan tugas dan wewenangnya, BPK berhak atas bantuan hukum dengan biaya negara sesuai dengan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                2944,
+                2968
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/2895",
+            "UU_15_Tahun_2006/sumber/2944"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/2969",
+          "jenis": "bagian",
+          "label": "Bagian Keempat",
+          "judul": "Larangan",
+          "rentang_sumber": [
+            2969,
+            2971
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/2972",
+              "jenis": "pasal",
+              "label": "Pasal 28",
+              "teks": "Anggota BPK dilarang :",
+              "rentang_sumber": [
+                2972,
+                2977
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2978",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2978,
+                    2992
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/2993",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "mempergunakan keterangan, bahan, data, informasi, atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas yang melampaui batas kewenangannya kecuali untuk kepentingan penyidikan yang terkait dengan dugaan adanya tindak pidana;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2993,
+                    3022
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3023",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "secara langsung maupun tidak langsung menjadi pemilik seluruh, sebagian, atau penjamin badan usaha yang melakukan usaha dengan tujuan untuk mendapatkan labs atau keuntungan alas beban keuangan negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    3023,
+                    3050
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3051",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "merangkap jabatan deism lingkungan lembaga negara yang lain, dan badan-badan lain yang mengelola keuangan negara, swasta nasional/asing; dan/atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    3051,
+                    3069
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3070",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "menjadi anggota partai politik.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    3070,
+                    3074
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/2978",
+                "UU_15_Tahun_2006/sumber/2993",
+                "UU_15_Tahun_2006/sumber/3023",
+                "UU_15_Tahun_2006/sumber/3051",
+                "UU_15_Tahun_2006/sumber/3070"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/2972"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/2767",
+        "UU_15_Tahun_2006/sumber/2791",
+        "UU_15_Tahun_2006/sumber/2892",
+        "UU_15_Tahun_2006/sumber/2969"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3075",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "KODE ETIK, KEBEBASAN, KEMANDIRIAN, DAN AKUNTABILITAS",
+      "rentang_sumber": [
+        3075,
+        3082
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3083",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Kode Etik",
+          "rentang_sumber": [
+            3083,
+            3086
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3087",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "rentang_sumber": [
+                3087,
+                3088
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3089",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK wajib menyusun kode etik yang berisi norma-norma yang harus dipatuhi oleh setiap Anggota BPK dan Pemeriksa selama menjalankan tugasnya untuk menjaga martabat, kehormatan, citra, dan kredibilitas BPK.",
+                  "rentang_sumber": [
+                    3089,
+                    3117
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3118",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Kode etik sebagaimana dimaksud pada ayat (1) memuat mekanisme penegakan kode etik dan jenis sanksi.",
+                  "rentang_sumber": [
+                    3118,
+                    3133
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/3089",
+                "UU_15_Tahun_2006/sumber/3118"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3134",
+              "jenis": "pasal",
+              "label": "Pasal 30",
+              "rentang_sumber": [
+                3134,
+                3135
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3136",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Untuk menegakkan Kode Etik sebagaimana dimaksud dalam Pasal 29 ayat (1) dibentuk Majelis Kehormatan Kode Etik BPK yang keanggotaannya terdiri dari Anggota BPK serta unsur profesi dan akademisi.",
+                  "rentang_sumber": [
+                    3136,
+                    3164
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3165",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Majelis Kehormatan Kode etik BPK dibentuk paling lambat 6 (enam) bulan sejak Undang-Undang ini berlaku.",
+                  "rentang_sumber": [
+                    3165,
+                    3180
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3181",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Ketentuan Lebih lanjut mengenai keanggotaan, tugas, wewenang, dan tata cara persidangan Majelis Kehormatan Kode Etik BPK diatur dengan Peraturan BPK.",
+                  "rentang_sumber": [
+                    3181,
+                    3201
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/3136",
+                "UU_15_Tahun_2006/sumber/3165",
+                "UU_15_Tahun_2006/sumber/3181"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3087",
+            "UU_15_Tahun_2006/sumber/3134"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/3202",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Kebebasan dan Kemandirian",
+          "rentang_sumber": [
+            3202,
+            3206
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3207",
+              "jenis": "pasal",
+              "label": "Pasal 31",
+              "rentang_sumber": [
+                3207,
+                3208
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3209",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "BPK dan/atau Pemeriksa menjalankan tugas pemeriksaan secara bebas dan mandiri.",
+                  "rentang_sumber": [
+                    3209,
+                    3219
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3220",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "BPK berkewajiban menyusun standar pemeriksaan keuangan negara.",
+                  "rentang_sumber": [
+                    3220,
+                    3227
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3228",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Dalam rangka menjaga kebebasan dan kemandirian sebagaimana dimaksud pada ayat (1), BPK dan/atau Pemeriksa berkewajiban:",
+                  "rentang_sumber": [
+                    3228,
+                    3243
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3244",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "menjalankan pemeriksaan sesuai dengan Standar Pemeriksaan Keuangan Negara;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3244,
+                        3252
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3253",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "mematuhi kode etik Pemeriksa; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3253,
+                        3258
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3259",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "melaksanakan sistem pengendalian mutu.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3259,
+                        3263
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/3244",
+                    "UU_15_Tahun_2006/sumber/3253",
+                    "UU_15_Tahun_2006/sumber/3259"
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3264",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Standar pemeriksaan keuangan negara sebagaimana dimaksud pada ayat (2) sekurang-kurangnya memuat hal-hal sebagai berikut:",
+                  "rentang_sumber": [
+                    3264,
+                    3278
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3279",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "Pemeriksa tidak mempunyai hubungan pertalian darah ke atas, ke bawah, atau semenda sampai dengan derajat kedua dengan jajaran pimpinan objek pemeriksaan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3279,
+                        3300
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3301",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "Pemeriksa tidak mempunyai kepentingan keuangan baik secara langsung maupun tidak langsung dengan objek pemeriksaan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3301,
+                        3315
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3316",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "Pemeriksa tidak pernah bekerja atau memberikan jasa kepada objek pemeriksaan dalam kurun waktu 2 (dua) tahun terakhir;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3316,
+                        3333
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3334",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "Pemeriksa tidak mempunyai hubungan kerja sama dengan objek pemeriksaan; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3334,
+                        3344
+                      ]
+                    },
+                    {
+                      "id": "UU_15_Tahun_2006/sumber/3345",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "Pemeriksa tidak terlibat baik secara langsung maupun tidak langsung dalam kegiatan objek pemeriksaan, seperti memberikan asistensi, jasa konsultansi pengembangan sistem, menyusun dan/atau mereview laporan keuangan objek pemeriksaan.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        3345,
+                        3372
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_15_Tahun_2006/sumber/3279",
+                    "UU_15_Tahun_2006/sumber/3301",
+                    "UU_15_Tahun_2006/sumber/3316",
+                    "UU_15_Tahun_2006/sumber/3334",
+                    "UU_15_Tahun_2006/sumber/3345"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/3209",
+                "UU_15_Tahun_2006/sumber/3220",
+                "UU_15_Tahun_2006/sumber/3228",
+                "UU_15_Tahun_2006/sumber/3264"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3207"
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/3373",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Akuntabilitas",
+          "rentang_sumber": [
+            3373,
+            3375
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3376",
+              "jenis": "pasal",
+              "label": "Pasal 32",
+              "rentang_sumber": [
+                3376,
+                3377
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3378",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Pemeriksaan pengelolaan dan tanggungjawab keuangan tahunan BPK dilakukan oleh akuntan publik.",
+                  "rentang_sumber": [
+                    3378,
+                    3389
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3390",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Akuntan publik sebagaimana dimaksud pada ayat (1) ditunjuk oleh DPR atas usul BPK dan Menteri Keuangan, yang masing-masing mengusulkan 3 (tiga) nama akuntan publik.",
+                  "rentang_sumber": [
+                    3390,
+                    3414
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3415",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Akuntan publik sebagaimana dimaksud pada ayat (2) dalam 2 (dua) tahun terakhir tidak melakukan tugas untuk dan atas nama BPK atau memberikan jasa kepada BPK.",
+                  "rentang_sumber": [
+                    3415,
+                    3440
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3441",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diserahkan kepada DPR dengan salinan kepada Pemerintah untuk penyusunan laporan keuangan Pemerintah Pusat.",
+                  "rentang_sumber": [
+                    3441,
+                    3461
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/3378",
+                "UU_15_Tahun_2006/sumber/3390",
+                "UU_15_Tahun_2006/sumber/3415",
+                "UU_15_Tahun_2006/sumber/3441"
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3462",
+              "jenis": "pasal",
+              "label": "Pasal 33",
+              "rentang_sumber": [
+                3462,
+                3463
+              ],
+              "anak": [
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3464",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Untuk menjamin mutu pemeriksaan pengelolaan dan tanggung jawab keuangan negara oleh BPK sesuai dengan standar, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi pemeriksa keuangan sedunia.",
+                  "rentang_sumber": [
+                    3464,
+                    3497
+                  ]
+                },
+                {
+                  "id": "UU_15_Tahun_2006/sumber/3498",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Badan pemeriksa keuangan negara lain sebagaimana dimaksud pada ayat (1) ditunjuk oleh BPK setelah mendapat pertimbangan DPR.",
+                  "rentang_sumber": [
+                    3498,
+                    3515
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_15_Tahun_2006/sumber/3464",
+                "UU_15_Tahun_2006/sumber/3498"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3376",
+            "UU_15_Tahun_2006/sumber/3462"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3083",
+        "UU_15_Tahun_2006/sumber/3202",
+        "UU_15_Tahun_2006/sumber/3373"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3516",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "PELAKSANA BPK",
+      "rentang_sumber": [
+        3516,
+        3519
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3520",
+          "jenis": "pasal",
+          "label": "Pasal 34",
+          "rentang_sumber": [
+            3520,
+            3521
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3522",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "BPK dalam menjalankan tugas dan wewenangnya dibantu. oleh Pelaksana BPK, yang terdiri atas Sekretariat Jenderal, unit pelaksana tugas pemeriksaan, unit pelaksana tugas penunjang, perwakilan, Pemeriksa, dan pejabat lain yang ditetapkan oleh BPK sesuai dengan kebutuhan.",
+              "rentang_sumber": [
+                3522,
+                3557
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3558",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pemeriksa sebagaimana dimaksud pada ayat (1) merupakan jabatan fungsional.",
+              "rentang_sumber": [
+                3558,
+                3567
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3568",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Dalam melaksanakan tugas pemeriksaan, BPK menggunakan pemeriksa yang berstatus sebagai Pegawai Negeri Sipil atau yang bukan Pegawai Negeri Sipil.",
+              "rentang_sumber": [
+                3568,
+                3587
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3588",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Ketentuan mengenai organisasi dan tata kerja Pelaksana BPK serta jabatan fungsional sebagaimana dimaksud pada ayat (1) dan ayat (2) ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah.",
+              "rentang_sumber": [
+                3588,
+                3614
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3522",
+            "UU_15_Tahun_2006/sumber/3558",
+            "UU_15_Tahun_2006/sumber/3568",
+            "UU_15_Tahun_2006/sumber/3588"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3520"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3615",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "ANGGARAN",
+      "rentang_sumber": [
+        3615,
+        3617
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3618",
+          "jenis": "pasal",
+          "label": "Pasal 35",
+          "rentang_sumber": [
+            3618,
+            3619
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3620",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Anggaran BPK dibebankan pada bagian anggaran tersendiri dalam Anggaran Pendapatan dan Belanja Negara.",
+              "rentang_sumber": [
+                3620,
+                3633
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3634",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Anggaran sebagaimana dimaksud pada ayat (1) diajukan oleh BPK kepada DPR untuk dibahas dalam pembicaraan pendahuluan rancangan APBN.",
+              "rentang_sumber": [
+                3634,
+                3652
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3653",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Hasil pembahasan sebagaimana dimaksud pada ayat (2) disampaikan pada Menteri Keuangan sebagai bahan penyusunan Rancangan Undang-Undang tentang APBN.",
+              "rentang_sumber": [
+                3653,
+                3671
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3620",
+            "UU_15_Tahun_2006/sumber/3634",
+            "UU_15_Tahun_2006/sumber/3653"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3618"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3672",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "KETENTUAN PIDANA",
+      "rentang_sumber": [
+        3672,
+        3675
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3676",
+          "jenis": "pasal",
+          "label": "Pasal 36",
+          "rentang_sumber": [
+            3676,
+            3677
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3678",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Anggota BPK yang memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang sebagaimana dimaksud dalam Pasal 28 huruf a, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan/atau denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp 10.000.000.000,00 (sepuluh miliar rupiah).",
+              "rentang_sumber": [
+                3678,
+                3733
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3734",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Anggota BPK yang mempergunakan keterangan, bahan, data, informasi dan/atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas BPK dengan melampaui batas wewenangnya sebagaimana dimaksud dalam Pasal 28 huruf b dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima tahun dan/atau denda paling sedikit Rp 1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp 5.000.000.000,00 (lima miliar rupiah).",
+              "rentang_sumber": [
+                3734,
+                3795
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3678",
+            "UU_15_Tahun_2006/sumber/3734"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3676"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3796",
+      "jenis": "bab",
+      "label": "BAB X",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        3796,
+        3799
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3800",
+          "jenis": "pasal",
+          "label": "Pasal 37",
+          "rentang_sumber": [
+            3800,
+            3801
+          ],
+          "anak": [
+            {
+              "id": "UU_15_Tahun_2006/sumber/3802",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Ketua, Wakil Ketua, dan/atau Anggota BPK yang ada pada saat Undang-Undang ini diundangkan tetap melaksanakan tugas dan wewenangnya sampai dengan masa jabatannya berakhir.",
+              "rentang_sumber": [
+                3802,
+                3825
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3826",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Untuk memenuhi kekurangan jumlah keanggotaan BPK sebagaimana dimaksud dalam Pasal 4, dilakukan pemilihan Anggota BPK paling lambat dalam waktu 6 (enam) bulan terhitung sejak tanggal Undang-Undang ini diundangkan.",
+              "rentang_sumber": [
+                3826,
+                3854
+              ]
+            },
+            {
+              "id": "UU_15_Tahun_2006/sumber/3855",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pembentukan Perwakilan BPK sebagaimana dimaksud dalam Pasal 3 ayat (2) dilakukan secara bertahap dalam jangka waktu paling lama 2 (dua) tahun terhitung sejak tanggal Undang-Undang ini diundangkan.",
+              "rentang_sumber": [
+                3855,
+                3882
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_15_Tahun_2006/sumber/3802",
+            "UU_15_Tahun_2006/sumber/3826",
+            "UU_15_Tahun_2006/sumber/3855"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3800"
+      ]
+    },
+    {
+      "id": "UU_15_Tahun_2006/sumber/3883",
+      "jenis": "bab",
+      "label": "BAB XI",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        3883,
+        3886
+      ],
+      "anak": [
+        {
+          "id": "UU_15_Tahun_2006/sumber/3887",
+          "jenis": "pasal",
+          "label": "Pasal 38",
+          "teks": "Pada saat Undang-Undang ini mulai berlaku, Undang-Undang nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan (lembaran Negara Republik Indonesia Tahun 1973 Nomor 39, Tambahan lembaran Negara Republik Indonesia Nomor 3010) dicabut dan dinyatakan tidak berlaku.",
+          "rentang_sumber": [
+            3887,
+            3923
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/3924",
+          "jenis": "pasal",
+          "label": "Pasal 39",
+          "teks": "Semua peraturan perundang-undangan yang merupakan peraturan pelaksana dari Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.",
+          "rentang_sumber": [
+            3924,
+            3954
+          ]
+        },
+        {
+          "id": "UU_15_Tahun_2006/sumber/3955",
+          "jenis": "pasal",
+          "label": "Pasal 40",
+          "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            3955,
+            3963
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_15_Tahun_2006/sumber/3887",
+        "UU_15_Tahun_2006/sumber/3924",
+        "UU_15_Tahun_2006/sumber/3955"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/3964",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          3964,
+          3979
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/3980",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 30 Oktober 2006",
+        "rentang_sumber": [
+          3980,
+          3987
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/3997",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 30 Oktober2006",
+        "rentang_sumber": [
+          3997,
+          4003
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/4015",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBUK INDONESIA TAHUN 2006 NOMOR 85",
+        "rentang_sumber": [
+          4015,
+          4022
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/5427",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4654",
+        "rentang_sumber": [
+          5427,
+          5433
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_15_Tahun_2006/sumber/4036",
+        "jenis": "penjelasan_bagian",
+        "label": "1. UMUM",
+        "rentang_sumber": [
+          4036,
+          4037
+        ],
+        "anak": [
+          {
+            "id": "UU_15_Tahun_2006/sumber/4038",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah mengalami perubahan yang mendasar diantaranya Pasal 23 ayat (5) mengenai kedudukan dan tugas Badan Pemeriksa Keuangan.",
+            "rentang_sumber": [
+              4038,
+              4061
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4062",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Para Pembentuk Undang-Undang Dasar Negara Republik Indonesia 1945 menyadari bahwa pemeriksaan pengelolaan dan tanggungjawab Pemerintah tentang keuangan negara merupakan kewajiban yang berat, sehingga perlu dibentuk suatu Badan Pemeriksa Keuangan yang terlepas dari pengaruh dan kekuasaan Pemerintah.",
+            "rentang_sumber": [
+              4062,
+              4097
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4098",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Tuntutan reformasi telah menghendaki terwujudnya penyelenggaraan negara yang bersih dan bebas dari Korupsi Kolusi dan Nepotisme (KKN) menuju tata pemerintahan yang baik, mengharuskan perubahan peraturan perundang-undangan dan kelembagaan negara.",
+            "rentang_sumber": [
+              4098,
+              4126
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4127",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 merupakan salah satu reformasi atas ketentuan Pasal 23 ayat (5) tentang Badan Pemeriksa Keuangan telah memperkokoh keberadaan dan kedudukan BPK yaitu sebagai satu lembaga negara yang bebas dan mandiri. Kedudukan BPK sebagai lembaga negara pemeriksa keuangan negara perlu dimantapkan disertai dengan memperkuat peran dan kinerjanya.",
+            "rentang_sumber": [
+              4127,
+              4180
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4181",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Kemandirian dan kebebasan dari ketergantungan kepada Pemerintah dalam hal kelembagaan, pemeriksaan, dan pelaporan sangat diperlukan oleh BPK agar dapat melaksanakan tugas yang diamanatkan oleh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+            "rentang_sumber": [
+              4181,
+              4211
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4212",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Penyelenggaraan pemerintahan negara di pusat dan di daerah telah mengalami perubahan antara lain penyelenggaraan otonomi daerah yang disertai penyerahan sebagian besar urusan Pemerintah Pusat kepada Daerah. Selain itu sebagai pelaksanaan Pasal 23C, Pasal 23E, Pasal 23F, dan Pasal 23G Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah ditetapkan Undang-undang Nomor 17 Tahun 2003 tentang Keuangan Negara, Undang-undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara, dan Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara yang menggantikan sebagian besar ketentuan-ketentuan Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet ICW Stbl. 1925 No. 448) dan Instructie en Verdere Bepalingen voor de Algemene Rekenkamer (IAR Stbl. 1933 No. 320).",
+            "rentang_sumber": [
+              4212,
+              4318
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4319",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berdasarkan perubahan konstitusi, penyelenggaraan pemerintahan di pusat dan daerah, peraturan perundang-undangan dan ketetapan Majelis Permusyawaratan Rakyat, ketentuan dalam Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan tidak memadai lagi, sehingga perlu dicabut.",
+            "rentang_sumber": [
+              4319,
+              4351
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4352",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "Pencabutan Undang-Undang Nomor 5 Tahun 1973 diharapkan mampu mengakomodasi dan mendukung perubahan meliputi kedudukan, tugas, kewajiban, dan kewenangan Badan Pemeriksa Keuangan dan menggantikan ketentuan dalam Indische Comptabiliteitswet (ICW), Instructie en verdere bepalingen voor de Algemene Rekenkamer (IAR) Stbl. 1933 No. 320, dan peraturan perundang-undangan lainnya.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4352,
+              4397
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4398",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "Untuk menjamin mutu pemeriksaan sesuai dengan standar pemeriksaan keuangan negara, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi badan pemeriksa keuangan sedunia yang ditunjuk oleh BPK atas pertimbangan DPR.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4398,
+              4434
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4435",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "Guna menjamin peningkatan peran dan kinerja Badan Pemeriksa Keuangan sebagai lembaga yang bebas dan mandiri serta memiliki profesionalisme, selain pemilihan Anggota Badan Pemeriksa Keuangan dilakukan oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dan diresmikan oleh Presiden, juga didukung oleh kemandirian pemeriksaan dan pelaporan.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4435,
+              4481
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4482",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "Sejalan dengan perubahan penyelenggaraan pemerintahan negara di pusat dan daerah, maka terjadi peningkatan pengelolaan dan tanggung jawab tentang keuangan negara. Badan Pemeriksa Keuangan sebagai satu lembaga negara pemeriksa keuangan negara memiliki perwakilan di setiap provinsi.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              4482,
+              4517
+            ]
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4518",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dengan meningkatnya ruang lingkup pekerjaan, maka jumlah Anggota Badan Pemeriksa keuangan ditetapkan menjadi 9 (sembilan) orang.",
+            "rentang_sumber": [
+              4518,
+              4533
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_15_Tahun_2006/sumber/4038",
+          "UU_15_Tahun_2006/sumber/4062",
+          "UU_15_Tahun_2006/sumber/4098",
+          "UU_15_Tahun_2006/sumber/4127",
+          "UU_15_Tahun_2006/sumber/4181",
+          "UU_15_Tahun_2006/sumber/4212",
+          "UU_15_Tahun_2006/sumber/4319",
+          "UU_15_Tahun_2006/sumber/4352",
+          "UU_15_Tahun_2006/sumber/4398",
+          "UU_15_Tahun_2006/sumber/4435",
+          "UU_15_Tahun_2006/sumber/4482",
+          "UU_15_Tahun_2006/sumber/4518"
+        ]
+      },
+      {
+        "id": "UU_15_Tahun_2006/sumber/4534",
+        "jenis": "penjelasan_bagian",
+        "label": "II. PASAL DEMI PASAL",
+        "rentang_sumber": [
+          4534,
+          4537
+        ],
+        "anak": [
+          {
+            "id": "UU_15_Tahun_2006/sumber/4538",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4538,
+              4541
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/190"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4542",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4542,
+              4545
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/665"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4546",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4546,
+              4549
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/683"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4550",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4550,
+              4553
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/717"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4554",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              4554,
+              4557
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/773"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4558",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "rentang_sumber": [
+              4558,
+              4559
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/4560",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Yang dimaksud dengan \"keuangan negara\" meliputi semua unsur keuangan negara sebagaimana dimaksud dalam undang-undang yang mengatur tentang keuangan negara.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4560,
+                  4579
+                ],
+                "anak": [
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4580",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Yang dimaksud dengan \"lembaga atau badan lain\" antara lain; badan hukum milik negara, yayasan yang mendapat fasilitas negara, komisi-komisi yang dibentuk dengan undang-undang, dan badan swasta yang menerima dan/atau mengelola uang negara.",
+                    "rentang_sumber": [
+                      4580,
+                      4611
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_15_Tahun_2006/sumber/4580"
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4612",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4612,
+                  4614
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4615",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4615,
+                  4617
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4618",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Penyampaian laporan hasil pemeriksaan sebagaimana dimaksud pada ayat ini diperlukan agar BPK dapat melakukan evaluasi pelaksanaan pemeriksaan yang dilakukan oleh akuntan publik. Hasil pemeriksaan akuntan publik dan evaluasi tersebut selanjutnya disampaikan oleh BPK kepada lembaga perwakilan, sehingga dapat ditindaklanjuti sesuai dengan kewenangannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4618,
+                  4660
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4661",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Pembahasan diperlukan untuk mengkonfirmasi dan mengklarifikasi temuan pemeriksaan BPK dengan obyek yang diperiksa. Hasil pemeriksaan BPK atas laporan keuangan digunakan oleh pemerintah untuk melakukan koreksi dan penyesuaian yang diperlukan sehingga laporan keuangan yang telah diperiksa (audited financial statement) memuat koreksi itu sebelum disampaikan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4661,
+                  4713
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4714",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(6)",
+                "teks": "Peraturan perundang-undangan yang ditetapkan BPK berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara, mempunyai kekuatan hukum yang mengikat pihak-pihak yang berkaitan dengan pelaksanaan tugas dan wewenang BPK.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4714,
+                  4742
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/4560",
+              "UU_15_Tahun_2006/sumber/4612",
+              "UU_15_Tahun_2006/sumber/4615",
+              "UU_15_Tahun_2006/sumber/4618",
+              "UU_15_Tahun_2006/sumber/4661",
+              "UU_15_Tahun_2006/sumber/4714"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/830"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4743",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "rentang_sumber": [
+              4743,
+              4744
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/4745",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Hasil pemeriksaan BPK meliputi hasil pemeriksaan atas laporan keuangan, hasil pemeriksaan kinerja, hasil pemeriksaan dengan tujuan tertentu dan ikhtisar pemeriksaan semester.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4745,
+                  4766
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4767",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4767,
+                  4769
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4770",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4770,
+                  4772
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4773",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4773,
+                  4775
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4776",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(5)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4776,
+                  4778
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/4745",
+              "UU_15_Tahun_2006/sumber/4767",
+              "UU_15_Tahun_2006/sumber/4770",
+              "UU_15_Tahun_2006/sumber/4773",
+              "UU_15_Tahun_2006/sumber/4776"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/978"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4779",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              4779,
+              4780
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/4781",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4781,
+                  4783
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4784",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4784,
+                  4787
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4788",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3).",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4788,
+                  4790
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4791",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4791,
+                  4793
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4794",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(5)",
+                "teks": "Hasil pemantauan tindak lanjut hasil pemeriksaan dimuat dalam ikhtisar hasil pemeriksaan semester.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4794,
+                  4806
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/4781",
+              "UU_15_Tahun_2006/sumber/4784",
+              "UU_15_Tahun_2006/sumber/4788",
+              "UU_15_Tahun_2006/sumber/4791",
+              "UU_15_Tahun_2006/sumber/4794"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1081"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4807",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              4807,
+              4808
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/4809",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4809,
+                  4809
+                ],
+                "anak": [
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4810",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Kewenangan dimaksud merupakan perwujudan lembaga negara yang bebas dan mandiri dalam pelaksanaan pemeriksaan pengelolaan dan tanggung jawab keuangan negara.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4810,
+                      4830
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4831",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Permintaan keterangan dan/atau dokumen dimaksud meliputi semua bidang yang berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4831,
+                      4850
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4851",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4851,
+                      4854
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4855",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4855,
+                      4858
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4859",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4859,
+                      4862
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4863",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf f",
+                    "teks": "Kode etik memuat pedoman tentang sikap, tingkah laku, dan perbuatan dalam menjalankan tugas dan kewajibannya sebagai pemeriksa keuangan negara guna menjaga mutu pemeriksaan, citra, dan martabat BPK.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4863,
+                      4891
+                    ],
+                    "anak": [
+                      {
+                        "id": "UU_15_Tahun_2006/sumber/4892",
+                        "jenis": "penjelasan_paragraf",
+                        "teks": "Kode etik ini berlaku bagi Anggota BPK, pemeriksa keuangan negara, dan pihak lain yang bekerja untuk dan atas nama BPK.",
+                        "rentang_sumber": [
+                          4892,
+                          4911
+                        ]
+                      }
+                    ],
+                    "urutan_anak": [
+                      "UU_15_Tahun_2006/sumber/4892"
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4912",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf 9",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4912,
+                      4915
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4916",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf h",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4916,
+                      4919
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4920",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf i",
+                    "teks": "Yang dimaksud dengan \"Standar Akuntansi Pemerintahan\" adalah pedoman dan ukuran tentang pencatatan dan pelaporan berkaitan dengan transaksi keuangan yang disusun oleh suatu komite yang berwenang menurut undang-undang.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4920,
+                      4948
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4949",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Hurufj",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4949,
+                      4951
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_15_Tahun_2006/sumber/4810",
+                  "UU_15_Tahun_2006/sumber/4831",
+                  "UU_15_Tahun_2006/sumber/4851",
+                  "UU_15_Tahun_2006/sumber/4855",
+                  "UU_15_Tahun_2006/sumber/4859",
+                  "UU_15_Tahun_2006/sumber/4863",
+                  "UU_15_Tahun_2006/sumber/4912",
+                  "UU_15_Tahun_2006/sumber/4916",
+                  "UU_15_Tahun_2006/sumber/4920",
+                  "UU_15_Tahun_2006/sumber/4949"
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4952",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4952,
+                  4954
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/4809",
+              "UU_15_Tahun_2006/sumber/4952"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1213"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/4955",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "rentang_sumber": [
+              4955,
+              4956
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/4957",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Yang dimaksud \"pengelola\" termasuk pegawai perusahaan negara/daerah dan lembaga atau badan lain.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4957,
+                  4969
+                ],
+                "anak": [
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4970",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Yang dimaksud dengan \"Badan Usaha Milik Negara/Badai Usaha Milik Daerah \"adalah perusahaan negara/daerah yang sebagian besar atau seluruh modalnya dimiliki oleh negara/daerah.",
+                    "rentang_sumber": [
+                      4970,
+                      4991
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_15_Tahun_2006/sumber/4970"
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4992",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4992,
+                  4994
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/4995",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4995,
+                  4995
+                ],
+                "anak": [
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/4996",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Yang dimaksud dengan \"pejabat lain\" adalah pejabat negara dan pejabat penyelenggara pemerintahan yang tidak berstatus sebagai pejabat negara.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      4996,
+                      5015
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/5016",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      5016,
+                      5019
+                    ]
+                  },
+                  {
+                    "id": "UU_15_Tahun_2006/sumber/5020",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Hurur c",
+                    "teks": "Penyelesaian ganti kerugian negara yang diakibatkan oleh perbuatan melawan hukum pihak ketiga dilaksanakan melalui proses peradilan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      5020,
+                      5037
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_15_Tahun_2006/sumber/4996",
+                  "UU_15_Tahun_2006/sumber/5016",
+                  "UU_15_Tahun_2006/sumber/5020"
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5038",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5038,
+                  5040
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/4957",
+              "UU_15_Tahun_2006/sumber/4992",
+              "UU_15_Tahun_2006/sumber/4995",
+              "UU_15_Tahun_2006/sumber/5038"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1447"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5041",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "rentang_sumber": [
+              5041,
+              5042
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5043",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Pendapat yang diberikan BPK termasuk perbaikan di bidang pendapatan, pengeluaran, pinjaman, privatisasi, likuidasi, merger, akuisisi, penyertaan modal pemerintah, penjaminan pemerintah, dan bidang lain yang berkaitan dengan pengelolaan dan tanggungjawab keuangan negara.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5043,
+                  5075
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5076",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5076,
+                  5079
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5080",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5080,
+                  5083
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5043",
+              "UU_15_Tahun_2006/sumber/5076",
+              "UU_15_Tahun_2006/sumber/5080"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1605"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5084",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5084,
+              5087
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1668"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5088",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5088,
+              5091
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1703"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5092",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "rentang_sumber": [
+              5092,
+              5093
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5094",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Dalam memilih Anggota BPK, DPR mempertimbangkan kesesuaian dan keseimbangan antara keahlian dan komposisi pembidangan tugas BPK.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5094,
+                  5110
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5111",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup Jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5111,
+                  5113
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5114",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Yang dimaksud dengan \"diumumkan\" adalah diumumkan pada media massa nasional dalam tenggang waktu yang cukup untuk menerima masukan dan masyarakat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5114,
+                  5134
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5135",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5135,
+                  5137
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5138",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(5)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5138,
+                  5140
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5094",
+              "UU_15_Tahun_2006/sumber/5111",
+              "UU_15_Tahun_2006/sumber/5114",
+              "UU_15_Tahun_2006/sumber/5135",
+              "UU_15_Tahun_2006/sumber/5138"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1838"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5141",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "rentang_sumber": [
+              5141,
+              5142
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5143",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5143,
+                  5145
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5146",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5146,
+                  5148
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5149",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Yang dimaksud dengan \"tertua\" adalah ditentukan berdasarkan usia.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5149,
+                  5157
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5158",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5158,
+                  5160
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5161",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(5)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5161,
+                  5163
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5143",
+              "UU_15_Tahun_2006/sumber/5146",
+              "UU_15_Tahun_2006/sumber/5149",
+              "UU_15_Tahun_2006/sumber/5158",
+              "UU_15_Tahun_2006/sumber/5161"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/1973"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5164",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5164,
+              5167
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2094"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5168",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5168,
+              5171
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2296"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5172",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5172,
+              5175
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2315"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5176",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "rentang_sumber": [
+              5176,
+              5177
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5178",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5178,
+                  5181
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5182",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Untuk pelanggaran Kode Etik yang dilakukan oleh Anggota BPK segera diproses dan dilaporkan ke DPR dalam jangka waktu 3 (tiga) bulan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5182,
+                  5204
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5205",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5205,
+                  5208
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5209",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf d",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5209,
+                  5212
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5213",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf e",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5213,
+                  5216
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5217",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf f",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5217,
+                  5220
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5178",
+              "UU_15_Tahun_2006/sumber/5182",
+              "UU_15_Tahun_2006/sumber/5205",
+              "UU_15_Tahun_2006/sumber/5209",
+              "UU_15_Tahun_2006/sumber/5213",
+              "UU_15_Tahun_2006/sumber/5217"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2382"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5221",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5221,
+              5224
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2483"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5225",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "rentang_sumber": [
+              5225,
+              5226
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5227",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Yang dimaksud dengan \"Majelis Kehormatan Kode Etik BPK\" adalah Majelis Kehormatan Kode Etik BPK sebagaimana dimaksud dalam Pasal 30 ayat (1).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5227,
+                  5248
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5249",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5249,
+                  5251
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5227",
+              "UU_15_Tahun_2006/sumber/5249"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2549"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5252",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5252,
+              5255
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2610"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5256",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5256,
+              5259
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2773"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5260",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "teks": "Yang dimaksud dengan \"tindakan kepolisian\" adalah pemanggilan sehubungan dengan tindak pidana, meminta keterangan tentang tindak pidana, penangkapan, penahanan, penggeledahan, dan penyitaan.",
+            "rentang_sumber": [
+              5260,
+              5282
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2795"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5283",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5283,
+              5286
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2818"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5287",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5287,
+              5290
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2895"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5291",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5291,
+              5294
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2944"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5295",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5295,
+              5298
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/2972"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5299",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5299,
+              5302
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3087"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5303",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5303,
+              5306
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3134"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5307",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5307,
+              5310
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3207"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5311",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5311,
+              5314
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3376"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5315",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 33",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5315,
+              5318
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3462"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5319",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 34",
+            "rentang_sumber": [
+              5319,
+              5320
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5321",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(1)",
+                "teks": "Guna mendukung prinsip bebas dan mandiri serta efektivitas pelaksanaan tugas dan wewenangnya, maka organisasi dan tala kerja Pelaksana BPK serta jabatan fungsional ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5321,
+                  5350
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5351",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Jabatan fungsional pemeriksa terdiri atas beberapa jenjang jabatan dan kepangkatan yang memiliki batas usia pensiun yang berbeda.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5351,
+                  5368
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5369",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5369,
+                  5371
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5372",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(4)",
+                "teks": "Rekruitmen Pemeriksa diatur oleh BPK.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5372,
+                  5377
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5321",
+              "UU_15_Tahun_2006/sumber/5351",
+              "UU_15_Tahun_2006/sumber/5369",
+              "UU_15_Tahun_2006/sumber/5372"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3520"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5378",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 35",
+            "rentang_sumber": [
+              5378,
+              5379
+            ],
+            "anak": [
+              {
+                "id": "UU_15_Tahun_2006/sumber/5380",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Guna mendukung efektivitas pelaksanaan tugas dan wewenangnya kepada BPK perlu disediakan anggaran yang mencukupi sesuai dengan kemampuan keuangan negara.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5380,
+                  5400
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5401",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5401,
+                  5403
+                ]
+              },
+              {
+                "id": "UU_15_Tahun_2006/sumber/5404",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(3)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  5404,
+                  5406
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_15_Tahun_2006/sumber/5380",
+              "UU_15_Tahun_2006/sumber/5401",
+              "UU_15_Tahun_2006/sumber/5404"
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3618"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5407",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 36",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5407,
+              5410
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3676"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5411",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 37",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5411,
+              5414
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3800"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5415",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 38",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5415,
+              5418
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3887"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5419",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 39",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5419,
+              5422
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3924"
+          },
+          {
+            "id": "UU_15_Tahun_2006/sumber/5423",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 40",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              5423,
+              5426
+            ],
+            "rujukan": "UU_15_Tahun_2006/sumber/3955"
+          }
+        ],
+        "urutan_anak": [
+          "UU_15_Tahun_2006/sumber/4538",
+          "UU_15_Tahun_2006/sumber/4542",
+          "UU_15_Tahun_2006/sumber/4546",
+          "UU_15_Tahun_2006/sumber/4550",
+          "UU_15_Tahun_2006/sumber/4554",
+          "UU_15_Tahun_2006/sumber/4558",
+          "UU_15_Tahun_2006/sumber/4743",
+          "UU_15_Tahun_2006/sumber/4779",
+          "UU_15_Tahun_2006/sumber/4807",
+          "UU_15_Tahun_2006/sumber/4955",
+          "UU_15_Tahun_2006/sumber/5041",
+          "UU_15_Tahun_2006/sumber/5084",
+          "UU_15_Tahun_2006/sumber/5088",
+          "UU_15_Tahun_2006/sumber/5092",
+          "UU_15_Tahun_2006/sumber/5141",
+          "UU_15_Tahun_2006/sumber/5164",
+          "UU_15_Tahun_2006/sumber/5168",
+          "UU_15_Tahun_2006/sumber/5172",
+          "UU_15_Tahun_2006/sumber/5176",
+          "UU_15_Tahun_2006/sumber/5221",
+          "UU_15_Tahun_2006/sumber/5225",
+          "UU_15_Tahun_2006/sumber/5252",
+          "UU_15_Tahun_2006/sumber/5256",
+          "UU_15_Tahun_2006/sumber/5260",
+          "UU_15_Tahun_2006/sumber/5283",
+          "UU_15_Tahun_2006/sumber/5287",
+          "UU_15_Tahun_2006/sumber/5291",
+          "UU_15_Tahun_2006/sumber/5295",
+          "UU_15_Tahun_2006/sumber/5299",
+          "UU_15_Tahun_2006/sumber/5303",
+          "UU_15_Tahun_2006/sumber/5307",
+          "UU_15_Tahun_2006/sumber/5311",
+          "UU_15_Tahun_2006/sumber/5315",
+          "UU_15_Tahun_2006/sumber/5319",
+          "UU_15_Tahun_2006/sumber/5378",
+          "UU_15_Tahun_2006/sumber/5407",
+          "UU_15_Tahun_2006/sumber/5411",
+          "UU_15_Tahun_2006/sumber/5415",
+          "UU_15_Tahun_2006/sumber/5419",
+          "UU_15_Tahun_2006/sumber/5423"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN",
+    "id_judul": "UU_15_Tahun_2006/sumber/4023"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_15_Tahun_2006/sumber/1",
+    "UU_15_Tahun_2006/sumber/12",
+    "UU_15_Tahun_2006/sumber/21",
+    "UU_15_Tahun_2006/sumber/22",
+    "UU_15_Tahun_2006/sumber/64",
+    "UU_15_Tahun_2006/sumber/102",
+    "UU_15_Tahun_2006/sumber/127",
+    "UU_15_Tahun_2006/sumber/148",
+    "UU_15_Tahun_2006/sumber/149",
+    "UU_15_Tahun_2006/sumber/167",
+    "UU_15_Tahun_2006/sumber/179",
+    "UU_15_Tahun_2006/sumber/180",
+    "UU_15_Tahun_2006/sumber/186",
+    "UU_15_Tahun_2006/sumber/657",
+    "UU_15_Tahun_2006/sumber/822",
+    "UU_15_Tahun_2006/sumber/1694",
+    "UU_15_Tahun_2006/sumber/2756",
+    "UU_15_Tahun_2006/sumber/3075",
+    "UU_15_Tahun_2006/sumber/3516",
+    "UU_15_Tahun_2006/sumber/3615",
+    "UU_15_Tahun_2006/sumber/3672",
+    "UU_15_Tahun_2006/sumber/3796",
+    "UU_15_Tahun_2006/sumber/3883",
+    "UU_15_Tahun_2006/sumber/3964",
+    "UU_15_Tahun_2006/sumber/3980",
+    "UU_15_Tahun_2006/sumber/3988",
+    "UU_15_Tahun_2006/sumber/3997",
+    "UU_15_Tahun_2006/sumber/4004",
+    "UU_15_Tahun_2006/sumber/4015",
+    "UU_15_Tahun_2006/sumber/4023",
+    "UU_15_Tahun_2006/sumber/4036",
+    "UU_15_Tahun_2006/sumber/4534",
+    "UU_15_Tahun_2006/sumber/5427"
+  ]
+}

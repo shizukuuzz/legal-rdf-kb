@@ -1,0 +1,5363 @@
+{
+ "id": "UU_15_Tahun_2006",
+ "meta": {
+  "id": "UU_15_Tahun_2006",
+  "jenis": "UU",
+  "nomor": "15",
+  "tahun": "2006",
+  "jumlah_halaman": "24",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "15",
+  "tahun": 2006,
+  "tentang": "BADAN PEMERIKSA KEUANGAN"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa keuangan negara merupakan salah satu unsur pokok dalam penyelenggaraan pemerintahan negara dan mempunyai manfaat yang sangat penting guna mewujudkan tujuan negara untuk mencapai masyarakat yang adil, makmur dan sejahtera sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk tercapainya tujuan negara sebagaimana dimaksud pada huruf a, pengelolaan dan tanggung jawab keuangan negara memerlukan suatu lembaga pemeriksa yang bebas, mandiri, dan profesional untuk menciptakan pemerintahan yang bersih dan bebas dari korupsi, kolusi, dan nepotisme;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan sudah tidak sesuai dengan perkembangan sistem ketatanegaraan, baik pada pemerintahan pusat maupun pemerintahan daerah;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Badan Pemeriksa Keuangan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pasal 20, Pasal 21, Pasal 23e, Pasal 23f, dan Pasal 23g Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/dasar-hukum/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan Bersama",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+     "dan",
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Undang-Undang ini yang dimaksud dengan:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Badan Pemeriksa Keuangan, yang selanjutnya disingkat BPK, adalah lembaga negara yang bertugas untuk memeriksa pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 1,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Dewan Perwakilan Rakyat, yang selanjutnya disingkat DPR, adalah Dewan Perwakilan Rakyat sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Dewan Perwakilan Daerah, yang selanjutnya disingkat DPD, adalah Dewan Perwakilan Daerah sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Pemerintah Daerah adalah Gubernur, Bupati/Walikota dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Dewan Perwakilan Rakyat Daerah, yang selanjutnya disingkat DPRD, adalah Dewan Perwakilan Rakyat Daerah Provinsi, Kabupaten/Kota sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "7",
+        "label": "7.",
+        "judul": null,
+        "teks": [
+         "Keuangan Negara adalah semua hak dan kewajiban negara yang dapat dinilai dengan uang, serta segala sesuatu baik berupa uang maupun berupa barang yang dapat dijadikan milik negara berhubung dengan pelaksanaan hak den kewajiban tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "8",
+        "label": "8.",
+        "judul": null,
+        "teks": [
+         "Pengelolaan Keuangan Negara adalah keseluruhan kegiatan pejabat pengelola keuangan negara sesuai dengan kedudukan den kewenangannya, yang meliputi perencanaan, pelaksanaan, pengawasan, den pertanggungjawaban."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "9",
+        "label": "9.",
+        "judul": null,
+        "teks": [
+         "Pemeriksaan adalah proses identifikasi masalah, analisis, dan evaluasi yang dilakukan secara independen, objektif, dan profesional berdasarkan standar pemeriksaan, untuk menilai kebenaran, kecermatan, kredibilitas, dan keandalan informasi mengenai pengelolaan dan tanggung jawab keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "10",
+        "label": "10.",
+        "judul": null,
+        "teks": [
+         "Pemeriksa adalah orang yang melaksanakan tugas pemeriksaan pengelolaan dan tanggung jawab keuangan negara untuk dan atas nama BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "11",
+        "label": "11.",
+        "judul": null,
+        "teks": [
+         "Tanggung Jawab Keuangan Negara adalah kewajiban Pemerintah dan lembaga negara lainnya untuk melaksanakan pengelolaan keuangan negara secara tertib, taat pada peraturan perundang-undangan, efisien, ekonomis, efektif, dan transparan dengan memperhatikan rasa keadilan dan kepatutan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-11",
+        "urutan": 11
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "12",
+        "label": "12.",
+        "judul": null,
+        "teks": [
+         "Bendahara adalah setiap orang atau badan yang diberi tugas untuk dan atas nama negara/daerah, menerima, menyimpan, dan membayar/menyerahkan, uang atau surat berharga atau barang-barang negara/daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-12",
+        "urutan": 12
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "13",
+        "label": "13.",
+        "judul": null,
+        "teks": [
+         "Standar Pemeriksaan adalah patokan untuk melakukan pemeriksaan pengelolaan dan tanggung jawab keuangan negara yang meliputi standar umum, standar pelaksanaan pemeriksaan, dan standar pelaporan yang wajib dipedomani oleh BPK dan/atau pemeriksa."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-13",
+        "urutan": 13
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "14",
+        "label": "14.",
+        "judul": null,
+        "teks": [
+         "Hasil Pemeriksaan adalah hasil akhir dari proses penilaian kebenaran, kepatuhan, kecermatan, kredibilitas, dan keandalan data/informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang dilakukan secara independen, objektif dan profesional berdasarkan Standar Pemeriksaan, yang dituangkan dalam laporan hasil pemeriksaan sebagai keputusan BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-14",
+        "urutan": 14
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "15",
+        "label": "15.",
+        "judul": null,
+        "teks": [
+         "Kerugian Negara/Daerah adalah kekurangan uang, surat berharga, dan barang, yang nyata dan pasti jumlahnya sebagai akibat perbuatan melawan hukum baik sengaja maupun lalai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-15",
+        "urutan": 15
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "16",
+        "label": "16.",
+        "judul": null,
+        "teks": [
+         "Ganti Kerugian adalah sejumlah uang atau barang yang dapat dinilai dengan uang yang harus dikembalikan kepada negara/daerah oleh seseorang atau badan yang telah melakukan perbuatan melawan hukum baik sengaja maupun lalai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-16",
+        "urutan": 16
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "17",
+        "label": "17.",
+        "judul": null,
+        "teks": [
+         "Peraturan BPK adalah aturan hukum yang dikeluarkan oleh BPK yang mengikat secara umum dan dimuat dalam Lembaran Negara Republik Indonesia."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-17",
+        "urutan": 17
+       }
+      ],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II KEDUDUKAN DAN KEANGGOTAAN",
+    "judul": "KEDUDUKAN DAN KEANGGOTAAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Kedudukan",
+      "judul": "Kedudukan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "2",
+        "label": "Pasal 2",
+        "judul": null,
+        "teks": [
+         "BPK merupakan satu lembaga negara yang bebas dan mandiri dalam memeriksa pengelolaan dan tanggungjawab keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-2",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "3",
+        "label": "Pasal 3",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK berkedudukan di Ibukota negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "BPK memiliki perwakilan disetiap provinsi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Pembentukan perwakilan sebagaimana dimaksud pada ayat (2) ditetapkan dengan keputusan BPK dengan mempertimbangkan kemampuan keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Keanggotaan",
+      "judul": "Keanggotaan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "4",
+        "label": "Pasal 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK mempunyai 9 (sembilan) orang anggota, yang keanggotaannya diresmikan dengan Keputusan Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Susunan BPK terdiri atas seorang Ketua merangkap anggota, seorang Wakil Ketua merangkap anggota, dan 7 (tujuh) orang anggota."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Keputusan Presiden sebagaimana dimaksud pada ayat (1) diterbitkan paling lambat 30 (tiga puluh) hari sejak anggota BPK terpilih diajukan oleh DPR."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "5",
+        "label": "Pasal 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK memegang jabatan selama 5 (lima) tahun dan sesudahnya dapat dipilih kembali untuk 1 (satu) kali masa jabatan,"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "BPK memberitahukan kepada DPR dengan tembusan kepada Presiden tentang akan berakhirnya masa jabatan anggota BPK paling lambat 6 (enam) bulan sebelum berakhirnya masa jabatan anggota tersebut."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kedua",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 3,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III TUGAS DAN WEWENANG",
+    "judul": "TUGAS DAN WEWENANG",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Tugas",
+      "judul": "Tugas",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "6",
+        "label": "Pasal 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara yang dilakukan oleh Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pelaksanaan pemeriksaan BPK sebagaimana dimaksud pada ayat (1), dilakukan berdasarkan undang-undang tentang pemeriksaan pengelolaan dan tanggung jawab keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Pemeriksaan BPK mencakup pemeriksaan keuangan, pemeriksaan kinerja, dan pemeriksaan dengan tujuan tertentu."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Dalam hal pemeriksaan dilaksanakan oleh akuntan publik berdasarkan ketentuan undang-undang, laporan hasil pemeriksaan tersebut wajib disampaikan kepada BPK dan dipublikasikan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan pemeriksaan pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud pada ayat (1), BPK melakukan pembahasan atas temuan pemeriksaan dengan objek yang diperiksa sesuai dengan standar pemeriksaan keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-5",
+          "urutan": 5
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "6",
+          "label": "(6)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara pelaksanaan tugas BPK sebagaimana dimaksud pada ayat (1) diatur dengan peraturan BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-6",
+          "urutan": 6
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "7",
+        "label": "Pasal 7",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK menyerahkan hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "DPR, DPD, dan DPRD menindaklanjuti hasil pemeriksaan sebagaimana dimaksud pada ayat (1) sesuai dengan peraturan tata tertib masing-masing lembaga perwakilan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Penyerahan hasil pemeriksaan BPK kepada DPRD dilakukan oleh Anggota BPK atau pejabat yang ditunjuk."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Tata cara penyerahan hasil pemeriksaan BPK kepada DPR, DPD, dan DPRD diatur bersama oleh BPK dengan masing-masing lembaga perwakilan sesuai dengan kewenangannya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara yang telah diserahkan kepada DPR, DPD, dan DPRD dinyatakan terbuka untuk umum."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "8",
+        "label": "Pasal 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Untuk keperluan tindak lanjut hasil pemeriksaan sebagaimana",
+           "dimaksud dalam Pasal 7 ayat (1), BPK menyerahkan pula hasil pemeriksaan secara tertulis kepada Presiden, Gubernur, Bupati/Walikota sesuai dengan kewenangannya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Tindak lanjut hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diberitahukan secara tertulis oleh Presiden, Gubernur, Bupati/Walikota kepada BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Apabila dalam pemeriksaan ditemukan unsur pidana, BPK melaporkan hal tersebut kepada instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan paling lama 1 (satu) bulan sejak diketahui adanya unsur pidana tersebut."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Laporan BPK sebagaimana dimaksud pada ayat (3) dijadikan dasar penyidikan oleh pejabat penyidik yang berwenang sesuai dengan peraturan perundang-undangan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "BPK memantau pelaksanaan tindak lanjut hasil pemeriksaan yang dilakukan. oleh pejabat sebagaimana dimaksud pada ayat (1), dan hasilnya diberitahukan secara tertulis kepada DPR, DPD, dan DPRD, serta Pemerintah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Wewenang",
+      "judul": "Wewenang",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "9",
+        "label": "Pasal 9",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugasnya, BPK berwenang:"
+          ],
+          "teks_penutup": [
+           "Pemerintahan; dan"
+          ],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "menentukan objek pemeriksaan, merencanakan dan melaksanakan pemeriksaan, menentukan waktu dan metode pemeriksaan serta menyusun dan menyajikan laporan pemeriksaan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "meminta keterangan dan/atau dokumen yang wajib diberikan oleh setiap orang, unit organisasi Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "melakukan pemeriksaan di tempat penyimpanan uang dan barang milik negara, di tempat pelaksanaan kegiatan, pembukuan dan tata usaha keuangan negara, serta pemeriksaan terhadap perhitungan-perhitungan, surat-surat, bukti-bukti, rekening koran, pertanggungjawaban, dan daftar lainnya yang berkaitan dengan pengelolaan keuangan negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "menetapkan jenis dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang wajib disampaikan kepada BPK;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "menetapkan standar pemeriksaan keuangan negara setelah konsultasi dengan Pemerintah Pusat/Pemerintah Daerah yang wajib digunakan dalam pemeriksaan pengelolaan dan tanggung jawab keuangan negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "menetapkan kode etik pemeriksaan pengelolaan dan tanggung jawab keuangan negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "menggunakan tenaga ahli dan/atau tenaga pemeriksa di luar BPK yang bekerja untuk dan atas nama BPK;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "membina jabatan fungsional Pemeriksa;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-h",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "i",
+            "label": "i.",
+            "judul": null,
+            "teks": [
+             "memberi pertimbangan atas Standar Akuntansi"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-i",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "j",
+            "label": "j.",
+            "judul": null,
+            "teks": [
+             "memberi pertimbangan atas rancangan sistem pengendalian intern Pemerintah Pusat/Pemerintah Daerah sebelum ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-j",
+            "urutan": 10
+           }
+          ],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang diminta oleh BPK sebagaimanadimaksud pada ayat (1) huruf d hanya dipergunakan untuk pemeriksaan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "10",
+        "label": "Pasal 10",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK menilai dan/atau menetapkan jumlah kerugian negara yang diakibatkan oleh perbuatan melawan hukum baik sengaja maupun lalai yang dilakukan oleh bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan lembaga atau badan lain yang menyelenggarakan pengelolaan keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Penilaian kerugian keuangan negara dan/atau penetapan pihak yang berkewajiban membayar ganti kerugian sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Untuk menjamin pelaksanaan pembayaran ganti kerugian, BPK berwenang memantau:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "penyelesaian ganti kerugian negara/daerah yang ditetapkan oleh Pemerintah terhadap pegawai negeri bukan bendahara dan pejabat lain;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pelaksanaan pengenaan ganti kerugian negara/daerah kepada bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan Lembaga atau badan lain yang mengelola keuangan negara yang telah ditetapkan oleh BPK; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pelaksanaan pengenaan ganti kerugian negara/daerah yang ditetapkan berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Hasil pemantauan sebagaimana dimaksud pada ayat (3) diberitahukan secara tertulis kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "11",
+        "label": "Pasal 11",
+        "judul": null,
+        "teks": [
+         "BPK dapat memberikan:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "pendapat kepada DPR, DPD, DPRD, Pemerintah Pusat/Pemerintah Daerah, Lembaga Negara Lain, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, Yayasan dan lembaga atau badan lain, yang diperlukan karena sifat pekerjaannya;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "pertimbangan atas penyelesaian kerugian negara/daerah yang ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah; dan/atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "keterangan ahli dalam proses peradilan mengenai kerugian negara/daerah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "12",
+        "label": "Pasal 12",
+        "judul": null,
+        "teks": [
+         "Ketentuan lebih lanjut mengenai tata cara pelaksanaan wewenang sebagaimana dimaksud dalam Pasal 9 ayat (1), Pasal 10, den Pasal 11 diatur dengan Peraturan BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-12",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV PEMILIHAN DAN PEMBERHENTIAN",
+    "judul": "PEMILIHAN DAN PEMBERHENTIAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Pemilihan Anggota",
+      "judul": "Pemilihan Anggota",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "13",
+        "label": "Pasal 13",
+        "judul": null,
+        "teks": [
+         "Untuk dapat dipilih sebagai Anggota BPK, calon harus memenuhi syarat-syarat sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "warganegara Indonesia;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "beriman dan bertakwa kepada Tuhan Yang Maha Esa;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "berdomisili di Indonesia;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "memiliki integritas moral dan kejujuran;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "setia terhadap Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "berpendidikan paling rendah S1 atau yang setara;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "g",
+          "label": "g.",
+          "judul": null,
+          "teks": [
+           "tidak pernah dijatuhi pidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan hukuman 5 (lima) tahun atau lebih;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-g",
+          "urutan": 7
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "h",
+          "label": "h.",
+          "judul": null,
+          "teks": [
+           "sehat jasmani dan rohani;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-h",
+          "urutan": 8
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "i",
+          "label": "i.",
+          "judul": null,
+          "teks": [
+           "paling rendah berusia 35 (tiga puluh lima) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-i",
+          "urutan": 9
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "j",
+          "label": "j.",
+          "judul": null,
+          "teks": [
+           "paling singkat telah 2 (dua) tahun meninggalkan jabatan sebagai pejabat di lingkungan pengelola keuangan negara; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-j",
+          "urutan": 10
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "k",
+          "label": "k.",
+          "judul": null,
+          "teks": [
+           "tidak sedang dinyatakan pailit berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-k",
+          "urutan": 11
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "14",
+        "label": "Pasal 14",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pertimbangan DPD sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis yang memuat semua nama calon secara lengkap, dan diserahkan kepada DPR dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diterimanya surat permintaan pertimbangan dari Pimpinan DPR."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Calon Anggota BPK diumumkan oleh DPR kepada publik untuk memperoleh masukan dan masyarakat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "DPR memulai proses pemilihan Anggota BPK terhitung sejak tanggal diteri manya surat pemberitahuan dari BPK sebagaimana dimaksud dalam Pasal 5 ayat (2) dan harus menyelesaikan pemilihan anggota BPK yang baru, paling lama 1 (satu) bulan sebelum berakhirnya masa jabatan Anggota BPK yang lama."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara pemilihan anggota BPK sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Tata Tertib DPR."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Pemilihan Pimpinan",
+      "judul": "Pemilihan Pimpinan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "15",
+        "label": "Pasal 15",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Pimpinan BPK terdiri atas seorang ketua dan seorang wakil ketua."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Ketua dan Wakil Ketua BPK dipilih dari dan oleh Anggota BPK dalam sidang Anggota BPK dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diresmikannya keanggotaan BPK oleh Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Sidang Anggota BPK untuk pemilihan pimpinan BPK sebagaimana dimaksud pada ayat (2) dipimpin oleh Anggota BPK tertua."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Pemilihan Ketua dan Wakil Ketua sebagaimana dimaksud pada ayat (2) dan ayat (3) dilakukan secara musyawarah untuk mencapai mufakat, dan apabila mufakat tidak dicapai, pemilihan dilakukan dengan cara pemungutan suara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara pemilihan Ketua dan Wakil Ketua serta pembagian tugas dan wewenang Ketua, Wakil Ketua, dan Anggota BPK diatur dengan peraturan BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "16",
+        "label": "Pasal 16",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK sebelum memangku jabatannya wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Ketua dan Wakil Ketua BPK terpilih wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Apabila Ketua Mahkamah Agung berhalangan, sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) dipandu oleh Wakil Ketua Mahkamah Agung."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) berbunyi sebagai berikut:",
+           "\"Demi Allah Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk menjadi Anggota (Ketua/Wakil Ketua) BPK langsung atau tidak langsung dengan rupa atau dalih apapun tidak memberikan atau menjanjikan sesuatu kepada siapapun juga.",
+           "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak akan menerima langsung ataupun tidak langsung dari siapapun juga sesuatu janji atau pemberian.",
+           "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan memenuhi kewajiban Anggota (Ketua/Wakil Ketua) BPK dengan sebaik-baiknya dan dengan penuh rasa tanggungjawab berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan peraturan perundang-undangan lain yang berkenaan dengan tugas dan kewajiban tersebut.",
+           "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan setia terhadap Negara Kesatuan Republik Indonesia dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945\"."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Pemberhentian",
+      "judul": "Pemberhentian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "17",
+        "label": "Pasal 17",
+        "judul": null,
+        "teks": [
+         "Ketua, Wakil Ketua, dan/atau Anggota BPR dapat liberhentikan dengan hormat atau tidak dengan hormat dari keanggotaan BPR."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-17",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "18",
+        "label": "Pasal 18",
+        "judul": null,
+        "teks": [
+         "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan dengan hormat dari jabatannya dengan Keputusan Presiden atas usul BPK karena:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "meninggal dunia;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "mengundurkan diri atas permintaan sendiri yang diajukan kepada Ketua atau Wakil Ketua BPK;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "telah berusia 67 (enam puluh tujuh) tahun;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "telah berakhir masa jabatannya; atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "sakit jasmani atau rohani secara terus-menerus atau berhalangan tetap yang dibuktikan dengan surat keterangan dokter."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-e",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "19",
+        "label": "Pasal 19",
+        "judul": null,
+        "teks": [
+         "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan tidak dengan hormat dari keanggotaannya atas usul BPK atau DPR karena:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "dipidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "melanggar kode etik BPK;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "tidak melaksanakan tugas dan kewajibannya selama 1 (satu) bulan berturut-turut tanpa alasan yang sah;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "melanggar sumpah atau janji jabatan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "melanggar larangan sebagaimana dimaksud dalam Pasal 28; atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "tidak lagi memenuhi syarat sebagai anggota BPK sebagaimana dimaksud dalam Pasal 13 huruf a, huruf c, dan huruf e."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-f",
+          "urutan": 6
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "20",
+        "label": "Pasal 20",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan sementara dari jabatannya oleh BPK melalui Rapat Pleno apabila ditetapkan sebagai tersangka dalam tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Ketua, Wakil Ketua, dan/atau Anggota BPK yang terbukti tidak melakukan tindak pidana sebagaimana dimaksud pada ayat (1), berhak mendapatkan rehabilitasi dan diangkat kembali menjadi Ketua, Wakil Ketua, atau Anggota BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20",
+        "urutan": 4
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "21",
+        "label": "Pasal 21",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Pemberhentian tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 huruf b, huruf c, huruf d, huruf e, atau huruf f dilakukan setelah yang bersangkutan diberi kesempatan untuk membela diri di hadapan Majelis Kehormatan Kode Etik BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pemberhentian Ketua, Wakil Ketua, dan/atau Anggota BPK sebagaimana dimaksud pada ayat (1) diresmikan dengan Keputusan Presiden atas usul BPK atau DPR."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21",
+        "urutan": 5
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "22",
+        "label": "Pasal 22",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Apabila Anggota BPK diberhentikan sebagaimana dimaksud dalam Pasal 18 atau Pasal 19 diadakan pengangkatan penggantian antar waktu Anggota BPK sesuai dengan syarat-syarat dan tata cara sebagaimana dimaksud dalam Pasal 13 dan Pasal 14 dan diresmikan dengan Keputusan Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pengangkatan Anggota BPK sebagaimana dimaksud pada ayat (1) dilakukan dalam waktu paling lama 6 (enam) bulan terhitung sejak tanggal pemberhentian Anggota BPK sebagaimana dimaksud dalam Pasal 18 atau Pasal 19."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Sebelum memangku jabatannya, Anggota BPK yang diangkat sebagaimana dimaksud pada ayat (1) mengucapkan sumpah/janji yang pengucapannya dipandu oleh Ketua/Wakil Ketua BPK dengan bunyi sumpah/janji sebagaimana dimaksud dalam Pasal 16 ayat (4)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK pengganti melanjutkan sisa masa jabatan Anggota BPK yang digantikannya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Penggantian Anggota BPK antarwaktu tidak dilakukan apabila sisa masa jabatan anggota yang akan diganti kurang dari 6 (enam) bulan dari masa jabatan sebagaimana dimaksud dalam Pasal 5 ayat (1)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 7,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V HAK KEUANGAN/ADMINISTRATIF DAN PROTOKOLER, TINDAKAN KEPOLISIAN, KEKEBALAN, SERTA LARANGAN",
+    "judul": "HAK KEUANGAN/ADMINISTRATIF DAN PROTOKOLER, TINDAKAN KEPOLISIAN, KEKEBALAN, SERTA LARANGAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Hak Keuangan/Administratif dan Protokoler",
+      "judul": "Hak Keuangan/Administratif dan Protokoler",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "23",
+        "label": "Pasal 23",
+        "judul": null,
+        "teks": [
+         "Hak keuangan/administratif dan kedudukan protokoler Ketua, Wakil Ketua, dan Anggota BPK diatur sesuai gan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-23",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Tindakan Kepolisian",
+      "judul": "Tindakan Kepolisian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "24",
+        "label": "Pasal 24",
+        "judul": null,
+        "teks": [
+         "Tindakan kepolisian terhadap Anggota BPK guna pemeriksaan suatu perkara dilakukan dengan perintah Jaksa Agung setelah terlebih dahulu mendapat persetujuan tertulis Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-24",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "25",
+        "label": "Pasal 25",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK dapat dikenakan tindakan kepolisian tanpa menunggu perintah Jaksa Agung atau persetujuan tertulis Presiden, apabila:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "tertangkap tangan melakukan suatu tindak pidana; atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "disangka telah melakukan tindak pidana kejahatan yang diancam dengan pidana mati."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1/rincian-b",
+            "urutan": 2
+           }
+          ],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Tindakan kepolisian sebagaimana dimaksud pada ayat (1), dalam waktu 1 X 24 (satu kali dua puluh empat) jam harus dilaporkan kepada Jaksa Agung yang berkewajiban untuk memberitahukan penahanan tersebut kepada Presiden, DPR, dan BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Kekebalan",
+      "judul": "Kekebalan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "26",
+        "label": "Pasal 26",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota BPK tidak dapat dituntut di muka pengadilan karena menjalankan tugas, kewajiban, dan wewenangnya menurut Undang-Undang ini."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugas dan wewenangnya, Anggota BPK, Pemeriksa, dan pihak lain yang bekerja untuk dan atas nama BPK diberikan perlindungan hukum dan jaminan keamanan oleh instansi yang berwenang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "27",
+        "label": "Pasal 27",
+        "judul": null,
+        "teks": [
+         "Dalam hal terjadi gugatan pihak lain dalam pelaksanaan tugas dan wewenangnya, BPK berhak atas bantuan hukum dengan biaya negara sesuai dengan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-27",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-ketiga",
+      "urutan": 3
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Keempat",
+      "label": "Bagian Keempat Larangan",
+      "judul": "Larangan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "28",
+        "label": "Pasal 28",
+        "judul": null,
+        "teks": [
+         "Anggota BPK dilarang :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "mempergunakan keterangan, bahan, data, informasi, atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas yang melampaui batas kewenangannya kecuali untuk kepentingan penyidikan yang terkait dengan dugaan adanya tindak pidana;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "secara langsung maupun tidak langsung menjadi pemilik seluruh, sebagian, atau penjamin badan usaha yang melakukan usaha dengan tujuan untuk mendapatkan labs atau keuntungan alas beban keuangan negara;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "merangkap jabatan deism lingkungan lembaga negara yang lain, dan badan-badan lain yang mengelola keuangan negara, swasta nasional/asing; dan/atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "menjadi anggota partai politik."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-e",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-keempat",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI KODE ETIK, KEBEBASAN, KEMANDIRIAN, DAN AKUNTABILITAS",
+    "judul": "KODE ETIK, KEBEBASAN, KEMANDIRIAN, DAN AKUNTABILITAS",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Kode Etik",
+      "judul": "Kode Etik",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "29",
+        "label": "Pasal 29",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK wajib menyusun kode etik yang berisi norma-norma yang harus dipatuhi oleh setiap Anggota BPK dan Pemeriksa selama menjalankan tugasnya untuk menjaga martabat, kehormatan, citra, dan kredibilitas BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Kode etik sebagaimana dimaksud pada ayat (1) memuat mekanisme penegakan kode etik dan jenis sanksi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "30",
+        "label": "Pasal 30",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Untuk menegakkan Kode Etik sebagaimana dimaksud dalam Pasal 29 ayat (1) dibentuk Majelis Kehormatan Kode Etik BPK yang keanggotaannya terdiri dari Anggota BPK serta unsur profesi dan akademisi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Majelis Kehormatan Kode etik BPK dibentuk paling lambat 6 (enam) bulan sejak Undang-Undang ini berlaku."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Ketentuan Lebih lanjut mengenai keanggotaan, tugas, wewenang, dan tata cara persidangan Majelis Kehormatan Kode Etik BPK diatur dengan Peraturan BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Kebebasan dan Kemandirian",
+      "judul": "Kebebasan dan Kemandirian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "31",
+        "label": "Pasal 31",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "BPK dan/atau Pemeriksa menjalankan tugas pemeriksaan secara bebas dan mandiri."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "BPK berkewajiban menyusun standar pemeriksaan keuangan negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Dalam rangka menjaga kebebasan dan kemandirian sebagaimana dimaksud pada ayat (1), BPK dan/atau Pemeriksa berkewajiban:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "menjalankan pemeriksaan sesuai dengan Standar Pemeriksaan Keuangan Negara;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "mematuhi kode etik Pemeriksa; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "melaksanakan sistem pengendalian mutu."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Standar pemeriksaan keuangan negara sebagaimana dimaksud pada ayat (2) sekurang-kurangnya memuat hal-hal sebagai berikut:"
+          ],
+          "teks_penutup": [
+           "terakhir;"
+          ],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "Pemeriksa tidak mempunyai hubungan pertalian darah ke atas, ke bawah, atau semenda sampai dengan derajat kedua dengan jajaran pimpinan objek pemeriksaan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "Pemeriksa tidak mempunyai kepentingan keuangan baik secara langsung maupun tidak langsung dengan objek pemeriksaan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "Pemeriksa tidak pernah bekerja atau memberikan jasa kepada objek pemeriksaan dalam kurun waktu 2 (dua) tahun"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "Pemeriksa tidak mempunyai hubungan kerja sama dengan objek pemeriksaan; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 13,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "Pemeriksa tidak terlibat baik secara langsung maupun tidak langsung dalam kegiatan objek pemeriksaan, seperti memberikan asistensi, jasa konsultansi pengembangan sistem, menyusun dan/atau mereview laporan keuangan objek pemeriksaan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 13,
+            "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-e",
+            "urutan": 5
+           }
+          ],
+          "dikutip": false,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Akuntabilitas",
+      "judul": "Akuntabilitas",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "32",
+        "label": "Pasal 32",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Pemeriksaan pengelolaan dan tanggungjawab keuangan tahunan BPK dilakukan oleh akuntan publik."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Akuntan publik sebagaimana dimaksud pada ayat (1) ditunjuk oleh DPR atas usul BPK dan Menteri Keuangan, yang masing-masing mengusulkan 3 (tiga) nama akuntan publik."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Akuntan publik sebagaimana dimaksud pada ayat (2) dalam 2 (dua) tahun terakhir tidak melakukan tugas untuk dan atas nama BPK atau memberikan jasa kepada BPK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diserahkan kepada DPR dengan salinan kepada Pemerintah untuk penyusunan laporan keuangan Pemerintah Pusat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "33",
+        "label": "Pasal 33",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Untuk menjamin mutu pemeriksaan pengelolaan dan tanggung jawab keuangan negara oleh BPK sesuai dengan standar, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi pemeriksa keuangan sedunia."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Badan pemeriksa keuangan negara lain sebagaimana dimaksud pada ayat (1) ditunjuk oleh BPK setelah mendapat pertimbangan DPR."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII PELAKSANA BPK",
+    "judul": "PELAKSANA BPK",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "34",
+      "label": "Pasal 34",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "BPK dalam menjalankan tugas dan wewenangnya dibantu. oleh Pelaksana BPK, yang terdiri atas Sekretariat Jenderal, unit pelaksana tugas pemeriksaan, unit pelaksana tugas penunjang, perwakilan, Pemeriksa, dan pejabat lain yang ditetapkan oleh BPK sesuai dengan kebutuhan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Pemeriksa sebagaimana dimaksud pada ayat (1) merupakan jabatan fungsional."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Dalam melaksanakan tugas pemeriksaan, BPK menggunakan pemeriksa yang berstatus sebagai Pegawai Negeri Sipil atau yang bukan Pegawai Negeri Sipil."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Ketentuan mengenai organisasi dan tata kerja Pelaksana BPK serta jabatan fungsional sebagaimana dimaksud pada ayat (1)",
+         "dan ayat (2) ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-vii",
+    "urutan": 7
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VIII",
+    "label": "BAB VIII ANGGARAN",
+    "judul": "ANGGARAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "35",
+      "label": "Pasal 35",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Anggaran BPK dibebankan pada bagian anggaran tersendiri dalam Anggaran Pendapatan dan Belanja Negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Anggaran sebagaimana dimaksud pada ayat (1) diajukan oleh BPK kepada DPR untuk dibahas dalam pembicaraan pendahuluan rancangan APBN."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Hasil pembahasan sebagaimana dimaksud pada ayat (2) disampaikan pada Menteri Keuangan sebagai bahan penyusunan Rancangan Undang-Undang tentang APBN."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-viii",
+    "urutan": 8
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IX",
+    "label": "BAB IX KETENTUAN PIDANA",
+    "judul": "KETENTUAN PIDANA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "36",
+      "label": "Pasal 36",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Anggota BPK yang memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang sebagaimana dimaksud dalam Pasal 28 huruf a, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan/atau denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp 10.000.000.000,00 (sepuluh miliar rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Anggota BPK yang mempergunakan keterangan, bahan, data, informasi dan/atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas BPK dengan melampaui batas wewenangnya sebagaimana dimaksud dalam Pasal 28 huruf b dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima tahun dan/atau denda paling sedikit Rp 1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp 5.000.000.000,00 (lima miliar rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-ix",
+    "urutan": 9
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "X",
+    "label": "BAB X KETENTUAN PERALIHAN",
+    "judul": "KETENTUAN PERALIHAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Ketua, Wakil Ketua, dan/atau Anggota BPK yang ada pada saat Undang-Undang ini diundangkan tetap melaksanakan tugas dan wewenangnya sampai dengan masa jabatannya berakhir."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Untuk memenuhi kekurangan jumlah keanggotaan BPK sebagaimana dimaksud dalam Pasal 4, dilakukan pemilihan Anggota BPK paling lambat dalam waktu 6 (enam) bulan terhitung sejak",
+         "tanggal Undang-Undang ini diundangkan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pembentukan Perwakilan BPK sebagaimana dimaksud dalam Pasal 3 ayat (2) dilakukan secara bertahap dalam jangka waktu paling lama 2 (dua) tahun terhitung sejak tanggal Undang-Undang ini diundangkan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-x",
+    "urutan": 10
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "XI",
+    "label": "BAB XI KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Pada saat Undang-Undang ini mulai berlaku, Undang-Undang nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan (lembaran Negara Republik Indonesia Tahun 1973 Nomor 39, Tambahan lembaran Negara Republik Indonesia Nomor 3010) dicabut dan dinyatakan tidak berlaku."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-38",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Semua peraturan perundang-undangan yang merupakan peraturan pelaksana dari Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-39",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-40",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 15,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/bab-xi",
+    "urutan": 11
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 15,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 15,
+  "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "1. UMUM",
+    "judul": null,
+    "teks": [
+     "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah mengalami perubahan yang mendasar diantaranya Pasal 23 ayat (5) mengenai kedudukan dan tugas Badan Pemeriksa Keuangan.",
+     "Para Pembentuk Undang-Undang Dasar Negara Republik Indonesia 1945 menyadari bahwa pemeriksaan pengelolaan dan tanggungjawab Pemerintah tentang keuangan negara merupakan kewajiban yang berat, sehingga perlu dibentuk suatu Badan Pemeriksa Keuangan yang terlepas dari pengaruh dan kekuasaan Pemerintah.",
+     "Tuntutan reformasi telah menghendaki terwujudnya penyelenggaraan negara yang bersih dan bebas dari Korupsi Kolusi dan Nepotisme (KKN) menuju tata pemerintahan yang baik, mengharuskan perubahan peraturan perundang-undangan dan kelembagaan negara.",
+     "Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 merupakan salah satu reformasi atas ketentuan Pasal 23 ayat (5) tentang Badan Pemeriksa Keuangan telah memperkokoh keberadaan dan kedudukan BPK yaitu sebagai satu lembaga negara yang bebas dan mandiri. Kedudukan BPK sebagai lembaga negara pemeriksa keuangan negara perlu dimantapkan disertai dengan memperkuat peran dan kinerjanya.",
+     "Kemandirian dan kebebasan dari ketergantungan kepada Pemerintah dalam hal kelembagaan, pemeriksaan, dan pelaporan sangat diperlukan oleh BPK agar dapat melaksanakan tugas yang diamanatkan oleh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "Penyelenggaraan pemerintahan negara di pusat dan di daerah telah mengalami perubahan antara lain penyelenggaraan otonomi daerah yang disertai penyerahan sebagian besar urusan Pemerintah Pusat kepada Daerah. Selain itu sebagai pelaksanaan Pasal 23C, Pasal 23E, Pasal 23F, dan Pasal 23G Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah ditetapkan Undang-undang Nomor 17 Tahun 2003 tentang Keuangan Negara, Undang-undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara, dan Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara yang menggantikan sebagian besar ketentuan-ketentuan",
+     "Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet ICW Stbl. 1925 No. 448) dan Instructie en Verdere Bepalingen voor de Algemene Rekenkamer (IAR Stbl. 1933 No. 320).",
+     "Berdasarkan perubahan konstitusi, penyelenggaraan pemerintahan di pusat dan daerah, peraturan perundang-undangan dan ketetapan Majelis Permusyawaratan Rakyat, ketentuan dalam Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan tidak memadai lagi, sehingga perlu dicabut."
+    ],
+    "teks_penutup": [
+     "Dengan meningkatnya ruang lingkup pekerjaan, maka jumlah Anggota Badan Pemeriksa keuangan ditetapkan menjadi 9 (sembilan) orang."
+    ],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pencabutan Undang-Undang Nomor 5 Tahun 1973 diharapkan mampu mengakomodasi dan mendukung perubahan meliputi kedudukan, tugas, kewajiban, dan kewenangan Badan Pemeriksa Keuangan dan menggantikan ketentuan dalam Indische Comptabiliteitswet (ICW), Instructie en verdere bepalingen voor de Algemene Rekenkamer (IAR) Stbl. 1933 No. 320, dan peraturan perundang-undangan lainnya."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Untuk menjamin mutu pemeriksaan sesuai dengan standar pemeriksaan keuangan negara, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi badan pemeriksa keuangan sedunia yang ditunjuk oleh BPK atas pertimbangan DPR."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Guna menjamin peningkatan peran dan kinerja Badan Pemeriksa Keuangan sebagai lembaga yang bebas dan mandiri serta memiliki profesionalisme, selain pemilihan Anggota Badan Pemeriksa Keuangan dilakukan oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dan diresmikan oleh Presiden, juga didukung oleh kemandirian pemeriksaan dan pelaporan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Sejalan dengan perubahan penyelenggaraan pemerintahan negara di pusat dan daerah, maka terjadi peningkatan pengelolaan dan tanggung jawab tentang keuangan negara. Badan Pemeriksa Keuangan sebagai satu lembaga negara pemeriksa keuangan negara memiliki perwakilan di setiap provinsi."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "1"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "2"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "3"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "4"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "5"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"keuangan negara\" meliputi semua unsur keuangan negara sebagaimana dimaksud dalam undang-undang yang mengatur tentang keuangan negara.",
+         "Yang dimaksud dengan \"lembaga atau badan lain\" antara lain; badan hukum milik negara, yayasan yang mendapat fasilitas negara, komisi-komisi yang dibentuk dengan undang-undang, dan badan swasta yang menerima dan/atau mengelola uang negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Penyampaian laporan hasil pemeriksaan sebagaimana dimaksud pada ayat ini diperlukan agar BPK dapat melakukan evaluasi pelaksanaan pemeriksaan yang dilakukan oleh akuntan publik. Hasil pemeriksaan akuntan publik dan evaluasi tersebut selanjutnya disampaikan oleh BPK kepada lembaga perwakilan, sehingga dapat ditindaklanjuti sesuai dengan kewenangannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (5)",
+        "judul": null,
+        "teks": [
+         "Pembahasan diperlukan untuk mengkonfirmasi dan mengklarifikasi temuan pemeriksaan BPK dengan obyek yang diperiksa. Hasil pemeriksaan BPK atas laporan keuangan digunakan oleh pemerintah untuk melakukan koreksi dan penyesuaian yang diperlukan sehingga laporan keuangan yang telah diperiksa (audited financial statement) memuat koreksi itu sebelum disampaikan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(6)",
+        "judul": null,
+        "teks": [
+         "Peraturan perundang-undangan yang ditetapkan BPK berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara, mempunyai kekuatan hukum yang mengikat pihak-pihak yang berkaitan dengan pelaksanaan tugas dan wewenang BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "6"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Hasil pemeriksaan BPK meliputi hasil pemeriksaan atas laporan keuangan, hasil pemeriksaan kinerja, hasil pemeriksaan dengan tujuan tertentu dan ikhtisar pemeriksaan semester."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(5)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "7"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3).",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(5)",
+        "judul": null,
+        "teks": [
+         "Hasil pemantauan tindak lanjut hasil pemeriksaan dimuat dalam ikhtisar hasil pemeriksaan semester."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "8"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Kewenangan dimaksud merupakan perwujudan lembaga negara yang bebas dan mandiri dalam pelaksanaan pemeriksaan pengelolaan dan tanggung jawab keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-a",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Permintaan keterangan dan/atau dokumen dimaksud meliputi semua bidang yang berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-b",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-c",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-d",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-e",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf f",
+        "judul": null,
+        "teks": [
+         "Kode etik memuat pedoman tentang sikap, tingkah laku, dan perbuatan dalam menjalankan tugas dan kewajibannya sebagai pemeriksa keuangan negara guna menjaga mutu pemeriksaan, citra, dan martabat BPK.",
+         "Kode etik ini berlaku bagi Anggota BPK, pemeriksa keuangan negara, dan pihak lain yang bekerja untuk dan atas nama BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-f",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf 9",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-9",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf h",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-h",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf i",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"Standar Akuntansi Pemerintahan\" adalah pedoman dan ukuran tentang pencatatan dan pelaporan berkaitan dengan transaksi keuangan yang disusun oleh suatu komite yang berwenang menurut undang-undang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-i",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Hurufj",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/hurufj",
+        "urutan": 11
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-2",
+        "urutan": 12
+       }
+      ],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "9"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud \"pengelola\" termasuk pegawai perusahaan negara/daerah dan lembaga atau badan lain.",
+         "Yang dimaksud dengan \"Badan Usaha Milik Negara/Badai Usaha Milik Daerah \"adalah perusahaan negara/daerah yang sebagian besar atau seluruh modalnya dimiliki oleh negara/daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"pejabat lain\" adalah pejabat negara dan pejabat penyelenggara pemerintahan yang tidak berstatus sebagai pejabat negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/huruf-a",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/huruf-b",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Hurur c",
+        "judul": null,
+        "teks": [
+         "Penyelesaian ganti kerugian negara yang",
+         "diakibatkan oleh perbuatan melawan hukum pihak ketiga dilaksanakan melalui proses peradilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 20,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/hurur-c",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-4",
+        "urutan": 7
+       }
+      ],
+      "dikutip": false,
+      "halaman": 20,
+      "cakupan": [
+       "10"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Pendapat yang diberikan BPK termasuk perbaikan di bidang pendapatan, pengeluaran, pinjaman, privatisasi, likuidasi, merger, akuisisi, penyertaan modal pemerintah, penjaminan pemerintah, dan bidang lain yang berkaitan dengan pengelolaan dan tanggungjawab keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-c",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 21,
+      "cakupan": [
+       "11"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 21,
+      "cakupan": [
+       "12"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 21,
+      "cakupan": [
+       "13"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-13",
+      "urutan": 13
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Dalam memilih Anggota BPK, DPR mempertimbangkan kesesuaian dan keseimbangan antara keahlian dan komposisi pembidangan tugas BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup Jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"diumumkan\" adalah diumumkan pada media massa nasional dalam tenggang waktu yang cukup untuk menerima masukan dan masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(5)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 21,
+      "cakupan": [
+       "14"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14",
+      "urutan": 14
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 21,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"tertua\" adalah ditentukan berdasarkan usia."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(5)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 21,
+      "cakupan": [
+       "15"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15",
+      "urutan": 15
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "16"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-16",
+      "urutan": 16
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "17"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-17",
+      "urutan": 17
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "18"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-18",
+      "urutan": 18
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Untuk pelanggaran Kode Etik yang dilakukan oleh Anggota BPK segera diproses dan dilaporkan ke DPR dalam jangka waktu 3 (tiga) bulan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-d",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-e",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf f",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-f",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "19"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19",
+      "urutan": 19
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "20"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-20",
+      "urutan": 20
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"Majelis Kehormatan Kode Etik BPK\" adalah Majelis Kehormatan Kode Etik BPK sebagaimana dimaksud dalam Pasal 30 ayat (1)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 22,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "21"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21",
+      "urutan": 21
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 22,
+      "cakupan": [
+       "22"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-22",
+      "urutan": 22
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "23"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-23",
+      "urutan": 23
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"tindakan kepolisian\" adalah pemanggilan sehubungan dengan tindak pidana, meminta keterangan tentang tindak pidana, penangkapan, penahanan, penggeledahan, dan penyitaan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "24"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-24",
+      "urutan": 24
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "25"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-25",
+      "urutan": 25
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "26",
+      "label": "Pasal 26",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "26"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-26",
+      "urutan": 26
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "27",
+      "label": "Pasal 27",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "27"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-27",
+      "urutan": 27
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "28"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-28",
+      "urutan": 28
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "29",
+      "label": "Pasal 29",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "29"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-29",
+      "urutan": 29
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "30",
+      "label": "Pasal 30",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "30"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-30",
+      "urutan": 30
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "31",
+      "label": "Pasal 31",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "31"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-31",
+      "urutan": 31
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "32",
+      "label": "Pasal 32",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "32"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-32",
+      "urutan": 32
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "33",
+      "label": "Pasal 33",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "33"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-33",
+      "urutan": 33
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "34",
+      "label": "Pasal 34",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(1)",
+        "judul": null,
+        "teks": [
+         "Guna mendukung prinsip bebas dan mandiri serta efektivitas pelaksanaan tugas dan wewenangnya, maka organisasi dan tala kerja Pelaksana BPK serta jabatan fungsional ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 23,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Jabatan fungsional pemeriksa terdiri atas beberapa jenjang jabatan dan kepangkatan yang memiliki batas usia pensiun yang berbeda."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 23,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 23,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(4)",
+        "judul": null,
+        "teks": [
+         "Rekruitmen Pemeriksa diatur oleh BPK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 24,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 23,
+      "cakupan": [
+       "34"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34",
+      "urutan": 34
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "35",
+      "label": "Pasal 35",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Guna mendukung efektivitas pelaksanaan tugas dan wewenangnya kepada BPK perlu disediakan anggaran yang mencukupi sesuai dengan kemampuan keuangan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 24,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 24,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 24,
+        "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "35"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35",
+      "urutan": 35
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "36",
+      "label": "Pasal 36",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "36"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-36",
+      "urutan": 36
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "37"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-37",
+      "urutan": 37
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "38"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-38",
+      "urutan": 38
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "39"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-39",
+      "urutan": 39
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "40"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-40",
+      "urutan": 40
+     }
+    ],
+    "dikutip": false,
+    "halaman": 17,
+    "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 16,
+  "iri": "http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 30 Oktober 2006",
+    "PRESIDEN REPUBLIK INDONESIA",
+    "ttd.",
+    "DR. H. SUSILO BAMBANG YUDHOYONO"
+   ],
+   "halaman": 15,
+   "tempat": "Jakarta",
+   "tanggal": "2006-10-30",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "DR. H. SUSILO BAMBANG YUDHOYONO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 30 Oktober2006",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA",
+    "REPUBLIK INDONESIA,",
+    "ttd.",
+    "HAMID AWALUDIN"
+   ],
+   "halaman": 15,
+   "tempat": "Jakarta",
+   "tanggal": "2006-10-30",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "HAMID AWALUDIN"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2006,
+   "nomor": "85",
+   "teks": "LEMBARAN NEGARA REPUBUK INDONESIA TAHUN 2006 NOMOR 85",
+   "halaman": 15
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "4654",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4654",
+   "halaman": 24
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 39,
+  "penutup": 482,
+  "penjelasan": 505,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2006-10-30",
+ "ragam_lama_aktif": false,
+ "slug": "uu-15-2006",
+ "iri": "http://www.semanticweb.org/odh/data/uu-15-2006",
+ "catatan": []
+}

@@ -1,0 +1,309 @@
+{
+ "dokumen": 45,
+ "baris_gt_berisi": 12117,
+ "baris_teks_sama": 11240,
+ "baris_teks_sama_penanda_berubah": 2931,
+ "persen_penanda_berubah": 26.1,
+ "baris_gt_teks_beda": 877,
+ "per_kategori": {
+  "label tebal ditambahkan": 1085,
+  "tingkat judul dikoreksi": 628,
+  "penanda kutipan > ditambahkan": 501,
+  "baris biasa menjadi butir daftar": 439,
+  "kedalaman daftar dikoreksi": 366,
+  "baris biasa menjadi judul": 123,
+  "judul menjadi baris biasa": 10,
+  "label tebal dibuang": 2,
+  "penanda kutipan > dibuang": 1
+ },
+ "per_dokumen": {
+  "PERDAKAB-BUTONUTARA_6_Tahun_2016": {
+   "baris_penanda_berubah": 43,
+   "baris biasa menjadi butir daftar": 15,
+   "kedalaman daftar dikoreksi": 10,
+   "tingkat judul dikoreksi": 18
+  },
+  "PERDAKAB-BUTONUTARA_6_Tahun_2022": {
+   "baris_penanda_berubah": 33,
+   "baris biasa menjadi butir daftar": 3,
+   "penanda kutipan > ditambahkan": 30,
+   "kedalaman daftar dikoreksi": 5
+  },
+  "PERDAKOTA-PEKALONGAN_18_Tahun_2012": {
+   "baris_penanda_berubah": 104,
+   "label tebal ditambahkan": 4,
+   "baris biasa menjadi butir daftar": 6,
+   "kedalaman daftar dikoreksi": 47,
+   "tingkat judul dikoreksi": 47
+  },
+  "PERDAKOTA-PEKALONGAN_1_Tahun_2026": {
+   "baris_penanda_berubah": 6,
+   "label tebal ditambahkan": 1,
+   "label tebal dibuang": 1,
+   "tingkat judul dikoreksi": 4
+  },
+  "PERDAPROV-JATIM_10_Tahun_2025": {
+   "baris_penanda_berubah": 5,
+   "label tebal ditambahkan": 1,
+   "tingkat judul dikoreksi": 4
+  },
+  "PERDAPROV-JATIM_8_Tahun_2014": {
+   "baris_penanda_berubah": 73,
+   "kedalaman daftar dikoreksi": 11,
+   "baris biasa menjadi judul": 2,
+   "judul menjadi baris biasa": 1,
+   "tingkat judul dikoreksi": 35,
+   "label tebal ditambahkan": 24
+  },
+  "PERMA_4_Tahun_2012": {
+   "baris_penanda_berubah": 2,
+   "judul menjadi baris biasa": 1,
+   "label tebal dibuang": 1
+  },
+  "PERMA_4_Tahun_2020": {
+   "baris_penanda_berubah": 15,
+   "baris biasa menjadi butir daftar": 9,
+   "kedalaman daftar dikoreksi": 6
+  },
+  "PERMA_6_Tahun_2019": {
+   "baris_penanda_berubah": 40,
+   "label tebal ditambahkan": 1,
+   "baris biasa menjadi butir daftar": 28,
+   "kedalaman daftar dikoreksi": 11
+  },
+  "PERPRES_117_Tahun_2016": {
+   "baris_penanda_berubah": 38,
+   "kedalaman daftar dikoreksi": 36,
+   "baris biasa menjadi butir daftar": 2
+  },
+  "PERPRES_16_Tahun_2026": {
+   "baris_penanda_berubah": 1,
+   "label tebal ditambahkan": 1
+  },
+  "PERPRES_173_Tahun_2024": {
+   "baris_penanda_berubah": 4,
+   "baris biasa menjadi butir daftar": 2,
+   "baris biasa menjadi judul": 2
+  },
+  "PERPRES_6_Tahun_2012": {
+   "baris_penanda_berubah": 1,
+   "kedalaman daftar dikoreksi": 1
+  },
+  "PERPRES_88_Tahun_2025": {
+   "baris_penanda_berubah": 64,
+   "label tebal ditambahkan": 1,
+   "baris biasa menjadi butir daftar": 63
+  },
+  "PP_10_Tahun_2014": {
+   "baris_penanda_berubah": 20,
+   "label tebal ditambahkan": 6,
+   "baris biasa menjadi butir daftar": 3,
+   "kedalaman daftar dikoreksi": 3,
+   "tingkat judul dikoreksi": 8
+  },
+  "PP_25_Tahun_1999": {
+   "baris_penanda_berubah": 83,
+   "baris biasa menjadi butir daftar": 5,
+   "kedalaman daftar dikoreksi": 5,
+   "tingkat judul dikoreksi": 16,
+   "label tebal ditambahkan": 57
+  },
+  "PP_29_Tahun_2022": {
+   "baris_penanda_berubah": 29,
+   "baris biasa menjadi butir daftar": 4,
+   "kedalaman daftar dikoreksi": 5,
+   "tingkat judul dikoreksi": 2,
+   "label tebal ditambahkan": 8,
+   "baris biasa menjadi judul": 3,
+   "penanda kutipan > ditambahkan": 15
+  },
+  "PP_35_Tahun_2020": {
+   "baris_penanda_berubah": 206,
+   "label tebal ditambahkan": 33,
+   "tingkat judul dikoreksi": 3,
+   "baris biasa menjadi butir daftar": 21,
+   "penanda kutipan > ditambahkan": 118,
+   "kedalaman daftar dikoreksi": 50,
+   "judul menjadi baris biasa": 1,
+   "penanda kutipan > dibuang": 1,
+   "baris biasa menjadi judul": 5
+  },
+  "PP_42_Tahun_2019": {
+   "baris_penanda_berubah": 4,
+   "tingkat judul dikoreksi": 4
+  },
+  "PP_46_Tahun_1995": {
+   "baris_penanda_berubah": 72,
+   "baris biasa menjadi judul": 2,
+   "tingkat judul dikoreksi": 15,
+   "label tebal ditambahkan": 55
+  },
+  "PP_68_Tahun_1996": {
+   "baris_penanda_berubah": 120,
+   "label tebal ditambahkan": 84,
+   "kedalaman daftar dikoreksi": 4,
+   "baris biasa menjadi judul": 1,
+   "tingkat judul dikoreksi": 31,
+   "judul menjadi baris biasa": 1
+  },
+  "PP_7_Tahun_2018": {
+   "baris_penanda_berubah": 98,
+   "baris biasa menjadi butir daftar": 8,
+   "tingkat judul dikoreksi": 51,
+   "label tebal ditambahkan": 39
+  },
+  "UU_13_Tahun_2006": {
+   "baris_penanda_berubah": 104,
+   "baris biasa menjadi butir daftar": 10,
+   "kedalaman daftar dikoreksi": 11,
+   "tingkat judul dikoreksi": 48,
+   "label tebal ditambahkan": 35
+  },
+  "UU_13_Tahun_2018": {
+   "baris_penanda_berubah": 9,
+   "baris biasa menjadi butir daftar": 9
+  },
+  "UU_15_Tahun_1961": {
+   "baris_penanda_berubah": 7,
+   "kedalaman daftar dikoreksi": 7
+  },
+  "UU_15_Tahun_2002": {
+   "baris_penanda_berubah": 129,
+   "baris biasa menjadi judul": 10,
+   "kedalaman daftar dikoreksi": 6,
+   "baris biasa menjadi butir daftar": 13,
+   "tingkat judul dikoreksi": 38,
+   "label tebal ditambahkan": 62
+  },
+  "UU_15_Tahun_2006": {
+   "baris_penanda_berubah": 121,
+   "baris biasa menjadi butir daftar": 17,
+   "tingkat judul dikoreksi": 41,
+   "label tebal ditambahkan": 63
+  },
+  "UU_16_Tahun_1961": {
+   "baris_penanda_berubah": 2,
+   "tingkat judul dikoreksi": 2
+  },
+  "UU_16_Tahun_1997": {
+   "baris_penanda_berubah": 77,
+   "baris biasa menjadi butir daftar": 8,
+   "baris biasa menjadi judul": 3,
+   "tingkat judul dikoreksi": 18,
+   "label tebal ditambahkan": 48
+  },
+  "UU_19_Tahun_2006": {
+   "baris_penanda_berubah": 45,
+   "baris biasa menjadi butir daftar": 2,
+   "tingkat judul dikoreksi": 20,
+   "label tebal ditambahkan": 23
+  },
+  "UU_20_Tahun_2003": {
+   "baris_penanda_berubah": 192,
+   "baris biasa menjadi butir daftar": 51,
+   "tingkat judul dikoreksi": 26,
+   "label tebal ditambahkan": 114,
+   "baris biasa menjadi judul": 1
+  },
+  "UU_22_Tahun_1961": {
+   "baris_penanda_berubah": 102,
+   "baris biasa menjadi butir daftar": 8,
+   "kedalaman daftar dikoreksi": 21,
+   "baris biasa menjadi judul": 12,
+   "tingkat judul dikoreksi": 21,
+   "label tebal ditambahkan": 40
+  },
+  "UU_24_Tahun_1999": {
+   "baris_penanda_berubah": 30,
+   "baris biasa menjadi butir daftar": 4,
+   "tingkat judul dikoreksi": 9,
+   "label tebal ditambahkan": 17
+  },
+  "UU_25_Tahun_2003": {
+   "baris_penanda_berubah": 102,
+   "baris biasa menjadi butir daftar": 35,
+   "baris biasa menjadi judul": 11,
+   "kedalaman daftar dikoreksi": 48,
+   "penanda kutipan > ditambahkan": 12
+  },
+  "UU_2_Tahun_1989": {
+   "baris_penanda_berubah": 165,
+   "baris biasa menjadi butir daftar": 10,
+   "kedalaman daftar dikoreksi": 17,
+   "tingkat judul dikoreksi": 37,
+   "label tebal ditambahkan": 101
+  },
+  "UU_31_Tahun_2014": {
+   "baris_penanda_berubah": 270,
+   "baris biasa menjadi butir daftar": 31,
+   "kedalaman daftar dikoreksi": 50,
+   "penanda kutipan > ditambahkan": 158,
+   "tingkat judul dikoreksi": 32,
+   "label tebal ditambahkan": 79,
+   "baris biasa menjadi judul": 4
+  },
+  "UU_32_Tahun_1964": {
+   "baris_penanda_berubah": 48,
+   "baris biasa menjadi butir daftar": 12,
+   "kedalaman daftar dikoreksi": 5,
+   "tingkat judul dikoreksi": 26,
+   "baris biasa menjadi judul": 5
+  },
+  "UU_39_Tahun_2008": {
+   "baris_penanda_berubah": 55,
+   "baris biasa menjadi judul": 1,
+   "kedalaman daftar dikoreksi": 7,
+   "tingkat judul dikoreksi": 27,
+   "label tebal ditambahkan": 20
+  },
+  "UU_4_Tahun_1990": {
+   "baris_penanda_berubah": 30,
+   "tingkat judul dikoreksi": 14,
+   "label tebal ditambahkan": 16
+  },
+  "UU_5_Tahun_1973": {
+   "baris_penanda_berubah": 40,
+   "label tebal ditambahkan": 20,
+   "baris biasa menjadi judul": 2,
+   "baris biasa menjadi butir daftar": 5,
+   "tingkat judul dikoreksi": 13
+  },
+  "UU_61_Tahun_2024": {
+   "baris_penanda_berubah": 39,
+   "baris biasa menjadi butir daftar": 9,
+   "penanda kutipan > ditambahkan": 19,
+   "baris biasa menjadi judul": 6,
+   "tingkat judul dikoreksi": 3,
+   "label tebal ditambahkan": 10,
+   "judul menjadi baris biasa": 3
+  },
+  "UU_64_Tahun_2024": {
+   "baris_penanda_berubah": 64,
+   "baris biasa menjadi butir daftar": 13,
+   "baris biasa menjadi judul": 16,
+   "tingkat judul dikoreksi": 3,
+   "label tebal ditambahkan": 17,
+   "penanda kutipan > ditambahkan": 32
+  },
+  "UU_6_Tahun_1960": {
+   "baris_penanda_berubah": 5,
+   "tingkat judul dikoreksi": 1,
+   "baris biasa menjadi judul": 4
+  },
+  "UU_9_Tahun_2006": {
+   "baris_penanda_berubah": 79,
+   "tingkat judul dikoreksi": 9,
+   "label tebal ditambahkan": 59,
+   "baris biasa menjadi judul": 11,
+   "judul menjadi baris biasa": 3
+  },
+  "UU_9_Tahun_2011": {
+   "baris_penanda_berubah": 155,
+   "baris biasa menjadi butir daftar": 33,
+   "penanda kutipan > ditambahkan": 117,
+   "baris biasa menjadi judul": 22,
+   "tingkat judul dikoreksi": 2,
+   "label tebal ditambahkan": 46
+  }
+ }
+}

@@ -1,0 +1,2670 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Statistik adalah data yang diperoleh dengan cara pengumpulan, pengolahan, penyajian, dan analisis serta sebagai sistem yang mengatur keterkaitan antar unsur dalam penyelenggaraan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Kompilasi produk administrasi adalah cara pengumpulan, pengolahan, penyajian, dan analisis data didasarkan pada catatan administrasi yang ada pada pemerintah dan atau masyarakat."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Badan adalah Badan Pusat Statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Populasi adalah keseluruhan unit yang menjadi objek kegiatan statistik baik berupa instansi pemerintah, lembaga, organisasi, orang, benda maupun objek lainnya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Sampel adalah sebagian unit yang menjadi penelitian untuk memperkirakan karakteristik suatu populasi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Sinopsis adalah ikhtisar penyelenggaraan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Penyelenggara kegiatan statistik adalah instansi pemerintah. Lembaga, organisasi, perorangan dan unsur masyarakat lainnya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Petugas statistik adalah orang yang diberi tugas penyelenggara kegiatan statistik untuk melaksanakan pengumpulan data, baik melalui wawancara, pengukuran, maupun cara lain terhadap objek kegiatan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-17> a odh:Rincian ;
+    rdfs:label "17."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Responden adalah instansi pemerintah, lembaga, organisasi, organisasi, orang dan atau unsur masyarakat lainnya, yang ditentukan sebagai objek kegiatan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Data adalah informasi yang berupa angka tentang karakteristik (ciri-ciri khusus) suatu populasi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Sistem Statistik Nasional adalah suatu tatanan yang terdiri atas unsur-unsur yang secara teratur saling berkaitan, sehingga membentuk totalitas dalam penyelenggaraan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Kegiatan statistik adalah tindakan yang meliputi upaya penyediaan dan penyebarluasan data, upaya pengembangan ilmu statistik, dan upaya yang mengarah pada berkembangnya Sistem Statistik Nasional."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Statistik dasar adalah statistik yang pemanfaatannya ditujukan untuk keperluan yang bersifat luas, baik bagi pemerintah maupun masyarakat, yang memiliki ciri-ciri lintas sektoral, berskala nasional, makro dan yang penyelenggaraannya menjadi tanggung jawab Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Statistik sektoral adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan instansi tertentu dalam rangka penyelenggaraan tugas-tugas pemerintahan dan pembangunan yang merupakan tugas pokok intansi yang bersangkutan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Statistik khusus adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan spesifik dunia usaha, pendidikan, sosial budaya, dan kepentingan lain dalam kehidupan masyarakat, yang penyelanggaraannya dilakukan oleh Lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Sensus adalah pengumpulan data yang dilakukan melalui pencacahan semua unit populasi di seluruh wilayah Republik Indonesia untuk memperoleh karakteristik suatu populasi pada saat tertentu."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Survei adalah cara pengumpulan data dilakukan melalui pencacahan sampel untuk memperkirakan karakteristik suatu populasi pada saat tertentu."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-c> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kompilasi produk administrasi sebagaimana dimaksud dalam Pasal 7 huruf c dilaksanakan dengan memanfaatkan berbagai dokumen produk administrasi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hasil kompilasi produk administrasi milik instansi pemerintah terbuka pemanfaatannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Setiap orang mempunyai kesempatan yang sama untuk mengetahui dan memanfaatkan hasil kompilasi produk administrasi milik lembaga, organisasi, perorangan dan atau unsur masyarakat lainnya dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "sensus;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "kompilasi produk administrasi; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "judul;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "wilayah kegiatan statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "objek populasi;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "jumlah responden;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "waktu pelaksanaan;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "metode statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "nama dan alamat penyelenggara; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "abstrak."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "sensus;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "kompilasi produk administrasi; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Penyampaian pemberitahuan sinopsis dapat dilakukan melalui pos komunikasi data, atau cara penyampaian lainnya yang dianggap mudah bagi penyelenggara kegiatan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-1> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Kewajiban memberitahukan sinopsis sebagaimana dimaksud dalam ayat (1), tidak berlaku bagi statistik yang digunakan untuk memenuhi kebutuhan intern."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kerja sama penyelenggara statistik sebagaimana dimaksud dalam ayat (1) didasarkan pada prinsip bahwa penyelenggara utama adalah Badan, instansi pemerintah atau masyarakat Indonesia."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setiap orang berhak menolak untuk dijadikan responden, kecuali dalam penyelenggaraan statistik dasar oleh Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-25> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Setiap reponden berhak menolak petugas statistik yang tidak dapat memenuhi ketentuan sebagaimana dimaksud dalam Pasal 25."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja Badan sebagaimana dimaksud dalam ayat (1) dan ayat (2), diatur lebih lanjut dengan Keputusan Presiden."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Forum sebagaimana dimaksud dalam ayat (1) bersifat nonstruktural dan independen, yang anggotanya terdiri atas unsur pemerintah, pakar, praktis dan tokoh masyarakat."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "meningkatkan kemampuan sumber daya manusia dalam penyelenggaraan statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mengembangkann statistik sebagai ilmu;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "meningkatkan penguasaan ilmu pengetahuan dan teknologi yang dapat mendukung penyelenggaraan statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "mewujudkan kondisi yang mendukung terbentuknya pembakuan dan pengembangan konsep, definisi, klasifikasi dan ukuran-ukuran dalam kerangka semangat kerja sama dengan para penyelenggara kegiatan statistik lainnya;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "mengembangkan sistem informasi statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "meningkatkan penyebarluasan informasi statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "meningkatkan kemampuan penggunaan dan pemanfaatan hasil statistik untuk mendukung pembangunan nasional; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40> ;
+    odh:halamanSumber 19 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-34>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-37>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-38>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-39> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Tindak pidana sebagaimana dimaksud dalam Pasal 34, Pasal 36 ayat (2), Pasal 37, Pasal 38, dan Pasal 39 adalah kejahatan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40> ;
+    odh:halamanSumber 19 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-35>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Tindak pidana sebagaimana dimaksud dalam Pasal 35 dan Pasal 36 ayat (1) adalah pelanggaran."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "statistik dasar;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "statistik sektoral; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "statistik khusus."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "sensus penduduk;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "sensus pertanian; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "sensus ekonomi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/dasar-hukum/butir-u1> a odh:ButirDasarHukum ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:teks "Pasal 5 ayat (1) dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, di atas dipandang perlu membentuk Undang-undang tentang Statistik yang baru;"@id ;
+    odh:teksRujukan "huruf a, b, dan c, di"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "UNDANG-UNDANG TENTANG STATISTIK"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks """DENGAN PERSETUJUAN
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA"""@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan> ;
+    odh:halamanSumber 21 ;
+    odh:teks "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-1> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-10> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-1> ;
+    odh:teks "Mengingat pemanfaatan statistik dasar sangat luas, maka penyelenggaraannya menjadi tanggung jawab Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-a> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-b> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-c> ;
+    odh:teks "Dalam rangka penyelenggaraan statistik dasar dengan cara kompilasi produk administrasi, Badan dapat memperoleh produk administrasi yang ada pada instansi pemerintah dan atau unsur masyarakat dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-d> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-1> ;
+    odh:teks "Yang dimaksud dengan \"instansi pemerintah\" adalah instansi pemerintah di luar Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-3> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-4> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-13> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Penyampaian sinopsis dimaksudkan untuk mewujudkan Badan sebagai pusat informasi statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 30 ;
+    odh:teks "Untuk menyampaikan sinopsis kegiatan statistik dimaksud, penyelenggara tidak harus datang sendiri, tetapi penyelanggara dapat memilih cara yang mudah atau yang tidak memberatkan baginya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 30 ;
+    odh:teks "Yang dimaksud dengan \"kebutuhan intern\" adalah kebutuhan akan statistik yang sifatnya untuk memenuhi kepentingan sendiri serta tidak untuk dipublikasikan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 29 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 30 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-g> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf g"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 30 ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-h> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf h"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 30 ;
+    odh:teks "Yang dimaksud dengan \"abstrak\" adalah ikhtisar singkat penyelenggaraan statistik secara kualitatif."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-1> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-2> ;
+    odh:teks "Berita Resmi Statistik sepenuhnya dikelola oleh Badan untuk menjamin kelancaran penerbitan, keontentikan, dan kesinambungannya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-16> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-16> ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Penyebarluasan hasil statistik wajib dilakukan oleh Badan melalui berbagai media seperti media cetak, media elektronik, dan media informasi lainnya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-1> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-2> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-3> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4> ;
+    odh:halamanSumber 31 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "kewajiban instansi pemerintah untuk memberitahukan kepada Badan sebelum penyelenggaraan statistik;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4> ;
+    odh:halamanSumber 31 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "kewajiban instansi pemerintah yang menyelenggarakan statistik untuk mengikuti rekomendasi Badan; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4> ;
+    odh:halamanSumber 31 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kewajiban instansi pemerintah untuk menyerahkan hasil penyelenggaraan statistik kepada Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-18> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18> ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-19> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-19> ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-a> ;
+    odh:teks "Yang dimaksud dengan \"asas keterpaduan\" ialah bahwa penyelenggaraan statistik yang dilakukan bersama-sama oleh pemerintah dan masyarakat harus saling mengisi dan saling memperkuat dalam memenuhi kebutuhan statistik, serta menghindari terjadinya duplikasi kegiatan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-b> ;
+    odh:teks "Yang dimaksud dengan \"asas keakuratan\" ialah bahwa semua kegiatan statistik harus diupayakan untuk menghasilkan data statistik yang saksama, cermat, tepat dan benar."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-c> ;
+    odh:teks "Yang dimaksud dengan \"asas kemuktakhiran\" ialah bahwa data statistik yang disajikan dan atau tersedia harus dapat menggambarkan fenomena dan atau perubahannya menurut keadaan yang terbaru. Oleh karena itu, pengumpulan, pengolahan, penyajian, dan analisis data statistik harus senantiasa diupayakan secara terus menerus, berkesinambungan dan runtun waktu."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-20> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-20> ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-21> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-21> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Keterangan individu yang disampaikan oleh responden dijamin kerahasiaannya, karena semua penyelenggara kegiatan statistik hanya menyajikan hasil penyelenggaraan statistik yang dilakukan dalam bentuk data statistik yang berupa agregat."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-22> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-22> ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"wilayah kerja\" adalah domisili responden dalam bentuk wilayah administratif, wilayah pencacahan, atau bagian terkecil termasuk halaman atau bangunan fisik yang ada di dalamnya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-23> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-23> ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"sebagaimana adanya\" ialah bahwa hasil pelaksanaan pengumpulan data statistik yang menugasinya, tanpa ada unsur rekayasa."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-24> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-24> ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-25> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-25> ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Surat tugas dan atau tanda pengenal mutlak diperlukan oleh setiap petugas statistik, baik dalam rangka menjamin keabsahan petugas statistik yang bersangkutan maupun untuk menyakinkan responden."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 25 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-26> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26> ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 26 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-27> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-27> ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"keterangan yang diperlukan\" adalah keterangan yang diminta melalui kuesioner yang harus dijawab secara lengkap dan benar."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 27 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-28> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28> ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 28 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-29> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 32 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29> ;
+    odh:nomor "29"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 29 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-a> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-b> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-c> ;
+    odh:teks "Yang dimaksud dengan \"kesadaran masyarakat\" adalah tumbuh dan berkembang sadar statistik, sehingga meningkatkan kepedulian masyarakat terhadap pentingnya arti dan kegunaan statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-d> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-1> ;
+    odh:teks "Dalam rangka mendukung terwujudnya Sistem Statistik Nasional dan untuk mengembangkannya lebih lanjut, instansi pemerintah dapat membentuk satuan organisasi untuk menyelenggarakan statistik sektoral, sedangkan lembaga swasta dapat pula mengupayakan terbentuknya satuan organisasi dalam penyelenggaraan statistik khusus."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-2> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-3> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-31> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-31> ;
+    odh:nomor "31"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 31 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-32> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> ;
+    odh:nomor "32"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 32 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-33> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-33> ;
+    odh:nomor "33"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 33 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-34> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-34> ;
+    odh:nomor "34"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 34 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-35> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 35"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-35> ;
+    odh:nomor "35"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 35 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-36> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36> ;
+    odh:nomor "36"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 36 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-37> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-37> ;
+    odh:nomor "37"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 37 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-38> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 38"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-38> ;
+    odh:nomor "38"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 38 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-39> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-39> ;
+    odh:nomor "39"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 39 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-4> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 26 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-4> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Unsur-unsur yang saling berkaitan dan sangat perlu diperhatikan dalam Sistem Statistik Nasional adalah unsur kelembagaan penyelenggaraan kegiatan statistik, cara yang digunakan, kualitas sumber daya manusia yang tersedia, perangkat keras dan perangkat lunak termasuk penunjangnya, serta jaminan hukum agar sistem itu mampu menyajikan data statistik yang lengkap, akurat dan mutakhir."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-40> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40> ;
+    odh:nomor "40"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 40 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-41> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 41"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-41> ;
+    odh:nomor "41"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 41 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-42> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 42"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-42> ;
+    odh:nomor "42"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 42 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-43> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 43"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 34 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-43> ;
+    odh:nomor "43"^^xsd:string ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 43 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-5> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 26 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks """Jenis statistik berdasarkan tujuan pemanfaatannya, yang terdiri dari atas statistik dasar, statistik sektoral dan statistik khusus tersebut, mencakup statistik bidang ekonomi, bidang kesejahteraan dan bidang-bidang lainnya. Statistik bidang ekonomi meliputi antara lain statistik pertanian, statistik industri, statistik perdagangan dan statistik bidang ekonomi lainnya; sedangkan statistik bidang kesejahteraan rakyat meliputi antara lain statistik kependudukan dan statistik lingkungan hidup.
+Hasil kompilasi produk administrasi dan atau pengolahan statistik dasar, statistik sektoral, atau statistik khusus tersebut dapat disajikan baik dalam bentuk statistik lintas sektoral maupun statistik regional, seperti angka produk domestik bruto, angka produk domestik regional bruto, angka pendapatan nasional, indikator ekonomi, indikator sosial serta statistik lintas sektoral dan statistik regional lainnya.
+Untuk memenuhi kebutuhan data di tingkat wilayah dapat disajikan statistik regional."""@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 26 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-1> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-2> ;
+    odh:teks "Hak yang dilindungi oleh Undang-undang tersebut meliputi antara lain hak cipta."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-a> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-b> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-c> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-d> ;
+    odh:teks "Perkembangan ilmu pengetahuan teknologi, khususnya teknologi informasi, teknologi komunikasi memungkinkan dilakukannya cara lain dalam pengumpulan data yang sifatnya khas dan karena itu penyelenggara kegiatan statistik harus mengantisipasinya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> ;
+    odh:teks "Mengingat sensus akan menyentuh seluruh lapisan, masyarakat, maka sebelum sensus diselenggarakan, Badan wajib mengumumkannya kepada masyarakat."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-2> ;
+    odh:teks "Penetapan tahun penyelenggaraan sensus selain memperhatikan kebutuhan juga mengacu kepada berbagai konvensi internasional agar mempunyai aspek keterbandingan antarnegara. Berbagai sensus yang telah dilaksanakan adalah Sensus Penduduk 1930, 1961, 1971, 1980 dan 1990; Sensus Pertanian tahun 1963, 1973, 1983 dan 1993; sedangkan Sensus Ekonomi tahun 1986 dan 1996."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-1> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-2> ;
+    odh:teks "Surveri antar sensus dilaksanakan dalam rangka pemutakhiran data, misalnya Survei Penduduk Antar sensus (Supas)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum> ;
+    odh:halamanSumber 24 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Jenis statistik berdasarkan tujuan pemanfaatannya terdiri atas statistik dasar yang sepenuhnya diselenggarakan oleh Badan, statistik sektoral yang dilaksanakan oleh instansi pemerintah secara mandiri atau bersama dengan Badan, serta statistik khusus yang diselenggarakan oleh lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya secara mandiri atau bersama dengan Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum> ;
+    odh:halamanSumber 24 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hasil statistik yang diselenggarakan oleh Badan diumumkan dalam Berita Resmi Statistik secara teratur dan transparan agar masyarakat dengan mudah mengetahui dan atau mendapatkan data yang diperlukan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum> ;
+    odh:halamanSumber 24 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Sistem Statistik Nasional yang andal, efektif, dan efisien."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum> ;
+    odh:halamanSumber 24 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dibentuknya Forum Masyarakat Statistik sebagai wadah untuk menampung aspirasi masyarakat statistik, yang bertugas memberikan saran dan pertimbangan kepada Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penutup> ;
+    odh:halamanSumber 20 ;
+    odh:teks "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Statistik Sektoral"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Statistik Sektoral"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Statistik Khusus"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Statistik Khusus"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-pertama> a odh:Bagian ;
+    rdfs:label "Bagian Pertama Statistik Dasar"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Statistik Dasar"@id ;
+    odh:nomor "Pertama"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-xi> a odh:Bab ;
+    rdfs:label "BAB XI KETENTUAN PERALIHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 19 ;
+    odh:judulUnit "KETENTUAN PERALIHAN"@id ;
+    odh:nomor "XI"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "survei;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kompilasi produk administrasi; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Statistik sektoral diselenggarakan oleh instansi pemerintah sesuai lingkup tugas dan fungsinya, secara mandiri atau bersama dengan Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Statistik sektoral harus diselenggarakan bersama dengan Badan apabila statistik tersebut hanya dapat diperoleh dengan cara sensus dan dengan jangkauan bersekala nasional."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hasil statistik sektoral yang diselenggarakan sendiri oleh instansi pemerintah wajib diserahkan kepada Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Badan berwenang mengumumkan hasil statistik yang diselenggarakannya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pengumuman hasil statistik dimuat dalam Berita Resmi Statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-v> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Badan menyebarluaskan hasil statistik yang diselenggarakannya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam rangka mewujudkan dan mengembangkan Sistem Statistik Nasional, Badan bekerja sama dengan instansi pemerintah dan masyarakat untuk membangun pembakuan konsep, defenisi, klasifikasi dan ukuran-ukuran."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Koordinasi dan kerja sama sebagaimana dimaksud dalam ayat (1) dilaksanakan atas dasar kemitraan dan dengan tetap mengantisipasi serta menerapkan perkembangan ilmu pengetahuan dan tehnologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Ketentuan mengenai tata cara dan lingkup koordinasi dan kerja sama penyelenggaraan statistik antara Badan, instansi pemerintah, dan masyarakat diatur lebih lanjut dengan Keputusan Presiden."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kerja sama penyelenggaraan statistik dapat juga dilakukan oleh Badan, instansi pemerintah, dan atau masyarakat dengan lembaga internasional, negara asing, atau lembaga swasta asing sesuai dengan peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-pertama> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Penyelenggaraan kegiatan statistik wajib berhak memperoleh keterangan dari responden mengenai karakteristik setiap unit populasi yang menjadi objek."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "keterpaduan;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "keakuratan; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kemutkhiran."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-22> a odh:Pasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Setiap petugas statistik Badan berhak memasuki wilayah kerja yang telah ditentukan untuk memperoleh keterangan yang diperlukan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-23> a odh:Pasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Setiap petugas statistik wajib menyampaikan hasil pelaksanaan statistik sebagaimana adanya."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemerintah membentuk Badan yang berada di bawah dan bertanggung jawab langsung kepada Presiden."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemerintah membentuk Forum Masyarakat Statistik yang bertugas memberikan sarana dan pertimbangan di bidang statistik kepada Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "mendukung pembangunan nasional;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mengembangkan Sistem Statistik Nasional yang andal, efektif dan efisien;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "mendukung pengembangan ilmu pengetahuan dan teknologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja satuan organisasi sebagaimana dimaksud dalam ayat (1) diatur oleh instansi yang bersangkutan berdasarkan peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam menyelenggarakan statistik sektoral, satuan organisasi sebagaimana dimaksud dalam ayat (1) harus mengadakan koordinasi dengan Badan untuk menerapkan penggunaan konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan dalam rangka pengembangan Sistem Statistik Nasional."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-33> a odh:Pasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ix> ;
+    odh:halamanSumber 17 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-31> ;
+    odh:nomor "33"^^xsd:string ;
+    odh:teks "Pelaksanaan pembinaan sebagaimana dimaksud dalam Pasal 31 diatur lebih lanjut dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36> ;
+    odh:halamanSumber 18 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-20> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penyelenggara kegiatan statistik dengan sengaja dan tanpa alasan yang sah tidak memenuhi kewajiban sebagaimana dimaksud dalam Pasal 20, dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36> ;
+    odh:halamanSumber 18 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-21> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penyelenggara kegiatan statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 21 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ii> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Kegiatan statistik bertujuan untuk menyediakan data statistik yang lengkap, akurat, dan mutakhir dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien guna mendukung pembangunan nasional."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-41> a odh:Pasal ;
+    rdfs:label "Pasal 41"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-xi> ;
+    odh:halamanSumber 19 ;
+    odh:merujukPeraturan data:uu-6-1960,
+        data:uu-7-1960 ;
+    odh:nomor "41"^^xsd:string ;
+    odh:teks "Semua peraturan pelaksanaan Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diganti dengan yang baru berdasarkan Undang-undang ini."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Statistik dasar dan statistik sektoral terbuka pemanfataannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Setiap orang memiliki kesempatan yang sama untuk mengetahui dan menfaatkan statistik khusus dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penetapan tahun penyelenggaraan dan perubahan jenis sensus sebagaimana dimaksud dalam ayat (1), diatur lebih lanjut dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-b> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Survei sebagaimana dimaksud dalam Pasal 7 huruf b diselenggarakan secara berkala dan sewaktu-waktu untuk memperoleh data yang rinci."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Survei antar sensus dilakukan pada pertengahan 2 (dua) sensus sejenis untuk menjembatani 2 (dua) sensus tersebut."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa statistik penting artinya bagi perencanaan, pelaksanaan, pemantauan, dan eveluasi penyelenggaraan berbagai kegiatan di segenap aspek kehidupan bermasyarakat, berbangsa dan bernegara dalam pembangunan nasional sebagai pengamalan Pancasila, untuk memajukan kesejahteraan rakyat dalam rangka mencapai cita-cita bangsa sebagaimana tercantum dalam Pembukaan Undang-Undang Dasar 1945;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa dengan memperhatikan pentingnya peranan statistik tersebut, diperlukan langkah-langkah untuk mengatur penyelenggaraan statistik nasional terpadu dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-6-1960,
+        data:uu-7-1960 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik pada saat ini tidak sesuai lagi dengan perkembangan keadaan tuntutan masyarakat, dan kebutuhan pembangunan nasional;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1997 NOMOR 39"@id ;
+    odh:nomorPenempatan "39"^^xsd:string ;
+    odh:tahunPenempatan 1997 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penempatan/tambahan-lembaran-negara> a odh:TambahanLembaranNegara ;
+    rdfs:label "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3683"@id ;
+    odh:nomorPenempatan "3683"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-43> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "1997-05-19"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Disahkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-16-1997/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "SOEHARTO"^^xsd:string ;
+    odh:tanggal "1997-05-19"^^xsd:date ;
+    odh:teks """Disahkan di Jakarta
+pada tanggal 19 Mei 1997
+PRESIDEN REPUBLIK INDONESIA
+ttd
+SOEHARTO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-16-1997/penutup> ;
+    odh:jabatanPejabat "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "MOERDIONO"^^xsd:string ;
+    odh:tanggal "1997-05-19"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 19 Mei 1997
+MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA
+ttd.
+MOERDIONO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-20> ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> a odh:UnitRujukan ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "5"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-5> ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III JENIS STATISTIK DAN CARA PENGUMPULAN DATA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "JENIS STATISTIK DAN CARA PENGUMPULAN DATA"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-pertama> a odh:Bagian ;
+    rdfs:label "Bagian Pertama Jenis Statistik"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "Jenis Statistik"@id ;
+    odh:nomor "Pertama"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-v> a odh:Bab ;
+    rdfs:label "BAB V PENGUMUMAN DAN PENYEBARLUASAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "PENGUMUMAN DAN PENYEBARLUASAN"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI KOORDINASI DAN KERJA SAMA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "KOORDINASI DAN KERJA SAMA"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Responden"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "Responden"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-xii> a odh:Bab ;
+    rdfs:label "BAB XII KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 20 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "XII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Statistik dasar diselenggarakan oleh Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "sensus;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Koordinasi dan kerja sama penyelenggaraan statistik dilakukan oleh Badan dengan instansi pemerintah dan masyarakat, di tingkat pusat dan daerah."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-20> a odh:Pasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-pertama> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Penyelenggara kegiatan statistik memberikan kesempatan yang sama kepada masyarakat untuk mengetahui dan memperoleh manfaat dari statistik yang tersedia, sesuai dengan ketentuan peraturan perundang-undangan yang berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-24> a odh:Pasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-21> ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Ketentuan mengenai jaminan kerahasiaan keterangan sebagaimana dimaksud dalam Pasal 21 berlaku juga bagi petugas statistik."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-25> a odh:Pasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Setiap petugas statistik harus memperlihatkan surat tugas dan atau tanda pengenal, serta wajib memperhatikan nilai-nilai agama, adat istiadat setempat, tata krama dan ketertiban umum."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-27> a odh:Pasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-ketiga> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Setiap responden wajib memberikan keterangan yang diperlukan dalam penyelenggaraan statistik dasar oleh Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-34> a odh:Pasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 17 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-a> ;
+    odh:nomor "34"^^xsd:string ;
+    odh:teks "Setiap orang yang tanpa hak menyelenggarakan sensus sebagaimana dimaksud dalam Pasal 11 ayat (2) huruf a, dipidana dengan penjara paling lama 2 (dua) tahun dan denda paling banyak Rp. 50.000.000,00 (lima puluh juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-35> a odh:Pasal ;
+    rdfs:label "Pasal 35"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "35"^^xsd:string ;
+    odh:teks "Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 14 ayat (1), dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."@id ;
+    odh:teksRujukan "Pasal 14 ayat (1)"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-37> a odh:Pasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 18 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-24> ;
+    odh:nomor "37"^^xsd:string ;
+    odh:teks "Petugas statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 24, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan penjara dan denda paling banyak Rp. 15.000.000,00 (lima belas juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-38> a odh:Pasal ;
+    rdfs:label "Pasal 38"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 18 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-27> ;
+    odh:nomor "38"^^xsd:string ;
+    odh:teks "Responden yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 27, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-39> a odh:Pasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 19 ;
+    odh:nomor "39"^^xsd:string ;
+    odh:teks "Setiap orang yang dengan sengaja dan tanpa alasan yang sah mencegah, menghalangi-halangi, atau menggagalkan jalannya penyelenggaraan statistik yang dilakukan oleh penyelenggara kegiatan statistik dasar dan atau statistik sektoral, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-42> a odh:Pasal ;
+    rdfs:label "Pasal 42"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-xii> ;
+    odh:halamanSumber 20 ;
+    odh:merujukPeraturan data:uu-6-1960,
+        data:uu-7-1960 ;
+    odh:nomor "42"^^xsd:string ;
+    odh:teks "Pada saat mulai berlakunya Undang-undang ini, maka Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-43> a odh:Pasal ;
+    rdfs:label "Pasal 43"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-xii> ;
+    odh:halamanSumber 20 ;
+    odh:nomor "43"^^xsd:string ;
+    odh:teks "Undang-undang ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "sensus;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "survei;"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "kompilasi produk administrasi; dan"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15> ;
+    odh:nomor "15"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 26 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II ASAS, ARAH DAN TUJUAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "ASAS, ARAH DAN TUJUAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV PENYELENGGARAAN STATISTIK"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "PENYELENGGARAAN STATISTIK"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-ix> a odh:Bab ;
+    rdfs:label "BAB IX PEMBINAAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 16 ;
+    odh:judulUnit "PEMBINAAN"@id ;
+    odh:nomor "IX"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII HAK DAN KEWAJIBAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "HAK DAN KEWAJIBAN"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-pertama> a odh:Bagian ;
+    rdfs:label "Bagian Pertama Penyelenggara Kegiatan Statistik"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "Penyelenggara Kegiatan Statistik"@id ;
+    odh:nomor "Pertama"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII KELEMBAGAAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "KELEMBAGAAN"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-pertama> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Statistik khusus diselenggarakan oleh masyarakat baik lembaga, organisasi, perorangan maupun unsur masyarakat lainnya secara mandiri atau bersama dengan Badan."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "dalam menyelenggarakan statistik khusus sebagaimana dimaksud dalam ayat (1), masyarakat memperoleh data dengan cara :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-v> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vi> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-21> a odh:Pasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-pertama> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Penyelenggara kegiatan statistik wajib menjamin kerahasiaan keterangan yang diperoleh dari responden."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26> a odh:Pasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-ketiga> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "26"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29> a odh:Pasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "29"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Instansi pemerintah dapat membentuk satuan organisasi di lingkungannya untuk melaksanakan statistik sektoral."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-31> a odh:Pasal ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ix> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "31"^^xsd:string ;
+    odh:teks "Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat, agar lebih meningkatkan kontribusi dan apresiasi masyarakat terhadap statistik, mengembangkan Sistem Statistik Nasional, dan mendukung pembangunan nasional."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36> a odh:Pasal ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 18 ;
+    odh:nomor "36"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40> a odh:Pasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> ;
+    odh:halamanSumber 19 ;
+    odh:nomor "40"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-pertama> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:uu-16-1997 ;
+    odh:halamanSumber 21 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17> ;
+    odh:halamanSumber 31 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-4> ;
+    odh:teks "Dalam Keputusan Presiden diatur juga hal-hal pokok sebagai berikut :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dengan berlandaskan asas-asas pembangunan nasional, secara operasional Undang-undang ini juga berasaskan keterpaduan, keakuratan dan kemutakhiran."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 33 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30> ;
+    odh:nomor "30"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 30 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penutup> a odh:Penutup ;
+    odh:bagianDari data:uu-16-1997 ;
+    odh:halamanSumber 20 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Cara Pengumpulan Data"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "Cara Pengumpulan Data"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Petugas Statistik"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii> ;
+    odh:halamanSumber 13 ;
+    odh:judulUnit "Petugas Statistik"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam menyelenggarakan statistik, sektoral instansi pemerintah memperoleh data dengan cara :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ii> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Selain berlandaskan asas-asas pembangunan nasional, Undang-undang ini juga berdasarkan :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28> a odh:Pasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-viii> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "28"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30> a odh:Pasal ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "30"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-pertama> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 29 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> ;
+    odh:nomor "12"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 30 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> ;
+    odh:nomor "17"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 25 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 27 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan> ;
+    odh:halamanSumber 21 ;
+    odh:merujukPeraturan data:uu-6-1960,
+        data:uu-7-1960 ;
+    odh:teks """Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik sudah tidak sesuai lagi dan tidak dapat menampung berbagai perkembangan keadaan, tuntutan masyarakat, dan kebutuhan pembangunan nasional. Kondisi kehidupan bangsa dan tingkat perkembangan ilmu pengetahuan dan teknologi, saat kedua Undang-undang tersebut diundangkan sangat berbeda dengan keadaan sekarang.
+Selama lebih dari tiga puluh tahun ini telah terjadi perubahan mendasar yang mempengaruhi penyelenggaraan statistik. Pertama meningkatnya kesejahteraan masyarakat sebagai hasil dari pembangunan nasional menyebabkan data statistik yang dibutuhkan masyarakat semakin beragam. Kedua, ragam data yang pada awal tahun enam puluhan cukup dikumpulkan oleh Biro Pusat Statistik (BPS), sekarang memerlukan keterlibatan penyelenggara kegiatan statistik lainnya di luar Badan. Ketiga, kemajuan ilmu pengetahuan dan teknologi yang berdampak terhadap perkembangan kegiatan statistik. Keempat, adanya perubahan lingkungan strategis, seperti era globalisasi yang antara lain ditandai oleh keterbukaan, meningkatnya persaingan, pesatnya arus informasi statistik, dan semakin besarnya peranan informasi statistik baik pemerintah maupun masyarakat. Keempat perubahan tersebut mengakibatkan penyelenggraan statistik memerlukan pengaturan yang lebih memadai untuk dapat menjamin terhindarnya duplikasi, kemudahan akses oleh pengguna data, kepastian hukum bagi penyelenggraan kegiatan statistik, dan perlindungan kepada responden.
+Prinsip pokok yang harus ditetapkan dan dipegang teguh dalam penyelenggaraan statistik adalah asas-asas pembangunan nasional yang meliputi asas keimanan dan ketaqwaan terhadap Tuhan Yang Maha Esa, asas manfaat, asas Demokrasi Pancasila, asas adil dan merata, asas hukum, asas kemandirian, asas kejuangan, serta asas ilmu pengetahuan dan teknologi dalam pelaksanaannya, Undang-undang ini juga berasaskan keterpaduan keakuratan, dan kemutakhiran agar dapat menyediakan data statistik yang andal dan terpercaya.
+Pengertian statistik dalam Undang-undang ini adalah luas, baik statistik sebagai data atau informasi yang berupa angka, sebagai sistem yang memadukan penyelenggaraan statistik, maupun sebagai ilmu yang mempelajari cara pengumpulan, pengolahan, penyajian, dan analisis data. Ketiga pengertian tentang statistik tersebut menjadi landasan penyelenggaraan statistik dalam mendukung pembangunan nasional.
+Undang-undang ini mentapkan jenis statistik berdasarkan tujuan pemanfaatannya serta mengatur lingkup tugas dan fungsi para penyelenggara kegiatan statistik. Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas statistik dasar, statistik sektoral, dan statistik khusus. Pengaturan lingkup tugas dan fungsi para penyelenggara kegiatan statistik bertujuan untuk : pertama, menjamin kepastian hukum bagi para penyelenggara kegiatan statistik baik pemerintah maupun bagi masyarakat; kedua menjamin kepentingan masyarakat pengguna statistik atas nilai informasi yang diperolehnya; ketiga mengupayakan koordinasi dan kerja sama agar kegiatan statistik yang dilakukan oleh berbagai pihak berjalan secara efektif dan efisien, tidak/terjadi duplikasi, serta mengisi dan saling memperkuat; dan keempat, mengantisipasi perkembangan kemajuan ilmu pengetahuan dan teknologi yang berdampak pada penyelenggaraan statistik.
+Badan sebagai instansi pemerintah yang mandiri berwenang mengumumkan hasil statistik yang diselenggarakannya secara teratur dan transparan melalui Berita Resmi Statistik. Kesahihan seluruh hasil statistik yang diumumkan tersebut sepenuhnya menjadi tanggung jawab Badan.
+Koordinasi dan kerja sama yang diatur dalam Undang-undang ini menjadi sangat penting untuk dapat dikembangkan antara Badan dengan instansi pemerintah, lembaga, organisasi, perorangan, dan unsur masyarakat lainnya, serta kerja sama dengan lembaga asing yang bergerak dalam kegiatan statistik. Makin beranekaragam informasi statistik yang berkembang seiring dengan kebutuhan dan kemajuan kehidupan bangsa serta ilmu pengetahuan dan teknologi, maka pembakuan konsep, definisi, klasifikasi, dan ukuran-ukuran perlu memperoleh perhatian secara saksama.
+Hak dan kewajiban penyelenggara kegiatan statistik, petugas statistik, responden, dan pengguna data statistik diatur secara seimbang. Sejalan dengan hal tersebut, sanksi terhadap pelanggaran norma dalam penyelenggaraan statistik ditetapkan dengan maksud memberikan perlindungan bagi pihak yang dirugikan.
+Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal. Satuan organisasi di lingkungan instansi pemerintah yang melaksanakan statistik sektoral harus mengadakan koordinasi dengan Badan dalam rangka menerapkan keseragaman konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan.
+Untuk mengoptimalkan penyelenggaraan statistik, Badan memperoleh saran dan pertimbangan dari Forum Masyarakat Statistik yang keanggotaannya terdiri atas unsur pemerintah, pakar, praktisi, dan tokoh masyarakat.
+Badan melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat pada umumnya untuk meningkatan kontribusi dalam mendukung pembangunan nasional, mengembangkan Sistem Statistik Nasional, dan meningkatkan kesadaran masyarakat baik sebagai responden maupun pengguna data statistik akan arti kegunaan statistik. Dalam pelaksanaannya, Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat.
+Materi yang merupakan muatan baru dalam Undang-undang tentang Statistik ini, antara lain :
+Undang-undang ini hanya mengatur hal-hal yang pokok, karena itu ketentuan lebih lanjut akan diatur dalam pelaksanaannya."""@id ;
+    odh:teksPenutup "Ketentuan-ketentuan yang diatur dalam Undang-undang ini perlu dimasyarakatkan secara intensif."@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam menyelenggarakan statistik dasar sebagaimana dimaksud dalam ayat (1), Badan memperoleh data dengan cara :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-vi> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ii> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Kegiatan statistik diarahkan untuk :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Statistik diselenggarakan melalui pengumpulan data yang dilakukan dengan cara :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-a> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Sensus sebagaimana dimaksud dalam Pasal 7 huruf a diselenggarakan sekurang-kurangnya sekali dalam 10 (sepuluh) tahun oleh Badan, yang meliputi :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+data:uu-6-1960 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 6 Tahun 1960"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "6"^^xsd:string ;
+    odh:tahun 1960 .
+
+data:uu-7-1960 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 7 Tahun 1960"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "7"^^xsd:string ;
+    odh:tahun 1960 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 28 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11> ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/bab-x> a odh:Bab ;
+    rdfs:label "BAB X KETENTUAN PIDANA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> ;
+    odh:halamanSumber 17 ;
+    odh:judulUnit "KETENTUAN PIDANA"@id ;
+    odh:nomor "X"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:uu-16-1997 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Sinopsis sebagaimana dimaksud dalam ayat (1) memuat :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32> a odh:Pasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-ix> ;
+    odh:halamanSumber 16 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-31> ;
+    odh:nomor "32"^^xsd:string ;
+    odh:teks "Dalam rangka pembinaan sebagaimana dimaksud dalam Pasal 31, Badan melakukan upaya-upaya sebagai berikut :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:uu-16-1997 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 29 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/bab-i> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Undang-undang ini yang dimaksud dengan :"@id ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan> ;
+    odh:halamanSumber 24 ;
+    odh:termasukPeraturan data:uu-16-1997 ;
+    odh:urutan 3 .
+
+data:uu-16-1997 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 16 Tahun 1997"@id ;
+    odh:berdasarkan data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/uu-16-1997/penempatan/lembaran-negara>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/penempatan/tambahan-lembaran-negara> ;
+    odh:idSumber "UU_16_Tahun_1997"^^xsd:string ;
+    odh:judul "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK"@id ;
+    odh:ketentuanPencabutan <http://www.semanticweb.org/odh/data/uu-16-1997/pasal-42> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/uu-16-1997/peristiwa/pengundangan> ;
+    odh:mencabut data:uu-6-1960,
+        data:uu-7-1960 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:tahun 1997 ;
+    odh:tentang "STATISTIK"@id .
+

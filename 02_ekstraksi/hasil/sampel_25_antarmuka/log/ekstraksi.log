@@ -1,0 +1,59 @@
+mulai 2026-12-22T17:15:34  masukan=C:\Users\ACER\AppData\Local\Temp\tmp61egi_ti  mode_ragam_lama=semua
+PERDAKAB-BUTONUTARA_6_Tahun_2016     triple=  1374 pasal= 17 rujukan=  18 (dalam 9, antar 0, luar 2, tak 7)
+PERDAKAB-BUTONUTARA_6_Tahun_2022     triple=   889 pasal=  2 rujukan=   9 (dalam 3, antar 5, luar 1, tak 0)
+PERMA_4_Tahun_2012                   triple=   846 pasal= 14 rujukan=  21 (dalam 8, antar 0, luar 13, tak 0)
+PERMA_6_Tahun_2019                   triple=  1629 pasal= 19 rujukan=  38 (dalam 27, antar 0, luar 11, tak 0)
+PERPRES_117_Tahun_2016               triple=   564 pasal=  2 rujukan=   4 (dalam 3, antar 0, luar 1, tak 0)
+PERPRES_178_Tahun_2024               triple=  1565 pasal= 48 rujukan=  19 (dalam 16, antar 1, luar 2, tak 0)
+PP_135_Tahun_2000                    triple=  1310 pasal= 19 rujukan=  18 (dalam 10, antar 0, luar 8, tak 0)
+PP_29_Tahun_1980                     triple=  1632 pasal= 25 rujukan=  27 (dalam 21, antar 0, luar 6, tak 0)
+PP_35_Tahun_2020                     triple=  3295 pasal=  2 rujukan= 166 (dalam 155, antar 2, luar 8, tak 1)
+PP_4_Tahun_2022                      triple=  1910 pasal=  2 rujukan=  97 (dalam 54, antar 0, luar 39, tak 4)
+UU_13_Tahun_2006                     triple=  2485 pasal= 46 rujukan=  77 (dalam 52, antar 0, luar 25, tak 0)
+UU_15_Tahun_2006                     triple=  2940 pasal= 40 rujukan=  81 (dalam 70, antar 0, luar 9, tak 2)
+UU_16_Tahun_1997                     triple=  2347 pasal= 42 rujukan=  38 (dalam 34, antar 0, luar 2, tak 2)
+UU_20_Tahun_2003                     triple=  5251 pasal= 77 rujukan= 144 (dalam 139, antar 0, luar 3, tak 2)
+UU_22_Tahun_1961                     triple=  2188 pasal= 37 rujukan=  35 (dalam 34, antar 0, luar 0, tak 1)
+UU_2_Tahun_1989                      triple=  3581 pasal= 59 rujukan=  49 (dalam 44, antar 0, luar 3, tak 2)
+UU_31_Tahun_2014                     triple=  3533 pasal=  2 rujukan= 139 (dalam 51, antar 79, luar 6, tak 3)
+UU_32_Tahun_1964                     triple=  1905 pasal= 34 rujukan=  72 (dalam 70, antar 0, luar 1, tak 1)
+UU_39_Tahun_2008                     triple=  1752 pasal= 28 rujukan=  43 (dalam 36, antar 0, luar 7, tak 0)
+UU_3_Tahun_2025                      triple=  1959 pasal=  2 rujukan=  41 (dalam 35, antar 0, luar 5, tak 1)
+UU_5_Tahun_1973                      triple=  1323 pasal= 22 rujukan=  33 (dalam 14, antar 0, luar 8, tak 11)
+UU_61_Tahun_2024                     triple=   585 pasal=  2 rujukan=  32 (dalam 9, antar 17, luar 6, tak 0)
+UU_6_Tahun_1999                      triple=   277 pasal=  2 rujukan=   8 (dalam 3, antar 0, luar 5, tak 0)
+UU_9_Tahun_2006                      triple=  2829 pasal= 46 rujukan=  43 (dalam 38, antar 0, luar 4, tak 1)
+UU_9_Tahun_2011                      triple=  2134 pasal=  2 rujukan=  48 (dalam 19, antar 21, luar 4, tak 4)
+{
+ "run": "sampel_25_antarmuka",
+ "dokumen": 25,
+ "triple_gabungan": 49657,
+ "triple_jumlah_per_dokumen": 50103,
+ "statistik_kategori_per_dokumen_dijumlah": {
+  "metadata": 152,
+  "struktur": 34268,
+  "teks": 4576,
+  "rujukan dalam peraturan": 937,
+  "rujukan antarperaturan": 173,
+  "rujukan ke luar korpus": 1740,
+  "rujukan tak terselesaikan": 24,
+  "perubahan dan pencabutan": 55,
+  "penjelasan": 1366,
+  "peristiwa dan penempatan": 617,
+  "penetapan kelas": 6195
+ },
+ "rujukan_status": {
+  "luar": 179,
+  "dalam": 954,
+  "tak_terselesaikan": 42,
+  "antar": 125
+ },
+ "relasi": {
+  "berdasarkan": 88,
+  "mencabut": 28,
+  "mulaiBerlaku": 25,
+  "mengubah": 17
+ },
+ "peraturan_luar_korpus": 99
+}
+selesai 2026-12-22T17:15:44  keluaran=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\repositori_reviewer\ijodas_rdf_kb_sampel\02_ekstraksi\hasil\sampel_25_antarmuka

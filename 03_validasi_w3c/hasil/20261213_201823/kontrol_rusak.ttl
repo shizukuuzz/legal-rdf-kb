@@ -1,0 +1,8 @@
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+<http://contoh.org/uji/peraturan a> odh:nomor "1" .
+<http://contoh.org/uji/p1> a odh:Pasal ; odh:tahun "12x"^^xsd:integer ; odh:teks "abc"@id-123456789 ;
+    odh:termasukPeraturan <http://contoh.org/uji/p2> .
+<http://contoh.org/uji/e1> a odh:PeristiwaPenetapan ; odh:tanggal "2020-02-30"^^xsd:date .
+<http://contoh.org/uji/p2> a odh:KelasTakAda ; odh:predikatTakAda "x" .

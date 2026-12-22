@@ -1,0 +1,22 @@
+Bukti validasi W3C RDF Validator untuk: perpres-117-2016
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\perpres-117-2016.ttl
+Triple Turtle      : 559  | triple RDF/XML dibaca ulang rdflib: 559
+Jumlah kiriman     : 1 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:29:35
+  HTTP                   : 200 (percobaan ke-1, 1.5 detik)
+  ukuran RDF/XML         : 61.5 KB
+  triple dikirim (rdflib): 559
+  triple menurut W3C     : 559
+  dokumen dikembalikan W3C dibaca ulang: 559 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : d88c6564ba842ffbe5ca656c367f534794e6c610a02548c619f6e914e83e1ca1
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 559 triple; Turtle asal: 559 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

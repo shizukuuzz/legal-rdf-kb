@@ -1,0 +1,32 @@
+{
+ "run": "A_mati",
+ "dokumen": 50,
+ "triple_gabungan": 79502,
+ "triple_jumlah_per_dokumen": 80455,
+ "statistik_kategori_per_dokumen_dijumlah": {
+  "metadata": 304,
+  "struktur": 54799,
+  "teks": 7462,
+  "rujukan dalam peraturan": 1502,
+  "rujukan antarperaturan": 332,
+  "rujukan ke luar korpus": 2547,
+  "rujukan tak terselesaikan": 55,
+  "perubahan dan pencabutan": 80,
+  "penjelasan": 2143,
+  "peristiwa dan penempatan": 1196,
+  "penetapan kelas": 10035
+ },
+ "rujukan_status": {
+  "luar": 201,
+  "dalam": 1512,
+  "tak_terselesaikan": 82,
+  "antar": 186
+ },
+ "relasi": {
+  "berdasarkan": 195,
+  "mencabut": 41,
+  "mulaiBerlaku": 42,
+  "mengubah": 22
+ },
+ "peraturan_luar_korpus": 156
+}

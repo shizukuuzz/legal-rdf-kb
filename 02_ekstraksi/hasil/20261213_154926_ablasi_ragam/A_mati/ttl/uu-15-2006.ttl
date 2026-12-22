@@ -1,0 +1,3324 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Badan Pemeriksa Keuangan, yang selanjutnya disingkat BPK, adalah lembaga negara yang bertugas untuk memeriksa pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Pemeriksa adalah orang yang melaksanakan tugas pemeriksaan pengelolaan dan tanggung jawab keuangan negara untuk dan atas nama BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Tanggung Jawab Keuangan Negara adalah kewajiban Pemerintah dan lembaga negara lainnya untuk melaksanakan pengelolaan keuangan negara secara tertib, taat pada peraturan perundang-undangan, efisien, ekonomis, efektif, dan transparan dengan memperhatikan rasa keadilan dan kepatutan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Bendahara adalah setiap orang atau badan yang diberi tugas untuk dan atas nama negara/daerah, menerima, menyimpan, dan membayar/menyerahkan, uang atau surat berharga atau barang-barang negara/daerah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Standar Pemeriksaan adalah patokan untuk melakukan pemeriksaan pengelolaan dan tanggung jawab keuangan negara yang meliputi standar umum, standar pelaksanaan pemeriksaan, dan standar pelaporan yang wajib dipedomani oleh BPK dan/atau pemeriksa."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Hasil Pemeriksaan adalah hasil akhir dari proses penilaian kebenaran, kepatuhan, kecermatan, kredibilitas, dan keandalan data/informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang dilakukan secara independen, objektif dan profesional berdasarkan Standar Pemeriksaan, yang dituangkan dalam laporan hasil pemeriksaan sebagai keputusan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Kerugian Negara/Daerah adalah kekurangan uang, surat berharga, dan barang, yang nyata dan pasti jumlahnya sebagai akibat perbuatan melawan hukum baik sengaja maupun lalai."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Ganti Kerugian adalah sejumlah uang atau barang yang dapat dinilai dengan uang yang harus dikembalikan kepada negara/daerah oleh seseorang atau badan yang telah melakukan perbuatan melawan hukum baik sengaja maupun lalai."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-17> a odh:Rincian ;
+    rdfs:label "17."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Peraturan BPK adalah aturan hukum yang dikeluarkan oleh BPK yang mengikat secara umum dan dimuat dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dewan Perwakilan Rakyat, yang selanjutnya disingkat DPR, adalah Dewan Perwakilan Rakyat sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia 1945."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dewan Perwakilan Daerah, yang selanjutnya disingkat DPD, adalah Dewan Perwakilan Daerah sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Pemerintah Daerah adalah Gubernur, Bupati/Walikota dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Dewan Perwakilan Rakyat Daerah, yang selanjutnya disingkat DPRD, adalah Dewan Perwakilan Rakyat Daerah Provinsi, Kabupaten/Kota sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Keuangan Negara adalah semua hak dan kewajiban negara yang dapat dinilai dengan uang, serta segala sesuatu baik berupa uang maupun berupa barang yang dapat dijadikan milik negara berhubung dengan pelaksanaan hak den kewajiban tersebut."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Pengelolaan Keuangan Negara adalah keseluruhan kegiatan pejabat pengelola keuangan negara sesuai dengan kedudukan den kewenangannya, yang meliputi perencanaan, pelaksanaan, pengawasan, den pertanggungjawaban."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Pemeriksaan adalah proses identifikasi masalah, analisis, dan evaluasi yang dilakukan secara independen, objektif, dan profesional berdasarkan standar pemeriksaan, untuk menilai kebenaran, kecermatan, kredibilitas, dan keandalan informasi mengenai pengelolaan dan tanggung jawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pengenaan ganti kerugian negara/daerah yang ditetapkan berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "beriman dan bertakwa kepada Tuhan Yang Maha Esa;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "memiliki integritas moral dan kejujuran;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "berpendidikan paling rendah S1 atau yang setara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "tidak pernah dijatuhi pidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan hukuman 5 (lima) tahun atau lebih;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "sehat jasmani dan rohani;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "paling rendah berusia 35 (tiga puluh lima) tahun;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "paling singkat telah 2 (dua) tahun meninggalkan jabatan sebagai pejabat di lingkungan pengelola keuangan negara; dan"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "tidak sedang dinyatakan pailit berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Apabila Ketua Mahkamah Agung berhalangan, sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) dipandu oleh Wakil Ketua Mahkamah Agung."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "meninggal dunia;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mengundurkan diri atas permintaan sendiri yang diajukan kepada Ketua atau Wakil Ketua BPK;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "telah berusia 67 (enam puluh tujuh) tahun;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "telah berakhir masa jabatannya; atau"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "sakit jasmani atau rohani secara terus-menerus atau berhalangan tetap yang dibuktikan dengan surat keterangan dokter."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPK yang terbukti tidak melakukan tindak pidana sebagaimana dimaksud pada ayat (1), berhak mendapatkan rehabilitasi dan diangkat kembali menjadi Ketua, Wakil Ketua, atau Anggota BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pengangkatan Anggota BPK sebagaimana dimaksud pada ayat (1) dilakukan dalam waktu paling lama 6 (enam) bulan terhitung sejak tanggal pemberhentian Anggota BPK sebagaimana dimaksud dalam Pasal 18 atau Pasal 19."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-4>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Sebelum memangku jabatannya, Anggota BPK yang diangkat sebagaimana dimaksud pada ayat (1) mengucapkan sumpah/janji yang pengucapannya dipandu oleh Ketua/Wakil Ketua BPK dengan bunyi sumpah/janji sebagaimana dimaksud dalam Pasal 16 ayat (4)."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Anggota BPK pengganti melanjutkan sisa masa jabatan Anggota BPK yang digantikannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Penggantian Anggota BPK antarwaktu tidak dilakukan apabila sisa masa jabatan anggota yang akan diganti kurang dari 6 (enam) bulan dari masa jabatan sebagaimana dimaksud dalam Pasal 5 ayat (1)."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "tertangkap tangan melakukan suatu tindak pidana; atau"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "disangka telah melakukan tindak pidana kejahatan yang diancam dengan pidana mati."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Tindakan kepolisian sebagaimana dimaksud pada ayat (1), dalam waktu 1 X 24 (satu kali dua puluh empat) jam harus dilaporkan kepada Jaksa Agung yang berkewajiban untuk memberitahukan penahanan tersebut kepada Presiden, DPR, dan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK tidak dapat dituntut di muka pengadilan karena menjalankan tugas, kewajiban, dan wewenangnya menurut Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas dan wewenangnya, Anggota BPK, Pemeriksa, dan pihak lain yang bekerja untuk dan atas nama BPK diberikan perlindungan hukum dan jaminan keamanan oleh instansi yang berwenang."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "secara langsung maupun tidak langsung menjadi pemilik seluruh, sebagian, atau penjamin badan usaha yang melakukan usaha dengan tujuan untuk mendapatkan labs atau keuntungan alas beban keuangan negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "merangkap jabatan deism lingkungan lembaga negara yang lain, dan badan-badan lain yang mengelola keuangan negara, swasta nasional/asing; dan/atau"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "menjadi anggota partai politik."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kode etik sebagaimana dimaksud pada ayat (1) memuat mekanisme penegakan kode etik dan jenis sanksi."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK berkedudukan di Ibukota negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pembentukan perwakilan sebagaimana dimaksud pada ayat (2) ditetapkan dengan keputusan BPK dengan mempertimbangkan kemampuan keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Majelis Kehormatan Kode etik BPK dibentuk paling lambat 6 (enam) bulan sejak Undang-Undang ini berlaku."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan Lebih lanjut mengenai keanggotaan, tugas, wewenang, dan tata cara persidangan Majelis Kehormatan Kode Etik BPK diatur dengan Peraturan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "menjalankan pemeriksaan sesuai dengan Standar Pemeriksaan Keuangan Negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mematuhi kode etik Pemeriksa; dan"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaksanakan sistem pengendalian mutu."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Pemeriksa tidak mempunyai hubungan pertalian darah ke atas, ke bawah, atau semenda sampai dengan derajat kedua dengan jajaran pimpinan objek pemeriksaan;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Pemeriksa tidak mempunyai kepentingan keuangan baik secara langsung maupun tidak langsung dengan objek pemeriksaan;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Pemeriksa tidak pernah bekerja atau memberikan jasa kepada objek pemeriksaan dalam kurun waktu 2 (dua) tahun"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Pemeriksa tidak mempunyai hubungan kerja sama dengan objek pemeriksaan; dan"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Pemeriksa tidak terlibat baik secara langsung maupun tidak langsung dalam kegiatan objek pemeriksaan, seperti memberikan asistensi, jasa konsultansi pengembangan sistem, menyusun dan/atau mereview laporan keuangan objek pemeriksaan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Akuntan publik sebagaimana dimaksud pada ayat (2) dalam 2 (dua) tahun terakhir tidak melakukan tugas untuk dan atas nama BPK atau memberikan jasa kepada BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-1> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diserahkan kepada DPR dengan salinan kepada Pemerintah untuk penyusunan laporan keuangan Pemerintah Pusat."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Badan pemeriksa keuangan negara lain sebagaimana dimaksud pada ayat (1) ditunjuk oleh BPK setelah mendapat pertimbangan DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-a> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK yang memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang sebagaimana dimaksud dalam Pasal 28 huruf a, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan/atau denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp 10.000.000.000,00 (sepuluh miliar rupiah)."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-b> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Anggota BPK yang mempergunakan keterangan, bahan, data, informasi dan/atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas BPK dengan melampaui batas wewenangnya sebagaimana dimaksud dalam Pasal 28 huruf b dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima tahun dan/atau denda paling sedikit Rp 1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp 5.000.000.000,00 (lima miliar rupiah)."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPK yang ada pada saat Undang-Undang ini diundangkan tetap melaksanakan tugas dan wewenangnya sampai dengan masa jabatannya berakhir."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks """Untuk memenuhi kekurangan jumlah keanggotaan BPK sebagaimana dimaksud dalam Pasal 4, dilakukan pemilihan Anggota BPK paling lambat dalam waktu 6 (enam) bulan terhitung sejak
+tanggal Undang-Undang ini diundangkan."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pembentukan Perwakilan BPK sebagaimana dimaksud dalam Pasal 3 ayat (2) dilakukan secara bertahap dalam jangka waktu paling lama 2 (dua) tahun terhitung sejak tanggal Undang-Undang ini diundangkan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Susunan BPK terdiri atas seorang Ketua merangkap anggota, seorang Wakil Ketua merangkap anggota, dan 7 (tujuh) orang anggota."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Keputusan Presiden sebagaimana dimaksud pada ayat (1) diterbitkan paling lambat 30 (tiga puluh) hari sejak anggota BPK terpilih diajukan oleh DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "menggunakan tenaga ahli dan/atau tenaga pemeriksa di luar BPK yang bekerja untuk dan atas nama BPK;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/dasar-hukum/butir-u1> a odh:ButirDasarHukum ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-20>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-21>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23e>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23f>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23g> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:teks "Pasal 20, Pasal 21, Pasal 23e, Pasal 23f, dan Pasal 23g Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Badan Pemeriksa Keuangan;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks """Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+dan
+PRESIDEN REPUBLIK INDONESIA"""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan> ;
+    odh:halamanSumber 16 ;
+    odh:teks "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-1> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-1> ;
+    odh:teks """Yang dimaksud "pengelola" termasuk pegawai perusahaan negara/daerah dan lembaga atau badan lain.
+Yang dimaksud dengan "Badan Usaha Milik Negara/Badai Usaha Milik Daerah "adalah perusahaan negara/daerah yang sebagian besar atau seluruh modalnya dimiliki oleh negara/daerah."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a> ;
+    odh:teks "Yang dimaksud dengan \"pejabat lain\" adalah pejabat negara dan pejabat penyelenggara pemerintahan yang tidak berstatus sebagai pejabat negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-b> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10/hurur-c> a odh:PenjelasanUnit ;
+    rdfs:label "Hurur c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> ;
+    odh:halamanSumber 20 ;
+    odh:teks """Penyelesaian ganti kerugian negara yang
+diakibatkan oleh perbuatan melawan hukum pihak ketiga dilaksanakan melalui proses peradilan."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-a> ;
+    odh:teks "Pendapat yang diberikan BPK termasuk perbaikan di bidang pendapatan, pengeluaran, pinjaman, privatisasi, likuidasi, merger, akuisisi, penyertaan modal pemerintah, penjaminan pemerintah, dan bidang lain yang berkaitan dengan pengelolaan dan tanggungjawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-b> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-12> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-12> ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-13> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-1> ;
+    odh:teks "Dalam memilih Anggota BPK, DPR mempertimbangkan kesesuaian dan keseimbangan antara keahlian dan komposisi pembidangan tugas BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-2> ;
+    odh:teks "Cukup Jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-3> ;
+    odh:teks "Yang dimaksud dengan \"diumumkan\" adalah diumumkan pada media massa nasional dalam tenggang waktu yang cukup untuk menerima masukan dan masyarakat."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-5> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-1> ;
+    odh:teks "Cukup jelas"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-3> ;
+    odh:teks "Yang dimaksud dengan \"tertua\" adalah ditentukan berdasarkan usia."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-5> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-16> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-17> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-17> ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-18> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-b> ;
+    odh:teks "Untuk pelanggaran Kode Etik yang dilakukan oleh Anggota BPK segera diproses dan dilaporkan ke DPR dalam jangka waktu 3 (tiga) bulan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-f> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-2> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-2> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-20> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20> ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-1> ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-1> ;
+    odh:teks "Yang dimaksud dengan \"Majelis Kehormatan Kode Etik BPK\" adalah Majelis Kehormatan Kode Etik BPK sebagaimana dimaksud dalam Pasal 30 ayat (1)."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-22> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-23> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-23> ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-24> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-24> ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Yang dimaksud dengan \"tindakan kepolisian\" adalah pemanggilan sehubungan dengan tindak pidana, meminta keterangan tentang tindak pidana, penangkapan, penahanan, penggeledahan, dan penyitaan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-25> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25> ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 25 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-26> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26> ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 26 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-27> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-27> ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 27 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-28> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 28 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-29> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29> ;
+    odh:nomor "29"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 29 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-3> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-30> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30> ;
+    odh:nomor "30"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 30 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-31> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> ;
+    odh:nomor "31"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 31 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-32> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> ;
+    odh:nomor "32"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 32 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-33> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33> ;
+    odh:nomor "33"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 33 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-1> ;
+    odh:teks "Guna mendukung prinsip bebas dan mandiri serta efektivitas pelaksanaan tugas dan wewenangnya, maka organisasi dan tala kerja Pelaksana BPK serta jabatan fungsional ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-2> ;
+    odh:teks "Jabatan fungsional pemeriksa terdiri atas beberapa jenjang jabatan dan kepangkatan yang memiliki batas usia pensiun yang berbeda."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-4> ;
+    odh:teks "Rekruitmen Pemeriksa diatur oleh BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-1> ;
+    odh:teks "Guna mendukung efektivitas pelaksanaan tugas dan wewenangnya kepada BPK perlu disediakan anggaran yang mencukupi sesuai dengan kemampuan keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-36> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36> ;
+    odh:nomor "36"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 36 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-37> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37> ;
+    odh:nomor "37"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 37 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-38> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 38"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-38> ;
+    odh:nomor "38"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 38 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-39> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-39> ;
+    odh:nomor "39"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 39 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-4> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-40> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-40> ;
+    odh:nomor "40"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 40 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-5> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1> ;
+    odh:teks """Yang dimaksud dengan "keuangan negara" meliputi semua unsur keuangan negara sebagaimana dimaksud dalam undang-undang yang mengatur tentang keuangan negara.
+Yang dimaksud dengan "lembaga atau badan lain" antara lain; badan hukum milik negara, yayasan yang mendapat fasilitas negara, komisi-komisi yang dibentuk dengan undang-undang, dan badan swasta yang menerima dan/atau mengelola uang negara."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-4> ;
+    odh:teks "Penyampaian laporan hasil pemeriksaan sebagaimana dimaksud pada ayat ini diperlukan agar BPK dapat melakukan evaluasi pelaksanaan pemeriksaan yang dilakukan oleh akuntan publik. Hasil pemeriksaan akuntan publik dan evaluasi tersebut selanjutnya disampaikan oleh BPK kepada lembaga perwakilan, sehingga dapat ditindaklanjuti sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-5> ;
+    odh:teks "Pembahasan diperlukan untuk mengkonfirmasi dan mengklarifikasi temuan pemeriksaan BPK dengan obyek yang diperiksa. Hasil pemeriksaan BPK atas laporan keuangan digunakan oleh pemerintah untuk melakukan koreksi dan penyesuaian yang diperlukan sehingga laporan keuangan yang telah diperiksa (audited financial statement) memuat koreksi itu sebelum disampaikan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6/ayat-6> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-6> ;
+    odh:teks "Peraturan perundang-undangan yang ditetapkan BPK berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara, mempunyai kekuatan hukum yang mengikat pihak-pihak yang berkaitan dengan pelaksanaan tugas dan wewenang BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-1> ;
+    odh:teks "Hasil pemeriksaan BPK meliputi hasil pemeriksaan atas laporan keuangan, hasil pemeriksaan kinerja, hasil pemeriksaan dengan tujuan tertentu dan ikhtisar pemeriksaan semester."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-5> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-1> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(3)."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-5> ;
+    odh:teks "Hasil pemantauan tindak lanjut hasil pemeriksaan dimuat dalam ikhtisar hasil pemeriksaan semester."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-9> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 20 ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-a> ;
+    odh:teks "Kewenangan dimaksud merupakan perwujudan lembaga negara yang bebas dan mandiri dalam pelaksanaan pemeriksaan pengelolaan dan tanggung jawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-b> ;
+    odh:teks "Permintaan keterangan dan/atau dokumen dimaksud meliputi semua bidang yang berkaitan dengan pemeriksaan pengelolaan dan tanggung jawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-f> ;
+    odh:teks """Kode etik memuat pedoman tentang sikap, tingkah laku, dan perbuatan dalam menjalankan tugas dan kewajibannya sebagai pemeriksa keuangan negara guna menjaga mutu pemeriksaan, citra, dan martabat BPK.
+Kode etik ini berlaku bagi Anggota BPK, pemeriksa keuangan negara, dan pihak lain yang bekerja untuk dan atas nama BPK."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-h> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf h"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-h> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/huruf-i> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf i"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-i> ;
+    odh:teks "Yang dimaksud dengan \"Standar Akuntansi Pemerintahan\" adalah pedoman dan ukuran tentang pencatatan dan pelaporan berkaitan dengan transaksi keuangan yang disusun oleh suatu komite yang berwenang menurut undang-undang."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9/hurufj> a odh:PenjelasanUnit ;
+    rdfs:label "Hurufj"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-j> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum> ;
+    odh:halamanSumber 17 ;
+    odh:merujukPeraturan data:uu-5-1973 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pencabutan Undang-Undang Nomor 5 Tahun 1973 diharapkan mampu mengakomodasi dan mendukung perubahan meliputi kedudukan, tugas, kewajiban, dan kewenangan Badan Pemeriksa Keuangan dan menggantikan ketentuan dalam Indische Comptabiliteitswet (ICW), Instructie en verdere bepalingen voor de Algemene Rekenkamer (IAR) Stbl. 1933 No. 320, dan peraturan perundang-undangan lainnya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Untuk menjamin mutu pemeriksaan sesuai dengan standar pemeriksaan keuangan negara, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi badan pemeriksa keuangan sedunia yang ditunjuk oleh BPK atas pertimbangan DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Guna menjamin peningkatan peran dan kinerja Badan Pemeriksa Keuangan sebagai lembaga yang bebas dan mandiri serta memiliki profesionalisme, selain pemilihan Anggota Badan Pemeriksa Keuangan dilakukan oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dan diresmikan oleh Presiden, juga didukung oleh kemandirian pemeriksaan dan pelaporan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Sejalan dengan perubahan penyelenggaraan pemerintahan negara di pusat dan daerah, maka terjadi peningkatan pengelolaan dan tanggung jawab tentang keuangan negara. Badan Pemeriksa Keuangan sebagai satu lembaga negara pemeriksa keuangan negara memiliki perwakilan di setiap provinsi."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penutup> ;
+    odh:halamanSumber 15 ;
+    odh:teks "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+data:uu-1-2004 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 1 Tahun 2004"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "1"^^xsd:string ;
+    odh:tahun 2004 .
+
+data:uu-15-2004 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 15 Tahun 2004"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "15"^^xsd:string ;
+    odh:tahun 2004 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 1 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-ix> a odh:Bab ;
+    rdfs:label "BAB IX KETENTUAN PIDANA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "KETENTUAN PIDANA"@id ;
+    odh:nomor "IX"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-keempat> a odh:Bagian ;
+    rdfs:label "Bagian Keempat Larangan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "Larangan"@id ;
+    odh:nomor "Keempat"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Hak Keuangan/Administratif dan Protokoler"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "Hak Keuangan/Administratif dan Protokoler"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Kebebasan dan Kemandirian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "Kebebasan dan Kemandirian"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII PELAKSANA BPK"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 13 ;
+    odh:judulUnit "PELAKSANA BPK"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII ANGGARAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "ANGGARAN"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-x> a odh:Bab ;
+    rdfs:label "BAB X KETENTUAN PERALIHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "KETENTUAN PERALIHAN"@id ;
+    odh:nomor "X"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penilaian kerugian keuangan negara dan/atau penetapan pihak yang berkewajiban membayar ganti kerugian sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "penyelesaian ganti kerugian negara/daerah yang ditetapkan oleh Pemerintah terhadap pegawai negeri bukan bendahara dan pejabat lain;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pelaksanaan pengenaan ganti kerugian negara/daerah kepada bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan Lembaga atau badan lain yang mengelola keuangan negara yang telah ditetapkan oleh BPK; dan"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hasil pemantauan sebagaimana dimaksud pada ayat (3) diberitahukan secara tertulis kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pendapat kepada DPR, DPD, DPRD, Pemerintah Pusat/Pemerintah Daerah, Lembaga Negara Lain, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, Yayasan dan lembaga atau badan lain, yang diperlukan karena sifat pekerjaannya;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pertimbangan atas penyelesaian kerugian negara/daerah yang ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah; dan/atau"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "keterangan ahli dalam proses peradilan mengenai kerugian negara/daerah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tata cara pelaksanaan wewenang sebagaimana dimaksud dalam Pasal 9 ayat (1), Pasal 10, den Pasal 11 diatur dengan Peraturan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "warganegara Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "berdomisili di Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> ;
+    odh:halamanSumber 7 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "setia terhadap Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pertimbangan DPD sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis yang memuat semua nama calon secara lengkap, dan diserahkan kepada DPR dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diterimanya surat permintaan pertimbangan dari Pimpinan DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Calon Anggota BPK diumumkan oleh DPR kepada publik untuk memperoleh masukan dan masyarakat."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-2> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "DPR memulai proses pemilihan Anggota BPK terhitung sejak tanggal diteri manya surat pemberitahuan dari BPK sebagaimana dimaksud dalam Pasal 5 ayat (2) dan harus menyelesaikan pemilihan anggota BPK yang baru, paling lama 1 (satu) bulan sebelum berakhirnya masa jabatan Anggota BPK yang lama."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tata cara pemilihan anggota BPK sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Tata Tertib DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pimpinan BPK terdiri atas seorang ketua dan seorang wakil ketua."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pemilihan Ketua dan Wakil Ketua sebagaimana dimaksud pada ayat (2) dan ayat (3) dilakukan secara musyawarah untuk mencapai mufakat, dan apabila mufakat tidak dicapai, pemilihan dilakukan dengan cara pemungutan suara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tata cara pemilihan Ketua dan Wakil Ketua serta pembagian tugas dan wewenang Ketua, Wakil Ketua, dan Anggota BPK diatur dengan peraturan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-2> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks """Sumpah atau janji sebagaimana dimaksud pada ayat (1) dan ayat (2) berbunyi sebagai berikut:
+"Demi Allah Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk menjadi Anggota (Ketua/Wakil Ketua) BPK langsung atau tidak langsung dengan rupa atau dalih apapun tidak memberikan atau menjanjikan sesuatu kepada siapapun juga.
+Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak akan menerima langsung ataupun tidak langsung dari siapapun juga sesuatu janji atau pemberian.
+Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan memenuhi kewajiban Anggota (Ketua/Wakil Ketua) BPK dengan sebaik-baiknya dan dengan penuh rasa tanggungjawab berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan peraturan perundang-undangan lain yang berkenaan dengan tugas dan kewajiban tersebut.
+Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya akan setia terhadap Negara Kesatuan Republik Indonesia dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPR dapat liberhentikan dengan hormat atau tidak dengan hormat dari keanggotaan BPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "dipidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kesatu> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "BPK merupakan satu lembaga negara yang bebas dan mandiri dalam memeriksa pengelolaan dan tanggungjawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan sementara dari jabatannya oleh BPK melalui Rapat Pleno apabila ditetapkan sebagai tersangka dalam tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pemberhentian Ketua, Wakil Ketua, dan/atau Anggota BPK sebagaimana dimaksud pada ayat (1) diresmikan dengan Keputusan Presiden atas usul BPK atau DPR."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-23> a odh:Pasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kesatu> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Hak keuangan/administratif dan kedudukan protokoler Ketua, Wakil Ketua, dan Anggota BPK diatur sesuai gan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-24> a odh:Pasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kedua> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Tindakan kepolisian terhadap Anggota BPK guna pemeriksaan suatu perkara dilakukan dengan perintah Jaksa Agung setelah terlebih dahulu mendapat persetujuan tertulis Presiden."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-27> a odh:Pasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-ketiga> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Dalam hal terjadi gugatan pihak lain dalam pelaksanaan tugas dan wewenangnya, BPK berhak atas bantuan hukum dengan biaya negara sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "memperlambat atau tidak melaporkan hasil pemeriksaan yang mengandung unsur pidana kepada instansi yang berwenang;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mempergunakan keterangan, bahan, data, informasi, atau dokumen lainnya yang diperolehnya pada waktu melaksanakan tugas yang melampaui batas kewenangannya kecuali untuk kepentingan penyidikan yang terkait dengan dugaan adanya tindak pidana;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Untuk menegakkan Kode Etik sebagaimana dimaksud dalam Pasal 29 ayat (1) dibentuk Majelis Kehormatan Kode Etik BPK yang keanggotaannya terdiri dari Anggota BPK serta unsur profesi dan akademisi."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK dan/atau Pemeriksa menjalankan tugas pemeriksaan secara bebas dan mandiri."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "BPK berkewajiban menyusun standar pemeriksaan keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Akuntan publik sebagaimana dimaksud pada ayat (1) ditunjuk oleh DPR atas usul BPK dan Menteri Keuangan, yang masing-masing mengusulkan 3 (tiga) nama akuntan publik."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Untuk menjamin mutu pemeriksaan pengelolaan dan tanggung jawab keuangan negara oleh BPK sesuai dengan standar, sistem pengendalian mutu BPK ditelaah oleh badan pemeriksa keuangan negara lain yang menjadi anggota organisasi pemeriksa keuangan sedunia."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas pemeriksaan, BPK menggunakan pemeriksa yang berstatus sebagai Pegawai Negeri Sipil atau yang bukan Pegawai Negeri Sipil."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-2> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks """Ketentuan mengenai organisasi dan tata kerja Pelaksana BPK serta jabatan fungsional sebagaimana dimaksud pada ayat (1)
+dan ayat (2) ditetapkan oleh BPK setelah berkonsultasi dengan Pemerintah."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Hasil pembahasan sebagaimana dimaksud pada ayat (2) disampaikan pada Menteri Keuangan sebagai bahan penyusunan Rancangan Undang-Undang tentang APBN."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-39> a odh:Pasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-xi> ;
+    odh:halamanSumber 15 ;
+    odh:merujukPeraturan data:uu-5-1973 ;
+    odh:nomor "39"^^xsd:string ;
+    odh:teks "Semua peraturan perundang-undangan yang merupakan peraturan pelaksana dari Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK mempunyai 9 (sembilan) orang anggota, yang keanggotaannya diresmikan dengan Keputusan Presiden."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK memegang jabatan selama 5 (lima) tahun dan sesudahnya dapat dipilih kembali untuk 1 (satu) kali masa jabatan,"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "BPK memberitahukan kepada DPR dengan tembusan kepada Presiden tentang akan berakhirnya masa jabatan anggota BPK paling lambat 6 (enam) bulan sebelum berakhirnya masa jabatan anggota tersebut."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pelaksanaan pemeriksaan BPK sebagaimana dimaksud pada ayat (1), dilakukan berdasarkan undang-undang tentang pemeriksaan pengelolaan dan tanggung jawab keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pemeriksaan BPK mencakup pemeriksaan keuangan, pemeriksaan kinerja, dan pemeriksaan dengan tujuan tertentu."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dalam hal pemeriksaan dilaksanakan oleh akuntan publik berdasarkan ketentuan undang-undang, laporan hasil pemeriksaan tersebut wajib disampaikan kepada BPK dan dipublikasikan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Dalam melaksanakan pemeriksaan pengelolaan dan tanggung jawab keuangan negara sebagaimana dimaksud pada ayat (1), BPK melakukan pembahasan atas temuan pemeriksaan dengan objek yang diperiksa sesuai dengan standar pemeriksaan keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tata cara pelaksanaan tugas BPK sebagaimana dimaksud pada ayat (1) diatur dengan peraturan BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "DPR, DPD, dan DPRD menindaklanjuti hasil pemeriksaan sebagaimana dimaksud pada ayat (1) sesuai dengan peraturan tata tertib masing-masing lembaga perwakilan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Penyerahan hasil pemeriksaan BPK kepada DPRD dilakukan oleh Anggota BPK atau pejabat yang ditunjuk."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Tata cara penyerahan hasil pemeriksaan BPK kepada DPR, DPD, dan DPRD diatur bersama oleh BPK dengan masing-masing lembaga perwakilan sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara yang telah diserahkan kepada DPR, DPD, dan DPRD dinyatakan terbuka untuk umum."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Tindak lanjut hasil pemeriksaan sebagaimana dimaksud pada ayat (1) diberitahukan secara tertulis oleh Presiden, Gubernur, Bupati/Walikota kepada BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Laporan BPK sebagaimana dimaksud pada ayat (3) dijadikan dasar penyidikan oleh pejabat penyidik yang berwenang sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "BPK memantau pelaksanaan tindak lanjut hasil pemeriksaan yang dilakukan. oleh pejabat sebagaimana dimaksud pada ayat (1), dan hasilnya diberitahukan secara tertulis kepada DPR, DPD, dan DPRD, serta Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "menentukan objek pemeriksaan, merencanakan dan melaksanakan pemeriksaan, menentukan waktu dan metode pemeriksaan serta menyusun dan menyajikan laporan pemeriksaan;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "meminta keterangan dan/atau dokumen yang wajib diberikan oleh setiap orang, unit organisasi Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melakukan pemeriksaan di tempat penyimpanan uang dan barang milik negara, di tempat pelaksanaan kegiatan, pembukuan dan tata usaha keuangan negara, serta pemeriksaan terhadap perhitungan-perhitungan, surat-surat, bukti-bukti, rekening koran, pertanggungjawaban, dan daftar lainnya yang berkaitan dengan pengelolaan keuangan negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "menetapkan standar pemeriksaan keuangan negara setelah konsultasi dengan Pemerintah Pusat/Pemerintah Daerah yang wajib digunakan dalam pemeriksaan pengelolaan dan tanggung jawab keuangan negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "menetapkan kode etik pemeriksaan pengelolaan dan tanggung jawab keuangan negara;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "membina jabatan fungsional Pemeriksa;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "memberi pertimbangan atas Standar Akuntansi"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "memberi pertimbangan atas rancangan sistem pengendalian intern Pemerintah Pusat/Pemerintah Daerah sebelum ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-d> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang diminta oleh BPK sebagaimanadimaksud pada ayat (1) huruf d hanya dipergunakan untuk pemeriksaan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-a> ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa untuk tercapainya tujuan negara sebagaimana dimaksud pada huruf a, pengelolaan dan tanggung jawab keuangan negara memerlukan suatu lembaga pemeriksa yang bebas, mandiri, dan profesional untuk menciptakan pemerintahan yang bersih dan bebas dari korupsi, kolusi, dan nepotisme;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-5-1973 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan sudah tidak sesuai dengan perkembangan sistem ketatanegaraan, baik pada pemerintahan pusat maupun pemerintahan daerah;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBUK INDONESIA TAHUN 2006 NOMOR 85"@id ;
+    odh:nomorPenempatan "85"^^xsd:string ;
+    odh:tahunPenempatan 2006 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penempatan/tambahan-lembaran-negara> a odh:TambahanLembaranNegara ;
+    rdfs:label "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4654"@id ;
+    odh:nomorPenempatan "4654"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-40> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2006-10-30"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Disahkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-15-2006/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "DR. H. SUSILO BAMBANG YUDHOYONO"^^xsd:string ;
+    odh:tanggal "2006-10-30"^^xsd:date ;
+    odh:teks """Disahkan di Jakarta
+pada tanggal 30 Oktober 2006
+PRESIDEN REPUBLIK INDONESIA
+ttd.
+DR. H. SUSILO BAMBANG YUDHOYONO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-15-2006/penutup> ;
+    odh:jabatanPejabat "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "HAMID AWALUDIN"^^xsd:string ;
+    odh:tanggal "2006-10-30"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 30 Oktober2006
+MENTERI HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd.
+HAMID AWALUDIN"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+data:uu-17-2003 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 17 Tahun 2003"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "17"^^xsd:string ;
+    odh:tahun 2003 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-21> a odh:UnitRujukan ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "21"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-23c> a odh:UnitRujukan ;
+    rdfs:label "Pasal 23C"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "23C"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II KEDUDUKAN DAN KEANGGOTAAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "KEDUDUKAN DAN KEANGGOTAAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Keanggotaan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "Keanggotaan"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Kedudukan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "Kedudukan"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III TUGAS DAN WEWENANG"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "TUGAS DAN WEWENANG"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Pemilihan Pimpinan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Pemilihan Pimpinan"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Pemilihan Anggota"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "Pemilihan Anggota"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Tindakan Kepolisian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "Tindakan Kepolisian"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Kekebalan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "Kekebalan"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Kode Etik"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "Kode Etik"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Akuntabilitas"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi> ;
+    odh:halamanSumber 13 ;
+    odh:judulUnit "Akuntabilitas"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK menilai dan/atau menetapkan jumlah kerugian negara yang diakibatkan oleh perbuatan melawan hukum baik sengaja maupun lalai yang dilakukan oleh bendahara, pengelola Badan Usaha Milik Negara/Badan Usaha Milik Daerah, dan lembaga atau badan lain yang menyelenggarakan pengelolaan keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Sidang Anggota BPK untuk pemilihan pimpinan BPK sebagaimana dimaksud pada ayat (2) dipimpin oleh Anggota BPK tertua."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK sebelum memangku jabatannya wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketua dan Wakil Ketua BPK terpilih wajib mengucapkan sumpah atau janji menurut agamanya yang dipandu oleh Ketua Mahkamah Agung."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "melanggar kode etik BPK;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "tidak melaksanakan tugas dan kewajibannya selama 1 (satu) bulan berturut-turut tanpa alasan yang sah;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "melanggar sumpah atau janji jabatan;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "melanggar larangan sebagaimana dimaksud dalam Pasal 28; atau"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-a>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-c>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13/rincian-e> ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "tidak lagi memenuhi syarat sebagai anggota BPK sebagaimana dimaksud dalam Pasal 13 huruf a, huruf c, dan huruf e."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-b>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-c>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-d>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-e>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19/rincian-f> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemberhentian tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 huruf b, huruf c, huruf d, huruf e, atau huruf f dilakukan setelah yang bersangkutan diberi kesempatan untuk membela diri di hadapan Majelis Kehormatan Kode Etik BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Apabila Anggota BPK diberhentikan sebagaimana dimaksud dalam Pasal 18 atau Pasal 19 diadakan pengangkatan penggantian antar waktu Anggota BPK sesuai dengan syarat-syarat dan tata cara sebagaimana dimaksud dalam Pasal 13 dan Pasal 14 dan diresmikan dengan Keputusan Presiden."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK wajib menyusun kode etik yang berisi norma-norma yang harus dipatuhi oleh setiap Anggota BPK dan Pemeriksa selama menjalankan tugasnya untuk menjaga martabat, kehormatan, citra, dan kredibilitas BPK."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "BPK memiliki perwakilan disetiap provinsi."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemeriksaan pengelolaan dan tanggungjawab keuangan tahunan BPK dilakukan oleh akuntan publik."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pemeriksa sebagaimana dimaksud pada ayat (1) merupakan jabatan fungsional."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggaran BPK dibebankan pada bagian anggaran tersendiri dalam Anggaran Pendapatan dan Belanja Negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Anggaran sebagaimana dimaksud pada ayat (1) diajukan oleh BPK kepada DPR untuk dibahas dalam pembicaraan pendahuluan rancangan APBN."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-38> a odh:Pasal ;
+    rdfs:label "Pasal 38"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-xi> ;
+    odh:halamanSumber 15 ;
+    odh:merujukPeraturan data:uu-5-1973 ;
+    odh:nomor "38"^^xsd:string ;
+    odh:teks "Pada saat Undang-Undang ini mulai berlaku, Undang-Undang nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan (lembaran Negara Republik Indonesia Tahun 1973 Nomor 39, Tambahan lembaran Negara Republik Indonesia Nomor 3010) dicabut dan dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-40> a odh:Pasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-xi> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "40"^^xsd:string ;
+    odh:teks "Undang-Undang ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Apabila dalam pemeriksaan ditemukan unsur pidana, BPK melaporkan hal tersebut kepada instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan paling lama 1 (satu) bulan sejak diketahui adanya unsur pidana tersebut."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "menetapkan jenis dokumen, data, serta informasi mengenai pengelolaan dan tanggung jawab keuangan negara yang wajib disampaikan kepada BPK;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa keuangan negara merupakan salah satu unsur pokok dalam penyelenggaraan pemerintahan negara dan mempunyai manfaat yang sangat penting guna mewujudkan tujuan negara untuk mencapai masyarakat yang adil, makmur dan sejahtera sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-21> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-23e> a odh:UnitRujukan ;
+    rdfs:label "Pasal 23E"@id,
+        "Pasal 23e"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "23E"^^xsd:string,
+        "23e"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-23f> a odh:UnitRujukan ;
+    rdfs:label "Pasal 23F"@id,
+        "Pasal 23f"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "23F"^^xsd:string,
+        "23f"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-23g> a odh:UnitRujukan ;
+    rdfs:label "Pasal 23G"@id,
+        "Pasal 23g"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "23G"^^xsd:string,
+        "23g"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Tugas"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "Tugas"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV PEMILIHAN DAN PEMBERHENTIAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "PEMILIHAN DAN PEMBERHENTIAN"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI KODE ETIK, KEBEBASAN, KEMANDIRIAN, DAN AKUNTABILITAS"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "KODE ETIK, KEBEBASAN, KEMANDIRIAN, DAN AKUNTABILITAS"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-xi> a odh:Bab ;
+    rdfs:label "BAB XI KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 15 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "XI"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketua dan Wakil Ketua BPK dipilih dari dan oleh Anggota BPK dalam sidang Anggota BPK dalam jangka waktu paling lama 1 (satu) bulan terhitung sejak tanggal diresmikannya keanggotaan BPK oleh Presiden."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-20> a odh:Pasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-21> a odh:Pasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25> a odh:Pasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-kedua> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "25"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-25> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Anggota BPK dapat dikenakan tindakan kepolisian tanpa menunggu perintah Jaksa Agung atau persetujuan tertulis Presiden, apabila:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-26> a odh:Pasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-ketiga> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "26"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-29> a odh:Pasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kesatu> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "29"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam rangka menjaga kebebasan dan kemandirian sebagaimana dimaksud pada ayat (1), BPK dan/atau Pemeriksa berkewajiban:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-33> a odh:Pasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-ketiga> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "33"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK dalam menjalankan tugas dan wewenangnya dibantu. oleh Pelaksana BPK, yang terdiri atas Sekretariat Jenderal, unit pelaksana tugas pemeriksaan, unit pelaksana tugas penunjang, perwakilan, Pemeriksa, dan pejabat lain yang ditetapkan oleh BPK sesuai dengan kebutuhan."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-36> a odh:Pasal ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ix> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "36"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK menyerahkan hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7/ayat-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks """Untuk keperluan tindak lanjut hasil pemeriksaan sebagaimana
+dimaksud dalam Pasal 7 ayat (1), BPK menyerahkan pula hasil pemeriksaan secara tertulis kepada Presiden, Gubernur, Bupati/Walikota sesuai dengan kewenangannya."""@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:uu-15-2006 ;
+    odh:halamanSumber 16 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-11> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11> ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-35> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 35"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 24 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35> ;
+    odh:nomor "35"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 35 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penutup> a odh:Penutup ;
+    odh:bagianDari data:uu-15-2006 ;
+    odh:halamanSumber 15 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Wewenang"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "Wewenang"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-v> a odh:Bab ;
+    rdfs:label "BAB V HAK KEUANGAN/ADMINISTRATIF DAN PROTOKOLER, TINDAKAN KEPOLISIAN, KEKEBALAN, SERTA LARANGAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "HAK KEUANGAN/ADMINISTRATIF DAN PROTOKOLER, TINDAKAN KEPOLISIAN, KEKEBALAN, SERTA LARANGAN"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kesatu> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-30> a odh:Pasal ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kesatu> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "30"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-35> a odh:Pasal ;
+    rdfs:label "Pasal 35"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-viii> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "35"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-37> a odh:Pasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-x> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "37"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara yang dilakukan oleh Pemerintah Pusat, Pemerintah Daerah, Lembaga Negara lainnya, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, dan lembaga atau badan lain yang mengelola keuangan negara."@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-34> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 23 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> ;
+    odh:nomor "34"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 34 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "1. UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan> ;
+    odh:halamanSumber 16 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-23c>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23e>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23f>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-23g> ;
+    odh:merujukPeraturan data:uu-1-2004,
+        data:uu-15-2004,
+        data:uu-17-2003,
+        data:uu-5-1973,
+        data:uud-1945 ;
+    odh:teks """Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah mengalami perubahan yang mendasar diantaranya Pasal 23 ayat (5) mengenai kedudukan dan tugas Badan Pemeriksa Keuangan.
+Para Pembentuk Undang-Undang Dasar Negara Republik Indonesia 1945 menyadari bahwa pemeriksaan pengelolaan dan tanggungjawab Pemerintah tentang keuangan negara merupakan kewajiban yang berat, sehingga perlu dibentuk suatu Badan Pemeriksa Keuangan yang terlepas dari pengaruh dan kekuasaan Pemerintah.
+Tuntutan reformasi telah menghendaki terwujudnya penyelenggaraan negara yang bersih dan bebas dari Korupsi Kolusi dan Nepotisme (KKN) menuju tata pemerintahan yang baik, mengharuskan perubahan peraturan perundang-undangan dan kelembagaan negara.
+Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 merupakan salah satu reformasi atas ketentuan Pasal 23 ayat (5) tentang Badan Pemeriksa Keuangan telah memperkokoh keberadaan dan kedudukan BPK yaitu sebagai satu lembaga negara yang bebas dan mandiri. Kedudukan BPK sebagai lembaga negara pemeriksa keuangan negara perlu dimantapkan disertai dengan memperkuat peran dan kinerjanya.
+Kemandirian dan kebebasan dari ketergantungan kepada Pemerintah dalam hal kelembagaan, pemeriksaan, dan pelaporan sangat diperlukan oleh BPK agar dapat melaksanakan tugas yang diamanatkan oleh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+Penyelenggaraan pemerintahan negara di pusat dan di daerah telah mengalami perubahan antara lain penyelenggaraan otonomi daerah yang disertai penyerahan sebagian besar urusan Pemerintah Pusat kepada Daerah. Selain itu sebagai pelaksanaan Pasal 23C, Pasal 23E, Pasal 23F, dan Pasal 23G Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah ditetapkan Undang-undang Nomor 17 Tahun 2003 tentang Keuangan Negara, Undang-undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara, dan Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara yang menggantikan sebagian besar ketentuan-ketentuan
+Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet ICW Stbl. 1925 No. 448) dan Instructie en Verdere Bepalingen voor de Algemene Rekenkamer (IAR Stbl. 1933 No. 320).
+Berdasarkan perubahan konstitusi, penyelenggaraan pemerintahan di pusat dan daerah, peraturan perundang-undangan dan ketetapan Majelis Permusyawaratan Rakyat, ketentuan dalam Undang-Undang Nomor 5 Tahun 1973 tentang Badan Pemeriksa Keuangan tidak memadai lagi, sehingga perlu dicabut."""@id ;
+    odh:teksPenutup "Dengan meningkatnya ruang lingkup pekerjaan, maka jumlah Anggota Badan Pemeriksa keuangan ditetapkan menjadi 9 (sembilan) orang."@id ;
+    odh:teksRujukan "Pasal 23 ayat (5)"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Untuk menjamin pelaksanaan pembayaran ganti kerugian, BPK berwenang memantau:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "BPK dapat memberikan:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> a odh:Pasal ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-kedua> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "31"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-31/ayat-2> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Standar pemeriksaan keuangan negara sebagaimana dimaksud pada ayat (2) sekurang-kurangnya memuat hal-hal sebagai berikut:"@id ;
+    odh:teksPenutup "terakhir;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-32> a odh:Pasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vi/bagian-ketiga> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "32"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-34> a odh:Pasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-vii> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "34"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-14> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-15> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 21 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> ;
+    odh:nomor "15"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-7> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-8> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Pemberhentian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Pemberhentian"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kedua> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-22> a odh:Pasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kesatu> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kesatu> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-19> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 22 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> ;
+    odh:nomor "19"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-6> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-28> a odh:Pasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-v/bagian-keempat> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Anggota BPK dilarang :"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kesatu> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:uu-15-2006 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-10> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 20 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan dengan hormat dari jabatannya dengan Keputusan Presiden atas usul BPK karena:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Ketua, Wakil Ketua, dan/atau Anggota BPK diberhentikan tidak dengan hormat dari keanggotaannya atas usul BPK atau DPR karena:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:uu-15-2006 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugasnya, BPK berwenang:"@id ;
+    odh:teksPenutup "Pemerintahan; dan"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal/pasal-9> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-9> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iv/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Untuk dapat dipilih sebagai Anggota BPK, calon harus memenuhi syarat-syarat sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-i> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Undang-Undang ini yang dimaksud dengan:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "II. PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/penjelasan> ;
+    odh:halamanSumber 17 ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+
+data:uu-15-2006 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 15 Tahun 2006"@id ;
+    odh:berdasarkan data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/uu-15-2006/penempatan/lembaran-negara>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/penempatan/tambahan-lembaran-negara> ;
+    odh:idSumber "UU_15_Tahun_2006"^^xsd:string ;
+    odh:judul "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 15 TAHUN 2006 TENTANG BADAN PEMERIKSA KEUANGAN"@id ;
+    odh:ketentuanPencabutan <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-38> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/uu-15-2006/peristiwa/pengundangan> ;
+    odh:mencabut data:uu-5-1973 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:tahun 2006 ;
+    odh:tentang "BADAN PEMERIKSA KEUANGAN"@id .
+

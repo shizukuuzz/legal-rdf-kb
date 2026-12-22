@@ -1,0 +1,1863 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Hak Kekayaan Intelektual yang selanjutnya disingkat HKI adalah hak eksklusif yang diberikan oleh negara berdasarkan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Hakim adalah hakim niaga yang melakukan pemeriksaan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Permohonan adalah permintaan kepada Pengadilan untuk menerbitkan Penetapan Perintah Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Pemohon adalah Pemilik atau Pemegang HKI yang mengajukan Permohonan Perintah Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Termohon adalah orang yang menguasai barang Impor atau Ekspor yang dimintakan Permohonan Perintah Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Perintah Penangguhan Sementara adalah perintah tertulis dari Hakim dalam bentuk penetapan yang memerintahkan Pejabat Bea dan Cukai untuk menangguhkan sementara waktu pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang berdasarkan bukti yang cukup diduga merupakan atau berasal dari hasil pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Perintah Penangguhan Sementara Karena Jabatan adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang berasal dari Penegahan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Perintah Penangguhan Sementara Yudisial adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang bukan berasal dari Penegahan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-17> a odh:Rincian ;
+    rdfs:label "17."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Jaminan Biaya Operasional adalah jaminan pembayaran sebesar Rp100.000.000,00 (seratus juta rupiah) dalam bentuk jaminan bank atau jaminan dari perusahaan asuransi yang digunakan untuk membayar biaya pemeriksaan, biaya pembongkaran, biaya penimbunan, biaya pengangkutan *(handling cost)*, biaya sewa container dan/atau biaya lain yang berkaitan dengan kegiatan operasional yang timbul akibat adanya Penegahan dan/atau Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-18> a odh:Rincian ;
+    rdfs:label "18."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Jaminan atas Barang adalah jaminan pembayaran sejumlah uang sebesar nilai harga barang yang menjadi objek Penangguhan Sementara dalam bentuk bank garansi untuk membayar kerugian yang timbul akibat Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-19> a odh:Rincian ;
+    rdfs:label "19."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Panjar Biaya Perkara adalah biaya yang harus dibayar oleh Pemohon sesuai dengan Keputusan Ketua Pengadilan setempat tentang Panjar Biaya Perkara untuk membayar biaya proses berperkara dan pemeriksaan fisik barang."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan Landas Kontinen yang di dalamnya berlaku Undang-Undang Kepabeanan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-20> a odh:Rincian ;
+    rdfs:label "20."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Eksaminer adalah orang yang memahami dan berkompeten mengenai keaslian dari barang, nama dagang, tampilan produk, kemasan, rute distribusi dan pemasaran serta jumlah produk yang dipasarkan dalam suatu wilayah berupa merek dan indikasi geografis, hak cipta, paten, desain industri, varietas tanaman dan desain tata letak sirkuit terpadu yang ditunjuk oleh Pemilik atau Pemegang HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-21> a odh:Rincian ;
+    rdfs:label "21."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Sistem Aplikasi Penangguhan Sementara adalah sistem pendaftaran Permohonan Penangguhan Sementara melalui daring *(online)* yang terkoneksi dengan Sistem"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-22> a odh:Rincian ;
+    rdfs:label "22."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Perekaman *(Recordation)* adalah kegiatan memasukkan data HKI oleh Pejabat Bea dan Cukai ke dalam *database* kepabeanan Direktorat Jenderal Bea dan Cukai."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-23> a odh:Rincian ;
+    rdfs:label "23."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Panitera Pengganti adalah panitera pengganti pengadilan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-24> a odh:Rincian ;
+    rdfs:label "24."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Juru Sita adalah juru sita Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-25> a odh:Rincian ;
+    rdfs:label "25."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Pejabat Bea dan Cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 25 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-26> a odh:Rincian ;
+    rdfs:label "26."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Orang adalah orang perseorangan, badan hukum dan badan usaha."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 26 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-27> a odh:Rincian ;
+    rdfs:label "27."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "27"^^xsd:string ;
+    odh:teks "Pemberitahuan adalah pemberitahuan yang dilakukan melalui surat tercatat dan/atau sistem elektronik."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 27 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-28> a odh:Rincian ;
+    rdfs:label "28."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "28"^^xsd:string ;
+    odh:teks "Hari adalah hari kerja."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 28 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Kawasan Pabean adalah kawasan dengan batas-batas tertentu di pelabuhan laut, bandar udara atau tempat lain yang ditetapkan untuk lalu lintas barang yang sepenuhnya berada di bawah pengawasan Direktorat Jenderal Bea dan Cukai."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Impor adalah kegiatan memasukkan barang ke dalam Daerah Pabean."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ekspor adalah kegiatan mengeluarkan barang dari Daerah Pabean."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Penegahan Barang yang selanjutnya disebut Penegahan adalah tindakan administratif oleh Pejabat Bea dan Cukai untuk menunda pengeluaran, pemuatan dan pengangkutan barang Impor atau Ekspor sampai dipenuhinya kewajiban pabean."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Penangguhan Sementara adalah penundaan untuk sementara waktu terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari hasil pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Pemilik atau Pemegang HKI adalah pemilik atau pemegang HKI yang dilindungi di Indonesia berdasarkan peraturan perundang-undangan di bidang HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Salinan Penetapan disampaikan juga kepada direktur yang melakukan pengawasan di bidang HKI pada Direktorat Jenderal Bea dan Cukai secara elektronik."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pemohon menyerahkan Jaminan Biaya Operasional sejumlah Rp100.000.000,00 (seratus juta rupiah) berupa jaminan bank atau jaminan dari perusahaan asuransi kepada Pejabat Bea dan Cukai yang menangani perbendaharaan pada Kantor Pabean yang mengawasi barang diduga melanggar HKI dalam hal penangguhan sementara yudisial."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-1> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Setelah menerima pemberitahuan sebagaimana dimaksud pada ayat (1) dan jaminan operasional, Pejabat Bea dan Cukai segera melakukan penundaan sementara pengeluaran atas barang sesuai dengan ketentuan kepabeanan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Pejabat Bea dan Cukai harus memberitahukan secara tertulis atau melalui sistem elektronik kepada importir, eksportir, pemilik atau pemegang hak dan Direktorat Jenderal Kekayaan Intelektual mengenai adanya Penetapan Perintah Penangguhan Sementara paling lambat 1 (satu) hari setelah menerima Penetapan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Direktorat Jenderal Bea dan Cukai harus dan segera memberitahukan secara tertulis atau melalui sistem elektronik kepada Ketua Pengadilan tentang pelaksanaan Penetapan Perintah Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemohon setelah menerima Penetapan Perintah Penangguhan Sementara harus mengajukan Permohonan jadwal pemeriksaan fisik barang Impor atau Ekspor kepada Kantor Pabean yang mengawasi barang diduga melanggar HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Hari pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus diberitahukan oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI kepada Pemohon, Termohon, Ketua Pengadilan dan Direktorat Jenderal HKI paling lambat 2 (dua) Hari setelah menerima Penetapan Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus telah dilaksanakan paling lama 5 (lima) Hari sejak Penetapan Penangguhan Sementara diterima oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam pemeriksaan barang, Hakim mendengarkan keterangan Pemohon (Pemilik/Pemegang Hak/Eksaminer) dan Termohon atau kuasanya, Pejabat Bea dan Cukai, dan/atau Pejabat Direktorat Jenderal HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pelaksanaan pemeriksaan bersama sebagaimana dimaksud pada ayat (3) dibuat berita acara yang ditandatangani oleh Hakim dan Panitera Pengganti."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 8 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari terhitung sejak Penetapan Penangguhan Sementara diterima oleh Pejabat Bea dan Cukai."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Perpanjangan Perintah Penangguhan Sementara diajukan oleh Pemohon paling lambat 3 (tiga) Hari sebelum berakhirnya jangka waktu Penangguhan Sementara tahap pertama."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hakim dapat menerbitkan penetapan perpanjangan Perintah Penangguhan Sementara dan perpanjangan uang jaminan paling lambat 2 (dua) Hari sebelum berakhirnya Perintah Penangguhan Sementara tahap pertama."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penetapan penghentian Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (1) memuat pula perintah agar uang jaminan atas barang diserahkan kepada Termohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Termohon dapat mengajukan gugatan ganti rugi atas dasar perbuatan melanggar hukum kepada Pemohon, dalam hal Termohon menderita kerugian melebihi nilai jaminan atas barang yang diserahkan oleh Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Hakim dengan penetapan mengubah jumlah nilai jaminan, dalam hal uang jaminan yang disetorkan oleh Pemohon berbeda dengan nilai barang yang ditangguhkan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penetapan Perintah Penangguhan Sementara bersifat final dan mengikat."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penetapan Perintah Penangguhan Sementara tidak dapat diajukan upaya hukum banding, kasasi maupun peninjauan kembali."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Penegahan bukan merupakan objek dalam sengketa Tata Usaha Negara dan praperadilan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1> ;
+    odh:halamanSumber 16 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-2> ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Hakim tidak memperpanjang jangka waktu Penangguhan Sementara sebagaimana dimaksud dalam Pasal 13 ayat (2); dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1> ;
+    odh:halamanSumber 16 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1> ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Hakim menerbitkan penetapan yang mencabut Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 14 ayat (1)."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16> ;
+    odh:halamanSumber 16 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pejabat Bea dan Cukai dapat mengajukan Permohonan sebagaimana dimaksud pada ayat (2) dalam pelaksanaan tugasnya tanpa menyerahkan uang Jaminan atas Barang."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-xi> ;
+    odh:halamanSumber 17 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-5> ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran HKI sebagaimana dimaksud dalam Pasal 14 ayat (4) dan ayat (5), Pemohon dapat melakukan tindakan hukum sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "merek dan indikasi geografis;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "hak cipta dan hak terkait;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "paten dan paten sederhana;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "desain industri;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "desain tata letak sirkuit terpadu; dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "varietas tanaman."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pemberitahuan Pejabat Bea dan Cukai dalam hal Perintah Penangguhan Sementara Karena Jabatan; atau"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "inisiatif Pemohon dalam hal Perintah Penangguhan Sementara Yudisial."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bukti kepemilikan Hak Cipta dan Hak Merek yang cukup;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "data yang memuat spesifikasi dan karakteristik barang;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "hasil Perekaman (*Recordation*) Hak Cipta dan Hak Merek berikut perpanjangannya;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "ringkasan mengenai barang Impor atau Ekspor yang merupakan atau berasal dari pelanggaran Hak Cipta dan Hak Merek;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "surat Pemberitahuan Dugaan Pelanggaran Hak Cipta dan Hak Merek dari Direktorat Jenderal Bea dan Cukai;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "bukti yang cukup adanya pelanggaran Hak Cipta dan Hak Merek;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "bukti pembayaran Jaminan Biaya Operasional;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "surat keterangan dari Pemohon mengenai besarnya Jaminan atas Barang yang akan ditangguhkan sementara yang dihitung berdasarkan nilai pabean, bea masuk dan pajak; dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "surat permohonan izin pemeriksaan fisik barang impor atau ekspor yang dimintakan Penangguhan Sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi materai yang cukup sesuai dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bukti kepemilikan HKI yang cukup;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "data yang memuat spesifikasi dan karakteristik barang;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "perincian dan keterangan yang jelas mengenai barang Impor atau Ekspor yang dimintakan Penangguhan Sementara, agar dengan cepat dapat dikenali oleh Pejabat Bea dan Cukai yang terdiri atas nama importir atau eksportir dan dilengkapi dengan nomor surat muatan angkutan laut (*bill of lading*) dan/atau nomor surat muatan angkutan udara (*airway bill*) dan/atau nomor kontainer dan/atau nomor sarana pengangkutan dan/atau perkiraan jenis dan jumlah barang dan/atau pelabuhan tujuan dan negara asal;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bukti yang cukup adanya pelanggaran HKI;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "surat Pernyataan Kesanggupan Membayar Jaminan Biaya Operasional;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "surat keterangan dari perusahaan penilai (*appraisal*) independen yang tersumpah mengenai besarnya nilai barang yang akan ditangguhkan sementara sebagai dasar pembayaran Jaminan atas Barang; dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "bukti pembayaran Jaminan atas Barang yang akan ditangguhkan sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi meterai yang cukup sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Permohonan sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dibuat oleh Pemohon atau kuasanya secara tertulis dalam rangkap 3 (tiga) atau secara elektronik dan ditujukan kepada Ketua Pengadilan di daerah hukumnya."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Panitera Pengadilan mendaftarkan permohonan ke dalam buku register Permohonan Penangguhan Sementara, setelah Pemohon membayar Panjar Biaya Perkara dan uang Jaminan atas Barang."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-4> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Pemohon atau kuasanya harus hadir pada saat hari sidang yang telah ditetapkan sebagaimana dimaksud pada ayat (4)."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemeriksaan Permohonan dilakukan tanpa memanggil dan tanpa dihadiri Termohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hakim mendengarkan keterangan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Hakim mempelajari, memeriksa dan mempertimbangkan bukti permulaan yang cukup terkait kepemilikan dan dugaan pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hakim mempertimbangkan besarnya jumlah uang Jaminan atas Barang sebanding dengan nilai barang yang ditangguhkan sementara."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Hakim memberikan penetapan Penangguhan Sementara paling lambat 2 (dua) hari setelah pendaftaran permohonan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hakim mengabulkan atau menolak Permohonan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "mengabulkan Permohonan Pemohon;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "menangguhkan sementara pengeluaran barang dari Kawasan Pabean selama 10 (sepuluh) Hari terhitung sejak tanggal diterimanya Penetapan oleh Pejabat Bea dan Cukai;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "memerintahkan kepada Pejabat Bea dan Cukai setempat untuk melaksanakan Penetapan Perintah Penangguhan Sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "memerintahkan Pemohon untuk segera mengajukan permohonan pemeriksaan bersama kepada Bea dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "menyatakan uang jaminan tetap berada pada Kepaniteraan Pengadilan sampai dengan Penetapan akhir; dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "menangguhkan biaya perkara sampai dengan Penetapan akhir."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "menolak permohonan Pemohon;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "mengembalikan uang Jaminan atas Barang kepada Pemohon; dan"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membebankan biaya perkara kepada Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-14-1985,
+        data:uu-3-2009 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 3 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-10> a odh:ButirDasarHukum ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-13-2016 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 13 Tahun 2016 tentang Paten (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5922);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-11> a odh:ButirDasarHukum ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-20-2016 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis (Lembaran Negara Republik Indonesia"@id ;
+    odh:teksPenutup "Tahun 2016 Nomor 252, Tambahan Lembaran Negara Republik Indonesia Nomor 5953);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-12> a odh:ButirDasarHukum ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 4 ;
+    odh:merujukPeraturan data:pp-20-2017 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 6059);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-13> a odh:ButirDasarHukum ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 4 ;
+    odh:merujukPeraturan data:perma-1-2019 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Peraturan Mahkamah Agung Nomor 1 Tahun 2019 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik (Berita Negara Republik Indonesia Tahun 2019 Nomor 894);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-2-1986,
+        data:uu-49-2009 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3327) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5077);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-7-1994 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia (*Agreement Establishing the World Trade Organization*), yang mencakup Persetujuan TRIPs (*Agreement on Trade Related Aspects of Intellectual Property Rights*) Lembaran Negara Republik Indonesia Tahun 1994 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3564);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-4> a odh:ButirDasarHukum ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-10-1995,
+        data:uu-17-2006 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4661);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-5> a odh:ButirDasarHukum ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-29-2000 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-6> a odh:ButirDasarHukum ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-31-2000 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor 4045);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-7> a odh:ButirDasarHukum ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-32-2000 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 32 Tahun 2000 tentang Tata Letak Sirkuit Terpadu (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 4046);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-8> a odh:ButirDasarHukum ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-48-2009 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-9> a odh:ButirDasarHukum ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uu-28-2014 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599);"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-c> ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Mahkamah Agung tentang Perintah Penangguhan Sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 4 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 4 ;
+    odh:teks "PERATURAN MAHKAMAH AGUNG TENTANG PERINTAH PENANGGUHAN SEMENTARA."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/penutup/autentikasi> a odh:Autentikasi ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/penutup> ;
+    odh:halamanSumber 18 ;
+    odh:teks """SALINAN SESUAI DENGAN ASLINYA
+KEPALA BIRO HUKUM DAN HUMAS
+BADAN URUSAN ADMINISTRASI
+MAHKAMAH AGUNG
+REPUBLIK INDONESIA,
+TTD
+ABDULLAH"""@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/penutup> ;
+    odh:halamanSumber 17 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Mahkamah Agung ini dengan penempatannya dalam Berita Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Persyaratan Perintah Penangguhan Sementara Karena Jabatan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Persyaratan Perintah Penangguhan Sementara Karena Jabatan"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Ruang Lingkup"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "Ruang Lingkup"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-ix> a odh:Bab ;
+    rdfs:label "BAB IX UPAYA HUKUM DAN LANGKAH HUKUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 16 ;
+    odh:judulUnit "UPAYA HUKUM DAN LANGKAH HUKUM"@id ;
+    odh:nomor "IX"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-v> a odh:Bab ;
+    rdfs:label "BAB V TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 12 ;
+    odh:judulUnit "TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII HASIL PEMERIKSAAN BARANG"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 15 ;
+    odh:judulUnit "HASIL PEMERIKSAAN BARANG"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-x> a odh:Bab ;
+    rdfs:label "BAB X BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 16 ;
+    odh:judulUnit "BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "X"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-xi> a odh:Bab ;
+    rdfs:label "BAB XI TINDAKAN HUKUM LANJUTAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 17 ;
+    odh:judulUnit "TINDAKAN HUKUM LANJUTAN"@id ;
+    odh:nomor "XI"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pengadilan menyampaikan Penetapan Perintah Penangguhan sementara kepada Pejabat Bea dan Cukai pada kantor pabean setempat secara elektronik pada hari yang sama dengan pengucapan Penetapan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pemeriksaan barang dipimpin Hakim dibantu oleh panitera pengganti bersama-sama dengan Pejabat Bea dan Cukai, Pejabat Direktorat Jenderal HKI, Pemohon dan Termohon atau kuasanya."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pemeriksaan barang sebagaimana dimaksud pada ayat (1) dilakukan untuk identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak Pemohon yang diduga telah dilanggar oleh Termohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks """Atas permintaan Pemohon karena proses pemeriksaan bersama belum selesai, Hakim dapat memberikan perpanjangan jangka waktu penangguhan untuk paling
+lama 10 (sepuluh) hari terhitung sejak berakhirnya masa penangguhan tahap pertama berdasarkan alasan dan syarat yang dapat diterima oleh Hakim."""@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 15 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Penetapan yang menguatkan Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (4) memuat pula perintah agar uang Jaminan atas Barang dikembalikan kepada Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Termohon dapat mengajukan permohonan kepada Ketua Pengadilan untuk mengakhiri Penangguhan Sementara terhadap barang cepat rusak dengan menyerahkan uang jaminan atas barang yang nilainya sama dengan nilai jaminan yang dibayarkan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii> ;
+    odh:halamanSumber 17 ;
+    odh:merujukPeraturan data:perma-4-2012 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Pada saat Peraturan Mahkamah Agung ini mulai berlaku, Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara, dicabut dan dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii> ;
+    odh:halamanSumber 17 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Peraturan Mahkamah Agung ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ruang lingkup pengaturan dalam Peraturan Mahkamah Agung ini meliputi syarat dan tata cara permohonan, tata cara pemeriksaan, serta penerbitan penetapan perintah penangguhan sementara terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setelah permohonan didaftarkan dalam buku register, Panitera Pengadilan segera menyampaikan surat permohonan kepada Ketua Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Hakim yang ditunjuk oleh Ketua Pengadilan sebagaimana dimaksud pada ayat (2) menetapkan hari sidang."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-1>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Penyampaian surat permohonan kepada Ketua Pengadilan, penunjukan Hakim dan penetapan hari sidang sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dilakukan pada Hari yang sama dengan pendaftaran permohonan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-54>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-55>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-56>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-57>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-58>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-59>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-60>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-61>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-62>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-63>,
+        <http://www.semanticweb.org/odh/data/uu-10-1995/pasal-64> ;
+    odh:merujukPeraturan data:perma-4-2012,
+        data:uu-10-1995,
+        data:uu-17-2006 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan, Mahkamah Agung telah mengeluarkan Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b> ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa untuk kelancaran penyelesaian permohonan perintah penangguhan sementara sebagaimana dimaksud dalam huruf b, Mahkamah Agung perlu mengatur kembali"@id ;
+    odh:teksPenutup "syarat dan tata cara permohonan, tata cara pemeriksaan serta penerbitan perintah penangguhan sementara;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/penempatan/berita-negara> a odh:BeritaNegara ;
+    rdfs:label "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 1589"@id ;
+    odh:nomorPenempatan "1589"^^xsd:string ;
+    odh:tahunPenempatan 2019 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-19> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2019-12-10"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perma-6-2019/penutup> ;
+    odh:jabatanPejabat "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "MUHAMMAD HATTA ALI"^^xsd:string ;
+    odh:tanggal "2019-12-09"^^xsd:date ;
+    odh:teks """Ditetapkan di Jakarta
+pada tanggal 9 Desember 2019
+KETUA MAHKAMAH AGUNG
+REPUBLIK INDONESIA,
+TTD
+MUHAMMAD HATTA ALI"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perma-6-2019/penutup> ;
+    odh:jabatanPejabat "DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "WIDODO EKATJAHJANA"^^xsd:string ;
+    odh:tanggal "2019-12-10"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 10 Desember 2019
+DIREKTUR JENDERAL
+PERATURAN PERUNDANG-UNDANGAN
+KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+TTD
+WIDODO EKATJAHJANA"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-54> a odh:UnitRujukan ;
+    rdfs:label "Pasal 54"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "54"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-55> a odh:UnitRujukan ;
+    rdfs:label "Pasal 55"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "55"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-56> a odh:UnitRujukan ;
+    rdfs:label "Pasal 56"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "56"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-57> a odh:UnitRujukan ;
+    rdfs:label "Pasal 57"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "57"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-58> a odh:UnitRujukan ;
+    rdfs:label "Pasal 58"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "58"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-59> a odh:UnitRujukan ;
+    rdfs:label "Pasal 59"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "59"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-60> a odh:UnitRujukan ;
+    rdfs:label "Pasal 60"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "60"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-61> a odh:UnitRujukan ;
+    rdfs:label "Pasal 61"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "61"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-62> a odh:UnitRujukan ;
+    rdfs:label "Pasal 62"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "62"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-63> a odh:UnitRujukan ;
+    rdfs:label "Pasal 63"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "63"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-10-1995/pasal-64> a odh:UnitRujukan ;
+    rdfs:label "Pasal 64"@id ;
+    odh:bagianDari data:uu-10-1995 ;
+    odh:nomor "64"^^xsd:string .
+
+data:perma-1-2019 a odh:PeraturanMA ;
+    rdfs:label "Peraturan Mahkamah Agung Nomor 1 Tahun 2019"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "1"^^xsd:string ;
+    odh:tahun 2019 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Persyaratan Perintah Penangguhan Sementara Yudisial"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Persyaratan Perintah Penangguhan Sementara Yudisial"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III PEMERIKSAAN PERMOHONAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "PEMERIKSAAN PERMOHONAN"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 13 ;
+    odh:judulUnit "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii> a odh:Bab ;
+    rdfs:label "BAB XII KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 17 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "XII"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kantor Pabean yang mengawasi barang diduga melanggar HKI harus menentukan hari pemeriksaan bersama atas barang paling lambat 2 (dua) Hari setelah menerima permohonan dari Pemohon."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Hakim menerbitkan penetapan penghentian Perintah Penangguhan Sementara apabila berdasarkan hasil pemeriksaan bersama, tidak ditemukan pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Hakim menerbitkan penetapan yang menguatkan Perintah Penangguhan Sementara apabila berdasarkan pemeriksaan bersama, terjadi pelanggaran HKI."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pejabat Bea dan Cukai harus mengakhiri tindakan Penangguhan Sementara dalam hal:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pemohon dapat mengajukan permohonan Perintah Penangguhan Sementara berdasarkan:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketua Pengadilan menunjuk seorang Hakim untuk memeriksa permohonan."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:perma-4-2012,
+        data:pp-20-2017 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa dengan berlakunya Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual maka Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara tidak sesuai lagi dengan perkembangan dan kebutuhan hukum;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+data:uu-13-2016 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 13 Tahun 2016"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "13"^^xsd:string ;
+    odh:tahun 2016 .
+
+data:uu-14-1985 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 14 Tahun 1985"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "14"^^xsd:string ;
+    odh:tahun 1985 .
+
+data:uu-2-1986 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 2 Tahun 1986"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "2"^^xsd:string ;
+    odh:tahun 1986 .
+
+data:uu-20-2016 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 20 Tahun 2016"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "20"^^xsd:string ;
+    odh:tahun 2016 .
+
+data:uu-28-2014 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 28 Tahun 2014"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "28"^^xsd:string ;
+    odh:tahun 2014 .
+
+data:uu-29-2000 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 29 Tahun 2000"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "29"^^xsd:string ;
+    odh:tahun 2000 .
+
+data:uu-3-2009 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 3 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:uu-31-2000 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 31 Tahun 2000"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "31"^^xsd:string ;
+    odh:tahun 2000 .
+
+data:uu-32-2000 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 32 Tahun 2000"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "32"^^xsd:string ;
+    odh:tahun 2000 .
+
+data:uu-48-2009 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 48 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "48"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:uu-49-2009 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 49 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "49"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:uu-7-1994 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 7 Tahun 1994"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "7"^^xsd:string ;
+    odh:tahun 1994 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ix> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-x> ;
+    odh:halamanSumber 16 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kesatu> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kedua> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Dalam hal Hakim menolak permohonan, di dalam penetapan memuat amar:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+data:pp-20-2017 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 20 Tahun 2017"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "20"^^xsd:string ;
+    odh:tahun 2017 .
+
+data:uu-17-2006 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 17 Tahun 2006"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "17"^^xsd:string ;
+    odh:tahun 2006 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-vii> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/penutup> a odh:Penutup ;
+    odh:bagianDari data:perma-6-2019 ;
+    odh:halamanSumber 17 ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-v> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "HKI sebagaimana dimaksud pada ayat (1) meliputi:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam hal Hakim mengabulkan Permohonan, di dalam penetapan memuat amar:"@id ;
+    odh:teksPenutup "Cukai paling lama 2 (dua) hari sejak menerima penetapan;"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:perma-6-2019 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Permohonan Perintah Penangguhan Sementara Yudisial harus dilengkapi dengan dokumen sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Permohonan Perintah Penangguhan Sementara Karena Jabatan harus dilengkapi dengan dokumen sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:perma-6-2019 ;
+    odh:halamanSumber 4 ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 4 .
+
+data:uu-10-1995 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 10 Tahun 1995"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "10"^^xsd:string ;
+    odh:tahun 1995 .
+
+<http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-6-2019/bab-i> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Peraturan Mahkamah Agung ini yang dimaksud dengan:"@id ;
+    odh:teksPenutup "Aplikasi Direktorat Jenderal Bea dan Cukai dengan portal khusus."@id ;
+    odh:termasukPeraturan data:perma-6-2019 ;
+    odh:urutan 1 .
+
+data:perma-6-2019 a odh:PeraturanMA ;
+    rdfs:label "Peraturan Mahkamah Agung Nomor 6 Tahun 2019"@id ;
+    odh:berdasarkan data:perma-1-2019,
+        data:pp-20-2017,
+        data:uu-10-1995,
+        data:uu-13-2016,
+        data:uu-14-1985,
+        data:uu-17-2006,
+        data:uu-2-1986,
+        data:uu-20-2016,
+        data:uu-28-2014,
+        data:uu-29-2000,
+        data:uu-3-2009,
+        data:uu-31-2000,
+        data:uu-32-2000,
+        data:uu-48-2009,
+        data:uu-49-2009,
+        data:uu-7-1994 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/perma-6-2019/penempatan/berita-negara> ;
+    odh:idSumber "PERMA_6_Tahun_2019"^^xsd:string ;
+    odh:judul "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 6 TAHUN 2019 TENTANG PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:ketentuanPencabutan <http://www.semanticweb.org/odh/data/perma-6-2019/pasal-18> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/pengundangan> ;
+    odh:mencabut data:perma-4-2012 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:tahun 2019 ;
+    odh:tentang "PERINTAH PENANGGUHAN SEMENTARA"@id .
+

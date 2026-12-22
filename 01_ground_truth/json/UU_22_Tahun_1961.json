@@ -1,0 +1,3427 @@
+{
+  "id": "UU_22_Tahun_1961",
+  "jenis": "UU",
+  "nomor": "22",
+  "tahun": 1961,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 22 TAHUN 1961 TENTANG PERGURUAN TINGGI",
+  "id_judul": "UU_22_Tahun_1961/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/11",
+        "jenis": "frasa_pembuka",
+        "teks": "PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          11,
+          13
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/14",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          14,
+          14
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/15",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa bagi kepentingan perkembangan ilmu pengetahuan dan kemajuan kebudayaan kebangsaan Indonesia umumnya, kemajuan rakyat dibidang pendidikan dan pengajaran khususnya, terutama dalam rangka pelaksanaan pembangunan nasional semesta berencana, dianggap perlu membuat suatu Undang-undang yang memuat ketentuan-ketentuan pokok tentang pendidikan dan pengajaran tinggi;",
+        "rentang_sumber": [
+          15,
+          56
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/57",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa untuk melaksanakan Manifesto Politik Republik Indonesia sebagai garis-garis besar haluan Negara, khususnya di bidang pendidikan dan pengajaran tinggi, perlu diadakan ketentuan-ketentuan pokok untuk menyelenggarakannya.",
+        "rentang_sumber": [
+          57,
+          82
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/83",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          83,
+          83
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/84",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal-Pasal 5, 15, 20, 28, 29, 31 Dan 32 Undang-Undang Dasar;",
+        "rentang_sumber": [
+          84,
+          95
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/96",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Republik Indonesia (Dulu) Nomor 4 Tahun 1950 Tentang Dasar-Dasar Pendidikan Dan Pengajaran Di Sekolah Jo. Undang-Undang Nomor 12 Tahun 1954 (Lembaran Negara Tahun 1954 Nomor 38);",
+        "rentang_sumber": [
+          96,
+          123
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/124",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Ketetapan Majelis Permusyawaratan Rakyat Sementara Nomor I/MPRS/1960 Dan Nomor II/MPRS/ 1960 Beserta Lampiran-Lampirannya;",
+        "rentang_sumber": [
+          124,
+          137
+        ]
+      }
+    ],
+    "persetujuan": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/138",
+        "jenis": "persetujuan",
+        "teks": "Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong;",
+        "rentang_sumber": [
+          138,
+          144
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/168",
+        "jenis": "persetujuan",
+        "teks": "II. Menetapkan: UNDANG-UNDANG TENTANG PERGURUAN TINGGI.",
+        "rentang_sumber": [
+          168,
+          173
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/145",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          145,
+          145
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/146",
+        "jenis": "menetapkan",
+        "label": "I.",
+        "teks": "Membatalkan Undang-undang Nomor 7 drt tahun 1950 (RIS) dan peraturan-peraturan lain tentang pendidikan dan pengajaran tinggi yang bertentangan dengan Undang-undang ini;",
+        "rentang_sumber": [
+          146,
+          167
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2293",
+        "jenis": "pejabat",
+        "teks": "Presiden Republik Indonesia, SOEKARNO.",
+        "rentang_sumber": [
+          2293,
+          2296
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/2305",
+        "jenis": "pejabat",
+        "teks": "Sekretaris Negara, MOHD. ICHSAN.",
+        "rentang_sumber": [
+          2305,
+          2308
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_22_Tahun_1961/sumber/174",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM.",
+      "rentang_sumber": [
+        174,
+        177
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/178",
+          "jenis": "pasal",
+          "label": "Pasal 1.",
+          "teks": "Perguruan Tinggi adalah lembaga ilmiah yang mempunyai tugas menyelenggarakan pendidikan dan pengajaran di atas perguruan tingkat menengah, dan yang memberikan pendidikan dan pengajaran berdasarkan kebudayaan kebangsaan Indonesia dan dengan cara ilmiah.",
+          "rentang_sumber": [
+            178,
+            210
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/211",
+          "jenis": "pasal",
+          "label": "Pasal 2.",
+          "teks": "Perguruan Tinggi pada umumnya bertujuan:",
+          "rentang_sumber": [
+            211,
+            217
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/218",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "membentuk manusia susila yang berjiwa Pancasila dan bertanggung-jawab akan terwujudnya masyarakat sosialis Indonesia yang adil dan makmur, materiil dan spirituil:",
+              "rentang_sumber": [
+                218,
+                238
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/239",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "menyiapkan tenaga yang cakap untuk memangku jabatan yang memerlukan pendidikan tinggi dan yang cakap berdiri sendiri dalam memelihara dan memajukan ilmu pengetahuan;",
+              "rentang_sumber": [
+                239,
+                261
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/262",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "melakukan penelitian dan usaha kemajuan dalam lapangan ilmu pengetahuan, kebudayaan dan kehidupan kemasyarakatan.",
+              "rentang_sumber": [
+                262,
+                275
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/218",
+            "UU_22_Tahun_1961/sumber/239",
+            "UU_22_Tahun_1961/sumber/262"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/276",
+          "jenis": "pasal",
+          "label": "Pasal 3.",
+          "teks": "Penyelenggaraan Perguruan Tinggi dilakukan oleh :",
+          "rentang_sumber": [
+            276,
+            283
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/284",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Pemerintah",
+              "tingkat": 1,
+              "rentang_sumber": [
+                284,
+                285
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/286",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Badan hukum Swasta.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                286,
+                289
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/284",
+            "UU_22_Tahun_1961/sumber/286"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/290",
+          "jenis": "pasal",
+          "label": "Pasal 4.",
+          "teks": "Kebebasan ilmiah dan kebebasan mimbar pada Perguruan Tinggi diakui dan dijamin sepanjang. tidak bertentangan dengan serta mengindahkan dasar dan garis-garis besar haluan Negara.",
+          "rentang_sumber": [
+            290,
+            314
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/315",
+          "jenis": "pasal",
+          "label": "Pasal 5.",
+          "teks": "Hak berorganisasi bagi mahasiswa, pegawai dan pengajar dalam lingkungan Perguruan Tinggi diakui dan pelaksanaannya dapat diatur dengan Peraturan Pemerintah.",
+          "rentang_sumber": [
+            315,
+            335
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/178",
+        "UU_22_Tahun_1961/sumber/211",
+        "UU_22_Tahun_1961/sumber/276",
+        "UU_22_Tahun_1961/sumber/290",
+        "UU_22_Tahun_1961/sumber/315"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/336",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "BENTUK, SUSUNAN DAN TUGAS.",
+      "rentang_sumber": [
+        336,
+        341
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/342",
+          "jenis": "pasal",
+          "label": "Pasal 6.",
+          "teks": "Perguruan Tinggi dapat berbentuk :",
+          "rentang_sumber": [
+            342,
+            348
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/349",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Universitas",
+              "tingkat": 1,
+              "rentang_sumber": [
+                349,
+                350
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/351",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Institut",
+              "tingkat": 1,
+              "rentang_sumber": [
+                351,
+                352
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/353",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Sekolah Tinggi",
+              "tingkat": 1,
+              "rentang_sumber": [
+                353,
+                355
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/356",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Akademi",
+              "tingkat": 1,
+              "rentang_sumber": [
+                356,
+                357
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/358",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Bentuk lain yang ditetapkan dengan Peraturan Pemerintah.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                358,
+                365
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/349",
+            "UU_22_Tahun_1961/sumber/351",
+            "UU_22_Tahun_1961/sumber/353",
+            "UU_22_Tahun_1961/sumber/356",
+            "UU_22_Tahun_1961/sumber/358"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/366",
+          "jenis": "pasal",
+          "label": "Pasal 7.",
+          "rentang_sumber": [
+            366,
+            367
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/368",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Universitas tersusun atas dasar keseluruhan dan kesatuan ilmu pengetahuan dan terbagi atas sekurang-kurangnya 4 golongan fakultas yang meliputi ilmu agama/kerokhanian, ilmu kebudayaan, ilmu sosial, ilmu eksakta dan teknik.",
+              "rentang_sumber": [
+                368,
+                396
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/397",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Golongan fakultas ilmu agama/kerokhanian terdiri atas:",
+              "rentang_sumber": [
+                397,
+                403
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/404",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "fakultas ilmu agama",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    404,
+                    407
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/408",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "fakultas ilmu jiwa.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    408,
+                    411
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/404",
+                "UU_22_Tahun_1961/sumber/408"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/412",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Golongan ilmu kebudayaan terdiri atas :",
+              "rentang_sumber": [
+                412,
+                418
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/419",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "fakultas sastra",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    419,
+                    421
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/422",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "fakultas sejarah",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    422,
+                    424
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/425",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "fakultas ilmu pendidikan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    425,
+                    428
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/429",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "fakultas filsafah.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    429,
+                    431
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/419",
+                "UU_22_Tahun_1961/sumber/422",
+                "UU_22_Tahun_1961/sumber/425",
+                "UU_22_Tahun_1961/sumber/429"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/432",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Golongan fakultas ilmu sosial terdiri atas :",
+              "rentang_sumber": [
+                432,
+                439
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/440",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "fakultas hukum",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    440,
+                    442
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/443",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "fakultas ekonomi",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    443,
+                    445
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/446",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "fakultas sosial politik",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    446,
+                    449
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/450",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "fakultas ketatanegaraan dan ketataniagaan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    450,
+                    454
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/440",
+                "UU_22_Tahun_1961/sumber/443",
+                "UU_22_Tahun_1961/sumber/446",
+                "UU_22_Tahun_1961/sumber/450"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/455",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Golongan fakultas ilmu eksakta dan teknik terdiri atas :",
+              "rentang_sumber": [
+                455,
+                464
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/465",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "fakultas ilmu hayat",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    465,
+                    468
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/469",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "fakultas kedokteran",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    469,
+                    471
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/472",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "fakultas kedokteran gigi",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    472,
+                    475
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/476",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "fakultas farmasi",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    476,
+                    478
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/479",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "fakultas kedokteran hewan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    479,
+                    482
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/483",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "fakultas pertanian",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    483,
+                    485
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/486",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "fakultas ilmu pasti dan ilmu alam",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    486,
+                    492
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/493",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "fakultas teknik",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    493,
+                    495
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/496",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "fakultas geologi",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    496,
+                    498
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/499",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "fakultas oceanografi/oceanologi",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    499,
+                    501
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/465",
+                "UU_22_Tahun_1961/sumber/469",
+                "UU_22_Tahun_1961/sumber/472",
+                "UU_22_Tahun_1961/sumber/476",
+                "UU_22_Tahun_1961/sumber/479",
+                "UU_22_Tahun_1961/sumber/483",
+                "UU_22_Tahun_1961/sumber/486",
+                "UU_22_Tahun_1961/sumber/493",
+                "UU_22_Tahun_1961/sumber/496",
+                "UU_22_Tahun_1961/sumber/499"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/502",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Fakultas-fakultas lain dapat dibentuk dengan Peraturan Pemerintah dengan mengingat keperluan masyarakat dan perkembangan ilmu pengetahuan.",
+              "rentang_sumber": [
+                502,
+                517
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/518",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Untuk kepentingan pendidikan dan pengajaran maka dua fakultas atau lebih dapat dijadikan gabungan fakultas, sedang satu fakultas dapat dipecah menjadi dua fakultas atau lebih.",
+              "rentang_sumber": [
+                518,
+                542
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/543",
+              "jenis": "ayat",
+              "label": "(8)",
+              "teks": "Setiap pendirian universitas setelah berlakunya Undang-undang ini, sedikit-dikitnya terdiri dari tiga fakultas dimana dua diantaranya harus dari ilmu alam/pasti/biologi, sedangkan yang lain dapat dari golongan fakultas lainnya.",
+              "rentang_sumber": [
+                543,
+                570
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/571",
+              "jenis": "ayat",
+              "label": "(9)",
+              "teks": "Penyelenggaraan fakultas ilmu agama diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                571,
+                579
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/368",
+            "UU_22_Tahun_1961/sumber/397",
+            "UU_22_Tahun_1961/sumber/412",
+            "UU_22_Tahun_1961/sumber/432",
+            "UU_22_Tahun_1961/sumber/455",
+            "UU_22_Tahun_1961/sumber/502",
+            "UU_22_Tahun_1961/sumber/518",
+            "UU_22_Tahun_1961/sumber/543",
+            "UU_22_Tahun_1961/sumber/571"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/580",
+          "jenis": "pasal",
+          "label": "Pasal 8.",
+          "rentang_sumber": [
+            580,
+            581
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/582",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Institut memberi pendidikan dan pengajaran tinggi serta melakukan penelitian dalam beberapa cabang ilmu pengetahuan yang sejenis.",
+              "rentang_sumber": [
+                582,
+                598
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/599",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Sekolah Tinggi memberi pendidikan dan pengajaran tinggi serta melakukan penelitian dalam satu cabang ilmu pengetahuan.",
+              "rentang_sumber": [
+                599,
+                614
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/615",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Akademi memberi pendidikan dan pengajaran tinggi yang ditujukan kepada keahlian khusus.",
+              "rentang_sumber": [
+                615,
+                626
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/582",
+            "UU_22_Tahun_1961/sumber/599",
+            "UU_22_Tahun_1961/sumber/615"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/342",
+        "UU_22_Tahun_1961/sumber/366",
+        "UU_22_Tahun_1961/sumber/580"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/627",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "TINGKAT DAN SUSUNAN PELAJARAN, UJIAN DAN GELAR.",
+      "rentang_sumber": [
+        627,
+        635
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/636",
+          "jenis": "pasal",
+          "label": "Pasal 9.",
+          "rentang_sumber": [
+            636,
+            637
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/638",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Tingkat-tingkat pelajaran pada Perguruan Tinggi diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                638,
+                647
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/648",
+              "jenis": "ayat",
+              "label": "(2)",
+              "rentang_sumber": [
+                648,
+                648
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/649",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Pada Perguruan Tinggi baik negeri maupun swasta diberikan Pancasila dan Manifesto Politik Republik Indonesia sebagai mata pelajaran.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    649,
+                    666
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/667",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Pada Perguruan Tinggi Negeri diberikan pendidikan agama sebagai mata pelajaran, dengan pengertian bahwa mahasiswa berhak tidak ikut-serta, apabila menyatakan keberatannya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    667,
+                    687
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/649",
+                "UU_22_Tahun_1961/sumber/667"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/688",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pelaksanaan Ayat (2) sub a dan b diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                688,
+                699
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/700",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Susunan mata pelajaran, penyelenggaraan studium henerale dan ujian pada Perguruan Tinggi diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                700,
+                715
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/716",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Perguruan Tinggi mengusahakan terselenggaranya studi terpimpin.",
+              "rentang_sumber": [
+                716,
+                722
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/638",
+            "UU_22_Tahun_1961/sumber/648",
+            "UU_22_Tahun_1961/sumber/688",
+            "UU_22_Tahun_1961/sumber/700",
+            "UU_22_Tahun_1961/sumber/716"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/723",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "rentang_sumber": [
+            723,
+            724
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/725",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Kepada lulusan ujian Perguruan Tinggi diberikan gelar perguruan tinggi menurut tingkat kebulatan pelajarannya.",
+              "rentang_sumber": [
+                725,
+                738
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/739",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Gelar ilmiah doktor diberikan kepada lulusan ujian perguruan tinggi setelah menempuh promosi dengan membuat karya ilmiah yang diterima baik oleh suatu universitas.",
+              "rentang_sumber": [
+                739,
+                761
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/762",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Gelar dokter honoris causa dapat diberikan kepada orang-orang yang dianggap telah mempunyai jasa yang luar biasa terhadap ilmu pengetahuan dan umat manusia oleh suatu universitas.",
+              "rentang_sumber": [
+                762,
+                787
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/788",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Sebutan, pemakaian, penyeragaman dan perlindungan gelar-gelar yang termaksud dalam Pasal ini diatur dengan Peraturan Pemerintah dengan ancaman pidana terhadap pelanggarannya.",
+              "rentang_sumber": [
+                788,
+                808
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/725",
+            "UU_22_Tahun_1961/sumber/739",
+            "UU_22_Tahun_1961/sumber/762",
+            "UU_22_Tahun_1961/sumber/788"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/636",
+        "UU_22_Tahun_1961/sumber/723"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/809",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "KELENGKAPAN PERGURUAN TINGGI.",
+      "rentang_sumber": [
+        809,
+        813
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/814",
+          "jenis": "pasal",
+          "label": "Pasal 11.",
+          "rentang_sumber": [
+            814,
+            815
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/816",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pengajar pada Perguruan Tinggi terdiri atas pengajar biasa dan pengajar luar biasa.",
+              "rentang_sumber": [
+                816,
+                828
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/829",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pengajar biasa adalah pegawai tetap pada Perguruan Tinggi, sedang pengajar luar biasa adalah mereka yang tidak mempunyai kedudukan tersebut tadi.",
+              "rentang_sumber": [
+                829,
+                849
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/850",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pengajar biasa digolongkan dalam kedudukan guru Besar, Lektor Kepala, Lektor, Lektor Muda, sedang pengajar luar biasa berkedudukan sebagai Guru Besar luar biasa atau pengajar luar biasa.",
+              "rentang_sumber": [
+                850,
+                876
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/877",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Pada Universitas dan institut dapat diangkat Guru Besar Penelitian.",
+              "rentang_sumber": [
+                877,
+                886
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/887",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Syarat-syarat untuk menjadi pengajar pada Perguruan Tinggi ialah keahlian, berjiwa Pancasila dan Manifesto Politik Republik Indonesia, cakap dan berbudi tinggi dan untuk menjadi Guru Besar selain syarat-syarat tersebut harus dipenuhi pula syarat karya ilmiah atau spesialisasi, yang diatur lebih lanjut dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                887,
+                930
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/931",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Pengajar biasa dan luar biasa yang mempunyai kedudukan Guru Besar, berhak atas sebutan jabatan universitar Profesor.",
+              "rentang_sumber": [
+                931,
+                947
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/948",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Pemakaian sebutan profesor diatur dengan Peraturan Pemerintah, dengan ancaman pidana terhadap pelanggarannya.",
+              "rentang_sumber": [
+                948,
+                960
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/816",
+            "UU_22_Tahun_1961/sumber/829",
+            "UU_22_Tahun_1961/sumber/850",
+            "UU_22_Tahun_1961/sumber/877",
+            "UU_22_Tahun_1961/sumber/887",
+            "UU_22_Tahun_1961/sumber/931",
+            "UU_22_Tahun_1961/sumber/948"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/961",
+          "jenis": "pasal",
+          "label": "Pasal 12.",
+          "rentang_sumber": [
+            961,
+            962
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/963",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Universitas/Institut dipimpin oleh Presiden Universitas/Institut yang dalam segala segi kedudukannya, baik yang bersifat penyelenggaraan pendidikan maupun tata-usaha, didampingi oleh Senat Universitas/Institut atas dasar musyawarah.",
+              "rentang_sumber": [
+                963,
+                987
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/988",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Sekolah Tinggi dipimpin oleh Ketua Sekolah Tinggi yang didampingi oleh Senat Sekolah Tinggi.",
+              "rentang_sumber": [
+                988,
+                1001
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/963",
+            "UU_22_Tahun_1961/sumber/988"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1002",
+          "jenis": "pasal",
+          "label": "Pasal 13.",
+          "rentang_sumber": [
+            1002,
+            1003
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1004",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pada Perguruan Tinggi dapat diadakan sebuah Dewan Penyantun.",
+              "rentang_sumber": [
+                1004,
+                1012
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1013",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dewan Penyantun mempunyai tugas membantu pimpinan Perguruan Tinggi terutama dalam hal:",
+              "rentang_sumber": [
+                1013,
+                1024
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1025",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "menjaga dan memelihara hubungan baik antara masyarakat, instansi-instansi Pemerintah dengan Perguruan Tinggi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1025,
+                    1037
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1038",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membantu Perguruan Tinggi dalam mengatasi kesulitan-kesulitan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1038,
+                    1044
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/1025",
+                "UU_22_Tahun_1961/sumber/1038"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1045",
+              "jenis": "ayat",
+              "label": "(3)",
+              "rentang_sumber": [
+                1045,
+                1045
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1046",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Dewan Penyantun dapat meminta laporan/keterangan kepada Pimpian Perguruan Tinggi dan memberikan pendapat atau pertimbangannya atas kehendak sendiri atau atas permintaan Pimpinan Perguruan Tinggi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1046,
+                    1069
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1070",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Ketua, Wakil Ketua dan para Anggauta Dewan Penyantun setiap waktu dapat mengunjungi upacara-upacara, rapat-rapat Badan Kelengkapan dan pelajaran-pelajaran dengan sepengetahuan Pimpinan Perguruan Tinggi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1070,
+                    1093
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/1046",
+                "UU_22_Tahun_1961/sumber/1070"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1004",
+            "UU_22_Tahun_1961/sumber/1013",
+            "UU_22_Tahun_1961/sumber/1045"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1094",
+          "jenis": "pasal",
+          "label": "Pasal 14.",
+          "teks": "Setiap kali dianggap perlu, Menteri dapat mengadakan pertemuan dengan para Pimpinan Perguruan Tinggi.",
+          "rentang_sumber": [
+            1094,
+            1108
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1109",
+          "jenis": "pasal",
+          "label": "Pasal 15.",
+          "rentang_sumber": [
+            1109,
+            1110
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1111",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dilingkungan Perguruan Tinggi dapat diadakan Badan Kekeluargaan Perguruan Tinggi yang anggauta-anggautanya terdiri atas wakil-wakil pengajar, pegawai dan mahasiswa yang bertugas membantu melancarkan tugas-tugas Perguruan Tinggi dalam bidang tata-usaha dan kesejahteraan sosial.",
+              "rentang_sumber": [
+                1111,
+                1142
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1143",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Badan tersebut pada Ayat (1) diatur lebih lanjut oleh Menteri.",
+              "rentang_sumber": [
+                1143,
+                1153
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1111",
+            "UU_22_Tahun_1961/sumber/1143"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1154",
+          "jenis": "pasal",
+          "label": "Pasal 16.",
+          "rentang_sumber": [
+            1154,
+            1155
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1156",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pada Perguruan Tinggi dapat diadakan lembaga-lembaga penelitian ilmiah.",
+              "rentang_sumber": [
+                1156,
+                1164
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1165",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Tugas lembaga penelitian ilmiah sebagai yang dimaksud pada Ayat (1) adalah usaha serta kegiatan ilmiah untuk memajukan dan mengembangkan ilmu pengetahuan, kebudayaan serta kehidupan kemasyarakatan, yang ditujukan untuk kepentingan Negara dan Bangsa.",
+              "rentang_sumber": [
+                1165,
+                1197
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1198",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Penelitian dilakukan oleh para pengajar, mahasiswa dan tenaga ilmiah lainnya.",
+              "rentang_sumber": [
+                1198,
+                1208
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1209",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Dana dan hal-hal lain yang bersangkutan dengan usaha penelitian pada perguruan Tinggi diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1209,
+                1225
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1156",
+            "UU_22_Tahun_1961/sumber/1165",
+            "UU_22_Tahun_1961/sumber/1198",
+            "UU_22_Tahun_1961/sumber/1209"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/814",
+        "UU_22_Tahun_1961/sumber/961",
+        "UU_22_Tahun_1961/sumber/1002",
+        "UU_22_Tahun_1961/sumber/1094",
+        "UU_22_Tahun_1961/sumber/1109",
+        "UU_22_Tahun_1961/sumber/1154"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/1226",
+      "jenis": "bab",
+      "label": "BAB V.",
+      "judul": "KEMAHASISWAAN",
+      "rentang_sumber": [
+        1226,
+        1228
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/1229",
+          "jenis": "pasal",
+          "label": "Pasal 17.",
+          "rentang_sumber": [
+            1229,
+            1230
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1231",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pelajar pada Perguruan Tinggi disebut mahasiswa.",
+              "rentang_sumber": [
+                1231,
+                1237
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1238",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kedudukan pendengar pada Perguruan Tinggi diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1238,
+                1247
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1248",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Yang dapat menjadi mahasiswa ialah seseorang yang berijazah Sekolah Menengah tingkat Atas, dan pelaksanaannya diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1248,
+                1266
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1267",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Syarat-syarat untuk menjadi mahasiswa dengan menempuh koloqium doktum diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1267,
+                1279
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1280",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Syarat-syarat pendaftaran dan penerimaan dan segala sesuatu yang timbul daripada ini diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1280,
+                1295
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1296",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Kepindahan mahasiswa dari satu Perguruan Tinggi ke-Perguruan Tinggi lain atau kepindahan antar fakultas baik yang sejenis ataupun tidak, diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1296,
+                1318
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1231",
+            "UU_22_Tahun_1961/sumber/1238",
+            "UU_22_Tahun_1961/sumber/1248",
+            "UU_22_Tahun_1961/sumber/1267",
+            "UU_22_Tahun_1961/sumber/1280",
+            "UU_22_Tahun_1961/sumber/1296"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/1229"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/1319",
+      "jenis": "bab",
+      "label": "BAB VI.",
+      "judul": "PERGURUAN TINGGI NEGERI",
+      "rentang_sumber": [
+        1319,
+        1323
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/1324",
+          "jenis": "pasal",
+          "label": "Pasal 18.",
+          "rentang_sumber": [
+            1324,
+            1325
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1326",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Perguruan Tinggi Negeri ialah perguruan tinggi yang dimiliki dan diselenggarakan oleh Negara.",
+              "rentang_sumber": [
+                1326,
+                1338
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1339",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pendirian suatu Perguruan Tinggi Negeri dilakukan oleh Presiden Republik Indonesia.",
+              "rentang_sumber": [
+                1339,
+                1349
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1326",
+            "UU_22_Tahun_1961/sumber/1339"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1350",
+          "jenis": "pasal",
+          "label": "Pasal 19.",
+          "rentang_sumber": [
+            1350,
+            1351
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1352",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Perguruan Tinggi yang diselenggarakan oleh Departemen lain dari Departemen Perguruan Tinggi dan Ilmu Pengetahuan bertujuan pula memberi pendidikan dan melakukan penelitian dalam suatu bidang untuk mencukupi keperluan suatu jawatan tertentu.",
+              "rentang_sumber": [
+                1352,
+                1382
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1383",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penyelenggaraan tehnis Perguruan Tinggi yang dimaksud dalam Ayat (1) dilakukan oleh Departemen yang bersangkutan, sedangkan mengenai segi-segi pendidikan umum serta kelengkapan dalam tenaga-tenaga pengajar Perguruan Tinggi tersebut dipimpin dan diawasi oleh Menteri.",
+              "rentang_sumber": [
+                1383,
+                1415
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1416",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pelaksanaan penelitian sebagai dimaksud dalam Ayat (1) diselenggarakan sesuai dengan Ketetapan Majelis Permusyawaratan Rakyat Sementara Nomor II/MPRS/1960 BAB II, Pasal 2 Ayat (8) Lampiran A BAB I angka 32 dan 33.",
+              "rentang_sumber": [
+                1416,
+                1447
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1352",
+            "UU_22_Tahun_1961/sumber/1383",
+            "UU_22_Tahun_1961/sumber/1416"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1448",
+          "jenis": "pasal",
+          "label": "Pasal 20.",
+          "rentang_sumber": [
+            1448,
+            1449
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1450",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pengangkatan, pemindahan dan pemberhentian pengajar Perguruan Tinggi Negeri diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1450,
+                1462
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1463",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Presiden Universitas/Institut Negeri diangkat dan diberhentikan oleh Presiden Republik Indonesia atas usul Menteri setelah mendengar pertimbangan Senat, dan memangku jabatan selama masa empat tahun dan jika perlu dapat diangkat kembali.",
+              "rentang_sumber": [
+                1463,
+                1493
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1494",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Ketua Sekolah Tinggi Negeri dan Akademi Negeri dalam lingkungan suatu Departemen lain dari Departemen Perguruan Tinggi dan Ilmu pengetahuan diangkat dan diberhentikan oleh Menteri Perguruan Tinggi dan Ilmu Pengetahuan atas usul Menteri yang bersangkutan.",
+              "rentang_sumber": [
+                1494,
+                1528
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1529",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Sekretaris Senat Universitas/Institut Negeri diangkat dan diberhentikan oleh Menteri atas usul Senat.",
+              "rentang_sumber": [
+                1529,
+                1541
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1542",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Ketua dan Sekretaris Fakultas diangkat dan diberhentikan oleh Menteri atas usul Senat untuk masa jabatan sedikit-dikitnya dua tahun.",
+              "rentang_sumber": [
+                1542,
+                1560
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1561",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Ketua, Wakil Ketua dan para Anggauta Dewan Penyantun diangkat dan diberhentikan oleh Menteri.",
+              "rentang_sumber": [
+                1561,
+                1574
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1450",
+            "UU_22_Tahun_1961/sumber/1463",
+            "UU_22_Tahun_1961/sumber/1494",
+            "UU_22_Tahun_1961/sumber/1529",
+            "UU_22_Tahun_1961/sumber/1542",
+            "UU_22_Tahun_1961/sumber/1561"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1575",
+          "jenis": "pasal",
+          "label": "Pasal 21.",
+          "rentang_sumber": [
+            1575,
+            1576
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1577",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Hal-hal lain mengenai Presiden Universitas/Institut, Ketua Sekolah Tinggi/Akademi dan Senat diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1577,
+                1591
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1592",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Hal-hal lain mengenai penyelenggaraan Perguruan Tinggi Negeri yang tidak diatur dengan Peraturan Pemerintah, diatur dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1592,
+                1609
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1610",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Hal-hal lain mengenai penyelenggaraan tehnis Perguruan Tinggi yang tidak diatur dengan Peraturan Pemerintah atau Peraturan Menteri dapat diatur sendiri oleh Perguruan Tinggi yang bersangkutan.",
+              "rentang_sumber": [
+                1610,
+                1634
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1577",
+            "UU_22_Tahun_1961/sumber/1592",
+            "UU_22_Tahun_1961/sumber/1610"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/1324",
+        "UU_22_Tahun_1961/sumber/1350",
+        "UU_22_Tahun_1961/sumber/1448",
+        "UU_22_Tahun_1961/sumber/1575"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/1635",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "PERGURUAN TINGGI SWASTA.",
+      "rentang_sumber": [
+        1635,
+        1639
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/1640",
+          "jenis": "pasal",
+          "label": "Pasal 22.",
+          "teks": "Undang-undang ini mengakui hak warganegara penduduk untuk mendirikan Perguruan Tinggi Swasta.",
+          "rentang_sumber": [
+            1640,
+            1652
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1653",
+          "jenis": "pasal",
+          "label": "Pasal 23.",
+          "teks": "Untuk menyelenggarakan Perguruan Tinggi Swasta pendiri berkewajiban selambat-lambatnya dalam waktu enam bulan terhitung mulai Perguruan Tinggi tersebut didirikan memenuhi syarat-syarat dibawah ini :",
+          "rentang_sumber": [
+            1653,
+            1677
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1678",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "memberitahukan tentang berdirinya Perguruan Tinggi Swasta itu kepada Menteri dengan menyampaikan akte notaris pendirian badan hukum yang menyelenggarakannya, anggaran dasar, harta kekayaan dan/atau sumber pendapatan yang diperuntukkan penyelenggaraan Perguruan Tinggi tersebut, rencana pelajaran dan daftar tenaga pengajar yang memuat riwAyat pendidikan dan pekerjaan masing-masing pengajar serta pelajaran yang diberikannya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1678,
+                1727
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1728",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "dengan sungguh-sungguh menyatakan bahwa Perguruan Tinggi Swasta tersebut berdasarkan Pancasila dan Manifesto Politik Republik Indonesia.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1728,
+                1743
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1678",
+            "UU_22_Tahun_1961/sumber/1728"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1744",
+          "jenis": "pasal",
+          "label": "Pasal 24.",
+          "rentang_sumber": [
+            1744,
+            1745
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1746",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Untuk memberikan bimbingan kepada dan pengawasan atas penyelenggaraan Perguruan Tinggi Swasta, Pemerintah mengadakan Lembaga Perguruan Tinggi Swasta (disingkat L.P.T.S.)",
+              "rentang_sumber": [
+                1746,
+                1765
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1766",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Ketua, Wakil Ketua dan para Anggauta Lembaga Perguruan Tinggi Swasta diangkat dan diberhentikan oleh Menteri, dan terdiri segolongan atas pejabat Pemerintah dan segolongan atas pejabat dari lingkungan Perguruan Tinggi Swasta.",
+              "rentang_sumber": [
+                1766,
+                1796
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1797",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Tugas dan tata-tertib kerja Lembaga Perguruan Tinggi Swasta diatur lebih lanjut dengan Peraturan Menteri.",
+              "rentang_sumber": [
+                1797,
+                1811
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1746",
+            "UU_22_Tahun_1961/sumber/1766",
+            "UU_22_Tahun_1961/sumber/1797"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1812",
+          "jenis": "pasal",
+          "label": "Pasal 25.",
+          "teks": "Menurut tingkat kedudukannya, Perguruan Tinggi Swasta terbagi atas :",
+          "rentang_sumber": [
+            1812,
+            1822
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1823",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Perguruan Tinggi Terdaftar",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1823,
+                1826
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1827",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Perguruan Tinggi Diakui",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1827,
+                1830
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1831",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "Perguruan Tinggi Disamakan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1831,
+                1834
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1823",
+            "UU_22_Tahun_1961/sumber/1827",
+            "UU_22_Tahun_1961/sumber/1831"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1835",
+          "jenis": "pasal",
+          "label": "Pasal 26.",
+          "rentang_sumber": [
+            1835,
+            1836
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1837",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Perguruan Tinggi Swasta yang telah memenuhi syarat-syarat seperti termaksud dalam Pasal 23 tergolong Perguruan Tinggi Terdaftar.",
+              "rentang_sumber": [
+                1837,
+                1853
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1854",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Mahasiswa dari Perguruan Tinggi Terdaftar diperbolehkan menempuh ujian negeri.",
+              "rentang_sumber": [
+                1854,
+                1863
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1837",
+            "UU_22_Tahun_1961/sumber/1854"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1864",
+          "jenis": "pasal",
+          "label": "Pasal 27.",
+          "rentang_sumber": [
+            1864,
+            1865
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/1866",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Atas usul Lembaga Perguruan Tinggi Swasta, Menteri dapat menunjuk :",
+              "rentang_sumber": [
+                1866,
+                1876
+              ],
+              "anak": [
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1877",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Suatu Perguruan Tinggi Terdaftar menjadi Perguruan Tinggi Diakui.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1877,
+                    1885
+                  ]
+                },
+                {
+                  "id": "UU_22_Tahun_1961/sumber/1886",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Suatu Perguruan Tinggi Diakui menjadi Perguruan Tinggi Disamakan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1886,
+                    1894
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_22_Tahun_1961/sumber/1877",
+                "UU_22_Tahun_1961/sumber/1886"
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1895",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Syarat-syarat untuk penunjukan seperti termaksud dalam Ayat (1) diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1895,
+                1907
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1908",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Perguruan Tinggi Diakui berhak menyelenggarakan ujian sendiri dengan pedoman dan pengawasan Menteri, sedang ijazahnya mempunyai nilai sama dengan ijazah Perguruan Tinggi Negeri.",
+              "rentang_sumber": [
+                1908,
+                1930
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1931",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Perguruan Tinggi Disamakan berhak menyelenggarakan ujian dan promosi sendiri dengan akibat yang sama dengan ujian dan promosi pada Perguruan Tinggi Negeri.",
+              "rentang_sumber": [
+                1931,
+                1952
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/1953",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Hal penunjukan suatu Perguruan Tinggi Swasta ke-kedudukan semula diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                1953,
+                1965
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/1866",
+            "UU_22_Tahun_1961/sumber/1895",
+            "UU_22_Tahun_1961/sumber/1908",
+            "UU_22_Tahun_1961/sumber/1931",
+            "UU_22_Tahun_1961/sumber/1953"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/1966",
+          "jenis": "pasal",
+          "label": "Pasal 28.",
+          "teks": "Atas laporan dan usul Lembaga Perguruan Tinggi Swasta, Menteri dapat menutup suatu Perguruan tinggi Swasta yang menyalahi Dasar dan haluan Negara atau tidak mempunyai kemampuan materiil/personil/spirituil untuk menyelenggarakan pendidikan dan pengajaran tinggi sebagai yang dimaksud dalam Undang-undang ini.",
+          "rentang_sumber": [
+            1966,
+            2005
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2006",
+          "jenis": "pasal",
+          "label": "Pasal 29.",
+          "rentang_sumber": [
+            2006,
+            2007
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/2008",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Kepada Perguruan Tinggi Swasta diberikan subsidi dan/atau tunjangan lain.",
+              "rentang_sumber": [
+                2008,
+                2017
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/2018",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pemberian subsidi dan/atau tunjangan lain termaksud dalam Ayat (1) diatur dengan Peraturan Pemerintah.",
+              "rentang_sumber": [
+                2018,
+                2031
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/2008",
+            "UU_22_Tahun_1961/sumber/2018"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2032",
+          "jenis": "pasal",
+          "label": "Pasal 30.",
+          "teks": "Dengan persetujuan pihak-pihak yang bersangkutan dan setelah mendengar pendapat/pertimbangan Lembaga Perguruan Tinggi Swasta, Menteri dapat menggabungkan beberapa Perguruan Tinggi Swasta.",
+          "rentang_sumber": [
+            2032,
+            2053
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/1640",
+        "UU_22_Tahun_1961/sumber/1653",
+        "UU_22_Tahun_1961/sumber/1744",
+        "UU_22_Tahun_1961/sumber/1812",
+        "UU_22_Tahun_1961/sumber/1835",
+        "UU_22_Tahun_1961/sumber/1864",
+        "UU_22_Tahun_1961/sumber/1966",
+        "UU_22_Tahun_1961/sumber/2006",
+        "UU_22_Tahun_1961/sumber/2032"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/2054",
+      "jenis": "bab",
+      "label": "BAB VIII.",
+      "judul": "KETENTUAN LAIN.",
+      "rentang_sumber": [
+        2054,
+        2057
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/2058",
+          "jenis": "pasal",
+          "label": "Pasal 31.",
+          "teks": "Yang dimaksud dengan \"Menteri\" dalam Undang-undang ini, ialah Menteri Perguruan Tinggi dan Ilmu Pengetahuan.",
+          "rentang_sumber": [
+            2058,
+            2073
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2074",
+          "jenis": "pasal",
+          "label": "Pasal 32.",
+          "rentang_sumber": [
+            2074,
+            2075
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/2076",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Peraturan Pemerintah dapat menetapkan ancaman pidana terhadap pelanggaran kewajiban termaktub dalam Pasal-Pasal 23 dan 35.",
+              "rentang_sumber": [
+                2076,
+                2091
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/2092",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Menteri dapat menutup Perguruan Tinggi yang bersangkutan.",
+              "rentang_sumber": [
+                2092,
+                2099
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/2076",
+            "UU_22_Tahun_1961/sumber/2092"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2100",
+          "jenis": "pasal",
+          "label": "Pasal 33.",
+          "rentang_sumber": [
+            2100,
+            2101
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/2102",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Peraturan Pemerintah dapat menetapkan ancaman pidana terhadap pelanggaran perintah penutupan sebagai yang dimaksud dalam Pasal 28 dan Pasal 32 Ayat (2).",
+              "rentang_sumber": [
+                2102,
+                2123
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/2124",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pimpinan Perguruan Tinggi Swasta yang bersangkutan bertanggung-jawab atas pelanggaran yang dimaksud dalam Ayat (1).",
+              "rentang_sumber": [
+                2124,
+                2138
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/2102",
+            "UU_22_Tahun_1961/sumber/2124"
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2139",
+          "jenis": "pasal",
+          "label": "Pasal 34.",
+          "rentang_sumber": [
+            2139,
+            2140
+          ],
+          "anak": [
+            {
+              "id": "UU_22_Tahun_1961/sumber/2141",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Tindak pidana yang dimaksud dalam Pasal 10 Ayat (4), Pasal 11 Ayat (7) dan Pasal 32 Ayat (1) adalah pelanggaran.",
+              "rentang_sumber": [
+                2141,
+                2161
+              ]
+            },
+            {
+              "id": "UU_22_Tahun_1961/sumber/2162",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Tindakan pidana yang dimaksud dalam Pasal 33 Ayat (1) adalah kejahatan.",
+              "rentang_sumber": [
+                2162,
+                2173
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_22_Tahun_1961/sumber/2141",
+            "UU_22_Tahun_1961/sumber/2162"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/2058",
+        "UU_22_Tahun_1961/sumber/2074",
+        "UU_22_Tahun_1961/sumber/2100",
+        "UU_22_Tahun_1961/sumber/2139"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/2174",
+      "jenis": "bab",
+      "label": "BAB IX.",
+      "judul": "KETENTUAN PERALIHAN.",
+      "rentang_sumber": [
+        2174,
+        2177
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/2178",
+          "jenis": "pasal",
+          "label": "Pasal 35.",
+          "teks": "Perguruan Tinggi Swasta yang sudah ada pada saat Undang-undang ini mulai berlaku, dalam waktu satu tahun terhitung mulai saat tersebut, harus memenuhi/melengkapi syarat-syarat sebagai yang dimaksud dalam Pasal 23.",
+          "rentang_sumber": [
+            2178,
+            2208
+          ]
+        },
+        {
+          "id": "UU_22_Tahun_1961/sumber/2209",
+          "jenis": "pasal",
+          "label": "Pasal 36.",
+          "teks": "Semua peraturan dan ketentuan tentang pendidikan dan pengajaran tinggi yang sudah ada sebelum saat Undang-undang ini mulai berlaku dan kemudian tidak dibatalkan oleh Undang-undang tersebut, terus berlaku selama dan sekedar diperlukan bagi penyelenggaraan dan kelancaran Perguruan Tinggi dan tidak bertentangan dengan peraturan-peraturan yang berlaku kemudian.",
+          "rentang_sumber": [
+            2209,
+            2255
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/2178",
+        "UU_22_Tahun_1961/sumber/2209"
+      ]
+    },
+    {
+      "id": "UU_22_Tahun_1961/sumber/2256",
+      "jenis": "bab",
+      "label": "BAB X",
+      "judul": "PENUTUP",
+      "rentang_sumber": [
+        2256,
+        2258
+      ],
+      "anak": [
+        {
+          "id": "UU_22_Tahun_1961/sumber/2259",
+          "jenis": "pasal",
+          "label": "Pasal 37.",
+          "teks": "Undang-undang ini mulai berlaku pada hari diundangkan.",
+          "rentang_sumber": [
+            2259,
+            2267
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_22_Tahun_1961/sumber/2259"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2268",
+        "jenis": "penutup",
+        "teks": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2268,
+          2284
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2285",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 4 Desember 1961.",
+        "rentang_sumber": [
+          2285,
+          2292
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2297",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 4 Desember 1961,",
+        "rentang_sumber": [
+          2297,
+          2304
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2309",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1961 NOMOR 302 [HALAMAN KOSONG]",
+        "rentang_sumber": [
+          2309,
+          2318
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/4111",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1961 NOMOR 2361",
+        "rentang_sumber": [
+          4111,
+          4119
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_22_Tahun_1961/sumber/2329",
+        "jenis": "penjelasan_bagian",
+        "label": "UMUM",
+        "rentang_sumber": [
+          2329,
+          2329
+        ],
+        "anak": [
+          {
+            "id": "UU_22_Tahun_1961/sumber/2330",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Semenjak kita memproklamirkan kemerdekaan, maka khusus dilapangan pembangunan pendidikan, terutama pendidikan tinggi, kita telah berusaha dengan sekuat tenaga untuk sejauh mungkin mendasarkan usaha kita pada suatu dasar yang bersifat nasional. Tetapi berhubung dengan berbagai kesulitan dan dengan timbulnya berbagai pendapat mengenai pelaksanaan dan penertiban hal-hal tentang Perguruan Tinggi, maka terpaksa bagian besar daripada usaha dilapangan Perguruan Tinggi dilanjutkan atas dasar peraturan-peraturan dari jaman Hindia Belanda dan peraturan-peraturan Pemerintah yang dibuat secara khusus untuk masing-masing Universitas dan atau Fakultas.",
+            "rentang_sumber": [
+              2330,
+              2407
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2408",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Maka didalam masa pertumbuhan pendidikan tinggi selama 15 tahun terakhir ini, sudah berkali-kali diusahakan perancangan sebuah Undang-undang tentang Perguruan Tinggi, guna penertiban, keseragaman, kelancaran segala sesuatu dibidang pendidikan dan pengajaran tinggi khususnya dan untuk kepentingan perkembangan dilapangan kebudayaan dan ilmu pengetahuan umumnya.",
+            "rentang_sumber": [
+              2408,
+              2449
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2450",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sejak pertengahan tahun 1959 dimulai perkembangan baru dibidang politik yakni dengan dikeluarkannya Dekrit Presiden tanggal 5 Juli 1959 tentang Kembali ke Undang-undang Dasar 1945. Kemudian Dekrit tersebut disusul dengan Manifesto Politik Republik Indonesia sebagai garis-garis besar haluan Negara, yang dikuatkan oleh Ketetapan-ketetapan Majelis Permusyawaratan Rakyat Sementara Nomor I/MPRS/1960 dan Nomor II/MPRS/1960. Yang tersebut belakangan itu mengenai garis-garis besar pola pembangunan nasional semesta berencana 1961-1969.",
+            "rentang_sumber": [
+              2450,
+              2513
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2514",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Hal yang diuraikan diatas mendorong Pemerintah untuk mengajukan sebuah rancangan undang-undang tentang, ketentuan- ketentuan pokok mengenai Perguruan Tinggi yang maksudnya menjadi landasan bagi pembentukan kader-kader ahli yang akan menjadi pelaksana utama pembangunan semesta berencana menuju kemasyarakatan sosialis Indonesia yang adil dan makmur.",
+            "rentang_sumber": [
+              2514,
+              2555
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2556",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Perlu diperhatikan bahwa menurut sistematik perundang- undangan Undang-undang tentang Perguruan Tinggi adalah kelanjutan dari Undang-undang yang dimaksudkan sebagai peraturan dasar bagi perguruan yang diselenggarakan di Negara kita ini. Berhubung dengan itu maka dalam beberapa hal dapat ditunjuk kepada Undang-undang (Republik Indonesia dulu) Nomor 4 tahun 1950 tentang Dasar-dasar pendidikan dan pengajaran disekolah, misalnya tentang sifat nasional dan sifat demokratis dari perguruan pada umumnya dan Perguruan Tinggi pada khususnya.",
+            "rentang_sumber": [
+              2556,
+              2623
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2624",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Akhirnya telah menjadi kenyataan bahwa sejak pertengahan tahun 1959 telah jelas ideologi Negara Republik Indonesia, yaitu berdasarkan Pancasila dan berpegangan pada Manifesto Politik menuju kemasyarakatan sosialis Indonesia yang adil dan makmur.",
+            "rentang_sumber": [
+              2624,
+              2654
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2655",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berhubung dengan itu tidak boleh dilupakan bahwa Perguruan Tinggi kita adalah alat revolusi yang mempunyai tugas pula: membentuk manusia susila yang berjiwa Pancasila dan bertanggung jawab akan terwujudnya masyarakat sosialis Indonesia yang adil dan makmur (lihat Pasal 2 Ayat 1).",
+            "rentang_sumber": [
+              2655,
+              2694
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2695",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Selanjutnya adalah hal yang wajar jika pada Perguruan Tinggi diberikan pelajaran dalam mata pelajaran Pancasila dan Manifesto Politik Republik Indonesia (lihat Pasal 9 Ayat (2).",
+            "rentang_sumber": [
+              2695,
+              2719
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2720",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Sewajarnya pula jika syarat untuk menjadi pengajar pada Perguruan Tinggi ialah \"berjiwa Pancasila dan Manifesto Politik Republik Indonesia\" disamping syarat keahlian, kecakapan dan budi tinggi (lihat Pasal 11 Ayat (5).",
+            "rentang_sumber": [
+              2720,
+              2749
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2750",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Akhirnya dapat diharapkan bahwa Perguruan Tinggi, negeri maupun swasta, \"berdasarkan Pancasila dan Manifesto Politik Republik Indonesia\" (lihat Pasal 23 sub (b), pun tidak dapat dibenarkan penyelewenangan dari dasar dan haluan Negara (lihat Pasal 28).",
+            "rentang_sumber": [
+              2750,
+              2783
+            ]
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2784",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Yang dimaksudkan dalam Undang-undang ini dengan perkataan \"berjiwa Pancasila\" dan \"berdasarkan Pancasila\" ialah bukan saja bahwa kegiatan-kegiatan Perguruan Tinggi dan pengajarannya tidak boleh bertentangan dengan Pancasila dan Manifesto Politik Republik Indonesia, akan tetapi lebih dari itu dan lebih dari hal penyesuaian saja dengan dasar dan haluan Negara Republik Indonesia melainkan bahwa dalam penyelenggaraan pendidikan pengajaran pada Perguruan Tinggi yang bersangkutan itu hendaklah ikut memperjuangkan ideologi Negara Republik Indonesia.",
+            "rentang_sumber": [
+              2784,
+              2851
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_22_Tahun_1961/sumber/2330",
+          "UU_22_Tahun_1961/sumber/2408",
+          "UU_22_Tahun_1961/sumber/2450",
+          "UU_22_Tahun_1961/sumber/2514",
+          "UU_22_Tahun_1961/sumber/2556",
+          "UU_22_Tahun_1961/sumber/2624",
+          "UU_22_Tahun_1961/sumber/2655",
+          "UU_22_Tahun_1961/sumber/2695",
+          "UU_22_Tahun_1961/sumber/2720",
+          "UU_22_Tahun_1961/sumber/2750",
+          "UU_22_Tahun_1961/sumber/2784"
+        ]
+      },
+      {
+        "id": "UU_22_Tahun_1961/sumber/2852",
+        "jenis": "penjelasan_bagian",
+        "label": "PASAL DEMI PASAL:",
+        "rentang_sumber": [
+          2852,
+          2854
+        ],
+        "anak": [
+          {
+            "id": "UU_22_Tahun_1961/sumber/2855",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Didalam sistim pendidikan dan pengajaran Republik Indonesia dikenal tiga tingkat; rendah, menengah dan tinggi. Yang tersebut terakhir ini diselenggarakan oleh Perguruan Tinggi atas dasar kebudayaan bangsa Indonesia dan \"dengan cara ilmiah\" Yang dimaksud dengan \"dengan cara ilmiah\" ialah bahwa penyelenggaraan pendidikan dan pengajaran tinggi meliputi semua cabang ilmu yang diberikan secara luas dan mendalam.",
+            "rentang_sumber": [
+              2855,
+              2910
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/178"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/2911",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Pendidikan dan pengajaran tinggi merupakan suatu usaha utama dalam melengkapkan pembentukan pribadi manusia susila yang bertakwa.",
+            "rentang_sumber": [
+              2911,
+              2928
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/2929",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dengan demikian Perguruan Tinggi adalah satu tempat dimana dipusatkan pendidikan manusia Indonesia yang berjiwa Pancasila sebagai pendukung dan pengembang kebudayaan Indonesia. Selain usaha kearah penyempurnaan pertumbuhan pribadi, tujuan Perguruan Tinggi mendidik tenaga yang cakap untuk memangku jabatan yang bersifat kepemimpinan dan sanggup mengembangkan swadaya bagi kemajuan ilmu pengetahuan. Sebagai suatu lembaga ilmiah, maka Perguruan Tinggi melakukan penelitian dan usaha-usaha ilmiah lain untuk kemajuan dalam lapangan ilmu pengetahuan dan kebudayaan, dengan pengertian bahwa segala sesuatu ditujukan untuk pengamalan kepada kehidupan manusia dan masyarakat.",
+                "rentang_sumber": [
+                  2929,
+                  3010
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/2929"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/211"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3011",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3.",
+            "teks": "Yang dimaksud dengan \"Pemerintah\" ialah : baik Departemen Perguruan Tinggi dan Ilmu Pengetahuan, atau Departemen lain dalam lingkungan Pemerintah Pusat maupun instansi Pemerintah Swatantra.",
+            "rentang_sumber": [
+              3011,
+              3036
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3037",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Berdasarkan kebebasan kerokhanian, pihak swasta dapat menyelenggarakan pendidikan dan pengajaran tinggi. Penyelenggaraan oleh pihak swasta ini dalam kenyataannya sudah berlangsung sejak proklamasi kemerdekaan. Hal ini tidak mengurangi tugas Pemerintah untuk memberi pimpinan kepada Perguruan Tinggi Swasta serta pengawasan atas penyelenggaraannya.",
+                "rentang_sumber": [
+                  3037,
+                  3076
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3037"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/276"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3077",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Undang-undang ini pada azasnya mengakui dan melindungi kebebasan seorang pengajar dan penyelidik ilmiah pada Perguruan Tinggi untuk mengajarkan, mengatakan dan mengadakan penelitian supaya dengan demikian usaha dan kegiatannya mencapai taraf dan perkembangan yang setinggi-tingginya dan sesempurna-sempurnanya.",
+            "rentang_sumber": [
+              3077,
+              3114
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3115",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Tetapi seorang pengajar atau penyelidik ilmiah sebagai manusia biasa dapat khilaf ataupun ingkar, sehingga membahayakan ketertiban masyarakat/Negara, maka perlu diadakan pembatasan atas kebebasan itu sedemikian rupa sehingga dijuruskan kepada satu-tujuan yang telah digariskan Negara dan diberikan dasar Pancasila sebagai dasar Negara. Latar belakang dari pokok pikiran ini adalah pendapat serta pengakuan adanya kebebasan pribadi tetapi dijalankan dan disesuaikan dengan kepentingan dan tujuan dari pada Negara dan masyarakat umumnya, terutama terhadap mata pelajaran sosial dan kenegaraan.",
+                "rentang_sumber": [
+                  3115,
+                  3189
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3115"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/290"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3190",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Hak berorganisasi ini didasarkan pada Pasal 28 Undang- undang Dasar.",
+            "rentang_sumber": [
+              3190,
+              3201
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/315"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3202",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "teks": "Disini ditetapkan bentuk-bentuk yang memberikan ujud kepada pendidikan dan pengajaran tinggi.",
+            "rentang_sumber": [
+              3202,
+              3214
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/342"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3215",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "rentang_sumber": [
+              3215,
+              3216
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3217",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1);",
+                "teks": "Dalam Ayat ini diatur penggolongan dari ilmu pengetahuan. Setiap golongan terdiri dari beberapa cabang ilmu pengetahuan yang sejenis. Setiap cabang ilmu pengetahuan diberikan kepada fakultas yang bersangkutan sedang Universitas adalah satu kesatuan fakultas-fakultas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3217,
+                  3251
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3252",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Lihat penjelasan Ayat (9).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3252,
+                  3257
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3258",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3258,
+                  3262
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3263",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4):",
+                "teks": "Penyelenggaraan fakultas ketatanegaraan dan ketataniagaan disesuaikan dengan Ketetapan Majelis Permusyawaratan Rakyat Sementara II/MPRS/1960, lampiran A, pada bidang Pemerintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3263,
+                  3282
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3283",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3283,
+                  3287
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3288",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (6) dan Ayat (7):",
+                "teks": "Kedua Ayat ini membuka jalan bagi penampungan perkembangan ilmu pengetahuan, kebudayaan dan keperluan masyarakat Indonesia dimasa datang serta penampungan keadaan berhubung dengan efisiensi dan/atau spesialisasi.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3288,
+                  3317
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3318",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (8):",
+                "teks": "Memuat syarat (sesuai dengan Ketetapan Majlis Permusyawaratan Rakyat Sementara) yang harus dipenuhi dalam mendirikan suatu Universitas sesudah Undang-undang ini mulai berlaku.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3318,
+                  3340
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3341",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (9):",
+                "teks": "Pemerintah dalam mengatur penyelenggaraan fakultas ilmu agama, berbuat sesuai dengan kehendak golongan agama yang bersangkutan, dengan mengindahkan saluran-saluran yang berlaku bagi fakultas-fakultas umumnya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3341,
+                  3365
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3217",
+              "UU_22_Tahun_1961/sumber/3252",
+              "UU_22_Tahun_1961/sumber/3258",
+              "UU_22_Tahun_1961/sumber/3263",
+              "UU_22_Tahun_1961/sumber/3283",
+              "UU_22_Tahun_1961/sumber/3288",
+              "UU_22_Tahun_1961/sumber/3318",
+              "UU_22_Tahun_1961/sumber/3341"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/366"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3366",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              3366,
+              3367
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3368",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Berhubung dengan perkembangan ilmu pengetahuan sendiri serta keperluan masyarakat akan efisiensi dan sepesialisasi dapat diadakan pula lembaga yang memberi pendidikan dan pengajaran tinggi dan melakukan penelitian dalam ilmu pengetahuan yang sejenis. Lembaga ini disebut Institut. Melihat sifatnya maka Institut itu pada hakekatnya adalah sebuah Universitas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3368,
+                  3414
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3415",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Sekolah Tinggi adalah sebuah lembaga pengajaran dan pendidikan tinggi yang berdiri sendiri, lepas dari pada hubungan organisatoris dengan sebuah Universitas dan melihat sifatnya Sekolah Tinggi adalah sebuah fakultas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3415,
+                  3444
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3445",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Akademi diadakan terutama untuk pendidikan praktis mendapat tenaga-tenaga ahli yang diperlukan dalam waktu yang selekas mungkin.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3445,
+                  3462
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3368",
+              "UU_22_Tahun_1961/sumber/3415",
+              "UU_22_Tahun_1961/sumber/3445"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/580"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3463",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9:",
+            "rentang_sumber": [
+              3463,
+              3464
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3465",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3465,
+                  3469
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3470",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3470,
+                  3474
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3475",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Tidak memerlukan penjelasan;",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3475,
+                  3479
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3480",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Manifesto Politik Republik Indonesia adalah salah satu pokok untuk studium generale.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3480,
+                  3492
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3493",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Studi terpimpin dilaksanakan setingkat demi setingkat (berangsur-angsur) sejalan dengan perbaikan dan kemajuan dalam perlengkapan dan kelengkapan bagi Perguruan Tinggi yang bersangkutan, berupa tenga pengajaran dan alat perlengkapan pelajar, jaminan kesejahteraan mahasiswa dan lain sebagainya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3493,
+                  3528
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3465",
+              "UU_22_Tahun_1961/sumber/3470",
+              "UU_22_Tahun_1961/sumber/3475",
+              "UU_22_Tahun_1961/sumber/3480",
+              "UU_22_Tahun_1961/sumber/3493"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/636"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3529",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10.",
+            "rentang_sumber": [
+              3529,
+              3530
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3531",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3531,
+                  3535
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3536",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3536,
+                  3540
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3541",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Seperti halnya dengan gelar-gelar universiter lain, maka umumnya pemberian gelar doctor honoris causa diselenggarakan oleh universitas yang bersangkutan. Mengingat Pasal 15 Undang- undang Dasar Presiden RI. berhak juga memberi gelar-gelar doctor honoris causa itu.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3541,
+                  3576
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3577",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Gelar-gelar yang dimaksud disini adalah gelar-gelar yang nasional. Gelar doctor dan doctor honoris causa dapat dikecualikan, karena gelar-gelar tersebut bersifat internasional.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3577,
+                  3599
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3531",
+              "UU_22_Tahun_1961/sumber/3536",
+              "UU_22_Tahun_1961/sumber/3541",
+              "UU_22_Tahun_1961/sumber/3577"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/723"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3600",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11:",
+            "rentang_sumber": [
+              3600,
+              3601
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3602",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3602,
+                  3606
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3607",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3607,
+                  3611
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3612",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3612,
+                  3616
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3617",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3617,
+                  3621
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3622",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5)",
+                "teks": "Pengajar pada suatu Perguruan Tinggi mempunyai suatu tanggung-jawab yang bertaat, karena ia diserahi pendidikan kader pembangunan nasional. Karena itu seorang pengajar selain keahlian dan kecakapan harus memenuhi syarat \"berjiwa Pancasila dan Manifesto Politik Republik Indonesia dan berbudi tinggi\", sedang seorang Guru Besar harus mempunyai syarat karya-ilmiah atau spesialisasi yang diatur lebih lanjut dengan Peraturan Pemerintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3622,
+                  3678
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3602",
+              "UU_22_Tahun_1961/sumber/3607",
+              "UU_22_Tahun_1961/sumber/3612",
+              "UU_22_Tahun_1961/sumber/3617",
+              "UU_22_Tahun_1961/sumber/3622"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/814"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3679",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "rentang_sumber": [
+              3679,
+              3680
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3681",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Sesuai dengan azas demokrasi terpimpin maka Presiden Universitas/Institut berkedudukan sebagai tokoh pusat dan pemimpin utama. Pejabat tersebut didampingi oleh Senat, dengan pengertian bahwa kerja-sama antara Presiden dan Senat terutama dalam hal-hal yang penting, berdasarkan musyawarah. Presiden Universitas/Institut dalam menyelenggarakan pimpinan berwenang untuk mengadakan hubungan dengan Perguruan-perguruan Tinggi lain, dengan ketentuan bahwa afiliasi dengan luar negeri harus melalui Pemerintah cq Departemen Luar Negeri.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3681,
+                  3744
+                ],
+                "anak": [
+                  {
+                    "id": "UU_22_Tahun_1961/sumber/3745",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Begitu pula penyelenggaraan tata-usaha dalam bidang keuangan, Pimpinan Perguruan Tinggi mempunyai otonomi sesuai dengan Ketetapan M.P.R.S.",
+                    "rentang_sumber": [
+                      3745,
+                      3760
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_22_Tahun_1961/sumber/3745"
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3761",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Lihat pada penjelasan Ayat (1).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3761,
+                  3767
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3681",
+              "UU_22_Tahun_1961/sumber/3761"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/961"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3768",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              3768,
+              3772
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1002"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3773",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              3773,
+              3777
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1094"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3778",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              3778,
+              3782
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1109"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3783",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16:",
+            "rentang_sumber": [
+              3783,
+              3784
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3785",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1):",
+                "teks": "Lembaga penelitian yang dimaksud disini khusus untuk keperluan Perguruan Tinggi dalam usaha-usaha mencapai tujuannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3785,
+                  3800
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3801",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2):",
+                "teks": "Yang dimaksud dengan tenaga ilmiah lainnya, tidak hanya mereka yang menjabat pegawai negeri atau yang bergelar universiter.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3801,
+                  3819
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3785",
+              "UU_22_Tahun_1961/sumber/3801"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1154"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3820",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17:",
+            "rentang_sumber": [
+              3820,
+              3821
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3822",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3822,
+                  3826
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3827",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2):",
+                "teks": "Tidak memerlukan penjelasan:",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3827,
+                  3831
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3832",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3):",
+                "teks": "Yang termasuk Sekoah Menengah Tingkat Atas adalah baik yang bersifat umum maupun yang ditujukan kepada suatu kejuruan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3832,
+                  3850
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3851",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3851,
+                  3855
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3856",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3856,
+                  3860
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3861",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (6):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3861,
+                  3865
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3822",
+              "UU_22_Tahun_1961/sumber/3827",
+              "UU_22_Tahun_1961/sumber/3832",
+              "UU_22_Tahun_1961/sumber/3851",
+              "UU_22_Tahun_1961/sumber/3856",
+              "UU_22_Tahun_1961/sumber/3861"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1229"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3866",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18.",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              3866,
+              3870
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1324"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3871",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19:",
+            "rentang_sumber": [
+              3871,
+              3872
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3873",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3873,
+                  3877
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3878",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2):",
+                "teks": "Departemen lain dari Departemen Perguruan Tinggi dan Ilmu Pengetahuan otonom dalam penyelenggaraan Perguruan Tinggi yang diselenggarakannya dan yang umumnya bersifat kedinasan. Tetapi disamping pendidikan tehnis menurut lapangannya masing-masing, maka untuk membentuk sarjana lengkap dalam menuju tujuan Perguruan Tinggi, maka adalah suatu keharusan mutlak bahwa pada mahasiswa diberikan pula pendidikan ilmiah umum. Maka sebab itu perlu adanya pimpinan dan pengawasan dari departemen Perguruan Tinggi dan Ilmu Pengetahuan dalam tata-pelajarannya dan pengangkatannya tenaga-tenaga-pengajar.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3878,
+                  3950
+                ]
+              },
+              {
+                "id": "UU_22_Tahun_1961/sumber/3951",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3):",
+                "teks": "Tidak memerlukan penjelasan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3951,
+                  3955
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3873",
+              "UU_22_Tahun_1961/sumber/3878",
+              "UU_22_Tahun_1961/sumber/3951"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1350"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3956",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              3956,
+              3960
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1448"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3961",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21:",
+            "rentang_sumber": [
+              3961,
+              3962
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/3963",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3):",
+                "teks": "Dalam hal ini Pimpinan Perguruan Tinggi mempunyai otonomi.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3963,
+                  3972
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/3963"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1575"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3973",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22:",
+            "teks": "Lihat penjelasan pada Pasal 3.",
+            "rentang_sumber": [
+              3973,
+              3979
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1640"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/3980",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23 :",
+            "teks": "Untuk menjaga supaya pertumbuhan Perguruan Tinggi Swasta berlangsung secara teratur dan jangan sampai merugikan masyarakat maka ditetapkan kewajiban memenuhi syarat-syarat tersebut.",
+            "rentang_sumber": [
+              3980,
+              4003
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1653"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4004",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24 :",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4004,
+              4009
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1744"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4010",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25 :",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4010,
+              4015
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1812"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4016",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26 :",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4016,
+              4021
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1835"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4022",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27 :",
+            "rentang_sumber": [
+              4022,
+              4024
+            ],
+            "anak": [
+              {
+                "id": "UU_22_Tahun_1961/sumber/4025",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (5) :",
+                "teks": "Ayat ini menunjuk kepada kemungkinan suatu Perguruan Tinggi Disamakan menjadi Perguruan Tinggi Diakui, atau suatu Perguruan Tinggi Diakui menjadi Perguruan Tinggi Terdaftar.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4025,
+                  4049
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_22_Tahun_1961/sumber/4025"
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1864"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4050",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28 :",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4050,
+              4055
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/1966"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4056",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29 :",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4056,
+              4061
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2006"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4062",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30 :",
+            "teks": "Penggabungan dilakukan terutama untuk memperoleh efisiensi yang lebih besar.",
+            "rentang_sumber": [
+              4062,
+              4073
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2032"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4074",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31 :",
+            "teks": "Tidak memerlukan penjelasan",
+            "rentang_sumber": [
+              4074,
+              4079
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2058"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4080",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32 :",
+            "teks": "Tidak memerlukan penjelasan",
+            "rentang_sumber": [
+              4080,
+              4085
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2074"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4086",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 33:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4086,
+              4090
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2100"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4091",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 34:",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4091,
+              4095
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2139"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4096",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 35.",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4096,
+              4100
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2178"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4101",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 36.",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4101,
+              4105
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2209"
+          },
+          {
+            "id": "UU_22_Tahun_1961/sumber/4106",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 37.",
+            "teks": "Tidak memerlukan penjelasan.",
+            "rentang_sumber": [
+              4106,
+              4110
+            ],
+            "rujukan": "UU_22_Tahun_1961/sumber/2259"
+          }
+        ],
+        "urutan_anak": [
+          "UU_22_Tahun_1961/sumber/2855",
+          "UU_22_Tahun_1961/sumber/2911",
+          "UU_22_Tahun_1961/sumber/3011",
+          "UU_22_Tahun_1961/sumber/3077",
+          "UU_22_Tahun_1961/sumber/3190",
+          "UU_22_Tahun_1961/sumber/3202",
+          "UU_22_Tahun_1961/sumber/3215",
+          "UU_22_Tahun_1961/sumber/3366",
+          "UU_22_Tahun_1961/sumber/3463",
+          "UU_22_Tahun_1961/sumber/3529",
+          "UU_22_Tahun_1961/sumber/3600",
+          "UU_22_Tahun_1961/sumber/3679",
+          "UU_22_Tahun_1961/sumber/3768",
+          "UU_22_Tahun_1961/sumber/3773",
+          "UU_22_Tahun_1961/sumber/3778",
+          "UU_22_Tahun_1961/sumber/3783",
+          "UU_22_Tahun_1961/sumber/3820",
+          "UU_22_Tahun_1961/sumber/3866",
+          "UU_22_Tahun_1961/sumber/3871",
+          "UU_22_Tahun_1961/sumber/3956",
+          "UU_22_Tahun_1961/sumber/3961",
+          "UU_22_Tahun_1961/sumber/3973",
+          "UU_22_Tahun_1961/sumber/3980",
+          "UU_22_Tahun_1961/sumber/4004",
+          "UU_22_Tahun_1961/sumber/4010",
+          "UU_22_Tahun_1961/sumber/4016",
+          "UU_22_Tahun_1961/sumber/4022",
+          "UU_22_Tahun_1961/sumber/4050",
+          "UU_22_Tahun_1961/sumber/4056",
+          "UU_22_Tahun_1961/sumber/4062",
+          "UU_22_Tahun_1961/sumber/4074",
+          "UU_22_Tahun_1961/sumber/4080",
+          "UU_22_Tahun_1961/sumber/4086",
+          "UU_22_Tahun_1961/sumber/4091",
+          "UU_22_Tahun_1961/sumber/4096",
+          "UU_22_Tahun_1961/sumber/4101",
+          "UU_22_Tahun_1961/sumber/4106"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG NOMOR 22 TAHUN 1961 TENTANG PERGURUAN TINGGI",
+    "id_judul": "UU_22_Tahun_1961/sumber/2319"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_22_Tahun_1961/sumber/1",
+    "UU_22_Tahun_1961/sumber/11",
+    "UU_22_Tahun_1961/sumber/14",
+    "UU_22_Tahun_1961/sumber/15",
+    "UU_22_Tahun_1961/sumber/57",
+    "UU_22_Tahun_1961/sumber/83",
+    "UU_22_Tahun_1961/sumber/84",
+    "UU_22_Tahun_1961/sumber/96",
+    "UU_22_Tahun_1961/sumber/124",
+    "UU_22_Tahun_1961/sumber/138",
+    "UU_22_Tahun_1961/sumber/145",
+    "UU_22_Tahun_1961/sumber/146",
+    "UU_22_Tahun_1961/sumber/168",
+    "UU_22_Tahun_1961/sumber/174",
+    "UU_22_Tahun_1961/sumber/336",
+    "UU_22_Tahun_1961/sumber/627",
+    "UU_22_Tahun_1961/sumber/809",
+    "UU_22_Tahun_1961/sumber/1226",
+    "UU_22_Tahun_1961/sumber/1319",
+    "UU_22_Tahun_1961/sumber/1635",
+    "UU_22_Tahun_1961/sumber/2054",
+    "UU_22_Tahun_1961/sumber/2174",
+    "UU_22_Tahun_1961/sumber/2256",
+    "UU_22_Tahun_1961/sumber/2268",
+    "UU_22_Tahun_1961/sumber/2285",
+    "UU_22_Tahun_1961/sumber/2293",
+    "UU_22_Tahun_1961/sumber/2297",
+    "UU_22_Tahun_1961/sumber/2305",
+    "UU_22_Tahun_1961/sumber/2309",
+    "UU_22_Tahun_1961/sumber/2319",
+    "UU_22_Tahun_1961/sumber/2329",
+    "UU_22_Tahun_1961/sumber/2852",
+    "UU_22_Tahun_1961/sumber/4111"
+  ]
+}

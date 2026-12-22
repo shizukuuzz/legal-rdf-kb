@@ -1,0 +1,653 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Menteri Luar Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Kepala Kepolisian Negara Republik Indonesia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Kepala Badan Intelijen Negara;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Kepala Badan Nasional Penanggulangan Terorisme; dan"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Kepala Badan Narkotika Nasional."@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Menteri Dalam Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Menteri Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Menteri Hukum dan Hak Asasi Manusia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Menteri Perdagangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Menteri Koperasi dan Usaha Kecil dan Menengah;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Gubernur Bank Indonesia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Ketua Dewan Komisioner Otoritas Jasa Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Jaksa Agung;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Koordinasi Hukum dan Hak Asasi Manusia, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Direktur Jenderal Kekayaan Negara, Kementerian Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Sekretaris Jenderal, Kementerian Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Direktur Jenderal Kerja Sama Multilateral, Kementerian Luar Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Direktur Jenderal Hukum dan Perjanjian Internasional, Kementerian Luar Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Direktur Jenderal Administrasi Hukum Umum, Kementerian Hukum dan Hak Asasi Manusia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Direktur Jenderal Imigrasi, Kementerian Hukum dan Hak Asasi Manusia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Direktur Jenderal Politik dan Pemerintahan Umum, Kementerian Dalam Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-17> a odh:Rincian ;
+    rdfs:label "17."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:teks "Direktur Jenderal Kependudukan dan Pencatatan Sipil, Kementerian Dalam Negeri;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-18> a odh:Rincian ;
+    rdfs:label "18."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Jaksa Agung Muda Tindak Pidana Umum, Kejaksaan Agung;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-19> a odh:Rincian ;
+    rdfs:label "19."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Jaksa Agung Muda Tindak Pidana Khusus, Kejaksaan Agung;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Koordinasi Kerja Sama Ekonomi Internasional, Kementerian Koordinator Bidang Perekonomian;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-20> a odh:Rincian ;
+    rdfs:label "20."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:teks "Kepala Badan Reserse Kriminal, Kepolisian Negara Republik Indonesia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-21> a odh:Rincian ;
+    rdfs:label "21."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Kepala Densus 88 Anti Teror, Kepolisian Negara Republik Indonesia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-22> a odh:Rincian ;
+    rdfs:label "22."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Deputi III Bidang Kontra Intelijen, Badan Intelijen Negara;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-23> a odh:Rincian ;
+    rdfs:label "23."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:teks "Deputi Penindakan dan Pembinaan Kemampuan, Badan Nasional Penanggulangan Terorisme;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 23 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-24> a odh:Rincian ;
+    rdfs:label "24."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Deputi Bidang Pemberantasan, Badan Narkotika Nasional."@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 24 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Deputi Gubernur Bank Indonesia Bidang Sistem Pembayaran dan Pengelolaan Uang Rupiah, Bank Indonesia;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Kepala Badan Pengawas Perdagangan Berjangka Komoditi, Kementerian Perdagangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Deputi Bidang Pembiayaan, Kementerian Koperasi dan Usaha Kecil dan Menengah;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Deputi Bidang Pengawasan, Kementerian Koperasi, dan Usaha Kecil dan Menengah;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Kepala Eksekutif Pengawas Perbankan, Otoritas Jasa Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Direktur Jenderal Bea dan Cukai, Kementerian Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Direktur Jenderal Pajak, Kementerian Keuangan;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-8-2010 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 8 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia"@id ;
+    odh:teksPenutup "Tahun 2010 Nomor 122, Tambahan Lembaran Negara Republik Indonesia Nomor 5164);"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:perpres-6-2012 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21);"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-a> ;
+    odh:merujukPeraturan data:perpres-6-2012 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:perpres-6-2012 ;
+    odh:teks "PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG."@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/penutup> ;
+    odh:halamanSumber 6 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 5 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-ii> a odh:Pasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa untuk meningkatkan efektivitas koordinasi antarlembaga dalam pencegahan dan pemberantasan tindak pidana pencucian uang, perlu memperluas keanggotaan Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-ii> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2016-12-30"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-117-2016/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "JOKO WIDODO"^^xsd:string ;
+    odh:tanggal "2016-12-30"^^xsd:date ;
+    odh:teks """Ditetapkan di Jakarta
+pada tanggal 30 Desember 2016
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+JOKO WIDODO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-117-2016/penutup> ;
+    odh:jabatanPejabat "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "YASONNA H. LAOLY"^^xsd:string ;
+    odh:tanggal "2016-12-30"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 30 Desember 2016
+MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,
+ttd
+YASONNA H. LAOLY"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-4> a odh:UnitRujukan ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-4> ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:perpres-117-2016 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 3 .
+
+data:uu-8-2010 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 8 Tahun 2010"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "8"^^xsd:string ;
+    odh:tahun 2010 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i> a odh:Pasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:perpres-6-2012 ;
+    odh:nomor "I"^^xsd:string ;
+    odh:teks "Beberapa ketentuan dalam Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21), diubah sebagai berikut:"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/penutup> a odh:Penutup ;
+    odh:bagianDari data:perpres-117-2016 ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 3 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:perpres-117-2016 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+data:perpres-6-2012 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 6 Tahun 2012"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "6"^^xsd:string ;
+    odh:tahun 2012 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-1/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks """Susunan keanggotaan Komite TPPU terdiri atas:
+Ketua : Menteri Koordinator Bidang Politik, Hukum, dan Keamanan;
+Wakil Ketua : Menteri Koordinator Bidang Perekonomian;
+Sekretaris : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;
+Anggota :"""@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i/rincian-2/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks """Dalam melaksanakan tugas dan fungsinya, Komite TPPU dibantu oleh Tim Pelaksana dengan susunan keanggotaan sebagai berikut:
+Ketua : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;
+Wakil Ketua : Deputi Bidang Koordinasi Keamanan dan Ketertiban Masyarakat, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;
+Anggota :"""@id ;
+    odh:teksPenutup "dan"@id ;
+    odh:termasukPeraturan data:perpres-117-2016 ;
+    odh:urutan 1 .
+
+data:perpres-117-2016 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 117 Tahun 2016"@id ;
+    odh:berdasarkan data:perpres-6-2012,
+        data:uu-8-2010,
+        data:uud-1945 ;
+    odh:idSumber "PERPRES_117_Tahun_2016"^^xsd:string ;
+    odh:judul "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 117 TAHUN 2016 TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG"@id ;
+    odh:ketentuanPerubahan <http://www.semanticweb.org/odh/data/perpres-117-2016/pasal-i> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/perpres-117-2016/peristiwa/pengundangan> ;
+    odh:mengubah data:perpres-6-2012 ;
+    odh:nomor "117"^^xsd:string ;
+    odh:tahun 2016 ;
+    odh:tentang "PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG"@id .
+

@@ -1,0 +1,1130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/pp-18-2016"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/pp-72-2019"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 5887) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 72 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 187, Tambahan Lembaran Negara Republik Indonesia Nomor 6402);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Daerah, terdiri dari :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">dihapus</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-7-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 7 Tahun 2008 tentang Organisasi dan Tata Kerja Kecamatan dan Kelurahan Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/jabatan-pembentuk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">BUPATI BUTON UTARA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">13.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pemberdayaan Masyarakat dan Desa tipe B menyelenggarakan urusan pemerintahan bidang pemberdayaan masyarakat dan desa.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-18-2015"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-5-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 5 Tahun 2008 tentang Organisasi dan Tata Kerja Inspektorat, Bappeda dan Lembaga Teknis Daerah Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 18 Tahun 2015 tentang Perubahan Ketiga atas Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2008 tentang tentang Organisasi dan Tata Kerja Inspektorat, Bappeda dan Lembaga Teknis Daerah Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 16</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-48-2012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 48 Tahun 2012</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">48</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-4-2008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2008</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">Inspektorat Daerah merupakan Inspektorat tipe C;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/mulai-berlaku">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-ii"/>
+    <odh:caraMulaiBerlaku xml:lang="id">pada tanggal diundangkan</odh:caraMulaiBerlaku>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-02-22</odh:tanggal>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">Sekretariat Daerah merupakan Sekretariat Daerah tipe B;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Kependudukan dan Pencatatan Sipil tipe B menyelenggarakan urusan pemerintahan bidang kependudukan dan pencatatan sipil.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-9-2014">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 9 Tahun 2014</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Badan Penanggulangan Bencana Daerah melaksanakan Fungsi Penunjang sub urusan bencana.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-h">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">h.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2010"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">h</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 6 Tahun 2010 tentang Pembentukan Organisasi dan Tata Kerja Badan Penanggulangan Bencana Daerah Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">dihapus</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2022</rdfs:label>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/pp-18-2016"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/pp-72-2019"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-14-2007"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-23-2014"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-9-2015"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penempatan/lembaran-daerah"/>
+    <odh:idSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PERDAKAB-BUTONUTARA_6_Tahun_2022</odh:idSumber>
+    <odh:judul xml:lang="id">PERATURAN DAERAH KABUPATEN BUTON UTARA NOMOR 6 TAHUN 2022 TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA</odh:judul>
+    <odh:ketentuanPerubahan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/mulai-berlaku"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/penetapan"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/pengundangan"/>
+    <odh:mengubah rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:nomorRegister rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NOREG PERATURAN DAERAH KABUPATEN BUTON UTARA PROVINSI SULAWESI TENGGARA TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA : (6/34/2022)</odh:nomorRegister>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</odh:tahun>
+    <odh:tentang xml:lang="id">PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA</odh:tentang>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-50-2012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 50 Tahun 2012</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">50</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-21">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">21.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21</odh:nomor>
+    <odh:teks xml:lang="id">Satuan Polisi Pamong Praja tipe A menyelenggarakan urusan pemerintahan bidang satuan polisi pamong praja dan urusan pemerintahan bidang pemadam kebakaran;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-4-2008"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-4-2010"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 4 Tahun 2008 tentang Organisasi dan Tata Kerja Dinas Daerah Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 4 Tahun 2010 tentang Perubahan atas Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2008 tentang Organisasi dan Tata Kerja Dinas Daerah Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-18/ayat-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">ayat (6)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-18"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pemuda dan Olahraga tipe B menyelenggarakan urusan pemerintahan bidang kepemudaan dan olahraga.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah ini mulai berlaku pada tanggal diundangkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">Sekretariat DPRD merupakan Sekretariat DPRD tipe C;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-18">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 18</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">7.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Koperasi, Usaha Kecil Menengah dan Tenaga Kerja tipe B menyelenggarakan urusan pemerintahan bidang koperasi, usaha kecil dan menengah dan urusan pemerintahan bidang tenaga kerja.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/frasa-pembuka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">DENGAN RAHMAT TUHAN YANG MAHA ESA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-18/ayat-6"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-19">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">19.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Sosial tipe C menyelenggarakan urusan pemerintahan bidang sosial.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Komunikasi, Informatika dan Persandian tipe B menyelenggarakan urusan pemerintahan bidang komunikasi dan informatika dan urusan pemerintahan bidang persandian.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-3/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">bahwa untuk melaksanakan ketentuan Pasal 3 ayat (2) Peraturan Menteri Dalam Negeri Nomor 11 Tahun 2019 tentang Perangkat Daerah yang Melaksanakan Urusan Pemerintahan dibidang Kesatuan Bangsa dan Politik, perlu adanya penyesuaian kembali terhadap pembentukan dan susunan Badan Kesatuan Bangsa dan Politik;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-22">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">22.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Transmigrasi tipe A menyelenggarakan urusan pemerintahan bidang transmigrasi.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Menteri Dalam Negeri Nomor 80 Tahun 2015 tentang Pembentukan Produk Hukum Daerah (Berita Negara Republik Indonesia Tahun 2015 Nomor 2036) sebagaimana telah diubah dengan Peraturan Menteri Dalam Negeri Nomor 120 Tahun 2018 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 80 Tahun 2015 tentang Pembentukan Produk Hukum Daerah (Berita Negara Republik Indonesia Tahun 2018 Nomor 157);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 12</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-16">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">16.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pengendalian Penduduk dan Keluarga Berencana tipe C menyelenggarakan urusan pemerintahan bidang pengendalian penduduk dan keluarga berencana.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/memutuskan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan"/>
+    <rdfs:label xml:lang="id">MEMUTUSKAN:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:teks xml:lang="id">MEMUTUSKAN:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-j">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">j.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-57-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">j</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 57 Tahun 2012 tentang Pembentukan Organisasi dan Tata Kerja Badan Pengelolaan Keuangan dan Aset Daerah Kabupaten Buton Utara; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">9.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pariwisata dan Kebudayaan tipe A menyelenggarakan urusan pemerintahan bidang pariwisata dan urusan pemerintahan bidang kebudayaan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/penetapan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan"/>
+    <rdfs:label xml:lang="id">Ditetapkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BUPATI BUTON UTARA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MUH. RIDWAN ZAKARIAH</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-02-22</odh:tanggal>
+    <odh:teks xml:lang="id">Ditetapkan di Buranga
+pada tanggal 22-2-2022
+BUPATI BUTON UTARA,
+MUH. RIDWAN ZAKARIAH</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buranga</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VI KETENTUAN LAIN-LAIN</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">KETENTUAN LAIN-LAIN</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VI</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-4-2010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 4 Tahun 2010</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-14-2007">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 14 Tahun 2007</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2007</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Semua ketentuan yang mengatur tentang Perangkat Daerah wajib mendasarkan dan menyesuaikan pengaturannya dengan Peraturan Daerah ini</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-50-2012"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 6 Tahun 2008 tentang Organisasi dan Tata Kerja Satuan Polisi Pamong Praja Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 50 Tahun 2012 tentang Perubahan atas Peraturan Daerah Nomor 6 Tahun 2008 tentang Organisasi dan Tata Kerja Satuan Polisi Pamong Praja Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Badan Keuangan Daerah tipe B melaksanakan Fungsi Penunjang keuangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-5-2010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2010</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-23-2014">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 23 Tahun 2014</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-g">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">g.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-5-2010"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">g</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 5 Tahun 2010 tentang Pembentukan Organisasi dan Tata Kerja Badan Pelaksana Penyuluhan Pertanian, Perikanan, Peternakan, Perkebunan dan Kehutanan Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-a"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-b"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-c"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Daerah tentang Perubahan atas Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-20">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">20.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Perhubungan Tipe C menyelenggarakan urusan pemerintahan bidang Perhubungan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1/bab-vi/pasal-12"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">dihapus</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum"/>
+    <rdfs:label xml:lang="id">Mengingat:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VIII KETENTUAN PENUTUP</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">KETENTUAN PENUTUP</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VIII</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bahwa dalam rangka melaksanakan fungsi pemerintahan yang baik, perlu dibentuk kelembagaan yang representatif, efektif dan selaras dengan visi dan misi Pemerintah di Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-k">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">k.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-9-2014"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">k</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 9 Tahun 2014 tentang Pembentukan Organisasi dan Tata Kerja KPHL Peropa'ea Gantara Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-14">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">14.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pemberdayaan Perempuan dan Perlindungan Anak tipe C menyelenggarakan urusan pemerintahan bidang pemberdayaan perempuan dan perlindungan anak.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">8.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pendidikan tipe C menyelenggarakan urusan pemerintahan bidang pendidikan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/persetujuan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Persetujuan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:teks xml:lang="id">Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT DAERAH KABUPATEN BUTON UTARA
+dan
+BUPATI BUTON UTARA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-3-2008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2008</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-56-2012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 56 Tahun 2012</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">56</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-18">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">18.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Perumahan dan Kawasan Pemukiman tipe C menyelenggarakan urusan pemerintahan bidang perumahan dan kawasan pemukiman.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Badan Kepegawaian dan Pengembangan Sumber Daya Manusia tipe C melaksanakan fungsi penunjang kepegawaian, pendidikan dan pelatihan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Perikanan tipe B menyelenggarakan urusan pemerintahan bidang perikanan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-5-2008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 5 Tahun 2008</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-24">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">24.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pertanahan tipe C menyelenggarakan urusan pemerintahan bidang pertanahan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/pp-18-2016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPemerintah"/>
+    <rdfs:label xml:lang="id">Peraturan Pemerintah Nomor 18 Tahun 2016</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Badan Kesatuan Bangsa dan Politik tipe A melaksanakan Fungsi Penunjang kesatuan bangsa dan politik.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:teks xml:lang="id">Beberapa ketentuan dalam Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara (Lembaran Daerah Kabupaten Buton Utara Tahun 2016 Nomor 6), diubah sehingga berbunyi sebagai berikut :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pada saat Peraturan Daerah ini mulai berlaku:</odh:teks>
+    <odh:teksPenutup xml:lang="id">dicabut dan dinyatakan tidak berlaku.</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">11.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Ketahanan Pangan tipe B menyelenggarakan urusan pemerintahan bidang pangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Badan Perencanaan Pembangunan Daerah tipe A melaksanakan Fungsi Penunjang Perencanaan dan Fungsi Penunjang penelitian dan pengembangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/batang-tubuh">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">15.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu tipe B menyelenggarakan urusan pemerintahan bidang penanaman modal dan pelayanan terpadu satu pintu.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-18-2015">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 18 Tahun 2015</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2015</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Kesehatan tipe B menyelenggarakan urusan pemerintahan bidang kesehatan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-17">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">17.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pertanian Tipe C menyelenggarakan urusan pemerintahan bidang pertanian.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-23">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">23.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Perpustakaan dan Kearsipan tipe C menyelenggarakan urusan pemerintahan bidang perpustakaan dan urusan pemerintahan bidang kearsipan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-57-2012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 57 Tahun 2012</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">57</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans/butir-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">bahwa Peraturan Daerah Nomor 6 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah Kabupaten Buton Utara, sebagian tidak sesuai lagi dengan kondisi dan perkembangan yang ada sehingga perlu diubah;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/peristiwa/pengundangan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan"/>
+    <rdfs:label xml:lang="id">Diundangkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SEKRETARIS DAERAH KABUPATEN BUTON UTARA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MUH. HARDHY MUSLIM</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-02-22</odh:tanggal>
+    <odh:teks xml:lang="id">Diundangkan di Buranga
+Pada tanggal 22-2-2022
+SEKRETARIS DAERAH
+KABUPATEN BUTON UTARA,
+MUH. HARDHY MUSLIM</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buranga</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">i.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-48-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">i</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 48 Tahun 2012 tentang Pembentukan Organisasi dan Tata Kerja Kantor Perpustakaan, Arsip dan Dokumentasi Daerah Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/menetapkan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan"/>
+    <rdfs:label xml:lang="id">Menetapkan:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016"/>
+    <odh:teks xml:lang="id">PERATURAN DAERAH TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 6 TAHUN 2016 PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KABUPATEN BUTON UTARA.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2008</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">Badan Daerah terdiri dari:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">10.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Lingkungan Hidup tipe C menyelenggarakan urusan pemerintahan bidang lingkungan hidup.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB II PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-14-2007"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 14 Tahun 2007 tentang Pembentukan Kabupaten Buton Utara di Provinsi Sulawesi Tenggara (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 4690);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 2</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dengan Peraturan Daerah ini dibentuk Perangkat Daerah dengan susunan sebagai berikut :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-7-2008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 7 Tahun 2008</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-9-2015">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 9 Tahun 2015</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2015</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-16/ayat-1"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-16/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 16 ayat (1) dan ayat (2) diubah sehingga berbunyi sebagai berikut :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum/butir-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-23-2014"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-9-2015"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah kedua kalinya dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-f">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">f.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-3-2009"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">f</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 3 Tahun 2009 tentang Organisasi dan Tata Kerja Badan Ketahanan Pangan Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-3/kutipan-u1/bab-viii/pasal-16/ayat-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-3-2008"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-56-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Daerah Nomor 3 Tahun 2008 tentang Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat DPRD Kabupaten Buton Utara, sebagaimana telah diubah dengan Peraturan Daerah Nomor 56 Tahun 2012 tentang Perubahan Kedua atas Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2008 tentang Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat DPRD Kabupaten Buton Utara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup/rumusan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:teks xml:lang="id">Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Daerah ini dengan penempatannya dalam Lembaran Daerah Kabupaten Buton Utara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2016/pasal-12"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 12 dihapus sehingga berbunyi sebagai berikut :</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/penempatan/lembaran-daerah">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranDaerah"/>
+    <rdfs:label xml:lang="id">LEMBARAN DAERAH KABUPATEN BUTON UTARA TAHUN 2022 NOMOR 6</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomorPenempatan>
+    <odh:tahunPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</odh:tahunPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Perindustrian dan Perdagangan tipe A menyelenggarakan urusan pemerintahan bidang perindustrian dan urusan pemerintahan bidang perdagangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 6 Tahun 2010</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-3-2009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten Buton Utara Nomor 3 Tahun 2009</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/pp-72-2019">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPemerintah"/>
+    <rdfs:label xml:lang="id">Peraturan Pemerintah Nomor 72 Tahun 2019</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">72</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d/rincian-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">12.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pasal-i/rincian-1/kutipan-u1/bab-ii/pasal-2/rincian-d"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:teks xml:lang="id">Dinas Pekerjaan Umum dan Penataan Ruang tipe C menyelenggarakan urusan pemerintahan bidang pekerjaan umum dan penataan ruang.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar"/>
+    <rdfs:label xml:lang="id">Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1945</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan/konsiderans">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans"/>
+    <rdfs:label xml:lang="id">Menimbang:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perdakab-butonutara-6-2022"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+</rdf:RDF>

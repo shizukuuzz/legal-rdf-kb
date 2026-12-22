@@ -1,0 +1,44 @@
+Bukti validasi W3C RDF Validator untuk: uu-13-2006
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\uu-13-2006.ttl
+Triple Turtle      : 2485  | triple RDF/XML dibaca ulang rdflib: 2485
+Jumlah kiriman     : 3 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:32:23
+  HTTP                   : 200 (percobaan ke-1, 1.9 detik)
+  ukuran RDF/XML         : 104.7 KB
+  triple dikirim (rdflib): 999
+  triple menurut W3C     : 999
+  dokumen dikembalikan W3C dibaca ulang: 999 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : f1c92aaa749358cdfb4c789c96232f0d7008f8f184c65865acd8b397689546b3
+
+Bagian 2:
+  waktu respons disimpan : 2026-12-14 06:32:30
+  HTTP                   : 200 (percobaan ke-1, 1.8 detik)
+  ukuran RDF/XML         : 107.3 KB
+  triple dikirim (rdflib): 1000
+  triple menurut W3C     : 1000
+  dokumen dikembalikan W3C dibaca ulang: 1000 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : ffd40ab4bad0fe5646af630ef1fd249eb729e5726afba192a2bdedcd10dfa651
+
+Bagian 3:
+  waktu respons disimpan : 2026-12-14 06:32:36
+  HTTP                   : 200 (percobaan ke-1, 1.5 detik)
+  ukuran RDF/XML         : 55.3 KB
+  triple dikirim (rdflib): 486
+  triple menurut W3C     : 486
+  dokumen dikembalikan W3C dibaca ulang: 486 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 16f8fa555d5591d69d74b28b16aa1bc8d90f602a0f72019918d8d7040927992e
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 2485 triple; Turtle asal: 2485 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

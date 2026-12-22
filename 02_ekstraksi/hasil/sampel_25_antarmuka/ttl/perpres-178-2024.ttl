@@ -1,0 +1,1781 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi yang selanjutnya disebut Kementerian adalah kementerian yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "koordinasi kegiatan Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan penyusunan rencana, program, dan anggaran Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pembinaan dan pemberian dukungan administrasi yang meliputi ketatausahaan, sumber daya manusia, keuangan, kerumahtanggaan, kerja sama, hubungan masyarakat, arsip, dan dokumentasi;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pembinaan dan penataan organisasi dan tata laksana;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "koordinasi dan penyusunan peraturan perundang-undangan serta pelaksanaan advokasi hukum;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "koordinasi dan penyelenggaraan pengelolaan barang milik/kekayaan negara dan pengelolaan pengadaan barang/jasa;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "pengelolaan data dan informasi; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-11/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-11/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan dipimpin oleh Deputi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, dan sistem pengawasan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, sistem pengawasan, pengawasan penerapan sistem integritas, pengawasan penerapan kebijakan aparatur sipil negara, dan pengawasan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang reformasi birokrasi, akuntabilitas aparatur, sistem pengawasan, pengawasan penerapan sistem integritas, pengawasan penerapan kebijakan aparatur sipil negara, dan pengawasan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengelolaan reformasi birokrasi nasional;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-14/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-14> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Kelembagaan dan Tata Laksana berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-14/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-14> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Kelembagaan dan Tata Laksana dipimpin oleh Deputi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Deputi Bidang Kelembagaan dan Tata Laksana; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-17/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-17> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Sumber Daya Manusia Aparatur berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-17/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-17> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Sumber Daya Manusia Aparatur dipimpin oleh Deputi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan kebijakan di bidang sumber daya manusia aparatur, manajemen aparatur sipil negara, dan pengawasan penerapan sistem merit;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang sumber daya manusia aparatur dan manajemen aparatur sipil negara;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang sumber daya manusia aparatur dan manajemen aparatur sipil negara, kebijakan pengawasan penerapan sistem merit, serta pelaksanaan kebijakan aparatur sipil negara;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Deputi Bidang Sumber Daya Manusia Aparatur; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-2/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Kementerian berada di bawah dan bertanggung jawab kepada Presiden."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-2/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kementerian dipimpin oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-20/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-20> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Pelayanan Publik berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-20/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-20> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Pelayanan Publik dipimpin oleh Deputi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan kebijakan di bidang pelayanan publik;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pelayanan publik;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang pelayanan publik;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "penyusunan pemeringkatan kinerja penyelenggaraan pelayanan publik dan pemberian penghargaan kepada penyelenggara pelayanan publik sesuai dengan ketentuan peraturan perundang-undangan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "koordinasi pengelolaan pengaduan secara nasional;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Deputi Bidang Pelayanan Publik; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-23/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-23> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Deputi Bidang Transformasi Digital Pemerintah berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-23/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-23> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Deputi Bidang Transformasi Digital Pemerintah dipimpin oleh Deputi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan kebijakan di bidang transformasi digital pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang transformasi digital pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang transformasi digital pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Deputi Bidang Transformasi Digital Pemerintah; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-26> a odh:Pasal ;
+    rdfs:label "Pasal 26"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedelapan> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "26"^^xsd:string ;
+    odh:teks "Staf ahli berada di bawah dan bertanggung jawab kepada Menteri dan secara administratif dikoordinasikan oleh Sekretaris Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Politik dan Hukum mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang politik dan hukum."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Pemerintahan dan Otonomi Daerah mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang pemerintahan dan otonomi daerah."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Administrasi Negara mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang administrasi negara dan kebijakan publik."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Budaya Kerja mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang budaya kerja dan revolusi mental."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Di lingkungan Kementerian dibentuk Inspektorat sebagai unsur pengawas."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Inspektorat berada di bawah dan bertanggung jawab kepada Menteri melalui Sekretaris Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Inspektorat dipimpin oleh Inspektur."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam memimpin Kementerian, Menteri dapat dibantu oleh wakil menteri sesuai dengan penunjukan Presiden."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Wakil menteri diangkat dan diberhentikan oleh Presiden."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Wakil menteri berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-5/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "membantu Menteri dalam perumusan dan/atau pelaksanaan kebijakan Kementerian; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-5/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membantu Menteri dalam mengoordinasikan pencapaian kebijakan strategis lintas unit organisasi jabatan pimpinan tinggi madya atau jabatan struktural eselon I di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "penyusunan kebijakan teknis pengawasan intern;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pelaksanaan pengawasan intern terhadap kinerja dan keuangan melalui audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pelaksanaan pengawasan untuk tujuan tertentu atas penugasan Menteri;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "penyusunan laporan hasil pengawasan Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pelaksanaan administrasi Inspektorat; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-31> a odh:Pasal ;
+    rdfs:label "Pasal 31"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesepuluh> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "31"^^xsd:string ;
+    odh:teks "Jabatan fungsional dan jabatan pelaksana dapat ditetapkan di lingkungan Kementerian sesuai dengan kebutuhan, yang pelaksanaannya sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-32> a odh:Pasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "32"^^xsd:string ;
+    odh:teks "Menteri dalam melaksanakan tugas dan fungsinya menerapkan sistem akuntabilitas kinerja pemerintah, manajemen risiko pembangunan nasional, dan transformasi digital nasional."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-2> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis dan pembinaan, penyelenggaraan, dan pengendalian atas pelaksanaan kebijakan teknis pengembangan kapasitas dan pembelajaran aparatur sipil negara; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-2> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, pengendalian atas pelaksanaan kebijakan teknis manajemen aparatur sipil negara, dan pelaksanaan pengawasan penerapan sistem merit."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Proses bisnis antar unit organisasi di Kementerian sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-35> a odh:Pasal ;
+    rdfs:label "Pasal 35"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "35"^^xsd:string ;
+    odh:teks "Menteri menyampaikan laporan kepada Presiden mengenai hasil pelaksanaan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi secara berkala atau sewaktu-waktu sesuai kebutuhan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-36> a odh:Pasal ;
+    rdfs:label "Pasal 36"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "36"^^xsd:string ;
+    odh:teks "Kementerian menyusun analisis jabatan, peta jabatan, analisis beban kerja, dan uraian tugas terhadap seluruh jabatan di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi sebagaimana dimaksud pada ayat (1) dilakukan dengan interoperabilitas data dan informasi."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-38> a odh:Pasal ;
+    rdfs:label "Pasal 38"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "38"^^xsd:string ;
+    odh:teks "Semua unsur di lingkungan Kementerian menerapkan sistem pengendalian intern pemerintah sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39> ;
+    odh:halamanSumber 13 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pengarahan dan petunjuk sebagaimana dimaksud pada ayat (1) diikuti dan dipatuhi oleh bawahan secara bertanggung jawab serta dilaporkan secara berkala sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Menteri dan wakil menteri merupakan satu kesatuan unsur pemimpin dalam Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-40> a odh:Pasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "40"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas, setiap pimpinan unit organisasi melakukan pembinaan dan pengawasan terhadap unit organisasi di bawahnya."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-41> a odh:Pasal ;
+    rdfs:label "Pasal 41"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-v> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "41"^^xsd:string ;
+    odh:teks "Pembinaan dan pengelolaan sumber daya manusia, keuangan, perlengkapan, kearsipan, dokumentasi, dan persandian diselenggarakan oleh Kementerian dengan menerapkan sistem pemerintahan berbasis elektronik dalam rangka mendukung transformasi digital."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-42> a odh:Pasal ;
+    rdfs:label "Pasal 42"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-v> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "42"^^xsd:string ;
+    odh:teks "Pendanaan dalam pelaksanaan tugas dan fungsi Kementerian bersumber dari Anggaran Pendapatan dan Belanja Negara."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Peraturan Presiden atas usul menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara untuk jabatan pimpinan tinggi madya atau jabatan struktural eselon I."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Peraturan Menteri setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara, untuk jabatan pimpinan tinggi pratama atau jabatan struktural eselon II ke bawah."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Penataan organisasi sebagaimana dimaksud pada ayat (1) dilakukan dengan mengacu pada sistem akuntabilitas kinerja pemerintah sesuai dengan ketentuan peraturan perundangan-undangan, dan proses bisnis antarunit organisasi di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44> ;
+    odh:halamanSumber 14 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Besaran organisasi sebagaimana dimaksud pada ayat (1) juga mempertimbangkan mandat konstitusi, visi dan misi Presiden, tantangan utama bangsa, keterkaitan dengan agenda prioritas nasional, asas desentralisasi, dan peran pemerintah."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-45> a odh:Pasal ;
+    rdfs:label "Pasal 45"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-vii> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "45"^^xsd:string ;
+    odh:teks "Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian, tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-46> a odh:Pasal ;
+    rdfs:label "Pasal 46"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:merujukPeraturan data:perpres-47-2021,
+        data:perpres-91-2024 ;
+    odh:nomor "46"^^xsd:string ;
+    odh:teks "Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 126) sebagaimana telah diubah dengan Peraturan Presiden Nomor 91 Tahun 2024 tentang Perubahan atas Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 182), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "perumusan dan penetapan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur dan pengawasan, kelembagaan dan tata laksana, sumber daya manusia aparatur, pelayanan publik, dan transformasi digital pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur dan pengawasan, kelembagaan dan tata laksana, sumber daya manusia aparatur, pelayanan publik, dan transformasi digital pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "koordinasi pelaksanaan supervisi dan pengawasan penyelenggaraan administrasi pemerintahan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unsur organisasi di lingkungan Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawab Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pengawasan atas pelaksanaan tugas di lingkungan Kementerian; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "pelaksanaan fungsi lain yang diberikan oleh Presiden."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Sekretariat Kementerian;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Deputi Bidang Kelembagaan dan Tata Laksana;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Deputi Bidang Sumber Daya Manusia Aparatur;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "Deputi Bidang Pelayanan Publik;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "Deputi Bidang Transformasi Digital Pemerintah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Politik dan Hukum;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Pemerintahan dan Otonomi Daerah;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Administrasi Negara; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "Staf Ahli Bidang Budaya Kerja."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Sekretariat Kementerian berada di bawah dan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Sekretariat Kementerian dipimpin oleh Sekretaris Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-17>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-39-2008,
+        data:uu-61-2024 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 6994);"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:perpres-140-2024 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 250);"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/konsiderans/butir-u1> a odh:ButirKonsiderans ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-39-2008/pasal-11> ;
+    odh:merujukPeraturan data:uu-39-2008,
+        data:uu-61-2024 ;
+    odh:teks "bahwa untuk melaksanakan ketentuan Pasal 11 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, perlu menetapkan Peraturan Presiden tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PERATURAN PRESIDEN TENTANG KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/penutup/autentikasi> a odh:Autentikasi ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/penutup> ;
+    odh:halamanSumber 16 ;
+    odh:teks """Salinan sesuai dengan aslinya
+KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA
+Deputi Bidang Perundang-undangan dan Administrasi Hukum,
+Lydia Silvanna Djaman"""@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/penutup> ;
+    odh:halamanSumber 16 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesatu> a odh:Bagian ;
+    rdfs:label "Bagian Kesatu Susunan Organisasi"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "Susunan Organisasi"@id ;
+    odh:nomor "Kesatu"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesepuluh> a odh:Bagian ;
+    rdfs:label "Bagian Kesepuluh Jabatan Fungsional dan Jabatan Pelaksana"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "Jabatan Fungsional dan Jabatan Pelaksana"@id ;
+    odh:nomor "Kesepuluh"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII KETENTUAN PERALIHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 15 ;
+    odh:judulUnit "KETENTUAN PERALIHAN"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, dan pengawasan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-15> a odh:Pasal ;
+    rdfs:label "Pasal 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keempat> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Deputi Bidang Kelembagaan dan Tata Laksana mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang kelembagaan dan ketatalaksanaan pemerintahan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-18> a odh:Pasal ;
+    rdfs:label "Pasal 18"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kelima> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "18"^^xsd:string ;
+    odh:teks "Deputi Bidang Sumber Daya Manusia Aparatur mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang sumber daya manusia aparatur."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-21> a odh:Pasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keenam> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Deputi Bidang Pelayanan Publik mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pelayanan publik."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-24> a odh:Pasal ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketujuh> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "24"^^xsd:string ;
+    odh:teks "Deputi Bidang Transformasi Digital Pemerintah mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang transformasi digital pemerintah."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-29> a odh:Pasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesembilan> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "29"^^xsd:string ;
+    odh:teks "Inspektorat mempunyai tugas melaksanakan pengawasan intern di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Wakil menteri mempunyai tugas membantu Menteri dalam memimpin pelaksanaan tugas Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "koordinasi rencana kerja terkait dengan penyelenggaraan manajemen aparatur sipil negara; dan"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "sinkronisasi dan pengendalian terhadap pelaksanaan tugas dan fungsi di bidang manajemen aparatur sipil negara."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam mendukung optimalisasi pelaksanaan tugas dan fungsi secara terpadu antar unit organisasi di lingkungan Kementerian perlu didasarkan pada proses bisnis yang menggambarkan tata hubungan kerja yang efektif dan efisien dengan menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi antar unit organisasi di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setiap unsur di lingkungan Kementerian dalam melaksanakan tugas dan fungsi, menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi baik dalam lingkungan Kementerian sendiri, maupun dalam hubungan antarinstansi pemerintah, dan dengan lembaga lain yang terkait."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setiap pimpinan unit organisasi bertanggung jawab memimpin dan mengoordinasikan bawahan dan memberikan pengarahan serta petunjuk bagi pelaksanaan tugas sesuai dengan uraian tugas yang telah ditetapkan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Besaran organisasi Kementerian ditentukan berdasarkan karakteristik tugas dan fungsi serta beban kerja."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-47> a odh:Pasal ;
+    rdfs:label "Pasal 47"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:merujukPeraturan data:perpres-47-2021,
+        data:perpres-91-2024 ;
+    odh:nomor "47"^^xsd:string ;
+    odh:teks "Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 126) sebagaimana telah diubah dengan Peraturan Presiden Nomor 91 Tahun 2024 tentang Perubahan atas Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 182), dicabut dan dinyatakan tidak berlaku."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-48> a odh:Pasal ;
+    rdfs:label "Pasal 48"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-viii> ;
+    odh:halamanSumber 15 ;
+    odh:nomor "48"^^xsd:string ;
+    odh:teks "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Kementerian mempunyai tugas menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara untuk membantu Presiden dalam menyelenggarakan pemerintahan negara."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Sekretariat Kementerian mempunyai tugas menyelenggarakan koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unsur organisasi di lingkungan Kementerian."@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 374"@id ;
+    odh:nomorPenempatan "374"^^xsd:string ;
+    odh:tahunPenempatan 2024 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-48> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2024-11-05"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-178-2024/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "PRABOWO SUBIANTO"^^xsd:string ;
+    odh:tanggal "2024-11-05"^^xsd:date ;
+    odh:teks """Ditetapkan di Jakarta
+pada tanggal 5 November 2024
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+PRABOWO SUBIANTO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perpres-178-2024/penutup> ;
+    odh:jabatanPejabat "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "PRASETYO HADI"^^xsd:string ;
+    odh:tanggal "2024-11-05"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 5 November 2024
+MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA,
+ttd.
+PRASETYO HADI"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-17> a odh:UnitRujukan ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "17"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-4> a odh:UnitRujukan ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-4> ;
+    odh:nomor "1"^^xsd:string .
+
+data:perpres-140-2024 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 140 Tahun 2024"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "140"^^xsd:string ;
+    odh:tahun 2024 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedelapan> a odh:Bagian ;
+    rdfs:label "Bagian Kedelapan Staf Ahli"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Staf Ahli"@id ;
+    odh:nomor "Kedelapan"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-v> a odh:Bab ;
+    rdfs:label "BAB V PENGELOLAAN SUMBER DAYA ADMINISTRASI DAN PENDANAAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 13 ;
+    odh:judulUnit "PENGELOLAAN SUMBER DAYA ADMINISTRASI DAN PENDANAAN"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI PENATAAN ORGANISASI"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 14 ;
+    odh:judulUnit "PENATAAN ORGANISASI"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-i> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Peraturan Presiden ini yang dimaksud dengan:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keempat> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-17> a odh:Pasal ;
+    rdfs:label "Pasal 17"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kelima> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "17"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-20> a odh:Pasal ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keenam> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "20"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-23> a odh:Pasal ;
+    rdfs:label "Pasal 23"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketujuh> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "23"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3/ayat-4> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ruang lingkup bidang tugas wakil menteri sebagaimana dimaksud pada ayat (4), meliputi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33> a odh:Pasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "33"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam penyelenggaraan manajemen aparatur sipil negara, Kementerian melaksanakan:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1/rincian-a>,
+        <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-33/ayat-1/rincian-b> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Koordinasi sebagaimana dimaksud pada ayat (1) huruf a dan sinkronisasi dan pengendalian sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan terhadap:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-34> a odh:Pasal ;
+    rdfs:label "Pasal 34"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "34"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-37> a odh:Pasal ;
+    rdfs:label "Pasal 37"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "37"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-39> a odh:Pasal ;
+    rdfs:label "Pasal 39"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> ;
+    odh:halamanSumber 13 ;
+    odh:nomor "39"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43> a odh:Pasal ;
+    rdfs:label "Pasal 43"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-vi> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "43"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-44> a odh:Pasal ;
+    rdfs:label "Pasal 44"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-vi> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "44"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+data:perpres-91-2024 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 91 Tahun 2024"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "91"^^xsd:string ;
+    odh:tahun 2024 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedua> a odh:Bagian ;
+    rdfs:label "Bagian Kedua Sekretariat Kementerian"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "Sekretariat Kementerian"@id ;
+    odh:nomor "Kedua"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keempat> a odh:Bagian ;
+    rdfs:label "Bagian Keempat Deputi Bidang Kelembagaan dan Tata Laksana"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "Deputi Bidang Kelembagaan dan Tata Laksana"@id ;
+    odh:nomor "Keempat"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keenam> a odh:Bagian ;
+    rdfs:label "Bagian Keenam Deputi Bidang Pelayanan Publik"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 8 ;
+    odh:judulUnit "Deputi Bidang Pelayanan Publik"@id ;
+    odh:nomor "Keenam"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kelima> a odh:Bagian ;
+    rdfs:label "Bagian Kelima Deputi Bidang Sumber Daya Manusia Aparatur"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "Deputi Bidang Sumber Daya Manusia Aparatur"@id ;
+    odh:nomor "Kelima"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesembilan> a odh:Bagian ;
+    rdfs:label "Bagian Kesembilan Inspektorat"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 10 ;
+    odh:judulUnit "Inspektorat"@id ;
+    odh:nomor "Kesembilan"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketiga> a odh:Bagian ;
+    rdfs:label "Bagian Ketiga Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan"@id ;
+    odh:nomor "Ketiga"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketujuh> a odh:Bagian ;
+    rdfs:label "Bagian Ketujuh Deputi Bidang Transformasi Digital Pemerintah"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> ;
+    odh:halamanSumber 9 ;
+    odh:judulUnit "Deputi Bidang Transformasi Digital Pemerintah"@id ;
+    odh:nomor "Ketujuh"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII KETENTUAN PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 15 ;
+    odh:judulUnit "KETENTUAN PENUTUP"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-28> a odh:Pasal ;
+    rdfs:label "Pasal 28"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesembilan> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "28"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-43> ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penataan organisasi Kementerian ditetapkan dengan:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+data:perpres-47-2021 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 47 Tahun 2021"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "47"^^xsd:string ;
+    odh:tahun 2021 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-27> a odh:Pasal ;
+    rdfs:label "Pasal 27"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedelapan> ;
+    odh:halamanSumber 10 ;
+    odh:nomor "27"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/penutup> a odh:Penutup ;
+    odh:bagianDari data:perpres-178-2024 ;
+    odh:halamanSumber 16 ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II KEDUDUKAN, TUGAS, DAN FUNGSI"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KEDUDUKAN, TUGAS, DAN FUNGSI"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-16> a odh:Pasal ;
+    rdfs:label "Pasal 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keempat> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-15> ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 15, Deputi Bidang Kelembagaan dan Tata Laksana menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-19> a odh:Pasal ;
+    rdfs:label "Pasal 19"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kelima> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-18> ;
+    odh:nomor "19"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 18, Deputi Bidang Sumber Daya Manusia Aparatur menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-25> a odh:Pasal ;
+    rdfs:label "Pasal 25"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketujuh> ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-24> ;
+    odh:nomor "25"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 24, Deputi Bidang Transformasi Digital Pemerintah menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-ketiga> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-12> ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 12, Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-30> a odh:Pasal ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesembilan> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-29> ;
+    odh:nomor "30"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29, Inspektorat menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:perpres-178-2024 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-22> a odh:Pasal ;
+    rdfs:label "Pasal 22"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-keenam> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-21> ;
+    odh:nomor "22"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 21, Deputi Bidang Pelayanan Publik menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-5> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 5, Kementerian menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:perpres-178-2024 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-9> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 9, Sekretariat Kementerian menyelenggarakan fungsi:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV TATA KERJA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 11 ;
+    odh:judulUnit "TATA KERJA"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III ORGANISASI"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "ORGANISASI"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perpres-178-2024/bab-iii/bagian-kesatu> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Susunan organisasi Kementerian terdiri atas:"@id ;
+    odh:termasukPeraturan data:perpres-178-2024 ;
+    odh:urutan 1 .
+
+data:perpres-178-2024 a odh:PeraturanPresiden ;
+    rdfs:label "Peraturan Presiden Nomor 178 Tahun 2024"@id ;
+    odh:berdasarkan data:perpres-140-2024,
+        data:uu-39-2008,
+        data:uu-61-2024,
+        data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/perpres-178-2024/penempatan/lembaran-negara> ;
+    odh:idSumber "PERPRES_178_Tahun_2024"^^xsd:string ;
+    odh:judul "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 178 TAHUN 2024 TENTANG KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI"@id ;
+    odh:ketentuanPencabutan <http://www.semanticweb.org/odh/data/perpres-178-2024/pasal-47> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/perpres-178-2024/peristiwa/pengundangan> ;
+    odh:mencabut data:perpres-47-2021 ;
+    odh:nomor "178"^^xsd:string ;
+    odh:tahun 2024 ;
+    odh:tentang "KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI"@id .
+

@@ -1,0 +1,1895 @@
+{
+  "id": "PP_135_Tahun_2000",
+  "jenis": "PP",
+  "nomor": "135",
+  "tahun": 2000,
+  "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 135 TAHUN 2000 TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA",
+  "id_judul": "PP_135_Tahun_2000/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/20",
+        "jenis": "frasa_pembuka",
+        "teks": "PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          20,
+          22
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/23",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          23,
+          23
+        ]
+      },
+      {
+        "id": "PP_135_Tahun_2000/sumber/24",
+        "jenis": "menimbang",
+        "teks": "bahwa dalam rangka melaksanakan ketentuan Pasal 24 Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, perlu menetapkan Peraturan Pemerintah tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa;",
+        "rentang_sumber": [
+          24,
+          65
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/66",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          66,
+          66
+        ]
+      },
+      {
+        "id": "PP_135_Tahun_2000/sumber/67",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 5 ayat (1) dan Pasal 20 ayat (2) Undang Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          67,
+          89
+        ]
+      },
+      {
+        "id": "PP_135_Tahun_2000/sumber/90",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 42, Tambahan Lembaran Negara Nomor 3686) sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 129, Tambahan Lembaran Negara Nomor 3987);",
+        "rentang_sumber": [
+          90,
+          136
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/137",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          137,
+          137
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/138",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN PEMERINTAH TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA.",
+        "rentang_sumber": [
+          138,
+          151
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/2933",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd. ABDURRAHMAN WAHID",
+        "rentang_sumber": [
+          2933,
+          2938
+        ]
+      },
+      {
+        "id": "PP_135_Tahun_2000/sumber/2944",
+        "jenis": "pejabat",
+        "teks": "SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. DJOHAN EFFENDI",
+        "rentang_sumber": [
+          2944,
+          2950
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PP_135_Tahun_2000/sumber/152",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        152,
+        155
+      ],
+      "anak": [
+        {
+          "id": "PP_135_Tahun_2000/sumber/156",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            156,
+            164
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/165",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Penanggung Pajak adalah orang pribadi atau badan yang bertanggung jawab atas pembayaran pajak, termasuk wakil yang menjalankan hak dan memenuhi kewajiban Wajib Pajak menurut ketentuan peraturan perundang-undangan perpajakan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                165,
+                193
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/194",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Pejabat adalah pejabat yang berwenang mengangkat dan memberhentikan Jurusita Pajak, menerbitkan Surat Perintah Penagihan Seketika dan Sekaligus, Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Surat Pencabutan Sita, Pengumuman Lelang, Surat Penentuan Harga Limit, Pembatalan Lelang, Surat Perintah Penyanderaan dan surat lain yang diperlukan untuk penagihan pajak sehubungan dengan Penanggung Pajak tidak melunasi sebagian atau seluruh utang pajak menurut undang-undang dan peraturan daerah.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                194,
+                255
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/256",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Jurusita Pajak adalah pelaksana tindakan penagihan pajak yang meliputi penagihan seketika dan sekaligus, pemberitahuan Surat Paksa, penyitaan dan penyanderaan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                256,
+                275
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/276",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Penagihan Pajak adalah serangkaian tindakan agar Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak dengan menegur atau memperingatkan, melaksanakan penagihan seketika dan sekaligus, memberitahukan Surat Paksa, mengusulkan pencegahan, melaksanakan penyitaan, melaksanakan penyanderaan, menjual barang yang telah disita.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                276,
+                314
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/315",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Utang Pajak adalah pajak yang masih harus dibayar termasuk sanksi administrasi berupa bunga, denda atau kenaikan yang tercantum dalam surat ketetapan pajak atau surat sejenisnya berdasarkan ketentuan peraturan perundang-undangan perpajakan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                315,
+                345
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/346",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Biaya Penagihan Pajak adalah biaya pelaksanaan Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Pengumuman Lelang, Pembatalan Lelang, Jasa Penilai dan biaya lainnya sehubungan dengan penagihan pajak.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                346,
+                371
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/372",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Surat Paksa adalah surat perintah membayar utang pajak dan Biaya Penagihan Pajak.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                372,
+                384
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/385",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Surat Perintah Melaksanakan Penyitaan adalah surat perintah yang diterbitkan oleh Pejabat untuk melaksanakan penyitaan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                385,
+                399
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/400",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Objek Sita adalah barang Penanggung Pajak yang dapat dijadikan jaminan utang pajak.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                400,
+                412
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/413",
+              "jenis": "rincian",
+              "label": "10.",
+              "teks": "Barang adalah tiap benda atau hak yang dapat dijadikan objek sita.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                413,
+                424
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/425",
+              "jenis": "rincian",
+              "label": "11.",
+              "teks": "Pemblokiran adalah tindakan pengamanan harta kekayaan milik Penanggung Pajak yang tersimpan pada bank dengan tujuan agar terhadap harta kekayaan dimaksud tidak terdapat perubahan apapun, selain penambahan jumlah atau nilai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                425,
+                454
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/455",
+              "jenis": "rincian",
+              "label": "12.",
+              "teks": "Penyitaan adalah tindakan Jurusita Pajak untuk menguasai barang Penanggung Pajak, guna dijadikan jaminan untuk melunasi Utang pajak menurut peraturan perundang-undangan yang berlaku.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                455,
+                477
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/478",
+              "jenis": "rincian",
+              "label": "13.",
+              "teks": "Hari adalah hari kalender.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                478,
+                482
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/165",
+            "PP_135_Tahun_2000/sumber/194",
+            "PP_135_Tahun_2000/sumber/256",
+            "PP_135_Tahun_2000/sumber/276",
+            "PP_135_Tahun_2000/sumber/315",
+            "PP_135_Tahun_2000/sumber/346",
+            "PP_135_Tahun_2000/sumber/372",
+            "PP_135_Tahun_2000/sumber/385",
+            "PP_135_Tahun_2000/sumber/400",
+            "PP_135_Tahun_2000/sumber/413",
+            "PP_135_Tahun_2000/sumber/425",
+            "PP_135_Tahun_2000/sumber/455",
+            "PP_135_Tahun_2000/sumber/478"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_135_Tahun_2000/sumber/156"
+      ]
+    },
+    {
+      "id": "PP_135_Tahun_2000/sumber/483",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "PELAKSANAAN PENYITAAN",
+      "rentang_sumber": [
+        483,
+        486
+      ],
+      "anak": [
+        {
+          "id": "PP_135_Tahun_2000/sumber/487",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "rentang_sumber": [
+            487,
+            488
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/489",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan oleh Jurusita Pajak berdasarkan Surat Perintah Melaksanakan Penyitaan yang diterbitkan oleh Pejabat.",
+              "rentang_sumber": [
+                489,
+                508
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/509",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penyitaan dilaksanakan apabila utang pajak tidak dilunasi dalam jangka waktu 2 (dua) kali 24 (dua puluh empat) jam terhitung sejak tanggal Surat Paksa diberitahukan kepada Penanggung Pajak.",
+              "rentang_sumber": [
+                509,
+                536
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/489",
+            "PP_135_Tahun_2000/sumber/509"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/537",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "rentang_sumber": [
+            537,
+            538
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/539",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barang milik Penanggung Pajak yang dapat disita adalah barang yang berada di tempat tinggal, tempat usaha, tempat kedudukan, atau di tempat lain termasuk yang penguasaannya berada di tangan pihak lain atau yang dijaminkan sebagai pelunasan utang tertentu yang dapat berupa:",
+              "rentang_sumber": [
+                539,
+                579
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/580",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "barang bergerak termasuk mobil, perhiasan, uang tunai, dan deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu, obligasi, saham, atau surat berharga lainnya, piutang, dan penyertaan modal pada perusahaan lain; dan atau",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    580,
+                    617
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/618",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "barang tidak bergerak termasuk tanah, bangunan, dan kapal dengan isi kotor tertentu.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    618,
+                    630
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/580",
+                "PP_135_Tahun_2000/sumber/618"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/631",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Terhadap Penanggung Pajak Orang Pribadi penyitaan dapat dilaksanakan atas barang milik pribadi yang bersangkutan, isteri, dan anak yang masih dalam tanggungan, kecuali dikehendaki secara tertulis oleh suami atau isteri berdasarkan perjanjian pemisahan harta dan penghasilan.",
+              "rentang_sumber": [
+                631,
+                666
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/667",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Terhadap Penanggung Pajak Badan penyitaan dapat dilaksanakan atas barang milik perusahaan, pengurus, kepala perwakilan, kepala cabang, penanggung jawab, pemilik modal, baik di tempat kedudukan yang bersangkutan, di tempat tinggal mereka maupun di tempat lain.",
+              "rentang_sumber": [
+                667,
+                701
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/702",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Penyitaan dilaksanakan dengan mendahulukan barang bergerak kecuali dalam keadaan tertentu dapat dilaksanakan langsung terhadap barang tidak bergerak.",
+              "rentang_sumber": [
+                702,
+                719
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/720",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Urutan barang bergerak dan atau barang tidak bergerak yang disita ditentukan oleh Jurusita Pajak dengan memperhatikan jumlah utang pajak dan biaya penagihan pajak, kemudahan penjualan atau pencairannya.",
+              "rentang_sumber": [
+                720,
+                747
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/539",
+            "PP_135_Tahun_2000/sumber/631",
+            "PP_135_Tahun_2000/sumber/667",
+            "PP_135_Tahun_2000/sumber/702",
+            "PP_135_Tahun_2000/sumber/720"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/748",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "rentang_sumber": [
+            748,
+            749
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/750",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penyitaan dilaksanakan oleh Jurusita Pajak dengan disaksikan oleh sekurang-kurangnya 2 (dua) orang yang telah dewasa, penduduk Indonesia, dikenal oleh Jurusita Pajak dan dapat dipercaya.",
+              "rentang_sumber": [
+                750,
+                774
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/775",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dalam melaksanakan penyitaan, Jurusita Pajak harus:",
+              "rentang_sumber": [
+                775,
+                781
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/782",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "memperlihatkan kartu tanda pengenal Jurusita Pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    782,
+                    788
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/789",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "memperlihatkan Surat Perintah Melaksanakan Penyitaan; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    789,
+                    795
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/796",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "memberitahukan tentang maksud dan tujuan penyitaan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    796,
+                    802
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/782",
+                "PP_135_Tahun_2000/sumber/789",
+                "PP_135_Tahun_2000/sumber/796"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/803",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Setiap melaksanakan penyitaan Jurusita Pajak harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi.",
+              "rentang_sumber": [
+                803,
+                823
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/824",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Dalam hal Penanggung Pajak menolak untuk menandatangani Berita Acara Pelaksanaan Sita, Jurusita Pajak harus mencantumkan penolakan tersebut dalam Berita Acara Pelaksanaan Sita, dan Berita Acara Pelaksanaan Sita tersebut ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat.",
+              "rentang_sumber": [
+                824,
+                870
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/871",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Penyitaan tetap dapat dilaksanakan walaupun Penanggung Pajak tidak hadir, sepanjang salah seorang saksi sebagaimana dimaksud dalam ayat (1) berasal dari Pemerintah Daerah setempat, sekurang-kurangnya setingkat Sekretaris Kelurahan atau Sekretaris Desa.",
+              "rentang_sumber": [
+                871,
+                901
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/902",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Dalam hal pelaksanaan penyitaan tidak dihadiri oleh Penanggung Pajak, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat.",
+              "rentang_sumber": [
+                902,
+                933
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/934",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Salinan Berita Acara Pelaksanaan Sita dapat ditempelkan pada barang bergerak dan atau barang tidak bergerak yang disita, atau di tempat barang bergerak dan atau barang tidak bergerak yang disita berada, atau di tempat-tempat umum.",
+              "rentang_sumber": [
+                934,
+                968
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/969",
+              "jenis": "ayat",
+              "label": "(8)",
+              "teks": "Salinan Berita Acara Pelaksanaan Sita disampaikan kepada:",
+              "rentang_sumber": [
+                969,
+                976
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/977",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Penanggung Pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    977,
+                    979
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/980",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Kepolisian untuk barang bergerak yang kepemilikannya terdaftar;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    980,
+                    987
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/988",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Badan Pertanahan Nasional, untuk tanah yang kepemilikannya sudah terdaftar;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    988,
+                    997
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/998",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "Pemerintah Daerah dan Pengadilan Negeri setempat, untuk tanah yang kepemilikannya belum terdaftar;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    998,
+                    1010
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1011",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "Direktorat Jenderal Perhubungan Laut, untuk kapal.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1011,
+                    1017
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/977",
+                "PP_135_Tahun_2000/sumber/980",
+                "PP_135_Tahun_2000/sumber/988",
+                "PP_135_Tahun_2000/sumber/998",
+                "PP_135_Tahun_2000/sumber/1011"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/750",
+            "PP_135_Tahun_2000/sumber/775",
+            "PP_135_Tahun_2000/sumber/803",
+            "PP_135_Tahun_2000/sumber/824",
+            "PP_135_Tahun_2000/sumber/871",
+            "PP_135_Tahun_2000/sumber/902",
+            "PP_135_Tahun_2000/sumber/934",
+            "PP_135_Tahun_2000/sumber/969"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/1018",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "rentang_sumber": [
+            1018,
+            1019
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/1020",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penyitaan terhadap perhiasan emas, permata dan sejenisnya dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1020,
+                1030
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1031",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "membuat rincian tentang jenis, jumlah dan harga perhiasan yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1031,
+                    1051
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1052",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membuat Berita Acara Pelaksanaan Sita.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1052,
+                    1057
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1031",
+                "PP_135_Tahun_2000/sumber/1052"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1058",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penyitaan terhadap uang tunai termasuk mata uang asing dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1058,
+                1069
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1070",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "menghitung terlebih dahulu uang tunai yang disita dan membuat rinciannya dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1070,
+                    1090
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1091",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membuat Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1091,
+                    1096
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1097",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "menyimpan uang tunai yang telah disita dalam tempat penyimpanan yang selanjutnya ditempeli dengan segel sita dan kemudian menitipkannya pada Penanggung Pajak atau menitipkannya pada bank.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1097,
+                    1122
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1070",
+                "PP_135_Tahun_2000/sumber/1091",
+                "PP_135_Tahun_2000/sumber/1097"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1123",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Penyitaan terhadap kekayaan Penanggung Pajak yang disimpan di bank berupa deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1123,
+                1150
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1151",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Pejabat mengajukan permintaan pemblokiran kepada bank disertai dengan penyampaian Salinan Surat Paksa dan Surat Perintah Melaksanakan Penyitaan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1151,
+                    1168
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1169",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "bank wajib memblokir seketika setelah menerima permintaan pemblokiran dari Pejabat dan membuat berita acara pemblokiran serta menyampaikan salinannya kepada Pejabat dan Penanggung Pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1169,
+                    1192
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1193",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Jurusita Pajak setelah menerima berita acara pemblokiran dari bank memerintahkan Penanggung Pajak untuk memberi kuasa kepada bank agar memberitahukan saldo kekayaannya yang tersimpan pada bank tersebut kepada Jurusita Pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1193,
+                    1222
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1223",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "dalam hal Penanggung Pajak tidak memberikan kuasa kepada bank sebagaimana dimaksud dalam huruf c, Pejabat meminta Bank Indonesia melalui Menteri Keuangan untuk memerintahkan bank untuk memberitahukan saldo kekayaan Penanggung Pajak yang tersimpan pada bank yang dimaksud;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1223,
+                    1259
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1260",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "setelah saldo kekayaan yang tersimpan pada bank diketahui, Jurusita Pajak melaksanakan penyitaan dan membuat Berita Acara Pelaksanaan Sita, dan menyampaikan salinan Berita Acara Pelaksanaan Sita kepada Penanggung Pajak dan bank yang bersangkutan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1260,
+                    1292
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1293",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "Pejabat mengajukan permintaan pencabutan pemblokiran kepada bank setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1293,
+                    1310
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1311",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap kekayaan Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1311,
+                    1342
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1151",
+                "PP_135_Tahun_2000/sumber/1169",
+                "PP_135_Tahun_2000/sumber/1193",
+                "PP_135_Tahun_2000/sumber/1223",
+                "PP_135_Tahun_2000/sumber/1260",
+                "PP_135_Tahun_2000/sumber/1293",
+                "PP_135_Tahun_2000/sumber/1311"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1343",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang diperdagangkan di bursa efek dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1343,
+                1360
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1361",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Pemblokiran Rekening Efek pada Kustodian dilakukan berdasarkan permintaan tertulis dari Direktur Jenderal Pajak atau Pejabat yang ditunjuknya kepada Ketua Badan Pengawas Pasar Modal dengan menyebutkan nama Pemegang Rekening atau nomor Pemegang Rekening sebagai Penanggung Pajak, sebab dan alasan perlunya pemblokiran tersebut dilakukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1361,
+                    1403
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1404",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Berdasarkan permintaan Direktur Jenderal Pajak atau Pejabat yang ditunjuknya sebagaimana dimaksud pada huruf a, Ketua Badan Pengawas Pasar Modal dapat menyampaikan perintah tertulis kepada Kustodian untuk melakukan pemblokiran terhadap Rekening Efek Penanggung Pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1404,
+                    1437
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1438",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Berdasarkan perintah tertulis dari Ketua Badan Pengawas Pasar Modal sebagaimana dimaksud pada huruf b, Kustodian melakukan pemblokiran;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1438,
+                    1455
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1456",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "Dalam hal permintaan pemblokiran tersebut disertai dengan permintaan keterangan tentang Rekening Efek pada Kustodian, maka permintaan tertulis dari Direktur Jenderal Pajak harus memuat nama Pejabat yang berwenang mendapat keterangan tersebut;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1456,
+                    1486
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1487",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "Kustodian yang melakukan pemblokiran dan memberikan keterangan tentang Rekening Efek Pemegang Rekening membuat Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1487,
+                    1508
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1509",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan tersebut disampaikan kepada Direktur Jenderal Pajak dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Pemegang Rekening sebagai Penanggung Pajak, selambat-lambatnya 2 (dua) hari kerja setelah pemblokiran dan pemberian keterangan tersebut dilakukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1509,
+                    1550
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1551",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "Jurusita Pajak melaksanakan penyitaan atas Efek dan atau dana dalam Rekening Efek pada Kustodian segera setelah menerima Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1551,
+                    1576
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1577",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "Jurusita Pajak yang melakukan penyitaan harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1577,
+                    1597
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1598",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "Dalam hal Penanggung Pajak tidak hadir, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1598,
+                    1614
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1615",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "Berita Acara Pelaksanaan Sita disampaikan kepada Penanggung Pajak, dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Kustodian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1615,
+                    1634
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1635",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak kepada Kustodian, setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1635,
+                    1657
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1658",
+                  "jenis": "rincian",
+                  "label": "l.",
+                  "teks": "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1658,
+                    1690
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1691",
+                  "jenis": "rincian",
+                  "label": "m.",
+                  "teks": "Efek yang diperdagangkan di bursa yang telah disita, dijual di bursa melalui Perantara Pedagang Efek Anggota Bursa atas permintaan Pejabat.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1691,
+                    1711
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1361",
+                "PP_135_Tahun_2000/sumber/1404",
+                "PP_135_Tahun_2000/sumber/1438",
+                "PP_135_Tahun_2000/sumber/1456",
+                "PP_135_Tahun_2000/sumber/1487",
+                "PP_135_Tahun_2000/sumber/1509",
+                "PP_135_Tahun_2000/sumber/1551",
+                "PP_135_Tahun_2000/sumber/1577",
+                "PP_135_Tahun_2000/sumber/1598",
+                "PP_135_Tahun_2000/sumber/1615",
+                "PP_135_Tahun_2000/sumber/1635",
+                "PP_135_Tahun_2000/sumber/1658",
+                "PP_135_Tahun_2000/sumber/1691"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1712",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang tidak diperdagangkan di bursa efek dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1712,
+                1730
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1731",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "melakukan inventarisasi dan membuat rincian tentang jenis, jumlah dan nilai nominal atau perkiraan nilai lainnya dari surat berharga yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1731,
+                    1761
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1762",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membuat Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1762,
+                    1767
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1768",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "membuat Berita Acara Pengalihan Hak Surat Berharga atas nama dari Penanggung Pajak kepada Pejabat.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1768,
+                    1782
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1731",
+                "PP_135_Tahun_2000/sumber/1762",
+                "PP_135_Tahun_2000/sumber/1768"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1783",
+              "jenis": "ayat",
+              "label": "(6)",
+              "teks": "Penyitaan terhadap piutang dilaksanakan sebagai berikut:",
+              "rentang_sumber": [
+                1783,
+                1789
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1790",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "melakukan inventarisasi dan membuat rincian tentang jenis dan jumlah piutang yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1790,
+                    1812
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1813",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membuat Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1813,
+                    1818
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1819",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "membuat Berita Acara Persetujuan Pengalihan Hak Menagih Piutang dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada Penanggung Pajak dan pihak yang berkewajiban membayar utang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1819,
+                    1844
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1790",
+                "PP_135_Tahun_2000/sumber/1813",
+                "PP_135_Tahun_2000/sumber/1819"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1845",
+              "jenis": "ayat",
+              "label": "(7)",
+              "teks": "Penyitaan terhadap penyertaan modal pada perusahaan lain yang tidak ada surat sahamnya dilaksanakan sebagi berikut:",
+              "rentang_sumber": [
+                1845,
+                1860
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1861",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "melakukan inventarisasi dan membuat rincian tentang jumlah penyertaan modal pada perusahaan lain dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1861,
+                    1883
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1884",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membuat Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1884,
+                    1889
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/1890",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "membuat Akte Persetujuan Pengalihan Hak Penyertaan Modal pada perusahaan lain dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada perusahaan tempat penyertaan modal.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1890,
+                    1913
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/1861",
+                "PP_135_Tahun_2000/sumber/1884",
+                "PP_135_Tahun_2000/sumber/1890"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/1914",
+              "jenis": "ayat",
+              "label": "(8)",
+              "teks": "Tata cara pemblokiran diatur dengan Keputusan Menteri Keuangan.",
+              "rentang_sumber": [
+                1914,
+                1922
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/1020",
+            "PP_135_Tahun_2000/sumber/1058",
+            "PP_135_Tahun_2000/sumber/1123",
+            "PP_135_Tahun_2000/sumber/1343",
+            "PP_135_Tahun_2000/sumber/1712",
+            "PP_135_Tahun_2000/sumber/1783",
+            "PP_135_Tahun_2000/sumber/1845",
+            "PP_135_Tahun_2000/sumber/1914"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/1923",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "teks": "Penyitaan terhadap barang yang telah disita oleh Kejaksaan atau Kepolisian sebagai barang bukti dalam kasus pidana, baru dapat dilaksanakan setelah barang bukti tersebut dikembalikan kepada Penanggung Pajak.",
+          "rentang_sumber": [
+            1923,
+            1951
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/1952",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "teks": "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan sampai dengan jumlah nilai barang yang disita diperkirakan cukup untuk melunasi utang pajak dan biaya penagihan pajak.",
+          "rentang_sumber": [
+            1952,
+            1977
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/1978",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "rentang_sumber": [
+            1978,
+            1979
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/1980",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barang yang telah disita dititipkan kepada Penanggung Pajak, kecuali apabila menurut pertimbangan Jurusita Pajak barang sitaan tersebut perlu disimpan di kantor Pejabat atau di tempat lain.",
+              "rentang_sumber": [
+                1980,
+                2006
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2007",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dalam hal penyitaan tidak dihadiri oleh Penanggung Pajak:",
+              "rentang_sumber": [
+                2007,
+                2015
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2016",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "barang bergerak yang telah disita dapat dititipkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2016,
+                    2034
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2035",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "barang tidak bergerak pengawasannya diserahkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita tersebut.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2035,
+                    2052
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/2016",
+                "PP_135_Tahun_2000/sumber/2035"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2053",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Tempat lain yang dapat digunakan sebagai tempat penitipan barang yang telah disita sebagaimana dimaksud dalam ayat (1) adalah Kantor Pegadaian, bank, Kantor Pos atau tempat lain yang ditetapkan oleh Menteri Keuangan.",
+              "rentang_sumber": [
+                2053,
+                2084
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/1980",
+            "PP_135_Tahun_2000/sumber/2007",
+            "PP_135_Tahun_2000/sumber/2053"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2085",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "teks": "Penyitaan tambahan dapat dilaksanakan apabila:",
+          "rentang_sumber": [
+            2085,
+            2091
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2092",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "nilai barang yang disita nilainya tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak; atau",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2092,
+                2108
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2109",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "hasil lelang barang yang telah disita tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2109,
+                2125
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2092",
+            "PP_135_Tahun_2000/sumber/2109"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2126",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "rentang_sumber": [
+            2126,
+            2127
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2128",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Atas barang yang disita dapat ditempeli atau diberi segel sita.",
+              "rentang_sumber": [
+                2128,
+                2138
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2139",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penempelan segel sita dilaksanakan dengan memperhatikan jenis, sifat dan bentuk barang sitaan.",
+              "rentang_sumber": [
+                2139,
+                2151
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2152",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Segel sita sebagaimana dimaksud dalam ayat (1) memuat sekurang-kurangnya:",
+              "rentang_sumber": [
+                2152,
+                2161
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2162",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "kata \" DISITA\";",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2162,
+                    2165
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2166",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "nomor dan tanggal Berita Acara Pelaksanaan Sita;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2166,
+                    2173
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2174",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "larangan untuk memindahtangankan, memindahkan hak, meminjamkan, merusak barang yang disita.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2174,
+                    2184
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/2162",
+                "PP_135_Tahun_2000/sumber/2166",
+                "PP_135_Tahun_2000/sumber/2174"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2128",
+            "PP_135_Tahun_2000/sumber/2139",
+            "PP_135_Tahun_2000/sumber/2152"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2185",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "rentang_sumber": [
+            2185,
+            2186
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2187",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pencabutan sita dilaksanakan apabila Penanggung Pajak telah melunasi biaya penagihan pajak dan utang pajak atau berdasarkan putusan pengadilan atau berdasarkan putusan badan peradilan pajak atau ditetapkan lain oleh Menteri Keuangan atau Gubernur atau Bupati/Walikota.",
+              "rentang_sumber": [
+                2187,
+                2221
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2222",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pencabutan sita sebagaimana dimaksud dalam ayat (1) dilaksanakan berdasarkan Surat Pencabutan Sita yang diterbitkan oleh Pejabat.",
+              "rentang_sumber": [
+                2222,
+                2238
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2239",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Surat Pencabutan Sita sekaligus berfungsi sebagai pencabutan Berita Acara Pelaksanaan Sita disampaikan oleh Jurusita Pajak kepada Penanggung Pajak dan instansi yang terkait, diikuti dengan pengembalian penguasaan barang yang disita kepada Penanggung Pajak.",
+              "rentang_sumber": [
+                2239,
+                2271
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2272",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Pencabutan sita terhadap :",
+              "rentang_sumber": [
+                2272,
+                2276
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2277",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "deposito berjangka, tabungan, saldo rekening koran, giro atau yang dipersamakan dengan itu dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada bank yang bersangkutan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2277,
+                    2305
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2306",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "surat berharga berupa obligasi, saham atau sejenisnya baik yang diperdagangkan maupun yang tidak diperdagangkan di bursa efek dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait yang sekaligus berfungsi sebagai pembatalan Berita Acara Pengalihan Hak Atas Surat Berharga tersebut;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2306,
+                    2351
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2352",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "piutang dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak yang berutang yang sekaligus berfungsi sebagai pembatalan Berita Acara Persetujuan Pengalihan Hak Menagih Piutang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2352,
+                    2381
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2382",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "penyertaan modal pada perusahaan lain dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait serta membuat Akte Pembatalan Pengalihan Hak.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2382,
+                    2408
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/2277",
+                "PP_135_Tahun_2000/sumber/2306",
+                "PP_135_Tahun_2000/sumber/2352",
+                "PP_135_Tahun_2000/sumber/2382"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2187",
+            "PP_135_Tahun_2000/sumber/2222",
+            "PP_135_Tahun_2000/sumber/2239",
+            "PP_135_Tahun_2000/sumber/2272"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2409",
+          "jenis": "pasal",
+          "label": "Pasal 12",
+          "teks": "Penanggung Pajak dilarang:",
+          "rentang_sumber": [
+            2409,
+            2413
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2414",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "memindahkan hak, memindahtangankan, menyewakan, meminjamkan, menyembunyikan, menghilangkan, atau merusak barang yang telah disita;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2414,
+                2427
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2428",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "membebani barang tidak bergerak yang telah disita dengan hak tanggungan untuk pelunasan utang tertentu;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2428,
+                2442
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2443",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "membebani barang bergerak yang telah disita dengan fidusia atau diagunkan untuk pelunasan utang tertentu; dan atau",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2443,
+                2459
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2460",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "merusak, mencabut, atau menghilangkan segel sita atau salinan Berita Acara Pelaksanaan Sita yang telah ditempel pada barang sitaan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                2460,
+                2478
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2414",
+            "PP_135_Tahun_2000/sumber/2428",
+            "PP_135_Tahun_2000/sumber/2443",
+            "PP_135_Tahun_2000/sumber/2460"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2479",
+          "jenis": "pasal",
+          "label": "Pasal 13",
+          "rentang_sumber": [
+            2479,
+            2480
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2481",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pihak-pihak yang terkait dengan pelaksanaan penyitaan atas barang-barang sebagaimana dimaksud dalam Pasal 25 ayat (3) huruf b, huruf c, huruf d, huruf e dan huruf f Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, wajib membantu pelaksanaan penyitaan.",
+              "rentang_sumber": [
+                2481,
+                2531
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2532",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Setiap orang dilarang dengan sengaja untuk tidak menuruti perintah atau permintaan yang dilakukan menurut undang-undang, atau dengan sengaja mencegah, menghalang-halangi atau menggagalkan tindakan penagihan pajak yang dilakukan oleh Juru Sita Pajak.",
+              "rentang_sumber": [
+                2532,
+                2563
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2481",
+            "PP_135_Tahun_2000/sumber/2532"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2564",
+          "jenis": "pasal",
+          "label": "Pasal 14",
+          "rentang_sumber": [
+            2564,
+            2565
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2566",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Apabila utang pajak dan atau biaya penagihan pajak tidak dilunasi setelah dilaksanakan penyitaan, Pejabat berwenang melaksanakan penjualan secara lelang atau tidak secara lelang, maupun menggunakan atau memindahbukukan barang yang disita untuk pelunasan utang pajak dan atau biaya penagihan pajak dimaksud.",
+              "rentang_sumber": [
+                2566,
+                2606
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2607",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penjualan secara lelang dilakukan melalui Kantor Lelang dan dilaksanakan paling cepat setelah jangka waktu 14 (empat belas) hari terhitung sejak Pengumuman Lelang;",
+              "rentang_sumber": [
+                2607,
+                2629
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2630",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pengumuman Lelang sebagaimana dimaksud dalam ayat (2), dilaksanakan paling cepat setelah lewat jangka waktu 14 (empat belas) hari terhitung sejak penyitaan.",
+              "rentang_sumber": [
+                2630,
+                2651
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2652",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Apabila hasil lelang sudah mencapai jumlah yang cukup untuk melunasi biaya penagihan pajak dan utang pajak, maka pelaksanaan lelang dihentikan dan sisa barang serta kelebihan uang hasil lelang dikembalikan oleh Pejabat kepada Penanggung Pajak paling lambat 3 (tiga) hari setelah pelaksanaan lelang.",
+              "rentang_sumber": [
+                2652,
+                2694
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2566",
+            "PP_135_Tahun_2000/sumber/2607",
+            "PP_135_Tahun_2000/sumber/2630",
+            "PP_135_Tahun_2000/sumber/2652"
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2695",
+          "jenis": "pasal",
+          "label": "Pasal 15",
+          "teks": "Penanggung Pajak dapat melunasi utang pajak dan biaya yang timbul dalam rangka penagihan pajak selama barang yang telah disita belum dijual, digunakan atau dipindahbukukan.",
+          "rentang_sumber": [
+            2695,
+            2720
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2721",
+          "jenis": "pasal",
+          "label": "Pasal 16",
+          "rentang_sumber": [
+            2721,
+            2722
+          ],
+          "anak": [
+            {
+              "id": "PP_135_Tahun_2000/sumber/2723",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Besarnya biaya penagihan pajak adalah Rp.50.000,00 (lima puluh ribu rupiah) untuk setiap pemberitahuan Surat Paksa dan Rp100.000,00 (seratus ribu rupiah) untuk setiap pelaksanaan Surat Perintah Melaksanakan Penyitaan.",
+              "rentang_sumber": [
+                2723,
+                2750
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2751",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Besarnya tambahan biaya penagihan pajak yang dibayar oleh Penanggung Pajak dalam hal barang yang telah disita dijual adalah sebagai berikut:",
+              "rentang_sumber": [
+                2751,
+                2771
+              ],
+              "anak": [
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2772",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "secara lelang, 1% (satu persen) dari pokok lelang.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2772,
+                    2780
+                  ]
+                },
+                {
+                  "id": "PP_135_Tahun_2000/sumber/2781",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "tidak secara lelang, 1% (satu persen) dari hasil penjualan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2781,
+                    2790
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_135_Tahun_2000/sumber/2772",
+                "PP_135_Tahun_2000/sumber/2781"
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2791",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Biaya penagihan pajak sebagaimana dimaksud dalam ayat (1) dan tambahan biaya penagihan pajak sebagaimana dimaksud dalam ayat (2) merupakan Penerimaan Negara Bukan Pajak.",
+              "rentang_sumber": [
+                2791,
+                2814
+              ]
+            },
+            {
+              "id": "PP_135_Tahun_2000/sumber/2815",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Tata cara pengelolaan dan penggunaan biaya penagihan pajak dan tambahan biaya penagihan pajak diatur sesuai dengan peraturan perundang-undangan yang berlaku.",
+              "rentang_sumber": [
+                2815,
+                2835
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_135_Tahun_2000/sumber/2723",
+            "PP_135_Tahun_2000/sumber/2751",
+            "PP_135_Tahun_2000/sumber/2791",
+            "PP_135_Tahun_2000/sumber/2815"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_135_Tahun_2000/sumber/487",
+        "PP_135_Tahun_2000/sumber/537",
+        "PP_135_Tahun_2000/sumber/748",
+        "PP_135_Tahun_2000/sumber/1018",
+        "PP_135_Tahun_2000/sumber/1923",
+        "PP_135_Tahun_2000/sumber/1952",
+        "PP_135_Tahun_2000/sumber/1978",
+        "PP_135_Tahun_2000/sumber/2085",
+        "PP_135_Tahun_2000/sumber/2126",
+        "PP_135_Tahun_2000/sumber/2185",
+        "PP_135_Tahun_2000/sumber/2409",
+        "PP_135_Tahun_2000/sumber/2479",
+        "PP_135_Tahun_2000/sumber/2564",
+        "PP_135_Tahun_2000/sumber/2695",
+        "PP_135_Tahun_2000/sumber/2721"
+      ]
+    },
+    {
+      "id": "PP_135_Tahun_2000/sumber/2836",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2836,
+        2839
+      ],
+      "anak": [
+        {
+          "id": "PP_135_Tahun_2000/sumber/2840",
+          "jenis": "pasal",
+          "label": "Pasal 17",
+          "teks": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur dengan Keputusan Menteri Keuangan.",
+          "rentang_sumber": [
+            2840,
+            2856
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2857",
+          "jenis": "pasal",
+          "label": "Pasal 18",
+          "teks": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 3 Tahun 1998 tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa (lembaran Negara Republik Indonesia Tahun 1998 Nomor 5, Tambahan Lembaran Negara Nomor 3725) dinyatakan tidak berlaku.",
+          "rentang_sumber": [
+            2857,
+            2898
+          ]
+        },
+        {
+          "id": "PP_135_Tahun_2000/sumber/2899",
+          "jenis": "pasal",
+          "label": "Pasal 19",
+          "teks": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Januari 2001.",
+          "rentang_sumber": [
+            2899,
+            2910
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_135_Tahun_2000/sumber/2840",
+        "PP_135_Tahun_2000/sumber/2857",
+        "PP_135_Tahun_2000/sumber/2899"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/2911",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2911,
+          2926
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/2927",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di Jakarta pada tanggal 2000",
+        "rentang_sumber": [
+          2927,
+          2932
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/2939",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal",
+        "rentang_sumber": [
+          2939,
+          2943
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "PP_135_Tahun_2000/sumber/2951",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 247",
+        "rentang_sumber": [
+          2951,
+          2958
+        ]
+      }
+    ]
+  },
+  "penjelasan": null,
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PP_135_Tahun_2000/sumber/1",
+    "PP_135_Tahun_2000/sumber/20",
+    "PP_135_Tahun_2000/sumber/23",
+    "PP_135_Tahun_2000/sumber/24",
+    "PP_135_Tahun_2000/sumber/66",
+    "PP_135_Tahun_2000/sumber/67",
+    "PP_135_Tahun_2000/sumber/90",
+    "PP_135_Tahun_2000/sumber/137",
+    "PP_135_Tahun_2000/sumber/138",
+    "PP_135_Tahun_2000/sumber/152",
+    "PP_135_Tahun_2000/sumber/483",
+    "PP_135_Tahun_2000/sumber/2836",
+    "PP_135_Tahun_2000/sumber/2911",
+    "PP_135_Tahun_2000/sumber/2927",
+    "PP_135_Tahun_2000/sumber/2933",
+    "PP_135_Tahun_2000/sumber/2939",
+    "PP_135_Tahun_2000/sumber/2944",
+    "PP_135_Tahun_2000/sumber/2951"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "layanan": "https://www.w3.org/RDF/Validator/rdfval",
+  "parser": "ARP (W3C RDF Validator)",
+  "run_ekstraksi": "..\\02_ekstraksi\\hasil\\20261213_154926",
+  "user_agent": "rdf-validation-client/1.0",
+  "jeda_detik": 5.0,
+  "uji_kontrol": {
+    "kontrol_sah": {
+      "http": 200,
+      "detik": 2.0,
+      "harapan": "lolos",
+      "sesuai_harapan": true,
+      "lolos": true,
+      "error": [],
+      "triple_w3c": 1
+    },
+    "kontrol_rusak": {
+      "http": 200,
+      "detik": 2.5,
+      "harapan": "error",
+      "sesuai_harapan": true,
+      "lolos": false,
+      "error": [
+        "{E201} The attributes on this property element, are not permitted with any content; expecting end element tag.[Line = 3, Column = 94]"
+      ],
+      "triple_w3c": 1
+    }
+  },
+  "contoh": {
+    "awalan": "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10",
+    "persis": [
+      "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10",
+      "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3",
+      "http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a"
+    ],
+    "triple_rdflib": 23,
+    "lolos": true,
+    "error": [],
+    "peringatan": [],
+    "triple_w3c": 23,
+    "gambar": [
+      "contoh_graf.png",
+      "contoh_graf.svg"
+    ]
+  },
+  "berkas": {
+    "jumlah": 51,
+    "terkirim": 23,
+    "lolos": 23,
+    "triple_sama": 23,
+    "total_triple_ttl": 81568,
+    "total_triple_w3c": 13938,
+    "total_error": 0,
+    "total_peringatan": 0
+  }
+}

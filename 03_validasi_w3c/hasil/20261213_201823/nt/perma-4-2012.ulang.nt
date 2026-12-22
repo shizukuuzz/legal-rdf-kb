@@ -1,0 +1,846 @@
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-10-1995> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.w3.org/2000/01/rdf-schema#label> "1."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/uu-10-1995> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "61"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-5-2004> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pemeriksaan tersebut dilakukan dalam rangka identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak yang diduga telah dilanggar."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal> "2012-07-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tempat> "JAKARTA"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Hakim harus mempertimbangkan besarnya jumlah uang jaminan sebanding dengan nilai barang yang ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya penangguhan sementara."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "JANGKA WAKTU PENANGGUHAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-10-1995> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2012"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 58"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/uu-3-2009> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 3 Tahun 2009"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pemohon adalah pemilik atau pemegang hak atas merek atau hak cipta yang meminta perintah penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "7"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "62"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.w3.org/2000/01/rdf-schema#label> "BAB VII JANGKA WAKTU PENANGGUHAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "c"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Memerintahkan kepada Pejabat Bea Cukai setempat untuk melaksanakan penetapan perintah penangguhan sementara."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Apabila dalam jangka waktu 10 (sepuluh) hari Pemohon telah mulai melakukan tindakan hukum untuk mempertahankan haknya, Pemohon wajib segera melaporkan kepada pejabat bea dan cukai."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-48-2009> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Bukti pendukung yang dapat digunakan sebagai petunjuk awal adanya pelanggaran merek atau hak cipta;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.w3.org/2000/01/rdf-schema#label> "Menetapkan:"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Ketua Pengadilan dapat menunjuk seorang hakim untuk memeriksa permohonan."@id .
+<http://www.semanticweb.org/odh/data/uu-5-2004> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 5 Tahun 2004"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-14-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.w3.org/2000/01/rdf-schema#label> "5."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.w3.org/2000/01/rdf-schema#label> "(4)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Apabila dari hasil pemeriksaan barang diduga tidak ada pelanggaran merek atau hak cipta, maka uang jaminan diserahkan kepada Termohon,"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "IX"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "PENUTUP"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "VII"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-15-2001> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 15 Tahun 2001"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam hal tindakan hukum sebagaimana dimaksud dalam ayat 3 telah diberitahukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, pejabat bea dan cukai mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikan sesuai dengan ketentuan kepabeanan yang berlaku, terutama yang berkaitan dengan tindakan hukum oleh Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-15-2001> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "VIII"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-15-2001> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2001"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#idSumber> "PERMA_4_Tahun_2012"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pejabat bea dan cukai yang bersangkutan setelah menerima pemberitahuan sebagaimana dimaksud dalam ayat (1) langsung melakukan pencegahan atas barang sesuai ketentuan kepabeanan yang berlaku."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "63"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "b"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "54"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.w3.org/2000/01/rdf-schema#label> "6."@id .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-24> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "24"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa> <http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-14-1985> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam Peraturan Mahkamah Agung ini, yang dimaksud dengan :"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.w3.org/2000/01/rdf-schema#label> "b."@id .
+<http://www.semanticweb.org/odh/data/uu-19-2002> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "19"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Apabila Termohon menderita kerugian melebihi dari nilai jaminan yang diserahkan Pemohon, Termohon dapat mengajukan gugatan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Perincian dan keterangan yang jelas mengenai barang impor atau ekspor yang dimintakan penangguhan sementara pengeluarannya antara lain Nomor Surat Muatan Angkutan Laut *(bill of lading)* atau Nomor Surat Muatan Angkutan Udara *(airway bill)*, Nomor Sarana Pengangkut, jenis dan jumlah barang, pelabuhan tujuan, negara asal;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 2"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Menangguhkan sementara waktu pengeluaran barang dari kawasan pabean selama 10 (sepuluh) hari terhitung sejak tanggal diterimanya penetapan oleh Pejabat Bea Cukai."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.w3.org/2000/01/rdf-schema#label> "(4)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-7-1994> .
+<http://www.semanticweb.org/odh/data/uu-19-2002> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 19 Tahun 2002"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 61"@id .
+<http://www.semanticweb.org/odh/data/uu-3-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 13"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-3-2009> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.w3.org/2000/01/rdf-schema#label> "BAB VI PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/uu-48-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "a"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "c"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "b"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-7-1994> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "7"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "d"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#caraMulaiBerlaku> "sejak tanggal ditetapkan"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.w3.org/2000/01/rdf-schema#label> "BAB III PEMERIKSAAN PERMOHONAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/uu-7-1994> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 7 Tahun 1994"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.w3.org/2000/01/rdf-schema#label> "BAB VIII TINDAKAN HUKUM LANJUTAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 17 Tahun 2006"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-48-2009> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "57"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-3-2009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.w3.org/2000/01/rdf-schema#label> "(6)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-14-1985> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Perintah Penangguhan Sementara, adalah suatu perintah tertulis berupa penetapan dari Ketua Pengadilan Niaga pada Pengadilan Negeri setempat kepada Pejabat Bea dan Cukai untuk menangguhkan sementara waktu, pengeluaran barang impor atau ekspor dari Kawasan Pabean, berdasarkan bukti yang cukup, diduga merupakan hasil pelanggaran merek atau hak cipta yang dilindungi di Indonesia;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.w3.org/2000/01/rdf-schema#label> "BAB I KETENTUAN UMUM"@id .
+<http://www.semanticweb.org/odh/data/uu-48-2009> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 48 Tahun 2009"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 10"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "7"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "79"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/uu-5-2004> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1945"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-5-2004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Mengembalikan uang jaminan kepada Pemohon berikut biaya lain yang timbul akibat adanya perintah penangguhan sementara."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Menolak permohonan Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "MEMUTUSKAN:"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-14-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "14"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.w3.org/2000/01/rdf-schema#label> "8."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-3-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2009"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Kewenangan pengajuan permintaan sebagaimana dimaksud dalam ayat 5 dapat juga diajukan oleh pejabat bea dan cukai dalam rangka pelaksanaan tugasnya tanpa menyerahkan jaminan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 57"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> .
+<http://www.semanticweb.org/odh/data/uu-7-1994> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> .
+<http://www.semanticweb.org/odh/data/uu-3-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Membebankan biaya perkara kepada Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Undang-Undang No 48 Tahun 2009 tentang Kekuasaan Kehakiman."@id .
+<http://www.semanticweb.org/odh/data/uu-15-2001> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Permohonan dibuat secara tertulis ditujukan kepada Ketua Pengadilan yang ditanda tangani oleh Pemohon atau kuasanya disertai lampiran surat kuasa khusus."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Permohonan didaftarkan pada Kepaniteraan Pengadilan, setelah membayar biaya perkara dan uang jaminan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pelaksanaan pemeriksaan dibuat berita acara oleh juru sita."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-14-1985> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 14 Tahun 1985"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana diubah dengan Undang-Undang Nomor 17 Tahun 2006."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.w3.org/2000/01/rdf-schema#label> "a."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Setelah permohonan didaftarkan, pada hari itu juga Panitera menyerahkan surat permohonan kepada Ketua Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-3-2009> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-19-2002> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2002"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-7-1994> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pejabat bea dan cukai yang bersangkutan paling lambat 1 (satu) hari setelah menerima penetapan perintah penangguhan sementara memberitahukan secara tertulis kepada importir, eksportir atau pemilik barang mengenai adanya perintah penangguhan sementara pengeluaran barang impor dan ekspor tersebut."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/uu-10-1995> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 10 Tahun 1995"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-5-2004> .
+<http://www.semanticweb.org/odh/data/uu-15-2001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran merek atau hak cipta, Pemohon dapat mengajukan tindakan hukum sebagaimana diatur dalam undang-undang yang berlaku."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam hal Pengadilan menolak permohonan, di dalam penetapan mencantumkan amar :"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 5"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam hal penetapan perintah penangguhan sementara waktu tidak dapat dilaksanakan karena barang impor atau ekspor tidak berada di dalam Kawasan Pabean, Pejabat bea dan cukai segera memberitahukan secara tertulis kepada Ketua Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "a"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "8"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Apabila dari hasil pemeriksaan barang diduga terjadi pelanggaran dan terhadap barang dimaksud telah dilakukan tindakan hukum oleh Pemohon, jaminan dikembalikan kepada Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Undang-Undang Nomor 15 Tahun 2001 tentang Merek dan Undang-Undang Nomor 19 Tahun 2002 tentang Hak Cipta."@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 55"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-48-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "48"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 54"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> <http://www.w3.org/2000/01/rdf-schema#label> "Mulai berlaku"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-14-1985> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 6"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pasal 79 Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung Republik Indonesia sebagaimana telah diubah dan ditambah dengan Undang-Undang Nomor 5 Tahun 2004 dan perubahan kedua dengan Undang-Undang Nomor 3 Tahun 2009."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-14-1985> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-24> .
+<http://www.semanticweb.org/odh/data/uu-17-2006> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uu-15-2001> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "15"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "8"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.w3.org/2000/01/rdf-schema#label> "c."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 14"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.w3.org/2000/01/rdf-schema#label> "BAB IX PENUTUP"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.w3.org/2000/01/rdf-schema#label> "Mengingat:"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.w3.org/2000/01/rdf-schema#label> "b."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Atas permintaan Pemohon karena proses pemeriksaan belum selesai, Ketua Pengadilan dapat memberikan perpanjangan penangguhan untuk paling lama 10 (sepuluh) hari berdasarkan alasan disertai dengan syarat yang dapat diterima oleh Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 3"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-48-2009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Hakim Pengadilan wajib mempelajari, memeriksa, dan mempertimbangkan alat bukti serta mendengarkan keterangan Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uu-19-2002> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Ketentuan sebagaimana dimaksud dalam ayat (1) juga berlaku terhadap berakhirnya jangka waktu penangguhan yang telah diperpanjang oleh Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "a"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-48-2009> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2009"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Apabila dalam jangka waktu 10 (sepuluh) hari, Pejabat bea dan cukai tidak menerima pemberitahuan dari Pemohon, bahwa tindakan hukum yang diperlukan untuk mempertahankan haknya telah dilakukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, Pejabat bea dan cukai wajib mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikannya sesuai dengan ketentuan kepabeanan yang berlaku."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Juru Sita adalah juru sita pada Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.w3.org/2000/01/rdf-schema#label> "c."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Jangka waktu sebagaimana dimaksud dalam ayat 1 berdasarkan alasan dan dengan syarat tertentu, dapat diperpanjang satu kali untuk paling lama 10 (sepuluh) hari dengan perintah tertulis Ketua Pengadilan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.w3.org/2000/01/rdf-schema#label> "6."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "9"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-2004> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.w3.org/2000/01/rdf-schema#label> "a."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA TENTANG PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Mengabulkan permohonan Pemohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.w3.org/2000/01/rdf-schema#label> "(5)"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tentang> "PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "PEMERIKSAAN PERMOHONAN"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "55"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "8"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.w3.org/2000/01/rdf-schema#label> "7."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 9"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "b"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "IV"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.w3.org/2000/01/rdf-schema#label> "(4)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#jabatanPejabat> "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.w3.org/2000/01/rdf-schema#label> "a."@id .
+<http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 79"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.w3.org/2000/01/rdf-schema#label> "(4)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "VI"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "4"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang No.10 Tahun 1995 tentang Kepabeanan, perlu ditetapkan Peraturan Mahkamah Agung RI yang mengatur tentang syarat dan tata cara pengajuan permohonan perintah penangguhan sementara;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 56"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Peraturan Mahkamah Agung ini berlaku sejak tanggal ditetapkan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.w3.org/2000/01/rdf-schema#label> "4."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "64"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-5-2004> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2004"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "60"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Memberi izin kepada Pemilik atau pemegang hak merek atau hak cipta untuk memeriksa barang impor atau ekspor yang diminta penangguhan pengeluarannya dengan sepengetahuan Pejabat Bea Cukai."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.w3.org/2000/01/rdf-schema#label> "MEMUTUSKAN:"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "14"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 60"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "II"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "TINDAKAN HUKUM LANJUTAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "MAHKAMAH AGUNG REPUBLIK INDONESIA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "59"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.w3.org/2000/01/rdf-schema#label> "4."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judul> "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012 TENTANG PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 62"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.w3.org/2000/01/rdf-schema#label> "Menimbang:"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Bukti kepemilikan merek atau hak cipta;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Termohon adalah orang yang menguasai barang impor atau ekspor yang dimintakan penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "KETENTUAN UMUM"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-19-2002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "III"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "I"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pasal 24 Undang-Undang Dasar Negara Republik indonesia Tahun 1945 Perubahan Ketiga"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.w3.org/2000/01/rdf-schema#label> "1."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-14-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1985"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Membayar jaminan berupa uang tunai atau jaminan bank setara dengan nilai barang yang akan ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya perintah penangguhan sementara; dan"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-24> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 24"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.w3.org/2000/01/rdf-schema#label> "c."@id .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-19-2002> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 4"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "12"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.w3.org/2000/01/rdf-schema#label> "(5)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> .
+<http://www.semanticweb.org/odh/data/uu-10-1995> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1995"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Biaya yang akan timbul akibat adanya perintah penangguhan sementara sebagaimana dimaksud pada angka 4 antara lain meliputi perkiraan sewa gudang, sewa kontainer (demorages), ongkos angkut pindah tempat penimbunan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pengadilan menetapkan mengabulkan atau menolak permohonan Pemohon."@id .
+<http://www.semanticweb.org/odh/data/uu-10-1995> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-15-2001> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Selambat-lambatnya dalam waktu 2 (dua) hari setelah pendaftaran permohonan, Pengadilan memberikan penetapan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-10-1995> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.w3.org/2000/01/rdf-schema#label> "(4)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Setelah Ketua Pengadilan memberikan penetapan perintah penangguhan sementara maka perintah tersebut segera pada hari yang sama, diberitahukan secara sah kepada pejabat bea dan cukai pada kantor pabean tempat pemasukan atau pengeluaran barang oleh juru sita Pengadilan dengan tembusan kepada Direktorat Penindakan dan Penyidikan Kantor Pusat Direktorat Jenderal Bea dan Cukai."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia *(Agreement Establishing the World Trade Organization)*, yang mencakup Persetujuan TRIPs *(Agreement on Trade Related Aspects of Intellectual Property Rights)*."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-17-2006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari> <http://www.semanticweb.org/odh/data/perma-4-2012/penutup> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "(1)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Permohonan perintah penangguhan sementara harus dilengkapi dengan:"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "17"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.w3.org/2000/01/rdf-schema#label> "3."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.w3.org/2000/01/rdf-schema#label> "b."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pejabat Bea dan Cukai adalah pegawai Direktorat Jendral Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Perpanjangan penangguhan terhadap pengeluaran barang impor atau ekspor sebagaimana dimaksud dalam ayat 2 disertai dengan perpanjangan jaminan."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Sesuai dengan izin Ketua Pengadilan sebagaimana dimaksud dalam pasal 6 huruf d, Pemohon melakukan pemeriksaan dengan sepengetahuan pejabat bea dan cukai dihadiri juru sita dan Termohon atau kuasanya dengan memperhatikan kepentingan yang wajar dari Termohon."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "58"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.w3.org/2000/01/rdf-schema#label> "Ditetapkan"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.w3.org/2000/01/rdf-schema#label> "2."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "13"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "11"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-19-2002> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "c"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 7"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 11"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-24> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.w3.org/2000/01/rdf-schema#label> "BAB II SYARAT DAN TATA CARA PENGAJUAN PERMOHONAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa Undang-Undang Kepabeanan belum mengatur dengan jelas dan rinci tentang syarat-syarat dan tata cara pengajuan permohonan perintah penangguhan sementara waktu pengeluaran barang impor atau ekspor yang diduga merupakan hasil pelanggaran merek atau hak cipta dari kawasan pabean;"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 1"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "PENETAPAN PERMOHONAN PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.w3.org/2000/01/rdf-schema#label> "Peraturan Mahkamah Agung Nomor 4 Tahun 2012"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.w3.org/2000/01/rdf-schema#label> "5."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam hal keadaan barang cepat rusak Termohon dapat mengajukan permintaan secara tertulis kepada Ketua Pengadilan untuk mengakhiri penangguhan kepada pejabat bea dan cukai dengan menyerahkan jaminan yang sama."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal> "2012-07-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "8"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "BERAKHIRNYA PENANGGUHAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa> <http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> .
+<http://www.semanticweb.org/odh/data/perma-4-2012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanMA> .
+<http://www.semanticweb.org/odh/data/uu-7-1994> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1994"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "56"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "V"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 63"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Permohonan adalah permintaan pemohon untuk menangguhkan sementara waktu pengeluaran barang impor atau ekspor sebagaimana disebutkan pada angka 1."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> <http://www.w3.org/2000/01/rdf-schema#label> "2."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.w3.org/2000/01/rdf-schema#label> "d."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.w3.org/2000/01/rdf-schema#label> "BAB IV PENETAPAN PERMOHONAN PERINTAH PENANGGUHAN SEMENTARA"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa untuk kelancaran pemeriksaan permohonan penetapan perintah penangguhan sementara tersebut, Mahkamah Agung RI memandang perlu untuk mengatur tentang syarat-syarat, tata cara, pemeriksaan dan penerbitan perintah penangguhan sementara."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-10-1995> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 8"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.w3.org/2000/01/rdf-schema#label> "BAB V TINDAKAN SETELAH PENERBITAN PENETAPAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam hal Pengadilan mengabulkan permohonan, di dalam penetapan mencantumkan amar :"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 64"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#namaPejabat> "Dr. H.M HATTA ALI, SH.MH"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "TINDAKAN SETELAH PENERBITAN PENETAPAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> <http://www.w3.org/2000/01/rdf-schema#label> "(3)"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Penangguhan pengeluaran barang sebagaimana dimaksud dalam Pasal 6 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-7-1994> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 12"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Hari adalah hari kerja."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/perma-4-2012> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.w3.org/2000/01/rdf-schema#label> "(2)"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Ditetapkan di : JAKARTA\nPada tanggal : 30 Juli 2012\nKETUA MAHKAMAH AGUNG REPUBLIK INDONESIA\nDr. H.M HATTA ALI, SH.MH"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 59"@id .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit> "SYARAT DAN TATA CARA PENGAJUAN PERMOHONAN"@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-17-2006> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "2006"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> <http://www.w3.org/2000/01/rdf-schema#label> "3."@id .
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "9"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> .
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-17-2006> .
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> .

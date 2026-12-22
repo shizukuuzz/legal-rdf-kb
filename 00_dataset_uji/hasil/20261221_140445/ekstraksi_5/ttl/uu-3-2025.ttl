@@ -1,0 +1,2222 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bintara dan tamtama paling tinggi 55 (lima puluh lima) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "perwira sampai dengan pangkat kolonel paling tinggi 58 (lima puluh delapan) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 1 (satu) paling tinggi 60 (enam puluh) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 2 (dua) paling tinggi 61 (enam puluh satu) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 3 (tiga) paling tinggi 62 (enam puluh dua) tahun."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-7> a odh:Ayat ;
+    rdfs:label "(7)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-3>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-4>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-5>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-6> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai masa dinas keprajuritan dan perekrutan perwira yang telah memasuki usia pensiun untuk menjadi perwira komponen cadangan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-1> a odh:Rincian ;
+    rdfs:label "1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "yang berusia 52 (lima puluh dua) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 53 (lima puluh tiga) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-2> a odh:Rincian ;
+    rdfs:label "2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "yang berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 54 (lima puluh empat) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a/rincian-3> a odh:Rincian ;
+    rdfs:label "3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "yang belum berusia 51 (lima puluh satu) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 55 (lima puluh lima) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-1> a odh:Rincian ;
+    rdfs:label "1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-2> a odh:Rincian ;
+    rdfs:label "2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b/rincian-3> a odh:Rincian ;
+    rdfs:label "3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-1> a odh:Rincian ;
+    rdfs:label "1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 58 (lima puluh delapan) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-2> a odh:Rincian ;
+    rdfs:label "2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 59 (lima puluh sembilan) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c/rincian-3> a odh:Rincian ;
+    rdfs:label "3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 61 (enam puluh satu) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-1> a odh:Rincian ;
+    rdfs:label "1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "yang berusia 57 (lima puluh tujuh) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-2> a odh:Rincian ;
+    rdfs:label "2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "yang berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 60 (enam puluh) tahun; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d/rincian-3> a odh:Rincian ;
+    rdfs:label "3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "yang belum berusia 56 (lima puluh enam) tahun baginya diberlakukan masa dinas keprajuritan sampai dengan usia paling tinggi 62 (enam puluh dua) tahun."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-20>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-21>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-2>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-3>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-5> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 20, Pasal 21, Pasal 30 ayat (2), ayat (3), dan ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-3-2002 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4169);"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-34-2004 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439);"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-f> a odh:ButirKonsiderans ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-b>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-c>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-d>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-e> ;
+    odh:merujukPeraturan data:uu-34-2004 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, dan huruf e, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-34-2004 ;
+    odh:teks "UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks """Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+dan
+PRESIDEN REPUBLIK INDONESIA"""@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan> ;
+    odh:halamanSumber 11 ;
+    odh:teks "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-1> ;
+    odh:teks "Yang dimaksud dengan “berkedudukan di bawah Presiden” adalah keberadaan TNI di bawah kekuasaan Presiden."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-2> ;
+    odh:teks "Yang dimaksud dengan “berada di dalam koordinasi Kementerian Pertahanan” adalah segala sesuatu yang berkaitan dengan perencanaan strategis TNI yang meliputi aspek pengelolaan Pertahanan Negara, kebijakan penganggaran, pengadaan, pemeliharaan, dan/atau perawatan, perekrutan, pengelolaan sumber daya nasional, serta pembinaan teknologi industri pertahanan yang diperlukan oleh TNI dan komponen pertahanan lainnya. Adapun pembinaan kekuatan TNI yang berkaitan dengan pendidikan, latihan, penyiapan kekuatan, dan doktrin militer berada pada Panglima dengan dibantu Kepala Staf Angkatan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-1> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-1> ;
+    odh:teks "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi separatis bersenjata."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-10> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-10> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-11> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-11> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-12> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-12> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-13> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-13> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 17 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-14> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-14> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 18 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-15> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 15"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-15> ;
+    odh:teks "Yang dimaksud dengan “membantu dalam upaya menanggulangi Ancaman pertahanan siber” adalah TNI berperan serta dalam upaya menanggulangi Ancaman siber pada sektor pertahanan (*cyber defense*)."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 19 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-16> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 16"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-16> ;
+    odh:teks "Yang dimaksud dengan “membantu” adalah TNI berperan serta."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 20 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-2> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-2> ;
+    odh:teks "Dalam ketentuan ini, Pemerintah menginformasikan kepada Dewan Perwakilan Rakyat terkait rencana awal dalam mengatasi pemberontakan bersenjata."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-3> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-4> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-5> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-5> ;
+    odh:teks "Yang dimaksud dengan “objek vital nasional yang bersifat strategis” adalah objek yang menyangkut hajat hidup orang banyak, harkat dan martabat bangsa, serta kepentingan nasional yang ditentukan oleh keputusan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-6> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-6> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-7> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-7> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "membantu Pemerintah menyiapkan potensi nasional menjadi kekuatan pertahanan yang dipersiapkan secara dini meliputi Wilayah pertahanan beserta kekuatan pendukungnya, untuk melaksanakan operasi militer untuk perang, yang pelaksanaannya didasarkan pada kepentingan Pertahanan Negara sesuai dengan sistem pertahanan semesta;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "membantu Pemerintah menyelenggarakan pelatihan dasar kemiliteran secara wajib bagi Warga Negara sesuai dengan peraturan perundang-undangan; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "membantu Pemerintah memberdayakan rakyat sebagai kekuatan pendukung."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-9> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-9> ;
+    odh:teks "Yang dimaksud dengan “membantu tugas pemerintahan di daerah” adalah membantu pelaksanaan fungsi Pemerintah dalam situasi dan kondisi yang memerlukan sarana, alat, dan kemampuan TNI untuk menyelesaikan permasalahan yang sedang dihadapi, antara lain membantu mengatasi akibat bencana alam, merehabilitasi infrastruktur, serta mengatasi masalah akibat pemogokan dan konflik komunal."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "invasi berupa kekuatan bersenjata;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "bombardemen berupa penggunaan senjata lainnya;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "blokade pelabuhan, pantai, ruang udara, atau seluruh Wilayah Negara Kesatuan Republik Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "serangan bersenjata negara lain terhadap unsur satuan darat, laut, dan udara;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "keberadaan atau tindakan unsur kekuatan bersenjata asing dalam Wilayah Negara Kesatuan Republik Indonesia yang bertentangan dengan ketentuan atau perjanjian yang telah disepakati;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "tindakan suatu Negara yang mengijinkan penggunaan wilayahnya oleh negara lain untuk melakukan agresi atau invasi terhadap Negara Kesatuan Republik Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "pengiriman kelompok bersenjata atau tentara bayaran untuk melakukan tindakan kekerasan di Wilayah Negara Kesatuan Republik Indonesia; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Ancaman lain yang ditetapkan oleh Presiden;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pelanggaran Wilayah yang dilakukan oleh negara lain;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pemberontakan bersenjata, yaitu suatu gerakan bersenjata yang melawan Pemerintah yang sah;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "sabotase dari pihak tertentu untuk merusak instalasi penting dan objek vital nasional;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "spionase yang dilakukan oleh negara lain untuk mencari dan mendapatkan rahasia militer;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "aksi teror bersenjata yang dilakukan oleh teroris internasional atau bekerja sama dengan teroris dalam negeri atau oleh teroris dalam negeri;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "pembajakan atau perompakan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "penyelundupan senjata, amunisi, dan bahan peledak atau bahan lain yang dapat membahayakan keselamatan bangsa; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "penangkapan ikan secara ilegal atau pencurian kekayaan di laut; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "konflik komunal yang terjadi antarkelompok masyarakat yang dapat membahayakan keselamatan bangsa."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 21 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 22 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-a> ;
+    odh:teks "Yang dimaksud dengan “operasi militer untuk perang” adalah segala bentuk pengerahan dan penggunaan kekuatan TNI, untuk melawan kekuatan militer negara lain yang melakukan agresi terhadap Indonesia, dan/atau dalam konflik bersenjata dengan suatu negara lain atau lebih, yang didahului dengan adanya pernyataan perang dan tunduk pada hukum perang internasional."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-b> ;
+    odh:teks "Yang dimaksud dengan “menjaga Wilayah pertahanan di darat” adalah segala upaya, pekerjaan, dan kegiatan untuk menjamin tegaknya kedaulatan Negara, keutuhan Wilayah, dan keselamatan bangsa dari segala bentuk Ancaman, dan gangguan dari dan/atau di Wilayah darat."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-b> ;
+    odh:teks """Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di Wilayah laut” adalah segala bentuk kegiatan yang berhubungan dengan penegakan hukum di laut sesuai dengan kewenangan TNI Angkatan Laut (*constabulary function*) yang berlaku secara universal dan sesuai dengan ketentuan perundang-undangan yang berlaku untuk mengatasi Ancaman tindakan kekerasan, Ancaman navigasi, serta pelanggaran hukum di Wilayah laut.
+Menegakkan hukum yang dilaksanakan oleh TNI Angkatan Laut di laut, terbatas dalam lingkup pengejaran, penghentian, penangkapan, penyelidikan, dan penyidikan perkara yang selanjutnya diserahkan kepada Kejaksaan Republik Indonesia.
+Penegakan hukum di laut dilakukan oleh kapal perang Republik Indonesia dan kapal Angkatan Laut serta kewenangannya dilakukan oleh perwira TNI Angkatan Laut sesuai dengan ketentuan peraturan perundang-undangan."""@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-c> ;
+    odh:teks "Yang dimaksud dengan “diplomasi Angkatan Laut” adalah fungsi diplomasi sesuai dengan kebijakan politik luar negeri yang melekat pada peran Angkatan Laut secara universal sesuai dengan kebiasaan internasional, serta sudah menjadi sifat dasar dari setiap kapal perang suatu negara yang berada di negara lain memiliki kekebalan diplomatik dan kedaulatan penuh."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-b> ;
+    odh:teks "Yang dimaksud dengan “menegakkan hukum dan menjaga keamanan di ruang udara” adalah segala upaya dan kegiatan untuk menjamin terciptanya kondisi ruang udara yang aman serta bebas dari Ancaman kekerasan, Ancaman navigasi, serta pelanggaran hukum di ruang udara."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> ;
+    odh:teks "Yang dimaksud dengan “jabatan pada Kejaksaan Republik Indonesia” adalah jabatan pada Kejaksaan Republik Indonesia di bidang pidana militer."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-4> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-4> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-5> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-5> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47/ayat-6> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-6> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-53> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 53"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:nomor "53"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-ii> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii> ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "kedudukan TNI;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "tugas TNI;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "penempatan Prajurit pada kementerian/lembaga; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum> ;
+    odh:halamanSumber 11 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "usia masa dinas keprajuritan TNI."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penutup/autentikasi> a odh:Autentikasi ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penutup> ;
+    odh:halamanSumber 10 ;
+    odh:teks """Salinan sesuai dengan aslinya
+KEMENTERIAN SEKRETARIAT NEGARA
+REPUBLIK INDONESIA
+Deputi Bidang Perundang-undangan
+dan Administrasi Hukum,
+Lydia Silvanna Djaman"""@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penutup> ;
+    odh:halamanSumber 10 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam pengerahan dan penggunaan kekuatan militer, TNI berkedudukan di bawah Presiden."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Kebijakan dan strategi pertahanan serta dukungan administrasi yang berkaitan dengan aspek perencanaan strategis TNI, berada di dalam koordinasi Kementerian Pertahanan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "mengatasi gerakan separatis bersenjata;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "membantu Kepolisian Negara Republik Indonesia dalam rangka tugas keamanan dan ketertiban masyarakat yang diatur dalam Undang-Undang;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "membantu mengamankan tamu negara setingkat kepala negara dan perwakilan pemerintah asing yang sedang berada di Indonesia;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "membantu menanggulangi akibat bencana alam, pengungsian, dan pemberian bantuan kemanusiaan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "membantu pencarian dan pertolongan dalam kecelakaan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "membantu Pemerintah dalam pengamanan pelayaran dan penerbangan terhadap pembajakan, perompakan, dan penyelundupan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "membantu dalam upaya menanggulangi Ancaman pertahanan siber; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-16> a odh:Rincian ;
+    rdfs:label "16."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "16"^^xsd:string ;
+    odh:teks "membantu dalam melindungi dan menyelamatkan Warga Negara serta kepentingan nasional di luar negeri."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 16 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "mengatasi pemberontakan bersenjata;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "mengatasi aksi terorisme;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "mengamankan Wilayah perbatasan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "mengamankan objek vital nasional yang bersifat strategis;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "melaksanakan tugas perdamaian dunia sesuai dengan kebijakan politik luar negeri;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "mengamankan Presiden dan Wakil Presiden beserta keluarganya;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "memberdayakan Wilayah pertahanan dan kekuatan pendukungnya secara dini sesuai dengan sistem pertahanan semesta;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "membantu tugas pemerintahan di daerah;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-a> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pelaksanaan operasi militer untuk perang sebagaimana dimaksud pada ayat (2) huruf a dilaksanakan berdasarkan kebijakan dan keputusan politik Negara."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pelaksanaan operasi militer selain perang sebagaimana dimaksud pada ayat (2) huruf b diatur lebih lanjut dengan Peraturan Pemerintah atau Peraturan Presiden, kecuali untuk ayat (2) huruf b angka 10."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI matra darat di bidang pertahanan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI dalam menjaga Wilayah pertahanan di darat termasuk perbatasan dengan negara lain;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra darat; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "melaksanakan pemberdayaan Wilayah pertahanan di darat."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tugas Angkatan Darat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI matra laut di bidang pertahanan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "menegakkan hukum dan menjaga keamanan di Wilayah laut sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaksanakan tugas diplomasi Angkatan Laut dalam rangka mendukung kebijakan politik luar negeri yang ditetapkan oleh Pemerintah;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra laut; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "melaksanakan pemberdayaan Wilayah pertahanan laut."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tugas Angkatan Laut sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI matra udara di bidang pertahanan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "menegakkan hukum dan menjaga keamanan di ruang udara sesuai dengan ketentuan hukum nasional dan hukum internasional yang telah disahkan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaksanakan tugas TNI dalam pembangunan dan pengembangan kekuatan matra udara; dan"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "melaksanakan pemberdayaan Wilayah pertahanan udara."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tugas Angkatan Udara sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Selain menduduki jabatan pada kementerian/lembaga sebagaimana dimaksud pada ayat (1), Prajurit dapat menduduki jabatan sipil lain setelah mengundurkan diri atau pensiun dari dinas aktif keprajuritan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Pembinaan karir Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Panglima melalui koordinasi dengan pimpinan kementerian dan lembaga."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-3>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-4> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai Prajurit yang menduduki jabatan tertentu pada kementerian dan lembaga sebagaimana dimaksud pada ayat (1), ayat (3), dan ayat (4) diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Khusus bagi Prajurit yang menduduki jabatan fungsional dapat melaksanakan masa dinas keprajuritan yang ditetapkan dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-4> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ketentuan mengenai perpanjangan sebagaimana dimaksud pada ayat (4) yaitu 1 (satu) kali perpanjangan untuk 1 (satu) tahun."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Khusus bagi perwira yang telah memasuki usia pensiun dan memenuhi persyaratan dapat direkrut sebagai perwira komponen cadangan dalam rangka mobilisasi."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa tujuan nasional Indonesia adalah untuk melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut serta melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa pertahanan negara adalah segala usaha untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah Negara Kesatuan Republik Indonesia, dan keselamatan segenap bangsa dari ancaman militer serta ancaman bersenjata terhadap keutuhan bangsa dan negara;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa Tentara Nasional Indonesia sebagai alat pertahanan Negara Kesatuan Republik Indonesia, bertugas melaksanakan kebijakan pertahanan negara untuk menegakkan kedaulatan negara, mempertahankan keutuhan wilayah, melindungi keselamatan bangsa, menjalankan operasi militer untuk perang dan operasi militer selain perang, serta ikut secara aktif dalam tugas memelihara perdamaian dunia;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-d> a odh:ButirKonsiderans ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "bahwa Tentara Nasional Indonesia dibangun dan dikembangkan secara profesional sesuai kepentingan politik negara, mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan, dengan dukungan anggaran belanja negara yang dikelola secara transparan dan akuntabel;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans/butir-e> a odh:ButirKonsiderans ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-34-2004 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "bahwa beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu disesuaikan dengan perkembangan organisasi dan kelembagaan serta peraturan perundang-undangan;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR 35"@id ;
+    odh:nomorPenempatan "35"^^xsd:string ;
+    odh:tahunPenempatan 2025 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penempatan/tambahan-lembaran-negara> a odh:TambahanLembaranNegara ;
+    rdfs:label "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7104"@id ;
+    odh:nomorPenempatan "7104"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-7> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7> ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-2> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2025-03-26"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Disahkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-3-2025/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "PRABOWO SUBIANTO"^^xsd:string ;
+    odh:tanggal "2025-03-26"^^xsd:date ;
+    odh:teks """Disahkan di Jakarta
+pada tanggal 26 Maret 2025
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+PRABOWO SUBIANTO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-3-2025/penutup> ;
+    odh:jabatanPejabat "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "PRASETYO HADI"^^xsd:string ;
+    odh:tanggal "2025-03-26"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 26 Maret 2025
+MENTERI SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+ttd.
+PRASETYO HADI"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-21> a odh:UnitRujukan ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "21"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-2> a odh:UnitRujukan ;
+    rdfs:label "ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-30> ;
+    odh:nomor "2"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-3> a odh:UnitRujukan ;
+    rdfs:label "ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-30> ;
+    odh:nomor "3"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-30/ayat-5> a odh:UnitRujukan ;
+    rdfs:label "ayat (5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-30> ;
+    odh:nomor "5"^^xsd:string .
+
+data:uu-3-2002 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 3 Tahun 2002"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2002 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:uu-3-2025 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketentuan ayat (2) Pasal 3 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "ayat (2)"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Tugas pokok TNI adalah menegakkan kedaulatan Negara, mempertahankan keutuhan Wilayah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, serta melindungi segenap bangsa dan seluruh tumpah darah Indonesia dari Ancaman dan gangguan terhadap keutuhan bangsa dan Negara."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "operasi militer untuk perang;"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 9 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 47 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Prajurit yang menduduki jabatan tertentu sebagaimana dimaksud pada ayat (1) didasarkan atas permintaan pimpinan kementerian/lembaga serta tunduk pada ketentuan administrasi yang berlaku dalam lingkungan kementerian dan lembaga."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pengangkatan dan pemberhentian jabatan tertentu bagi Prajurit sebagaimana dimaksud pada ayat (1) dilakukan sesuai kebutuhan organisasi kementerian dan lembaga."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 53 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Prajurit melaksanakan dinas keprajuritan sampai dengan batas usia pensiun."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Khusus untuk perwira tinggi bintang 4 (empat), batas usia pensiun paling tinggi 63 (enam puluh tiga) tahun dan dapat diperpanjang maksimal 2 (dua) kali sesuai dengan kebutuhan yang ditetapkan dengan Keputusan Presiden."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "II. PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan> ;
+    odh:halamanSumber 12 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-3> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Tugas pokok sebagaimana dimaksud pada ayat (1) dilakukan dengan:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii> a odh:Pasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/batang-tubuh> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bintara dan tamtama:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1> ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 1 (satu):"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 2 (dua):"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1> ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "perwira tinggi bintang 3 (tiga):"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:uu-3-2025 ;
+    odh:halamanSumber 11 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/angka-8> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 15 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b/rincian-8> ;
+    odh:teks "Yang dimaksud dengan “memberdayakan Wilayah pertahanan” adalah:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 14 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "Ancaman keamanan di Wilayah laut atau ruang udara, yang dilakukan pihak tertentu, dapat berupa:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-30> a odh:UnitRujukan ;
+    rdfs:label "Pasal 30"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "30"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-1/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-ii> ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pada saat Undang-Undang ini mulai berlaku, ketentuan tentang usia pensiun sebagaimana dimaksud dalam Pasal 53 diatur sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "I. UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan> ;
+    odh:halamanSumber 11 ;
+    odh:merujukPeraturan data:uu-34-2004,
+        data:uud-1945 ;
+    odh:teks """Untuk mewujudkan tujuan nasional sebagai amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 diperlukan upaya bersama segenap bangsa Indonesia dalam mempertahankan kelangsungan hidup berbangsa dan bernegara. Upaya bersama dimaksud diwujudkan dalam peran, fungsi, dan tugas tiap-tiap komponen bangsa serta dilaksanakan secara sungguh-sungguh untuk Pertahanan Negara.
+Pertahanan Negara merupakan salah satu bentuk upaya bangsa Indonesia dalam mencapai tujuan nasional. Hakikat Pertahanan Negara adalah keikutsertaan tiap-tiap Warga Negara sebagai perwujudan hak dan kewajiban dalam usaha Pertahanan Negara. Usaha Pertahanan Negara juga dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta, yaitu TNI sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung. TNI sebagai kekuatan utama bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan Negara.
+Dalam menghadapi kompleksitas tantangan Pertahanan Negara seperti tantangan geopolitik, stabilitas pertahanan nasional dan internasional, Ancaman Militer, nonmiliter, dan hibrida (terorisme dan perang siber) perlu dilakukan penguatan terhadap tugas dan fungsi TNI. Selain itu, dalam rangka mendukung optimalisasi pencapaian tugas dan fungsi, kementerian/lembaga tertentu dapat melibatkan Prajurit sesuai dengan kekhususannya. Selanjutnya, dalam rangka pemenuhan kebutuhan organisasi TNI perlu dilakukan peninjauan terhadap batas usia pensiun Prajurit yang merupakan tindak lanjut Putusan Mahkamah Konstitusi Nomor 62/PUU-XIX/2021 tentang Pengujian Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia terkait masa dinas Prajurit TNI.
+Untuk itu, Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia perlu dilakukan perubahan, khususnya terhadap substansi yang mengatur:"""@id ;
+    odh:teksPenutup "Perubahan Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia tersebut tetap mengacu pada nilai dan prinsip demokrasi, supremasi sipil, hak asasi manusia, ketentuan hukum nasional, dan ketentuan hukum internasional yang telah disahkan."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penutup> a odh:Penutup ;
+    odh:bagianDari data:uu-3-2025 ;
+    odh:halamanSumber 10 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Angkatan Darat bertugas:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Angkatan Udara bertugas:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Prajurit dapat menduduki jabatan pada kementerian/lembaga yang membidangi koordinator bidang politik dan keamanan negara, pertahanan negara termasuk dewan pertahanan nasional, kesekretariatan negara yang menangani urusan kesekretariatan presiden dan kesekretariatan militer presiden, intelijen negara, siber dan/atau sandi negara, lembaga ketahanan nasional, pencarian dan pertolongan, narkotika nasional, pengelola perbatasan, penanggulangan bencana, penanggulangan terorisme, keamanan laut, Kejaksaan Republik Indonesia, dan Mahkamah Agung."@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Batas usia pensiun Prajurit sebagaimana dimaksud pada ayat (1) diatur dengan ketentuan sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-8> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-3/kutipan-u1/pasal-8> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-10> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-5/kutipan-u1/pasal-10> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-47> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 47"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> ;
+    odh:nomor "47"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Angkatan Laut bertugas:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:uu-3-2025 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-9> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-4/kutipan-u1/pasal-9> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1/pasal-47> a odh:Pasal ;
+    rdfs:label "Pasal 47"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-6/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "47"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-1> ;
+    odh:teks """Yang dimaksud dengan “menegakkan kedaulatan Negara” adalah mempertahankan kekuasaan Negara untuk melaksanakan pemerintahan sendiri yang bebas dari Ancaman.
+Yang dimaksud dengan “mempertahankan keutuhan Wilayah” adalah menjaga kesatuan Wilayah kekuasaan Negara dengan segala isinya, di darat, laut, dan udara yang batas-batasnya ditetapkan dengan Undang-Undang.
+Yang dimaksud dengan “melindungi segenap bangsa dan seluruh tumpah darah” adalah melindungi jiwa, kemerdekaan, dan harta benda setiap Warga Negara.
+Ancaman dan gangguan terhadap keutuhan bangsa dan Negara, antara lain:"""@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 13 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "agresi berupa penggunaan kekuatan bersenjata oleh negara lain terhadap kedaulatan Negara, keutuhan Wilayah, dan keselamatan segenap bangsa atau dalam bentuk dan cara, antara lain:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+data:uu-34-2004 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 34 Tahun 2004"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "34"^^xsd:string ;
+    odh:tahun 2004 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> a odh:Pasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-34-2004 ;
+    odh:nomor "I"^^xsd:string ;
+    odh:teks "Beberapa ketentuan dalam Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439) diubah sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1/pasal-53> a odh:Pasal ;
+    rdfs:label "Pasal 53"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-7/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "53"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "operasi militer selain perang, yaitu untuk:"@id ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-7> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-3-2025/penjelasan/pasal-demi-pasal/pasal-i/angka-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i/rincian-2/kutipan-u1/pasal-7> ;
+    odh:nomor "7"^^xsd:string ;
+    odh:termasukPeraturan data:uu-3-2025 ;
+    odh:urutan 1 .
+
+data:uu-3-2025 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 3 Tahun 2025"@id ;
+    odh:berdasarkan data:uu-3-2002,
+        data:uu-34-2004,
+        data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/uu-3-2025/penempatan/lembaran-negara>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/penempatan/tambahan-lembaran-negara> ;
+    odh:idSumber "UU_3_Tahun_2025"^^xsd:string ;
+    odh:judul "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA"@id ;
+    odh:ketentuanPerubahan <http://www.semanticweb.org/odh/data/uu-3-2025/pasal-i> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/uu-3-2025/peristiwa/pengundangan> ;
+    odh:mengubah data:uu-34-2004 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2025 ;
+    odh:tentang "PERUBAHAN ATAS UNDANG-UNDANG NOMOR 34 TAHUN 2004 TENTANG TENTARA NASIONAL INDONESIA"@id .
+

@@ -1,0 +1,968 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Perintah Penangguhan Sementara, adalah suatu perintah tertulis berupa penetapan dari Ketua Pengadilan Niaga pada Pengadilan Negeri setempat kepada Pejabat Bea dan Cukai untuk menangguhkan sementara waktu, pengeluaran barang impor atau ekspor dari Kawasan Pabean, berdasarkan bukti yang cukup, diduga merupakan hasil pelanggaran merek atau hak cipta yang dilindungi di Indonesia;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Permohonan adalah permintaan pemohon untuk menangguhkan sementara waktu pengeluaran barang impor atau ekspor sebagaimana disebutkan pada angka 1."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pemohon adalah pemilik atau pemegang hak atas merek atau hak cipta yang meminta perintah penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Termohon adalah orang yang menguasai barang impor atau ekspor yang dimintakan penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Hari adalah hari kerja."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Juru Sita adalah juru sita pada Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Pejabat Bea dan Cukai adalah pegawai Direktorat Jendral Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Perpanjangan penangguhan terhadap pengeluaran barang impor atau ekspor sebagaimana dimaksud dalam ayat 2 disertai dengan perpanjangan jaminan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Jangka waktu sebagaimana dimaksud dalam ayat 1 berdasarkan alasan dan dengan syarat tertentu, dapat diperpanjang satu kali untuk paling lama 10 (sepuluh) hari dengan perintah tertulis Ketua Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan sebagaimana dimaksud dalam ayat (1) juga berlaku terhadap berakhirnya jangka waktu penangguhan yang telah diperpanjang oleh Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dalam hal tindakan hukum sebagaimana dimaksud dalam ayat 3 telah diberitahukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, pejabat bea dan cukai mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikan sesuai dengan ketentuan kepabeanan yang berlaku, terutama yang berkaitan dengan tindakan hukum oleh Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-6> a odh:Ayat ;
+    rdfs:label "(6)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Kewenangan pengajuan permintaan sebagaimana dimaksud dalam ayat 5 dapat juga diajukan oleh pejabat bea dan cukai dalam rangka pelaksanaan tugasnya tanpa menyerahkan jaminan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Apabila dari hasil pemeriksaan barang diduga terjadi pelanggaran dan terhadap barang dimaksud telah dilakukan tindakan hukum oleh Pemohon, jaminan dikembalikan kepada Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Apabila dari hasil pemeriksaan barang diduga tidak ada pelanggaran merek atau hak cipta, maka uang jaminan diserahkan kepada Termohon,"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Apabila Termohon menderita kerugian melebihi dari nilai jaminan yang diserahkan Pemohon, Termohon dapat mengajukan gugatan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-13> a odh:Pasal ;
+    rdfs:label "Pasal 13"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran merek atau hak cipta, Pemohon dapat mengajukan tindakan hukum sebagaimana diatur dalam undang-undang yang berlaku."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Bukti kepemilikan merek atau hak cipta;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Bukti pendukung yang dapat digunakan sebagai petunjuk awal adanya pelanggaran merek atau hak cipta;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Perincian dan keterangan yang jelas mengenai barang impor atau ekspor yang dimintakan penangguhan sementara pengeluarannya antara lain Nomor Surat Muatan Angkutan Laut *(bill of lading)* atau Nomor Surat Muatan Angkutan Udara *(airway bill)*, Nomor Sarana Pengangkut, jenis dan jumlah barang, pelabuhan tujuan, negara asal;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Membayar jaminan berupa uang tunai atau jaminan bank setara dengan nilai barang yang akan ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya perintah penangguhan sementara; dan"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Biaya yang akan timbul akibat adanya perintah penangguhan sementara sebagaimana dimaksud pada angka 4 antara lain meliputi perkiraan sewa gudang, sewa kontainer (demorages), ongkos angkut pindah tempat penimbunan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Permohonan dibuat secara tertulis ditujukan kepada Ketua Pengadilan yang ditanda tangani oleh Pemohon atau kuasanya disertai lampiran surat kuasa khusus."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Permohonan didaftarkan pada Kepaniteraan Pengadilan, setelah membayar biaya perkara dan uang jaminan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setelah permohonan didaftarkan, pada hari itu juga Panitera menyerahkan surat permohonan kepada Ketua Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketua Pengadilan dapat menunjuk seorang hakim untuk memeriksa permohonan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Hakim Pengadilan wajib mempelajari, memeriksa, dan mempertimbangkan alat bukti serta mendengarkan keterangan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Hakim harus mempertimbangkan besarnya jumlah uang jaminan sebanding dengan nilai barang yang ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya penangguhan sementara."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Selambat-lambatnya dalam waktu 2 (dua) hari setelah pendaftaran permohonan, Pengadilan memberikan penetapan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Pengadilan menetapkan mengabulkan atau menolak permohonan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Mengabulkan permohonan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Menangguhkan sementara waktu pengeluaran barang dari kawasan pabean selama 10 (sepuluh) hari terhitung sejak tanggal diterimanya penetapan oleh Pejabat Bea Cukai."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Memerintahkan kepada Pejabat Bea Cukai setempat untuk melaksanakan penetapan perintah penangguhan sementara."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "Menolak permohonan Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "Mengembalikan uang jaminan kepada Pemohon berikut biaya lain yang timbul akibat adanya perintah penangguhan sementara."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "Membebankan biaya perkara kepada Pemohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pejabat bea dan cukai yang bersangkutan setelah menerima pemberitahuan sebagaimana dimaksud dalam ayat (1) langsung melakukan pencegahan atas barang sesuai ketentuan kepabeanan yang berlaku."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pejabat bea dan cukai yang bersangkutan paling lambat 1 (satu) hari setelah menerima penetapan perintah penangguhan sementara memberitahukan secara tertulis kepada importir, eksportir atau pemilik barang mengenai adanya perintah penangguhan sementara pengeluaran barang impor dan ekspor tersebut."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dalam hal penetapan perintah penangguhan sementara waktu tidak dapat dilaksanakan karena barang impor atau ekspor tidak berada di dalam Kawasan Pabean, Pejabat bea dan cukai segera memberitahukan secara tertulis kepada Ketua Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Sesuai dengan izin Ketua Pengadilan sebagaimana dimaksud dalam pasal 6 huruf d, Pemohon melakukan pemeriksaan dengan sepengetahuan pejabat bea dan cukai dihadiri juru sita dan Termohon atau kuasanya dengan memperhatikan kepentingan yang wajar dari Termohon."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Pemeriksaan tersebut dilakukan dalam rangka identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak yang diduga telah dilanggar."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pelaksanaan pemeriksaan dibuat berita acara oleh juru sita."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-1> a odh:ButirDasarHukum ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-24> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pasal 24 Undang-Undang Dasar Negara Republik indonesia Tahun 1945 Perubahan Ketiga"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-2> a odh:ButirDasarHukum ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-48-2009 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Undang-Undang No 48 Tahun 2009 tentang Kekuasaan Kehakiman."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-3> a odh:ButirDasarHukum ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> ;
+    odh:merujukPeraturan data:uu-14-1985,
+        data:uu-3-2009,
+        data:uu-5-2004 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Pasal 79 Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung Republik Indonesia sebagaimana telah diubah dan ditambah dengan Undang-Undang Nomor 5 Tahun 2004 dan perubahan kedua dengan Undang-Undang Nomor 3 Tahun 2009."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-4> a odh:ButirDasarHukum ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-7-1994 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia *(Agreement Establishing the World Trade Organization)*, yang mencakup Persetujuan TRIPs *(Agreement on Trade Related Aspects of Intellectual Property Rights)*."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-5> a odh:ButirDasarHukum ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-15-2001,
+        data:uu-19-2002 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 15 Tahun 2001 tentang Merek dan Undang-Undang Nomor 19 Tahun 2002 tentang Hak Cipta."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum/butir-6> a odh:ButirDasarHukum ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-10-1995,
+        data:uu-17-2006 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana diubah dengan Undang-Undang Nomor 17 Tahun 2006."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MAHKAMAH AGUNG REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63>,
+        <http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> ;
+    odh:merujukPeraturan data:uu-10-1995,
+        data:uu-17-2006 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang No.10 Tahun 1995 tentang Kepabeanan, perlu ditetapkan Peraturan Mahkamah Agung RI yang mengatur tentang syarat dan tata cara pengajuan permohonan perintah penangguhan sementara;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa Undang-Undang Kepabeanan belum mengatur dengan jelas dan rinci tentang syarat-syarat dan tata cara pengajuan permohonan perintah penangguhan sementara waktu pengeluaran barang impor atau ekspor yang diduga merupakan hasil pelanggaran merek atau hak cipta dari kawasan pabean;"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa untuk kelancaran pemeriksaan permohonan penetapan perintah penangguhan sementara tersebut, Mahkamah Agung RI memandang perlu untuk mengatur tentang syarat-syarat, tata cara, pemeriksaan dan penerbitan perintah penangguhan sementara."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> ;
+    odh:halamanSumber 2 ;
+    odh:teks "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA TENTANG PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> a odh:Bab ;
+    rdfs:label "BAB I KETENTUAN UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "KETENTUAN UMUM"@id ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> a odh:Bab ;
+    rdfs:label "BAB IX PENUTUP"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "PENUTUP"@id ;
+    odh:nomor "IX"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> a odh:Bab ;
+    rdfs:label "BAB V TINDAKAN SETELAH PENERBITAN PENETAPAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "TINDAKAN SETELAH PENERBITAN PENETAPAN"@id ;
+    odh:nomor "V"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> a odh:Bab ;
+    rdfs:label "BAB VI PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 4 ;
+    odh:judulUnit "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "VI"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-viii> a odh:Bab ;
+    rdfs:label "BAB VIII TINDAKAN HUKUM LANJUTAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 6 ;
+    odh:judulUnit "TINDAKAN HUKUM LANJUTAN"@id ;
+    odh:nomor "VIII"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Penangguhan pengeluaran barang sebagaimana dimaksud dalam Pasal 6 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Atas permintaan Pemohon karena proses pemeriksaan belum selesai, Ketua Pengadilan dapat memberikan perpanjangan penangguhan untuk paling lama 10 (sepuluh) hari berdasarkan alasan disertai dengan syarat yang dapat diterima oleh Pengadilan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Apabila dalam jangka waktu 10 (sepuluh) hari, Pejabat bea dan cukai tidak menerima pemberitahuan dari Pemohon, bahwa tindakan hukum yang diperlukan untuk mempertahankan haknya telah dilakukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, Pejabat bea dan cukai wajib mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikannya sesuai dengan ketentuan kepabeanan yang berlaku."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Apabila dalam jangka waktu 10 (sepuluh) hari Pemohon telah mulai melakukan tindakan hukum untuk mempertahankan haknya, Pemohon wajib segera melaporkan kepada pejabat bea dan cukai."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11/ayat-5> a odh:Ayat ;
+    rdfs:label "(5)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Dalam hal keadaan barang cepat rusak Termohon dapat mengajukan permintaan secara tertulis kepada Ketua Pengadilan untuk mengakhiri penangguhan kepada pejabat bea dan cukai dengan menyerahkan jaminan yang sama."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> a odh:Pasal ;
+    rdfs:label "Pasal 14"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ix> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Peraturan Mahkamah Agung ini berlaku sejak tanggal ditetapkan."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "Memberi izin kepada Pemilik atau pemegang hak merek atau hak cipta untuk memeriksa barang impor atau ekspor yang diminta penangguhan pengeluarannya dengan sepengetahuan Pejabat Bea Cukai."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Setelah Ketua Pengadilan memberikan penetapan perintah penangguhan sementara maka perintah tersebut segera pada hari yang sama, diberitahukan secara sah kepada pejabat bea dan cukai pada kantor pabean tempat pemasukan atau pengeluaran barang oleh juru sita Pengadilan dengan tembusan kepada Direktorat Penindakan dan Penyidikan Kantor Pusat Direktorat Jenderal Bea dan Cukai."@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/penutup> a odh:Penutup ;
+    odh:bagianDari data:perma-4-2012 ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perma-4-2012/pasal-14> ;
+    odh:caraMulaiBerlaku "sejak tanggal ditetapkan"@id ;
+    odh:tanggal "2012-07-30"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Ditetapkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/perma-4-2012/penutup> ;
+    odh:jabatanPejabat "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "Dr. H.M HATTA ALI, SH.MH"^^xsd:string ;
+    odh:tanggal "2012-07-30"^^xsd:date ;
+    odh:teks """Ditetapkan di : JAKARTA
+Pada tanggal : 30 Juli 2012
+KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA
+Dr. H.M HATTA ALI, SH.MH"""@id ;
+    odh:tempat "JAKARTA"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-14-1985/pasal-79> a odh:UnitRujukan ;
+    rdfs:label "Pasal 79"@id ;
+    odh:bagianDari data:uu-14-1985 ;
+    odh:nomor "79"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-54> a odh:UnitRujukan ;
+    rdfs:label "Pasal 54"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "54"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-55> a odh:UnitRujukan ;
+    rdfs:label "Pasal 55"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "55"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-56> a odh:UnitRujukan ;
+    rdfs:label "Pasal 56"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "56"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-57> a odh:UnitRujukan ;
+    rdfs:label "Pasal 57"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "57"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-58> a odh:UnitRujukan ;
+    rdfs:label "Pasal 58"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "58"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-59> a odh:UnitRujukan ;
+    rdfs:label "Pasal 59"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "59"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-60> a odh:UnitRujukan ;
+    rdfs:label "Pasal 60"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "60"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-61> a odh:UnitRujukan ;
+    rdfs:label "Pasal 61"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "61"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-62> a odh:UnitRujukan ;
+    rdfs:label "Pasal 62"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "62"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-63> a odh:UnitRujukan ;
+    rdfs:label "Pasal 63"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "63"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-17-2006/pasal-64> a odh:UnitRujukan ;
+    rdfs:label "Pasal 64"@id ;
+    odh:bagianDari data:uu-17-2006 ;
+    odh:nomor "64"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-24> a odh:UnitRujukan ;
+    rdfs:label "Pasal 24"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "24"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> a odh:Bab ;
+    rdfs:label "BAB II SYARAT DAN TATA CARA PENGAJUAN PERMOHONAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:judulUnit "SYARAT DAN TATA CARA PENGAJUAN PERMOHONAN"@id ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> a odh:Bab ;
+    rdfs:label "BAB III PEMERIKSAAN PERMOHONAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "PEMERIKSAAN PERMOHONAN"@id ;
+    odh:nomor "III"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> a odh:Bab ;
+    rdfs:label "BAB IV PENETAPAN PERMOHONAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 3 ;
+    odh:judulUnit "PENETAPAN PERMOHONAN PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:nomor "IV"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-3> a odh:Pasal ;
+    rdfs:label "Pasal 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-4> a odh:Pasal ;
+    rdfs:label "Pasal 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+data:uu-15-2001 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 15 Tahun 2001"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "15"^^xsd:string ;
+    odh:tahun 2001 .
+
+data:uu-19-2002 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 19 Tahun 2002"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "19"^^xsd:string ;
+    odh:tahun 2002 .
+
+data:uu-3-2009 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 3 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "3"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:uu-48-2009 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 48 Tahun 2009"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "48"^^xsd:string ;
+    odh:tahun 2009 .
+
+data:uu-5-2004 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 5 Tahun 2004"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "5"^^xsd:string ;
+    odh:tahun 2004 .
+
+data:uu-7-1994 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 7 Tahun 1994"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "7"^^xsd:string ;
+    odh:tahun 1994 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> a odh:Bab ;
+    rdfs:label "BAB VII JANGKA WAKTU PENANGGUHAN"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "JANGKA WAKTU PENANGGUHAN"@id ;
+    odh:nomor "VII"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-12> a odh:Pasal ;
+    rdfs:label "Pasal 12"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-7> a odh:Pasal ;
+    rdfs:label "Pasal 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Dalam hal Pengadilan menolak permohonan, di dalam penetapan mencantumkan amar :"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-9> a odh:Pasal ;
+    rdfs:label "Pasal 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vi> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+data:uu-10-1995 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 10 Tahun 1995"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "10"^^xsd:string ;
+    odh:tahun 1995 .
+
+data:uu-14-1985 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 14 Tahun 1985"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "14"^^xsd:string ;
+    odh:tahun 1985 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> ;
+    odh:halamanSumber 5 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iii> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-8> a odh:Pasal ;
+    rdfs:label "Pasal 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-v> ;
+    odh:halamanSumber 4 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-2> a odh:Pasal ;
+    rdfs:label "Pasal 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-ii> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Permohonan perintah penangguhan sementara harus dilengkapi dengan:"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-6> a odh:Pasal ;
+    rdfs:label "Pasal 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-iv> ;
+    odh:halamanSumber 3 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Dalam hal Pengadilan mengabulkan permohonan, di dalam penetapan mencantumkan amar :"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:perma-4-2012 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-11> a odh:Pasal ;
+    rdfs:label "Pasal 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-vii> ;
+    odh:halamanSumber 5 ;
+    odh:judulUnit "BERAKHIRNYA PENANGGUHAN"@id ;
+    odh:nomor "11"^^xsd:string ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/perma-4-2012/bab-i> ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Peraturan Mahkamah Agung ini, yang dimaksud dengan :"@id ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/perma-4-2012/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:perma-4-2012 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:perma-4-2012 ;
+    odh:urutan 2 .
+
+data:uu-17-2006 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 17 Tahun 2006"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "17"^^xsd:string ;
+    odh:tahun 2006 .
+
+data:perma-4-2012 a odh:PeraturanMA ;
+    rdfs:label "Peraturan Mahkamah Agung Nomor 4 Tahun 2012"@id ;
+    odh:berdasarkan data:uu-10-1995,
+        data:uu-14-1985,
+        data:uu-15-2001,
+        data:uu-17-2006,
+        data:uu-19-2002,
+        data:uu-3-2009,
+        data:uu-48-2009,
+        data:uu-5-2004,
+        data:uu-7-1994,
+        data:uud-1945 ;
+    odh:idSumber "PERMA_4_Tahun_2012"^^xsd:string ;
+    odh:judul "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012 TENTANG PERINTAH PENANGGUHAN SEMENTARA"@id ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/perma-4-2012/peristiwa/penetapan> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:tahun 2012 ;
+    odh:tentang "PERINTAH PENANGGUHAN SEMENTARA"@id .
+

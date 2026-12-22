@@ -1,0 +1,31 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "penyelesaian ganti kerugian negara/daerah yang ditetapkan oleh Pemerintah terhadap pegawai negeri bukan bendahara dan pejabat lain;"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> a odh:Pasal ;
+    rdfs:label "Pasal 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/bab-iii/bagian-kedua> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-15-2006/pasal-10> ;
+    odh:halamanSumber 6 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Untuk menjamin pelaksanaan pembayaran ganti kerugian, BPK berwenang memantau:"@id ;
+    odh:termasukPeraturan data:uu-15-2006 ;
+    odh:urutan 3 .
+

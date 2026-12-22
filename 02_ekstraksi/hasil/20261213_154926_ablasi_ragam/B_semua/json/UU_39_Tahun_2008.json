@@ -1,0 +1,3260 @@
+{
+ "id": "UU_39_Tahun_2008",
+ "meta": {
+  "id": "UU_39_Tahun_2008",
+  "jenis": "UU",
+  "nomor": "39",
+  "tahun": "2008",
+  "jumlah_halaman": "18",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "39",
+  "tahun": 2008,
+  "tentang": "KEMENTERIAN NEGARA"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa Presiden sebagai pemegang kekuasaan pemerintahan menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam menjalankan tugasnya dibantu oleh menteri-menteri negara yang membidangi urusan tertentu di bidang pemerintahan;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa setiap menteri memimpin kementerian negara untuk menyelenggarakan urusan tertentu dalam pemerintahan guna mencapai tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa sesuai ketentuan Pasal 17 ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam undang-undang;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Kementerian Negara;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pasal 4, Pasal 17, Pasal 20, dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/dasar-hukum/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan Bersama",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+     "dan",
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG KEMENTERIAN NEGARA."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Undang-Undang ini yang dimaksud dengan:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Kementerian Negara yang selanjutnya disebut Kementerian adalah perangkat pemerintah yang membidangi urusan tertentu dalam pemerintahan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Menteri Negara yang selanjutnya disebut Menteri adalah pembantu Presiden yang memimpin Kementerian."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Urusan Pemerintahan adalah setiap urusan sebagaimana dimaksud dalam ketentuan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Pembentukan Kementerian adalah pembentukan Kementerian dengan nomenklatur tertentu setelah Presiden mengucapkan sumpah/janji."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Pengubahan Kementerian adalah pengubahan nomenklatur Kementerian dengan cara menggabungkan, memisahkan, dan/atau mengganti nomenklatur Kementerian yang sudah terbentuk."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Pembubaran Kementerian adalah menghapus Kementerian yang sudah terbentuk."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1/rincian-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II KEDUDUKAN DAN URUSAN PEMERINTAHAN",
+    "judul": "KEDUDUKAN DAN URUSAN PEMERINTAHAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Kedudukan",
+      "judul": "Kedudukan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "2",
+        "label": "Pasal 2",
+        "judul": null,
+        "teks": [
+         "Kementerian berkedudukan di Ibu Kota Negara Republik Indonesia."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-2",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "3",
+        "label": "Pasal 3",
+        "judul": null,
+        "teks": [
+         "Kementerian berada di bawah dan bertanggung jawab kepada Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-3",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Urusan Pemerintahan",
+      "judul": "Urusan Pemerintahan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "4",
+        "label": "Pasal 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Setiap Menteri membidangi urusan tertentu dalam pemerintahan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Urusan tertentu dalam pemerintahan sebagaimana dimaksud pada ayat (1) terdiri atas:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "urusan pemerintahan yang nomenklatur Kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-4",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "5",
+        "label": "Pasal 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf a meliputi urusan luar negeri, dalam negeri, dan pertahanan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf b meliputi urusan agama, hukum, keuangan, keamanan, hak asasi manusia, pendidikan, kebudayaan, kesehatan, sosial, ketenagakerjaan, industri, perdagangan, pertambangan, energi, pekerjaan umum, transmigrasi, transportasi, informasi, komunikasi, pertanian, perkebunan, kehutanan, peternakan, kelautan, dan perikanan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Urusan pemerintahan sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf c meliputi urusan perencanaan pembangunan nasional, aparatur negara, kesekretariatan negara, badan usaha milik negara, pertanahan, kependudukan, lingkungan hidup, ilmu pengetahuan, teknologi, investasi, koperasi, usaha kecil dan menengah, pariwisata, pemberdayaan perempuan, pemuda, olahraga, perumahan, dan pembangunan kawasan atau daerah tertinggal."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "6",
+        "label": "Pasal 6",
+        "judul": null,
+        "teks": [
+         "Setiap urusan pemerintahan sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3) tidak harus dibentuk dalam satu Kementerian tersendiri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-6",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii/bagian-kedua",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III TUGAS, FUNGSI, DAN SUSUNAN ORGANISASI",
+    "judul": "TUGAS, FUNGSI, DAN SUSUNAN ORGANISASI",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Tugas",
+      "judul": "Tugas",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "7",
+        "label": "Pasal 7",
+        "judul": null,
+        "teks": [
+         "Kementerian mempunyai tugas menyelenggarakan urusan tertentu dalam pemerintahan untuk membantu Presiden dalam menyelenggarakan pemerintahan negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-7",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Fungsi",
+      "judul": "Fungsi",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "8",
+        "label": "Pasal 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) menyelenggarakan fungsi:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pengawasan atas pelaksanaan tugas di bidangnya; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pelaksanaan kegiatan teknis dari pusat sampai ke daerah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) menyelenggarakan fungsi:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "perumusan, penetapan, dan pelaksanaan kebijakan di bidangnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pengawasan atas pelaksanaan tugas di bidangnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pelaksanaan bimbingan teknis dan supervisi atas pelaksanaan urusan Kementerian di daerah; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "pelaksanaan kegiatan teknis yang berskala nasional."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2/rincian-e",
+            "urutan": 5
+           }
+          ],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugasnya, Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) menyelenggarakan fungsi:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "perumusan dan penetapan kebijakan di bidangnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidangnya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawabnya; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pengawasan atas pelaksanaan tugas di bidangnya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-8",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Susunan Organisasi",
+      "judul": "Susunan Organisasi",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "9",
+        "label": "Pasal 9",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Susunan organisasi Kementerian yang menangani urusan sebagaimana dimaksud dalam Pasal 5 ayat (1) terdiri atas unsur:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "pemimpin, yaitu Menteri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pembantu pemimpin, yaitu sekretariat jenderal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pelaksana tugas pokok, yaitu direktorat jenderal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pengawas, yaitu inspektorat jenderal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "pendukung, yaitu badan dan/atau pusat; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "pelaksana tugas pokok di daerah dan/atau perwakilan luar negeri sesuai dengan peraturan perundang-undangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1/rincian-f",
+            "urutan": 6
+           }
+          ],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (2) terdiri atas unsur:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "pemimpin, yaitu Menteri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pembantu pemimpin, yaitu sekretariat jenderal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pelaksana, yaitu direktorat jenderal;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pengawas, yaitu inspektorat jenderal; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "pendukung, yaitu badan dan/atau pusat."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2/rincian-e",
+            "urutan": 5
+           }
+          ],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan sebagaimana dimaksud dalam Pasal 5 ayat (2) juga memiliki unsur pelaksana tugas pokok di daerah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Susunan organisasi Kementerian yang melaksanakan urusan sebagaimana dimaksud dalam Pasal 5 ayat (3) terdiri atas unsur:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "pemimpin, yaitu Menteri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "pembantu pemimpin, yaitu sekretariat Kementerian;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "pelaksana, yaitu deputi; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "pengawas, yaitu inspektorat."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "10",
+        "label": "Pasal 10",
+        "judul": null,
+        "teks": [
+         "Dalam hal terdapat beban kerja yang membutuhkan penanganan secara khusus, Presiden dapat mengangkat wakil Menteri pada Kementerian tertentu."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-10",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "11",
+        "label": "Pasal 11",
+        "judul": null,
+        "teks": [
+         "Ketentuan lebih lanjut mengenai tugas, fungsi, dan susunan organisasi Kementerian diatur dengan Peraturan Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-11",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV PEMBENTUKAN, PENGUBAHAN, DAN PEMBUBARAN KEMENTERIAN",
+    "judul": "PEMBENTUKAN, PENGUBAHAN, DAN PEMBUBARAN KEMENTERIAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Pembentukan Kementerian",
+      "judul": "Pembentukan Kementerian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "12",
+        "label": "Pasal 12",
+        "judul": null,
+        "teks": [
+         "Presiden membentuk Kementerian luar negeri, dalam negeri, dan pertahanan, sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "13",
+        "label": "Pasal 13",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Presiden membentuk Kementerian sebagaimana dimaksud dalam Pasal 5 ayat (2) dan ayat (3)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pembentukan Kementerian sebagaimana dimaksud pada ayat (1) dengan mempertimbangkan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "efisiensi dan efektivitas;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "cakupan tugas dan proporsionalitas beban tugas;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas; dan/atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "perkembangan lingkungan global."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "14",
+        "label": "Pasal 14",
+        "judul": null,
+        "teks": [
+         "Untuk kepentingan sinkronisasi dan koordinasi urusan Kementerian, Presiden dapat membentuk Kementerian koordinasi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "15",
+        "label": "Pasal 15",
+        "judul": null,
+        "teks": [
+         "Jumlah keseluruhan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling banyak 34 (tiga puluh empat)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-15",
+        "urutan": 4
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "16",
+        "label": "Pasal 16",
+        "judul": null,
+        "teks": [
+         "Pembentukan Kementerian sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 paling lama 14 (empat belas) hari kerja sejak Presiden mengucapkan sumpah/janji."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-16",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Pengubahan Kementerian",
+      "judul": "Pengubahan Kementerian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "17",
+        "label": "Pasal 17",
+        "judul": null,
+        "teks": [
+         "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat diubah oleh Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-17",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "18",
+        "label": "Pasal 18",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat diubah oleh Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pengubahan sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "efisiensi dan efektivitas;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "perubahan dan/atau perkembangan tugas dan fungsi;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "cakupan tugas dan proporsionalitas beban tugas;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "kesinambungan, keserasian, dan keterpaduan pelaksanaan tugas;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "peningkatan kinerja dan beban kerja pemerintah;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "kebutuhan penanganan urusan tertentu dalam pemerintahan secara mandiri; dan/atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "kebutuhan penyesuaian peristilahan yang berkembang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2/rincian-g",
+            "urutan": 7
+           }
+          ],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-18",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "19",
+        "label": "Pasal 19",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Pengubahan sebagai akibat pemisahan atau penggabungan Kementerian dilakukan dengan pertimbangan Dewan Perwakilan Rakyat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pertimbangan sebagaimana dimaksud pada ayat (1) diberikan Dewan Perwakilan Rakyat paling lama 7 (tujuh) hari kerja sejak surat Presiden diterima."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Apabila dalam waktu 7 (tujuh) hari kerja sebagaimana dimaksud pada ayat (2) Dewan Perwakilan Rakyat belum menyampaikan pertimbangannya, Dewan Perwakilan Rakyat dianggap sudah memberikan pertimbangan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-19",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Pembubaran Kementerian",
+      "judul": "Pembubaran Kementerian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "20",
+        "label": "Pasal 20",
+        "judul": null,
+        "teks": [
+         "Kementerian sebagaimana dimaksud dalam Pasal 12 tidak dapat dibubarkan oleh Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-20",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "21",
+        "label": "Pasal 21",
+        "judul": null,
+        "teks": [
+         "Kementerian sebagaimana dimaksud dalam Pasal 13 dapat dibubarkan oleh Presiden dengan meminta pertimbangan Dewan Perwakilan Rakyat, kecuali Kementerian yang menangani urusan agama, hukum, keuangan, dan keamanan harus dengan persetujuan Dewan Perwakilan Rakyat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-21",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 6,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V PENGANGKATAN DAN PEMBERHENTIAN",
+    "judul": "PENGANGKATAN DAN PEMBERHENTIAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Pengangkatan",
+      "judul": "Pengangkatan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "22",
+        "label": "Pasal 22",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Menteri diangkat oleh Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Untuk dapat diangkat menjadi Menteri, seseorang harus memenuhi persyaratan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "warga negara Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "bertakwa kepada Tuhan Yang Maha Esa;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "setia kepada Pancasila sebagai dasar negara, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, dan cita-cita proklamasi kemerdekaan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "sehat jasmani dan rohani;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "memiliki integritas dan kepribadian yang baik; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "tidak pernah dipidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2/rincian-f",
+            "urutan": 6
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-22",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "23",
+        "label": "Pasal 23",
+        "judul": null,
+        "teks": [
+         "Menteri dilarang merangkap jabatan sebagai:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "pejabat negara lainnya sesuai dengan peraturan perundang-undangan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "komisaris atau direksi pada perusahaan negara atau perusahaan swasta; atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-23",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Pemberhentian",
+      "judul": "Pemberhentian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "24",
+        "label": "Pasal 24",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Menteri berhenti dari jabatannya karena:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "meninggal dunia; atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "berakhir masa jabatan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1/rincian-b",
+            "urutan": 2
+           }
+          ],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Menteri diberhentikan dari jabatannya oleh Presiden karena:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "mengundurkan diri atas permintaan sendiri secara tertulis;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara berturut-turut;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "dinyatakan bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "melanggar ketentuan larangan rangkap jabatan sebagaimana dimaksud dalam Pasal 23; atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "alasan lain yang ditetapkan oleh Presiden."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2/rincian-e",
+            "urutan": 5
+           }
+          ],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Presiden memberhentikan sementara Menteri yang didakwa melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-24",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-v/bagian-kedua",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 9,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN",
+    "judul": "HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Hubungan fungsional antara Kementerian dan lembaga pemerintah nonkementerian dilaksanakan secara sinergis sebagai satu sistem pemerintahan dalam Negara Kesatuan Republik Indonesia sesuai dengan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Lembaga pemerintah nonkementerian berkedudukan di bawah Presiden dan bertanggung jawab kepada Presiden melalui Menteri yang mengoordinasikan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Ketentuan lebih lanjut mengenai hubungan fungsional antara Menteri dan lembaga pemerintah nonkementerian sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII HUBUNGAN KEMENTERIAN DENGAN PEMERINTAH DAERAH",
+    "judul": "HUBUNGAN KEMENTERIAN DENGAN PEMERINTAH DAERAH",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "26",
+      "label": "Pasal 26",
+      "judul": null,
+      "teks": [
+       "Hubungan antara Kementerian dan pemerintah daerah dilaksanakan dalam kerangka sistem pemerintahan Negara Kesatuan Republik Indonesia dengan memperhatikan prinsip-prinsip penyelenggaraan otonomi daerah sesuai peraturan perundang-undangan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-26",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-vii",
+    "urutan": 7
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VIII",
+    "label": "BAB VIII KETENTUAN PERALIHAN",
+    "judul": "KETENTUAN PERALIHAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "27",
+      "label": "Pasal 27",
+      "judul": null,
+      "teks": [
+       "Kementerian yang sudah ada pada saat berlakunya Undang-Undang ini tetap menjalankan tugasnya sampai dengan terbentuknya Kementerian berdasarkan ketentuan dalam Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-27",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-viii",
+    "urutan": 8
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IX",
+    "label": "BAB IX KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/pasal-28",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/bab-ix",
+    "urutan": 9
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penutup/rumusan",
+    "urutan": 1
+   },
+   {
+    "jenis": "Autentikasi",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Salinan sesuai dengan aslinya",
+     "SEKRETARIAT NEGARA RI",
+     "Kepala Biro Peraturan Perundang-undangan",
+     "Bidang Politik dan Kesejahteraan Rakyat,",
+     "Wisnu Setiawan"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penutup/autentikasi",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 12,
+  "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Penyelenggara negara mempunyai peran yang penting dalam mewujudkan tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Tujuan negara adalah untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Oleh karena itu, sejak proklamasi kemerdekaan pada tanggal 17 Agustus 1945, Pemerintah Negara Republik Indonesia bertekad menjalankan fungsi pemerintahan negara ke arah tujuan yang dicita-citakan.",
+     "Pasal 4 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bahwa Presiden Republik Indonesia memegang kekuasaan pemerintahan menurut Undang-Undang Dasar. Dalam menjalankan kekuasaan pemerintahan, Presiden dibantu oleh menteri-menteri negara yang diangkat dan diberhentikan oleh Presiden.",
+     "Menteri-menteri negara tersebut membidangi urusan tertentu dalam pemerintahan yang pembentukan, pengubahan, dan pembubaran kementeriannya diatur dalam undang-undang sebagaimana dimaksud dalam Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Pasal 17 ini menegaskan bahwa kekuasaan Presiden tidak tak terbatas karenanya dikehendaki setiap pembentukan, pengubahan, dan pembubaran kementerian negara haruslah berdasarkan undang-undang.",
+     "Undang-undang ini sama sekali tidak mengurangi apalagi menghilangkan hak Presiden dalam menyusun kementerian negara yang akan membantunya dalam menyelenggarakan urusan pemerintahan. Sebaliknya, undang-undang ini justru dimaksudkan untuk memudahkan Presiden dalam menyusun kementerian negara karena secara jelas dan tegas mengatur kedudukan, tugas, fungsi, dan susunan organisasi kementerian negara.",
+     "Pengaturan mengenai kementerian negara tidak didekati melalui pemberian nama tertentu pada setiap kementerian. Akan tetapi, undang-undang ini melakukan pendekatan melalui urusan-urusan pemerintahan yang harus dijalankan Presiden secara menyeluruh dalam rangka pencapaian tujuan negara. Urusan-urusan pemerintahan tersebut adalah urusan pemerintahan yang nomenklatur kementeriannya secara tegas disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; urusan pemerintahan yang ruang lingkupnya disebutkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; dan urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah.",
+     "Dalam melaksanakan urusan-urusan tersebut tidak berarti satu urusan dilaksanakan oleh satu kementerian. Akan tetapi satu kementerian bisa melaksanakan lebih dari satu urusan sesuai dengan tugas yang diberikan oleh Presiden.",
+     "Undang-undang ini juga mengatur tentang persyaratan pengangkatan dan pemberhentian menteri. Pengaturan persyaratan pengangkatan menteri tidak dimaksudkan untuk membatasi hak Presiden dalam memilih seorang Menteri, sebaliknya menekankan bahwa seorang Menteri yang diangkat memiliki integritas dan kepribadian yang baik. Namun demikian Presiden diharapkan juga memperhatikan kompetensi dalam bidang tugas kementerian, memiliki pengalaman kepemimpinan, dan sanggup bekerjasama sebagai pembantu Presiden.",
+     "Undang-undang ini disusun dalam rangka membangun sistem pemerintahan presidensial yang efektif dan efisien, yang menitikberatkan pada peningkatan pelayanan publik yang prima. Oleh karena itu, menteri dilarang merangkap jabatan sebagai pejabat negara lainnya, komisaris dan direksi pada perusahaan, dan pimpinan organisasi yang dibiayai dari Anggaran Pendapatan Belanja Negara dan/atau Anggaran Pendapatan Belanja Daerah. Bahkan diharapkan seorang menteri dapat melepaskan tugas dan jabatan-jabatan lainnya termasuk jabatan dalam partai politik. Kesemuanya itu dalam rangka meningkatkan profesionalisme, pelaksanaan urusan kementerian yang lebih fokus kepada tugas pokok dan fungsinya yang lebih bertanggung jawab.",
+     "Undang-undang ini juga dimaksudkan untuk melakukan reformasi birokrasi dengan membatasi jumlah kementerian paling banyak 34 (tiga puluh empat). Artinya, jumlah kementerian tidak dimungkinkan melebihi jumlah tersebut dan diharapkan akan terjadi pengurangan."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "1"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "2"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"berada di bawah\" dalam ketentuan ini adalah kedudukan kementerian dalam struktur pemerintahan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "3"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "4"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "5"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "6"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "7"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-a",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-b",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-c",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Pelaksanaan urusan kementerian di daerah yang dimaksud adalah kegiatan teknis yang berskala provinsi/kabupaten/kota yang dilaksanakan oleh dinas provinsi/kabupaten/kota disertai penyerahan keuangannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-d",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/huruf-e",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8/ayat-3",
+        "urutan": 8
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "8"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Kementerian yang menangani urusan tertentu dapat membentuk perwakilan di luar negeri sesuai dengan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "9"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"Wakil Menteri\" adalah pejabat karir dan bukan merupakan anggota kabinet."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "10"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "11"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "12"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "13"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-13",
+      "urutan": 13
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "14"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-14",
+      "urutan": 14
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "15"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-15",
+      "urutan": 15
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "16"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-16",
+      "urutan": 16
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "17"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-17",
+      "urutan": 17
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "18"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-18",
+      "urutan": 18
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "19"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-19",
+      "urutan": 19
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "20"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-20",
+      "urutan": 20
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "21"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-21",
+      "urutan": 21
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Menteri dalam ketentuan ini adalah pejabat negara sesuai dengan ketentuan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-a",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-b",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-c",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-d",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-e",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf f",
+        "judul": null,
+        "teks": [
+         "Orang yang dipidana penjara karena alasan politik dan telah mendapatkan rehabilitasi dikecualikan dari ketentuan ini."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22/huruf-f",
+        "urutan": 8
+       }
+      ],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "22"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-22",
+      "urutan": 22
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "23"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-23",
+      "urutan": 23
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "24"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-24",
+      "urutan": 24
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "25"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-25",
+      "urutan": 25
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "26",
+      "label": "Pasal 26",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "26"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-26",
+      "urutan": 26
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "27",
+      "label": "Pasal 27",
+      "judul": null,
+      "teks": [
+       "Nomenklatur kementerian yang berlaku selama ini, seperti Departemen dan Kementerian Negara, diakui berdasarkan undang-undang ini dan tetap menjalankan tugas dan fungsinya sampai terbentuknya kementerian berdasarkan ketentuan dalam undang-undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "27"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-27",
+      "urutan": 27
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "28"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal/pasal-28",
+      "urutan": 28
+     }
+    ],
+    "dikutip": false,
+    "halaman": 15,
+    "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 13,
+  "iri": "http://www.semanticweb.org/odh/data/uu-39-2008/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 6 Nopember 2008",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "DR. H. SUSILO BAMBANG YUDHOYONO"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": "2008-11-06",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "DR. H. SUSILO BAMBANG YUDHOYONO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 6 Nopember 2008",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA",
+    "REPUBLIK INDONESIA,",
+    "ANDI MATTALATTA"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": "2008-11-06",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "ANDI MATTALATTA"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2008,
+   "nomor": "166",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 166",
+   "halaman": 12
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "4916",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4916",
+   "halaman": 18
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 46,
+  "penutup": 322,
+  "penjelasan": 350,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2008-11-06",
+ "ragam_lama_aktif": true,
+ "slug": "uu-39-2008",
+ "iri": "http://www.semanticweb.org/odh/data/uu-39-2008",
+ "catatan": []
+}

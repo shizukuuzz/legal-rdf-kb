@@ -1,0 +1,2414 @@
+@prefix data: <http://www.semanticweb.org/odh/data/> .
+@prefix odh: <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Sistem Resi Gudang adalah kegiatan yang berkaitan dengan penerbitan, pengalihan, penjaminan, dan penyelesaian transaksi Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Menteri adalah Menteri yang melaksanakan urusan pemerintahan di bidang perdagangan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Badan Pengawas Sistem Resi Gudang yang selanjutnya disebut Badan Pengawas adalah unit organisasi di bawah Menteri yang diberi wewenang untuk melakukan pembinaan, pengaturan, dan pengawasan pelaksanaan Sistem Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-12> a odh:Rincian ;
+    rdfs:label "12."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "12"^^xsd:string ;
+    odh:teks "Lembaga Penilaian Kesesuaian adalah lembaga yang telah mendapat persetujuan Badan Pengawas untuk melakukan serangkaian kegiatan untuk menilai atau membuktikan bahwa persyaratan tertentu yang berkaitan dengan produk, proses, sistem, dan/atau personel terpenuhi."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 12 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-13> a odh:Rincian ;
+    rdfs:label "13."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "13"^^xsd:string ;
+    odh:teks "Pusat Registrasi Resi Gudang yang selanjutnya disebut Pusat Registrasi adalah badan usaha berbadan hukum yang mendapat persetujuan Badan Pengawas untuk melakukan penatausahaan Resi Gudang dan Derivatif Resi Gudang yang meliputi pencatatan, penyimpanan, pemindahbukuan kepemilikan, pembebanan hak jaminan, pelaporan, serta penyediaan sistem dan jaringan informasi."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 13 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-14> a odh:Rincian ;
+    rdfs:label "14."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "14"^^xsd:string ;
+    odh:teks "Lembaga Jaminan Resi Gudang yang selanjutnya disebut Lembaga Jaminan adalah badan hukum Indonesia yang menjamin hak dan kepentingan pemegang Resi Gudang atau Penerima Hak Jaminan terhadap kegagalan, kelalaian, atau ketidakmampuan Pengelola Gudang dalam melaksanakan kewajibannya dalam menyimpan dan menyerahkan barang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 14 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-15> a odh:Rincian ;
+    rdfs:label "15."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "15"^^xsd:string ;
+    odh:teks "Penerima Hak Jaminan adalah pihak yang memegang atau berhak atas Hak Jaminan atas Resi Gudang sesuai dengan Akta Pembebanan Hak Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 15 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Resi Gudang adalah dokumen bukti kepemilikan atas barang yang disimpan di Gudang yang diterbitkan oleh Pengelola Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Derivatif Resi Gudang adalah turunan Resi Gudang yang dapat berupa kontrak berjangka Resi Gudang, Opsi atas Resi Gudang, indeks atas Resi Gudang, surat berharga diskonto Resi Gudang, unit Resi Gudang, atau derivatif lainnya dari Resi Gudang sebagai instrumen keuangan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Gudang adalah semua ruangan yang tidak bergerak dan tidak dapat dipindah-pindahkan dengan tujuan tidak dikunjungi oleh umum, tetapi untuk dipakai khusus sebagai tempat penyimpanan barang yang dapat diperdagangkan secara umum dan memenuhi syarat-syarat lain yang ditetapkan oleh Menteri."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Barang adalah setiap benda bergerak yang dapat disimpan dalam jangka waktu tertentu dan diperdagangkan secara umum."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Barang Bercampur adalah barang-barang yang secara alami atau kebiasaan dalam praktik perdagangan dianggap setara serta sama satuan unitnya dan dapat disimpan secara bercampur."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Pemegang Resi Gudang adalah pemilik barang atau pihak yang menerima pengalihan dari pemilik barang atau pihak lain yang menerima pengalihan lebih lanjut."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Pengelola Gudang adalah pihak yang melakukan usaha pergudangan, baik Gudang milik sendiri maupun milik orang lain, yang melakukan penyimpanan, pemeliharaan, dan pengawasan barang yang disimpan oleh pemilik barang serta berhak menerbitkan Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 3 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Hak Jaminan atas Resi Gudang, yang selanjutnya disebut Hak Jaminan, adalah hak jaminan yang dibebankan pada Resi Gudang untuk pelunasan utang, yang memberikan kedudukan untuk diutamakan bagi penerima hak jaminan terhadap kreditor yang lain."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Urusan Sistem Resi Gudang yang pada saat berlakunya Undang-Undang ini belum dapat diselesaikan, penyelesaiannya dilakukan berdasarkan ketentuan perundang-undangan di bidang Sistem Resi Gudang yang meringankan setiap orang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Persyaratan dan tata cara penetapan lembaga yang melaksanakan fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-4> a odh:Ayat ;
+    rdfs:label "(4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Dengan berlakunya Undang-Undang ini, segala bentuk dan jenis Resi Gudang dan/atau sejenisnya wajib menyesuaikan dengan Undang-Undang dan/atau peraturan pelaksanaannya dalam jangka waktu paling lama 1 (satu) tahun setelah diundangkannya Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-k> a odh:Rincian ;
+    rdfs:label "k."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "k"^^xsd:string ;
+    odh:teks "dihapus."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "nomor dan tanggal penerbitan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "identitas pemilik barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "jenis dan jumlah barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "dihapus;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "metode pengujian mutu barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "tingkat mutu dan kelas barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "jangka waktu sertifikat untuk barang; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "tanda tangan pihak yang berwenang mewakili lembaga."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "penyusunan kebijakan nasional untuk mempercepat pengembangan Sistem Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pengoordinasian antarsektor pertanian, keuangan, perbankan, dan sektor terkait lainnya untuk pengembangan Sistem Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pengoordinasian antara Sistem Resi Gudang dan Perdagangan Berjangka Komoditi;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pengembangan standardisasi komoditas dan pengembangan infrastruktur teknologi informasi;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pemberian kemudahan bagi sektor koperasi, usaha kecil dan menengah, serta kelompok tani di bidang Sistem Resi Gudang; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "penguatan kelembagaan Sistem Resi Gudang dan infrastruktur pendukungnya, khususnya sektor keuangan dan pasar lelang komoditas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dilaksanakan dan dikoordinasikan oleh Menteri."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "pembuatan kebijakan daerah untuk mempercepat pelaksanaan Sistem Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "pengembangan komoditas unggulan di daerah;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "penguatan peran pelaku usaha ekonomi kerakyatan untuk mengembangkan pelaksanaan Sistem Resi Gudang; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "pemfasilitasian pengembangan pasar lelang komoditas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dikoordinasikan dengan Badan Pengawas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Berdasarkan Undang-Undang ini dibentuk Lembaga Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Lembaga Jaminan melaksanakan tugas dan wewenangnya secara independen, transparan, dan akuntabel."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Lembaga Jaminan bertanggung jawab kepada Menteri."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Lembaga Jaminan berkedudukan di ibu kota Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Lembaga Jaminan dapat memiliki kantor perwakilan di wilayah Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan mengenai persyaratan dan tata cara pembentukan kantor perwakilan diatur dalam Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "merumuskan dan menetapkan kebijakan pelaksanaan penjaminan pengelolaan barang oleh Pengelola Gudang; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "melaksanakan penjaminan pengelolaan barang oleh Pengelola Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketentuan mengenai pembinaan, pengawasan, persyaratan dan kepesertaan penjaminan, pengumpulan dana, pengelolaan dana, serta struktur organisasi dan fungsi administrasi Lembaga Jaminan serta hal-hal yang terkait dengan pelaksanaan penjaminan Lembaga Jaminan akan diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dana yang terkumpul dalam Lembaga Jaminan hanya dapat digunakan untuk melindungi kepentingan pemegang Resi Gudang dan keamanan Penerima Hak Jaminan terhadap kegagalan atau ketidakmampuan dari Pengelola Gudang untuk melaksanakan kewajiban dengan baik terkait dengan diterbitkannya Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan mengenai penatausahaan rekening dalam kaitannya dengan jenis barang yang dijamin oleh Lembaga Jaminan diatur dengan Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "peringatan tertulis;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "denda administratif;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "pembatasan kegiatan usaha;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "perintah penggantian barang yang rusak dan/atau hilang dengan barang dengan mutu dan jumlah yang sama sesuai dengan yang tercantum dalam dokumen Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "pembekuan kegiatan usaha; dan/atau"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "pembatalan persetujuan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa denda administratif dan/atau bunga."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif diatur dengan peraturan Lembaga Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Pada saat Undang-Undang ini mulai berlaku, semua peraturan pelaksanaan dalam Sistem Resi Gudang yang telah ada tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Semua peraturan perundang-undangan yang diperlukan untuk melaksanakan Undang-Undang ini harus diselesaikan paling lambat 1 (satu) tahun sejak diundangkannya Undang-Undang ini."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/dasar-hukum/butir-u1> a odh:ButirDasarHukum ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/dasar-hukum> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uud-1945/pasal-20>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-21>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-33/ayat-1>,
+        <http://www.semanticweb.org/odh/data/uud-1945/pasal-33/ayat-4> ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:teks "Pasal 20, Pasal 21, dan Pasal 33 ayat (1) dan ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/frasa-pembuka> a odh:FrasaPembuka ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/jabatan-pembentuk> a odh:JabatanPembentuk ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "PRESIDEN REPUBLIK INDONESIA"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-c> a odh:ButirKonsiderans ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-a>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-b> ;
+    odh:merujukPeraturan data:uu-9-2006 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/memutuskan> a odh:Memutuskan ;
+    rdfs:label "MEMUTUSKAN:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks "MEMUTUSKAN:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/menetapkan> a odh:Menetapkan ;
+    rdfs:label "Menetapkan:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uu-9-2006 ;
+    odh:teks "UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/persetujuan> a odh:Persetujuan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:teks """Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+dan
+PRESIDEN REPUBLIK INDONESIA"""@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/judul> a odh:JudulPenjelasan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan> ;
+    odh:halamanSumber 14 ;
+    odh:teks "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-1> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-42a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 42A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1/pasal-42a> ;
+    odh:nomor "42A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-11/pasal-44a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 44A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-11> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:nomor "44A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-b> ;
+    odh:teks "Yang dimaksud dengan “jenis Resi Gudang” adalah Resi Gudang Atas Nama atau Resi Gudang Atas Perintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-f> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "metode pencampuran (*co-mingled*); dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "metode menjaga identitas barang (*identity preserve*)."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-h> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf h"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-h> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-i> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf i"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-i> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-j> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf j"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-j> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-b> ;
+    odh:teks "Yang dimaksud dengan “pemeriksaan teknis” adalah rangkaian kegiatan mencari, mengumpulkan, dan mengolah data dan/atau keterangan lain yang dilakukan oleh pemeriksa untuk menentukan ada atau tidaknya pelanggaran terhadap ketentuan peraturan perundang-undangan dalam Sistem Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-f> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-29> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> ;
+    odh:nomor "29"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-32> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32> ;
+    odh:nomor "32"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-33> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33> ;
+    odh:nomor "33"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a> ;
+    odh:nomor "37A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37b> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37B"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b> ;
+    odh:nomor "37B"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37c> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37C"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37c> ;
+    odh:nomor "37C"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37d> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37D"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d> ;
+    odh:nomor "37D"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-b> ;
+    odh:teks "Yang dimaksud dengan “tidak berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang tidak menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-c> ;
+    odh:teks "Yang dimaksud dengan “berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-a> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf a"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-a> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-b> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf b"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-b> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-c> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf c"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-c> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-d> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf d"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-d> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-e> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf e"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-e> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-f> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf f"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-f> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-g> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf g"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-g> ;
+    odh:teks "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-h> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf h"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-h> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-1> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-1> ;
+    odh:teks "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-2> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-2> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-3> a odh:PenjelasanUnit ;
+    rdfs:label "Ayat (3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-3> ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37h> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37H"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37h> ;
+    odh:nomor "37H"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37i> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i> ;
+    odh:nomor "37I"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-8/pasal-40> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40> ;
+    odh:nomor "40"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40a> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 40A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> ;
+    odh:nomor "40A"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-ii> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii> ;
+    odh:nomor "II"^^xsd:string ;
+    odh:teks "Cukup jelas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/umum> a odh:PenjelasanUmum ;
+    rdfs:label "I. UMUM"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan> ;
+    odh:halamanSumber 14 ;
+    odh:merujukPeraturan data:pp-36-2007,
+        data:uu-9-2006,
+        data:uud-1945 ;
+    odh:teks """Salah satu tujuan pembangunan nasional adalah mewujudkan masyarakat adil dan makmur berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam wadah Negara Kesatuan Republik Indonesia yang merdeka, bersatu, dan berkedaulatan rakyat dalam suasana perikehidupan bangsa yang aman, tenteram, tertib, dan dinamis. Pembangunan nasional sebagai pengamalan Pancasila yang mencakup seluruh aspek kehidupan bangsa diselenggarakan bersama oleh masyarakat dan pemerintah. Masyarakat sebagai pelaku utama pembangunan bersama pemerintah berkewajiban mengarahkan, membimbing, melindungi, serta menumbuhkan suasana yang kondusif.
+Dalam menghadapi persaingan yang semakin ketat pada era globalisasi diperlukan kesiapan dunia usaha untuk menghadapi perubahan yang sangat cepat di bidang ekonomi khususnya perdagangan. Salah satu upaya untuk menghadapi persaingan tersebut diperlukan instrumen dalam penataan sistem perdagangan yang efektif dan efisien sehingga harga barang yang ditawarkan dapat bersaing di pasar global.
+Efisiensi perdagangan dapat tercapai apabila didukung oleh iklim usaha yang kondusif dengan tersedianya dan tertatanya sistem pembiayaan perdagangan yang dapat diakses oleh setiap pelaku usaha secara tepat waktu. Sistem pembiayaan perdagangan sangat diperlukan bagi dunia usaha untuk menjamin kelancaran usahanya, terutama bagi petani serta usaha kecil dan menengah yang berbasis pertanian yang umumnya menghadapi masalah pembiayaan karena keterbatasan akses dan jaminan kredit. Dalam konteks pemberdayaan dan pembinaan kepada petani serta usaha kecil dan menengah yang berbasis pertanian tersebut, Resi Gudang merupakan salah satu solusi untuk memperoleh pembiayaan dengan jaminan komoditi yang tersimpan di gudang.
+Melalui Resi Gudang, akses untuk memperoleh pembiayaan dengan mekanisme yang sederhana dapat diperoleh petani serta usaha kecil dan menengah yang berbasis pertanian. Kata kunci dari Sistem Resi Gudang adalah kelaikan gudang (*warehouse ability*). Diharapkan dengan Sistem Resi Gudang ini dapat meningkatkan produktivitas dan kualitas produk yang dihasilkan para petani, serta menetapkan strategi jadwal tanam dan pemasarannya.
+Setelah diundangkannya Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 14 Juli 2006 dan Peraturan Pemerintah Nomor 36 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 22 Juni 2007, Sistem Resi Gudang di Indonesia diharapkan dapat berjalan dengan baik dan meningkat dengan cepat. Namun, dalam perkembangannya terdapat beberapa kelemahan di lapangan yang sangat menghambat perkembangan Resi Gudang, di antaranya adalah dengan tidak tersedianya mekanisme jaminan yang relatif terjangkau bagi pelaku usaha apabila Pengelola Gudang mengalami pailit atau melakukan kelalaian dalam pengelolaan (*mishandling*) sehingga tidak dapat melaksanakan kewajibannya mengembalikan barang yang disimpan di gudang sesuai dengan kualitas dan kuantitas yang tertera dalam Resi Gudang.
+Mekanisme jaminan yang relatif terjangkau bagi pelaku usaha dapat diatasi dengan membentuk Lembaga Jaminan Resi Gudang. Pembentukan Lembaga Jaminan Resi Gudang (*Guarantee Fund*) ini memerlukan dasar hukum yang kuat berupa Undang-Undang karena mewajibkan Pengelola Gudang untuk menjadi anggota Lembaga Jaminan Resi Gudang dan membayar sejumlah uang (iuran) ke Lembaga Jaminan Resi Gudang. Lembaga Jaminan Resi Gudang inilah yang akan bertindak sebagai penjamin apabila terdapat Pengelola Gudang yang mengalami kegagalan (wanprestasi) terhadap pemegang Resi Gudang dan pemegang Hak Jaminan atas Resi Gudang.
+Dengan dibentuknya Lembaga Jaminan Resi Gudang diharapkan kepercayaan pelaku usaha (pemegang Resi Gudang, bank, dan Pengelola Gudang) terhadap integritas Sistem Resi Gudang akan makin meningkat. Dengan demikian, seluruh pelaku usaha dari skala besar (pedagang, prosesor, eksportir, dan perusahaan perkebunan) sampai skala kecil (petani, kelompok tani, gabungan kelompok tani, dan koperasi) merasa terlindungi dengan mempergunakan Sistem Resi Gudang sehingga dalam waktu singkat diharapkan jumlah pelaku usaha yang terlibat, volume barang yang disimpan di gudang, jumlah kredit yang dikucurkan oleh bank dapat meningkat dengan cepat."""@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penutup/autentikasi> a odh:Autentikasi ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penutup> ;
+    odh:halamanSumber 13 ;
+    odh:teks """Salinan sesuai dengan aslinya
+KEMENTERIAN SEKRETARIAT NEGARA
+REPUBLIK INDONESIA
+Asisten Deputi Perundang-undangan
+Bidang Perekonomian,
+ttd
+Setio Sapto Nugroho"""@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penutup/rumusan> a odh:RumusanPenutup ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penutup> ;
+    odh:halamanSumber 13 ;
+    odh:teks "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+data:pp-36-2007 a odh:PeraturanPemerintah ;
+    rdfs:label "Peraturan Pemerintah Nomor 36 Tahun 2007"@id ;
+    odh:diLuarKorpus true ;
+    odh:nomor "36"^^xsd:string ;
+    odh:tahun 2007 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Sebelum Lembaga Jaminan dibentuk berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya, fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan dilaksanakan oleh lembaga yang melaksanakan kegiatan penjaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "judul Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "jenis Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "nama dan alamat pihak pemilik barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "lokasi gudang tempat penyimpanan barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "tanggal penerbitan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "nomor penerbitan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "waktu jatuh tempo simpan barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "deskripsi barang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-i> a odh:Rincian ;
+    rdfs:label "i."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "i"^^xsd:string ;
+    odh:teks "biaya penyimpanan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-j> a odh:Rincian ;
+    rdfs:label "j."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "j"^^xsd:string ;
+    odh:teks "tanda tangan pemilik barang dan Pengelola Gudang; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "memberikan persetujuan sebagai Pengelola Gudang, Lembaga Penilaian Kesesuaian, dan Pusat Registrasi serta bank, lembaga keuangan nonbank, dan pedagang berjangka sebagai penerbit Derivatif Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "melakukan pemeriksaan teknis terhadap Pengelola Gudang, Lembaga Penilaian Kesesuaian, Pusat Registrasi, dan pedagang berjangka;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "memerintahkan pemeriksaan dan penyidikan terhadap setiap pihak yang diduga melakukan pelanggaran terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "menunjuk pihak lain untuk melakukan pemeriksaan tertentu;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "melakukan tindakan yang diperlukan untuk mencegah kerugian masyarakat sebagai akibat pelanggaran ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "membuat penjelasan lebih lanjut yang bersifat teknis berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37c> a odh:Pasal ;
+    rdfs:label "Pasal 37C"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "37C"^^xsd:string ;
+    odh:teks "Modal awal Lembaga Jaminan diatur dalam Peraturan Pemerintah."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "melindungi hak Pemegang Resi Gudang dan/atau Penerima Hak Jaminan apabila terjadi kegagalan, ketidakmampuan, dan/atau kebangkrutan Pengelola Gudang dalam menjalankan kewajibannya; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "memelihara stabilitas dan integritas Sistem Resi Gudang sesuai dengan kewenangannya."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "merumuskan dan menetapkan kebijakan dalam rangka memelihara stabilitas dan integritas Sistem Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "merumuskan, menetapkan, dan melaksanakan kebijakan penyelesaian Pengelola Gudang gagal yang tidak berdampak luas (sistemik); dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melaksanakan penanganan Pengelola Gudang gagal yang berdampak luas (sistemik)."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-a> a odh:Rincian ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "menetapkan dan memungut kontribusi pada saat Pengelola Gudang pertama kali menjadi peserta;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-b> a odh:Rincian ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "menetapkan dan memungut uang jaminan atas setiap barang yang disimpan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-c> a odh:Rincian ;
+    rdfs:label "c."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "c"^^xsd:string ;
+    odh:teks "melakukan pengelolaan kekayaan dan kewajiban Lembaga Jaminan;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-e> a odh:Rincian ;
+    rdfs:label "e."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-d> ;
+    odh:nomor "e"^^xsd:string ;
+    odh:teks "melakukan pencocokan (rekonsiliasi), verifikasi, dan/atau konfirmasi atas data sebagaimana dimaksud pada huruf d;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-f> a odh:Rincian ;
+    rdfs:label "f."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "f"^^xsd:string ;
+    odh:teks "menetapkan syarat, tata cara, dan ketentuan pembayaran klaim;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-g> a odh:Rincian ;
+    rdfs:label "g."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "g"^^xsd:string ;
+    odh:teks "menunjuk, menguasakan, dan/atau menugaskan pihak lain untuk bertindak bagi kepentingan dan/atau atas nama Lembaga Jaminan, guna melaksanakan sebagian tugas tertentu; dan"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-h> a odh:Rincian ;
+    rdfs:label "h."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "h"^^xsd:string ;
+    odh:teks "menjatuhkan sanksi administratif."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Dalam melakukan penyelesaian dan penanganan Pengelola Gudang gagal sebagaimana dimaksud pada ayat (2), Lembaga Jaminan dapat bertindak sebagai kreditur terhadap Pengelola Gudang berdasarkan hak subrogasi dari pemegang Resi Gudang dan/atau pemegang Hak Jaminan yang dapat mengajukan permohonan pailit kepada Pengadilan Niaga."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-3> a odh:Ayat ;
+    rdfs:label "(3)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-2> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Setiap pihak yang karena jabatannya dilarang untuk memberitahukan data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (2) dapat memberikan data, informasi, atau dokumen tersebut setelah mendapat izin dari pihak yang berwenang sesuai dengan ketentuan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Badan Pengawas berwenang mengenakan sanksi administratif atas pelanggaran terhadap ketentuan Undang-Undang ini dan peraturan pelaksanaannya oleh setiap pihak yang memperoleh persetujuan dari Badan Pengawas."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1> a odh:KutipanPerubahan ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37h> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Lembaga Jaminan menjatuhkan sanksi administratif kepada Pengelola Gudang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 37H."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Undang-Undang ini mulai berlaku pada tanggal diundangkan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/dasar-hukum> a odh:DasarHukum ;
+    rdfs:label "Mengingat:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-a> a odh:ButirKonsiderans ;
+    rdfs:label "a."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:merujukPeraturan data:uud-1945 ;
+    odh:nomor "a"^^xsd:string ;
+    odh:teks "bahwa Sistem Resi Gudang bertujuan untuk meningkatkan kesejahteraan masyarakat yang berkeadilan sosial berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-b> a odh:ButirKonsiderans ;
+    rdfs:label "b."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans> ;
+    odh:halamanSumber 1 ;
+    odh:nomor "b"^^xsd:string ;
+    odh:teks "bahwa untuk memenuhi kebutuhan pelaku usaha di bidang Sistem Resi Gudang perlu adanya pengaturan mengenai Lembaga Jaminan Resi Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penempatan/lembaran-negara> a odh:LembaranNegara ;
+    rdfs:label "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 78"@id ;
+    odh:nomorPenempatan "78"^^xsd:string ;
+    odh:tahunPenempatan 2011 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penempatan/tambahan-lembaran-negara> a odh:TambahanLembaranNegara ;
+    rdfs:label "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 5231"@id ;
+    odh:nomorPenempatan "5231"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-1> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-10> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 10"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-11> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 11"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 2"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 3"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-4> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 4"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-5> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-6> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 6"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-8> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 8"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-9> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 9"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/mulai-berlaku> a odh:PeristiwaMulaiBerlaku ;
+    rdfs:label "Mulai berlaku"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-3> ;
+    odh:caraMulaiBerlaku "pada tanggal diundangkan"@id ;
+    odh:tanggal "2011-08-08"^^xsd:date .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/penetapan> a odh:PeristiwaPenetapan ;
+    rdfs:label "Disahkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-9-2011/penutup> ;
+    odh:jabatanPejabat "PRESIDEN REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "DR. H. SUSILO BAMBANG YUDHOYONO"^^xsd:string ;
+    odh:tanggal "2911-08-08"^^xsd:date ;
+    odh:teks """Disahkan di Jakarta
+pada tanggal 8 Agustus 2911
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+DR. H. SUSILO BAMBANG YUDHOYONO"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/pengundangan> a odh:PeristiwaPengundangan ;
+    rdfs:label "Diundangkan"@id ;
+    odh:bersumberDari <http://www.semanticweb.org/odh/data/uu-9-2011/penutup> ;
+    odh:jabatanPejabat "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA"^^xsd:string ;
+    odh:namaPejabat "PATRIALIS AKBAR"^^xsd:string ;
+    odh:tanggal "2011-08-08"^^xsd:date ;
+    odh:teks """Diundangkan di Jakarta
+pada tanggal 8 Agustus 2011
+MENTERI HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd
+PATRIALIS AKBAR"""@id ;
+    odh:tempat "Jakarta"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> a odh:UnitRujukan ;
+    rdfs:label "Pasal 20"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "20"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-21> a odh:UnitRujukan ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "21"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-33/ayat-1> a odh:UnitRujukan ;
+    rdfs:label "ayat (1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-33> ;
+    odh:nomor "1"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-33/ayat-4> a odh:UnitRujukan ;
+    rdfs:label "ayat (4)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uud-1945/pasal-33> ;
+    odh:nomor "4"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/batang-tubuh> a odh:BatangTubuh ;
+    odh:bagianDari data:uu-9-2011 ;
+    odh:halamanSumber 2 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1> a odh:Rincian ;
+    rdfs:label "1."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 2 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-1>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-1/rincian-12> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 1 angka 12 diubah dan ditambahkan 2 (dua) angka, yakni angka 14 dan angka 15 sehingga Pasal 1 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10> a odh:Rincian ;
+    rdfs:label "10."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-42>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-43>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1/pasal-42a> ;
+    odh:nomor "10"^^xsd:string ;
+    odh:teks "Di antara Pasal 42 dan Pasal 43 disisipkan 1 (satu) pasal, yakni Pasal 42A sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 10 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1/pasal-42a> a odh:Pasal ;
+    rdfs:label "Pasal 42A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-2> ;
+    odh:nomor "42A"^^xsd:string ;
+    odh:teks "Setiap orang yang menolak memberikan data, informasi, dan/atau dokumen sebagaimana dimaksud dalam Pasal 37G ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp250.000.000,00 (dua ratus lima puluh juta rupiah)."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11> a odh:Rincian ;
+    rdfs:label "11."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 12 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-44>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-45>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> ;
+    odh:nomor "11"^^xsd:string ;
+    odh:teks "Di antara Pasal 44 dan Pasal 45 disisipkan 1 (satu) pasal, yakni Pasal 44A sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 11 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2> a odh:Rincian ;
+    rdfs:label "2."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-5>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-5/rincian-b>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-5/rincian-g> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 5 huruf b dan huruf g diubah serta huruf k dihapus sehingga Pasal 5 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "huruf k"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3> a odh:Rincian ;
+    rdfs:label "3."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-21>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-21/rincian-b> ;
+    odh:nomor "3"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 21 huruf b diubah sehingga Pasal 21 berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4> a odh:Rincian ;
+    rdfs:label "4."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-29>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-29/rincian-d> ;
+    odh:nomor "4"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 29 huruf d dihapus dan huruf g diubah sehingga Pasal 29 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "huruf g"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5> a odh:Rincian ;
+    rdfs:label "5."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 5 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-32>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-32/rincian-e> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 32 huruf e diubah dan ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 32 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "ayat (2)"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6> a odh:Rincian ;
+    rdfs:label "6."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 6 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-33> ;
+    odh:nomor "6"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 33 ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 33 berbunyi sebagai berikut:"@id ;
+    odh:teksRujukan "ayat (2)"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7> a odh:Rincian ;
+    rdfs:label "7."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 7 ;
+    odh:nomor "7"^^xsd:string ;
+    odh:teks "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-d> a odh:Rincian ;
+    rdfs:label "d."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "d"^^xsd:string ;
+    odh:teks "mendapatkan dan memastikan data barang yang disimpan pemilik barang pada Pengelola Gudang sesuai dengan data dalam Resi Gudang, data dan laporan keadaan keuangan Pengelola Gudang;"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Lembaga Jaminan dapat melakukan penyelesaian dan penanganan Pengelola Gudang gagal."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam menjalankan tugas dan wewenangnya, Lembaga Jaminan dapat meminta data, informasi, dan/atau dokumen kepada pihak lain."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37h> a odh:Pasal ;
+    rdfs:label "Pasal 37H"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "37H"^^xsd:string ;
+    odh:teks "Setiap Pengelola Gudang yang melakukan kegiatan usaha di wilayah Republik Indonesia wajib menjadi peserta penjaminan yang dilaksanakan Lembaga Jaminan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8> a odh:Rincian ;
+    rdfs:label "8."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 10 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-40> ;
+    odh:nomor "8"^^xsd:string ;
+    odh:teks "Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 8 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9> a odh:Rincian ;
+    rdfs:label "9."@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-40>,
+        <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-41>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> ;
+    odh:nomor "9"^^xsd:string ;
+    odh:teks "Di antara Pasal 40 dan Pasal 41 disisipkan 1 (satu) pasal, yakni Pasal 40A sehingga berbunyi sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal> a odh:PenjelasanPasalDemiPasal ;
+    rdfs:label "II. PASAL DEMI PASAL"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan> ;
+    odh:halamanSumber 16 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g> a odh:PenjelasanUnit ;
+    rdfs:label "Huruf g"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-g> ;
+    odh:teks """Yang dimaksud dengan “waktu jatuh tempo simpan barang” adalah masa jatuh tempo penyimpanan barang. Berakhirnya masa jatuh tempo tidak bisa dianggap sebagai berakhirnya hak atas Resi Gudang oleh Pemegang Resi Gudang untuk menuntut hak atas barang.
+Ada 2 metode penyimpanan barang:"""@id ;
+    odh:teksPenutup "Metode tersebut harus dinyatakan oleh Pengelola Gudang. Jika barang disimpan dengan metode menjaga identitas barang, tanggal kadaluarsa dari tanggal jatuh tempo akan menyebabkan Resi Gudang tidak berlaku untuk dikuasakan, ditransfer, atau diperjualbelikan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-33> a odh:UnitRujukan ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari data:uud-1945 ;
+    odh:nomor "33"^^xsd:string .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32> a odh:Pasal ;
+    rdfs:label "Pasal 32"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "32"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33> a odh:Pasal ;
+    rdfs:label "Pasal 33"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "33"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d> a odh:Pasal ;
+    rdfs:label "Pasal 37D"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "37D"^^xsd:string ;
+    odh:teks "Lembaga Jaminan memiliki fungsi:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-a> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf a, Lembaga Jaminan mempunyai tugas:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Setiap pihak yang dimintai data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (1), wajib memberikannya kepada Lembaga Jaminan, sepanjang tidak bertentangan dengan peraturan perundang-undangan."@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40> a odh:Pasal ;
+    rdfs:label "Pasal 40"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "40"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans> a odh:Konsiderans ;
+    rdfs:label "Menimbang:"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan> a odh:Penjelasan ;
+    odh:bagianDari data:uu-9-2011 ;
+    odh:halamanSumber 14 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 4 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37G"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 19 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g> ;
+    odh:nomor "37G"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a> a odh:Pasal ;
+    rdfs:label "Pasal 37A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "37A"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b> a odh:Pasal ;
+    rdfs:label "Pasal 37B"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:nomor "37B"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e> a odh:Pasal ;
+    rdfs:label "Pasal 37E"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "37E"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-b> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf b, Lembaga Jaminan mempunyai tugas sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f> a odh:Pasal ;
+    rdfs:label "Pasal 37F"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:nomor "37F"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g> a odh:Pasal ;
+    rdfs:label "Pasal 37G"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 9 ;
+    odh:nomor "37G"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i> a odh:Pasal ;
+    rdfs:label "Pasal 37I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> ;
+    odh:dikutip true ;
+    odh:halamanSumber 10 ;
+    odh:nomor "37I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 9 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii> a odh:Pasal ;
+    rdfs:label "Pasal II"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/batang-tubuh> ;
+    odh:halamanSumber 12 ;
+    odh:nomor "II"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penutup> a odh:Penutup ;
+    odh:bagianDari data:uu-9-2011 ;
+    odh:halamanSumber 13 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 3 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang meliputi:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a> a odh:Pasal ;
+    rdfs:label "Pasal 40A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:nomor "40A"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37E"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e> ;
+    odh:nomor "37E"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 5 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a> a odh:Pasal ;
+    rdfs:label "Pasal 44A"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 12 ;
+    odh:nomor "44A"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2> a odh:Ayat ;
+    rdfs:label "(2)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40> ;
+    odh:dikutip true ;
+    odh:halamanSumber 11 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-1> ;
+    odh:nomor "2"^^xsd:string ;
+    odh:teks "Sanksi administratif sebagaimana dimaksud pada ayat (1) dapat berupa:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 2 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3> ;
+    odh:dikutip true ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21> a odh:Pasal ;
+    rdfs:label "Pasal 21"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2006/pasal-20/ayat-1> ;
+    odh:nomor "21"^^xsd:string ;
+    odh:teks "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 20 ayat (1), Badan Pengawas berwenang:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32> ;
+    odh:dikutip true ;
+    odh:halamanSumber 6 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang meliputi:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan> a odh:Pembukaan ;
+    odh:bagianDari data:uu-9-2011 ;
+    odh:halamanSumber 1 ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+data:uud-1945 a odh:UndangUndangDasar ;
+    rdfs:label "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id ;
+    odh:diLuarKorpus true ;
+    odh:tahun 1945 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29> a odh:Pasal ;
+    rdfs:label "Pasal 29"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 5 ;
+    odh:nomor "29"^^xsd:string ;
+    odh:teks "Lembaga Penilaian Kesesuaian mengeluarkan sertifikat untuk barang yang sekurang-kurangnya memuat:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva> a odh:Bab ;
+    rdfs:label "BAB IVA LEMBAGA JAMINAN RESI GUDANG"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 7 ;
+    odh:judulUnit "LEMBAGA JAMINAN RESI GUDANG"@id ;
+    odh:nomor "IVA"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1> a odh:Ayat ;
+    rdfs:label "(1)"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f> ;
+    odh:dikutip true ;
+    odh:halamanSumber 8 ;
+    odh:merujuk <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e> ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam rangka melaksanakan tugas sebagaimana dimaksud dalam Pasal 37E, Lembaga Jaminan mempunyai wewenang sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> a odh:PenjelasanUnit ;
+    rdfs:label "Angka 7"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> ;
+    odh:halamanSumber 17 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7> ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 7 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2> ;
+    odh:dikutip true ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> ;
+    odh:nomor "5"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal> ;
+    odh:halamanSumber 16 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:nomor "I"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f> a odh:PenjelasanPasal ;
+    rdfs:label "Pasal 37F"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7> ;
+    odh:dikutip true ;
+    odh:halamanSumber 18 ;
+    odh:menjelaskan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f> ;
+    odh:nomor "37F"^^xsd:string ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 6 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5> a odh:Pasal ;
+    rdfs:label "Pasal 5"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 4 ;
+    odh:nomor "5"^^xsd:string ;
+    odh:teks "Resi Gudang harus memuat sekurang-kurangnya:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> a odh:Pasal ;
+    rdfs:label "Pasal I"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/batang-tubuh> ;
+    odh:halamanSumber 2 ;
+    odh:merujukPeraturan data:uu-9-2006 ;
+    odh:nomor "I"^^xsd:string ;
+    odh:teks "Beberapa ketentuan dalam Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4630) diubah sebagai berikut:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+<http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1> a odh:Pasal ;
+    rdfs:label "Pasal 1"@id ;
+    odh:bagianDari <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1> ;
+    odh:dikutip true ;
+    odh:halamanSumber 2 ;
+    odh:nomor "1"^^xsd:string ;
+    odh:teks "Dalam Undang-Undang ini yang dimaksud dengan:"@id ;
+    odh:termasukPeraturan data:uu-9-2011 ;
+    odh:urutan 1 .
+
+data:uu-9-2011 a odh:UndangUndang ;
+    rdfs:label "Undang-Undang Nomor 9 Tahun 2011"@id ;
+    odh:berdasarkan data:uud-1945 ;
+    odh:ditempatkanDalam <http://www.semanticweb.org/odh/data/uu-9-2011/penempatan/lembaran-negara>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/penempatan/tambahan-lembaran-negara> ;
+    odh:idSumber "UU_9_Tahun_2011"^^xsd:string ;
+    odh:judul "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG"@id ;
+    odh:ketentuanPerubahan <http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i> ;
+    odh:memilikiPeristiwa <http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/mulai-berlaku>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/penetapan>,
+        <http://www.semanticweb.org/odh/data/uu-9-2011/peristiwa/pengundangan> ;
+    odh:mengubah data:uu-9-2006 ;
+    odh:nomor "9"^^xsd:string ;
+    odh:tahun 2011 ;
+    odh:tentang "PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG"@id .
+

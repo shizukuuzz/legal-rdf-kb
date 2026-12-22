@@ -1,0 +1,54 @@
+mulai 2026-12-22T17:10:42  masukan=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\repositori_reviewer\ijodas_rdf_kb_sampel\00_masukan\md  mode_ragam_lama=semua
+PERDAKAB-BUTONUTARA_6_Tahun_2016     triple=  1374 pasal= 17 rujukan=  18 (dalam 9, antar 0, luar 2, tak 7)
+PERDAKAB-BUTONUTARA_6_Tahun_2022     triple=   889 pasal=  2 rujukan=   9 (dalam 3, antar 5, luar 1, tak 0)
+PERMA_4_Tahun_2012                   triple=   846 pasal= 14 rujukan=  21 (dalam 8, antar 0, luar 13, tak 0)
+PERMA_6_Tahun_2019                   triple=  1629 pasal= 19 rujukan=  38 (dalam 27, antar 0, luar 11, tak 0)
+PERPRES_117_Tahun_2016               triple=   564 pasal=  2 rujukan=   4 (dalam 3, antar 0, luar 1, tak 0)
+PP_35_Tahun_2020                     triple=  3295 pasal=  2 rujukan= 166 (dalam 155, antar 2, luar 8, tak 1)
+UU_13_Tahun_2006                     triple=  2485 pasal= 46 rujukan=  77 (dalam 52, antar 0, luar 25, tak 0)
+UU_15_Tahun_2006                     triple=  2940 pasal= 40 rujukan=  81 (dalam 70, antar 0, luar 9, tak 2)
+UU_16_Tahun_1997                     triple=  2347 pasal= 42 rujukan=  38 (dalam 34, antar 0, luar 2, tak 2)
+UU_20_Tahun_2003                     triple=  5251 pasal= 77 rujukan= 144 (dalam 139, antar 0, luar 3, tak 2)
+UU_22_Tahun_1961                     triple=  2188 pasal= 37 rujukan=  35 (dalam 34, antar 0, luar 0, tak 1)
+UU_2_Tahun_1989                      triple=  3581 pasal= 59 rujukan=  49 (dalam 44, antar 0, luar 3, tak 2)
+UU_31_Tahun_2014                     triple=  3533 pasal=  2 rujukan= 139 (dalam 51, antar 79, luar 6, tak 3)
+UU_32_Tahun_1964                     triple=  1905 pasal= 34 rujukan=  72 (dalam 70, antar 0, luar 1, tak 1)
+UU_39_Tahun_2008                     triple=  1752 pasal= 28 rujukan=  43 (dalam 36, antar 0, luar 7, tak 0)
+UU_5_Tahun_1973                      triple=  1323 pasal= 22 rujukan=  33 (dalam 14, antar 0, luar 8, tak 11)
+UU_61_Tahun_2024                     triple=   585 pasal=  2 rujukan=  32 (dalam 9, antar 17, luar 6, tak 0)
+UU_6_Tahun_1999                      triple=   277 pasal=  2 rujukan=   8 (dalam 3, antar 0, luar 5, tak 0)
+UU_9_Tahun_2006                      triple=  2829 pasal= 46 rujukan=  43 (dalam 38, antar 0, luar 4, tak 1)
+UU_9_Tahun_2011                      triple=  2134 pasal=  2 rujukan=  48 (dalam 19, antar 21, luar 4, tak 4)
+{
+ "run": "B_semua",
+ "dokumen": 20,
+ "triple_gabungan": 41349,
+ "triple_jumlah_per_dokumen": 41727,
+ "statistik_kategori_per_dokumen_dijumlah": {
+  "metadata": 122,
+  "struktur": 28569,
+  "teks": 3805,
+  "rujukan dalam peraturan": 810,
+  "rujukan antarperaturan": 163,
+  "rujukan ke luar korpus": 1342,
+  "rujukan tak terselesaikan": 20,
+  "perubahan dan pencabutan": 47,
+  "penjelasan": 1209,
+  "peristiwa dan penempatan": 495,
+  "penetapan kelas": 5145
+ },
+ "rujukan_status": {
+  "luar": 119,
+  "dalam": 818,
+  "tak_terselesaikan": 37,
+  "antar": 124
+ },
+ "relasi": {
+  "berdasarkan": 70,
+  "mencabut": 26,
+  "mulaiBerlaku": 20,
+  "mengubah": 13
+ },
+ "peraturan_luar_korpus": 85
+}
+selesai 2026-12-22T17:10:58  keluaran=02_ekstraksi\hasil\sampel_20_ablasi_ragam\B_semua

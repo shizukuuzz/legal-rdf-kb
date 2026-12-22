@@ -1,0 +1,3693 @@
+{
+  "id": "UU_16_Tahun_1997",
+  "jenis": "UU",
+  "nomor": "16",
+  "tahun": 1997,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK",
+  "id_judul": "UU_16_Tahun_1997/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/10",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          10,
+          18
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/19",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          19,
+          19
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/20",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa statistik penting artinya bagi perencanaan, pelaksanaan, pemantauan, dan eveluasi penyelenggaraan berbagai kegiatan di segenap aspek kehidupan bermasyarakat, berbangsa dan bernegara dalam pembangunan nasional sebagai pengamalan Pancasila, untuk memajukan kesejahteraan rakyat dalam rangka mencapai cita-cita bangsa sebagaimana tercantum dalam Pembukaan Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          20,
+          63
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/64",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa dengan memperhatikan pentingnya peranan statistik tersebut, diperlukan langkah-langkah untuk mengatur penyelenggaraan statistik nasional terpadu dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien;",
+        "rentang_sumber": [
+          64,
+          90
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/91",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik pada saat ini tidak sesuai lagi dengan perkembangan keadaan tuntutan masyarakat, dan kebutuhan pembangunan nasional;",
+        "rentang_sumber": [
+          91,
+          122
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/123",
+        "jenis": "menimbang",
+        "label": "d.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, di atas dipandang perlu membentuk Undang-undang tentang Statistik yang baru;",
+        "rentang_sumber": [
+          123,
+          144
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/145",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          145,
+          145
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/146",
+        "jenis": "mengingat",
+        "label": "Pasal",
+        "teks": "5 ayat (1) dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          146,
+          157
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/158",
+        "jenis": "mengingat",
+        "teks": "DENGAN PERSETUJUAN",
+        "rentang_sumber": [
+          158,
+          159
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/160",
+        "jenis": "mengingat",
+        "teks": "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          160,
+          164
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/165",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          165,
+          165
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/166",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG STATISTIK",
+        "rentang_sumber": [
+          166,
+          169
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2299",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA ttd SOEHARTO",
+        "rentang_sumber": [
+          2299,
+          2303
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/2312",
+        "jenis": "pejabat",
+        "teks": "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA ttd. MOERDIONO",
+        "rentang_sumber": [
+          2312,
+          2319
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_16_Tahun_1997/sumber/170",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        170,
+        173
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/174",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Undang-undang ini yang dimaksud dengan :",
+          "rentang_sumber": [
+            174,
+            182
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/183",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Statistik adalah data yang diperoleh dengan cara pengumpulan, pengolahan, penyajian, dan analisis serta sebagai sistem yang mengatur keterkaitan antar unsur dalam penyelenggaraan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                183,
+                206
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/207",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Data adalah informasi yang berupa angka tentang karakteristik (ciri-ciri khusus) suatu populasi.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                207,
+                219
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/220",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Sistem Statistik Nasional adalah suatu tatanan yang terdiri atas unsur-unsur yang secara teratur saling berkaitan, sehingga membentuk totalitas dalam penyelenggaraan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                220,
+                241
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/242",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Kegiatan statistik adalah tindakan yang meliputi upaya penyediaan dan penyebarluasan data, upaya pengembangan ilmu statistik, dan upaya yang mengarah pada berkembangnya Sistem Statistik Nasional.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                242,
+                266
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/267",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Statistik dasar adalah statistik yang pemanfaatannya ditujukan untuk keperluan yang bersifat luas, baik bagi pemerintah maupun masyarakat, yang memiliki ciri-ciri lintas sektoral, berskala nasional, makro dan yang penyelenggaraannya menjadi tanggung jawab Badan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                267,
+                299
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/300",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Statistik sektoral adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan instansi tertentu dalam rangka penyelenggaraan tugas-tugas pemerintahan dan pembangunan yang merupakan tugas pokok intansi yang bersangkutan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                300,
+                326
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/327",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Statistik khusus adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan spesifik dunia usaha, pendidikan, sosial budaya, dan kepentingan lain dalam kehidupan masyarakat, yang penyelanggaraannya dilakukan oleh Lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                327,
+                361
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/362",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Sensus adalah pengumpulan data yang dilakukan melalui pencacahan semua unit populasi di seluruh wilayah Republik Indonesia untuk memperoleh karakteristik suatu populasi pada saat tertentu.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                362,
+                386
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/387",
+              "jenis": "rincian",
+              "label": "9.",
+              "teks": "Survei adalah cara pengumpulan data dilakukan melalui pencacahan sampel untuk memperkirakan karakteristik suatu populasi pada saat tertentu.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                387,
+                404
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/405",
+              "jenis": "rincian",
+              "label": "10.",
+              "teks": "Kompilasi produk administrasi adalah cara pengumpulan, pengolahan, penyajian, dan analisis data didasarkan pada catatan administrasi yang ada pada pemerintah dan atau masyarakat.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                405,
+                427
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/428",
+              "jenis": "rincian",
+              "label": "11.",
+              "teks": "Badan adalah Badan Pusat Statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                428,
+                433
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/434",
+              "jenis": "rincian",
+              "label": "12.",
+              "teks": "Populasi adalah keseluruhan unit yang menjadi objek kegiatan statistik baik berupa instansi pemerintah, lembaga, organisasi, orang, benda maupun objek lainnya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                434,
+                454
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/455",
+              "jenis": "rincian",
+              "label": "13.",
+              "teks": "Sampel adalah sebagian unit yang menjadi penelitian untuk memperkirakan karakteristik suatu populasi.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                455,
+                467
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/468",
+              "jenis": "rincian",
+              "label": "14.",
+              "teks": "Sinopsis adalah ikhtisar penyelenggaraan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                468,
+                473
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/474",
+              "jenis": "rincian",
+              "label": "15.",
+              "teks": "Penyelenggara kegiatan statistik adalah instansi pemerintah. Lembaga, organisasi, perorangan dan unsur masyarakat lainnya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                474,
+                487
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/488",
+              "jenis": "rincian",
+              "label": "16.",
+              "teks": "Petugas statistik adalah orang yang diberi tugas penyelenggara kegiatan statistik untuk melaksanakan pengumpulan data, baik melalui wawancara, pengukuran, maupun cara lain terhadap objek kegiatan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                488,
+                513
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/514",
+              "jenis": "rincian",
+              "label": "17.",
+              "teks": "Responden adalah instansi pemerintah, lembaga, organisasi, organisasi, orang dan atau unsur masyarakat lainnya, yang ditentukan sebagai objek kegiatan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                514,
+                533
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/183",
+            "UU_16_Tahun_1997/sumber/207",
+            "UU_16_Tahun_1997/sumber/220",
+            "UU_16_Tahun_1997/sumber/242",
+            "UU_16_Tahun_1997/sumber/267",
+            "UU_16_Tahun_1997/sumber/300",
+            "UU_16_Tahun_1997/sumber/327",
+            "UU_16_Tahun_1997/sumber/362",
+            "UU_16_Tahun_1997/sumber/387",
+            "UU_16_Tahun_1997/sumber/405",
+            "UU_16_Tahun_1997/sumber/428",
+            "UU_16_Tahun_1997/sumber/434",
+            "UU_16_Tahun_1997/sumber/455",
+            "UU_16_Tahun_1997/sumber/468",
+            "UU_16_Tahun_1997/sumber/474",
+            "UU_16_Tahun_1997/sumber/488",
+            "UU_16_Tahun_1997/sumber/514"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/174"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/534",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "ASAS, ARAH DAN TUJUAN",
+      "rentang_sumber": [
+        534,
+        539
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/540",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "teks": "Selain berlandaskan asas-asas pembangunan nasional, Undang-undang ini juga berdasarkan :",
+          "rentang_sumber": [
+            540,
+            551
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/552",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "keterpaduan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                552,
+                553
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/554",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "keakuratan; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                554,
+                556
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/557",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "kemutkhiran.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                557,
+                558
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/552",
+            "UU_16_Tahun_1997/sumber/554",
+            "UU_16_Tahun_1997/sumber/557"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/559",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "teks": "Kegiatan statistik diarahkan untuk :",
+          "rentang_sumber": [
+            559,
+            565
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/566",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "mendukung pembangunan nasional;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                566,
+                569
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/570",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "mengembangkan Sistem Statistik Nasional yang andal, efektif dan efisien;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                570,
+                579
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/580",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                580,
+                589
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/590",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "mendukung pengembangan ilmu pengetahuan dan teknologi.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                590,
+                596
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/566",
+            "UU_16_Tahun_1997/sumber/570",
+            "UU_16_Tahun_1997/sumber/580",
+            "UU_16_Tahun_1997/sumber/590"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/597",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "teks": "Kegiatan statistik bertujuan untuk menyediakan data statistik yang lengkap, akurat, dan mutakhir dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien guna mendukung pembangunan nasional.",
+          "rentang_sumber": [
+            597,
+            625
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/540",
+        "UU_16_Tahun_1997/sumber/559",
+        "UU_16_Tahun_1997/sumber/597"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/626",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "JENIS STATISTIK DAN CARA PENGUMPULAN DATA",
+      "rentang_sumber": [
+        626,
+        633
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/634",
+          "jenis": "bagian",
+          "label": "Bagian Pertama",
+          "judul": "Jenis Statistik",
+          "rentang_sumber": [
+            634,
+            637
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/638",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "teks": "Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas :",
+              "rentang_sumber": [
+                638,
+                647
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/648",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "statistik dasar;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    648,
+                    650
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/651",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "statistik sektoral; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    651,
+                    654
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/655",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "statistik khusus.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    655,
+                    657
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/648",
+                "UU_16_Tahun_1997/sumber/651",
+                "UU_16_Tahun_1997/sumber/655"
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/658",
+              "jenis": "pasal",
+              "label": "Pasal 6",
+              "rentang_sumber": [
+                658,
+                659
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/660",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Statistik dasar dan statistik sektoral terbuka pemanfataannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku.",
+                  "rentang_sumber": [
+                    660,
+                    677
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/678",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Setiap orang memiliki kesempatan yang sama untuk mengetahui dan menfaatkan statistik khusus dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang.",
+                  "rentang_sumber": [
+                    678,
+                    700
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/660",
+                "UU_16_Tahun_1997/sumber/678"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/638",
+            "UU_16_Tahun_1997/sumber/658"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/701",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Cara Pengumpulan Data",
+          "rentang_sumber": [
+            701,
+            705
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/706",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "teks": "Statistik diselenggarakan melalui pengumpulan data yang dilakukan dengan cara :",
+              "rentang_sumber": [
+                706,
+                717
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/718",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "sensus;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    718,
+                    719
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/720",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "survei;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    720,
+                    721
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/722",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "kompilasi produk administrasi; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    722,
+                    726
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/727",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    727,
+                    736
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/718",
+                "UU_16_Tahun_1997/sumber/720",
+                "UU_16_Tahun_1997/sumber/722",
+                "UU_16_Tahun_1997/sumber/727"
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/737",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                737,
+                738
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/739",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Sensus sebagaimana dimaksud dalam Pasal 7 huruf a diselenggarakan sekurang-kurangnya sekali dalam 10 (sepuluh) tahun oleh Badan, yang meliputi :",
+                  "rentang_sumber": [
+                    739,
+                    759
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/760",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sensus penduduk;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        760,
+                        762
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/763",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "sensus pertanian; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        763,
+                        766
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/767",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "sensus ekonomi.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        767,
+                        769
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_16_Tahun_1997/sumber/760",
+                    "UU_16_Tahun_1997/sumber/763",
+                    "UU_16_Tahun_1997/sumber/767"
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/770",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Penetapan tahun penyelenggaraan dan perubahan jenis sensus sebagaimana dimaksud dalam ayat (1), diatur lebih lanjut dengan Peraturan Pemerintah.",
+                  "rentang_sumber": [
+                    770,
+                    788
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/739",
+                "UU_16_Tahun_1997/sumber/770"
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/789",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "rentang_sumber": [
+                789,
+                790
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/791",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Survei sebagaimana dimaksud dalam Pasal 7 huruf b diselenggarakan secara berkala dan sewaktu-waktu untuk memperoleh data yang rinci.",
+                  "rentang_sumber": [
+                    791,
+                    809
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/810",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Survei antar sensus dilakukan pada pertengahan 2 (dua) sensus sejenis untuk menjembatani 2 (dua) sensus tersebut.",
+                  "rentang_sumber": [
+                    810,
+                    826
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/791",
+                "UU_16_Tahun_1997/sumber/810"
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/827",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "rentang_sumber": [
+                827,
+                828
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/829",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Kompilasi produk administrasi sebagaimana dimaksud dalam Pasal 7 huruf c dilaksanakan dengan memanfaatkan berbagai dokumen produk administrasi.",
+                  "rentang_sumber": [
+                    829,
+                    846
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/847",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Hasil kompilasi produk administrasi milik instansi pemerintah terbuka pemanfaatannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku.",
+                  "rentang_sumber": [
+                    847,
+                    866
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/867",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Setiap orang mempunyai kesempatan yang sama untuk mengetahui dan memanfaatkan hasil kompilasi produk administrasi milik lembaga, organisasi, perorangan dan atau unsur masyarakat lainnya dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang.",
+                  "rentang_sumber": [
+                    867,
+                    900
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/829",
+                "UU_16_Tahun_1997/sumber/847",
+                "UU_16_Tahun_1997/sumber/867"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/706",
+            "UU_16_Tahun_1997/sumber/737",
+            "UU_16_Tahun_1997/sumber/789",
+            "UU_16_Tahun_1997/sumber/827"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/634",
+        "UU_16_Tahun_1997/sumber/701"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/901",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PENYELENGGARAAN STATISTIK",
+      "rentang_sumber": [
+        901,
+        904
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/905",
+          "jenis": "bagian",
+          "label": "Bagian Pertama",
+          "judul": "Statistik Dasar",
+          "rentang_sumber": [
+            905,
+            908
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/909",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "rentang_sumber": [
+                909,
+                910
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/911",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Statistik dasar diselenggarakan oleh Badan.",
+                  "rentang_sumber": [
+                    911,
+                    916
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/917",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam menyelenggarakan statistik dasar sebagaimana dimaksud dalam ayat (1), Badan memperoleh data dengan cara :",
+                  "rentang_sumber": [
+                    917,
+                    932
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/933",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sensus;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        933,
+                        934
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/935",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "survei;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        935,
+                        936
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/937",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "kompilasi produk administrasi; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        937,
+                        941
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/942",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        942,
+                        951
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_16_Tahun_1997/sumber/933",
+                    "UU_16_Tahun_1997/sumber/935",
+                    "UU_16_Tahun_1997/sumber/937",
+                    "UU_16_Tahun_1997/sumber/942"
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/911",
+                "UU_16_Tahun_1997/sumber/917"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/909"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/952",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Statistik Sektoral",
+          "rentang_sumber": [
+            952,
+            955
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/956",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "rentang_sumber": [
+                956,
+                957
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/958",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Statistik sektoral diselenggarakan oleh instansi pemerintah sesuai lingkup tugas dan fungsinya, secara mandiri atau bersama dengan Badan.",
+                  "rentang_sumber": [
+                    958,
+                    975
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/976",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Dalam menyelenggarakan statistik, sektoral instansi pemerintah memperoleh data dengan cara :",
+                  "rentang_sumber": [
+                    976,
+                    987
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/988",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sensus;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        988,
+                        989
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/990",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "kompilasi produk administrasi; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        990,
+                        994
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/995",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        995,
+                        1004
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_16_Tahun_1997/sumber/988",
+                    "UU_16_Tahun_1997/sumber/990",
+                    "UU_16_Tahun_1997/sumber/995"
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1005",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Statistik sektoral harus diselenggarakan bersama dengan Badan apabila statistik tersebut hanya dapat diperoleh dengan cara sensus dan dengan jangkauan bersekala nasional.",
+                  "rentang_sumber": [
+                    1005,
+                    1026
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1027",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Hasil statistik sektoral yang diselenggarakan sendiri oleh instansi pemerintah wajib diserahkan kepada Badan.",
+                  "rentang_sumber": [
+                    1027,
+                    1040
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/958",
+                "UU_16_Tahun_1997/sumber/976",
+                "UU_16_Tahun_1997/sumber/1005",
+                "UU_16_Tahun_1997/sumber/1027"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/956"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1041",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Statistik Khusus",
+          "rentang_sumber": [
+            1041,
+            1044
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1045",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "rentang_sumber": [
+                1045,
+                1046
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1047",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Statistik khusus diselenggarakan oleh masyarakat baik lembaga, organisasi, perorangan maupun unsur masyarakat lainnya secara mandiri atau bersama dengan Badan.",
+                  "rentang_sumber": [
+                    1047,
+                    1066
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1067",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "dalam menyelenggarakan statistik khusus sebagaimana dimaksud dalam ayat (1), masyarakat memperoleh data dengan cara :",
+                  "rentang_sumber": [
+                    1067,
+                    1082
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1083",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "sensus;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1083,
+                        1084
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1085",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "kompilasi produk administrasi; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1085,
+                        1089
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1090",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1090,
+                        1099
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_16_Tahun_1997/sumber/1083",
+                    "UU_16_Tahun_1997/sumber/1085",
+                    "UU_16_Tahun_1997/sumber/1090"
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1100",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sinopsis sebagaimana dimaksud dalam ayat (1) memuat :",
+                  "rentang_sumber": [
+                    1100,
+                    1108
+                  ],
+                  "anak": [
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1109",
+                      "jenis": "rincian",
+                      "label": "a.",
+                      "teks": "judul;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1109,
+                        1110
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1111",
+                      "jenis": "rincian",
+                      "label": "b.",
+                      "teks": "wilayah kegiatan statistik;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1111,
+                        1114
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1115",
+                      "jenis": "rincian",
+                      "label": "c.",
+                      "teks": "objek populasi;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1115,
+                        1117
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1118",
+                      "jenis": "rincian",
+                      "label": "d.",
+                      "teks": "jumlah responden;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1118,
+                        1120
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1121",
+                      "jenis": "rincian",
+                      "label": "e.",
+                      "teks": "waktu pelaksanaan;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1121,
+                        1123
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1124",
+                      "jenis": "rincian",
+                      "label": "f.",
+                      "teks": "metode statistik;",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1124,
+                        1126
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1127",
+                      "jenis": "rincian",
+                      "label": "g.",
+                      "teks": "nama dan alamat penyelenggara; dan",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1127,
+                        1132
+                      ]
+                    },
+                    {
+                      "id": "UU_16_Tahun_1997/sumber/1133",
+                      "jenis": "rincian",
+                      "label": "h.",
+                      "teks": "abstrak.",
+                      "tingkat": 1,
+                      "rentang_sumber": [
+                        1133,
+                        1134
+                      ]
+                    }
+                  ],
+                  "urutan_anak": [
+                    "UU_16_Tahun_1997/sumber/1109",
+                    "UU_16_Tahun_1997/sumber/1111",
+                    "UU_16_Tahun_1997/sumber/1115",
+                    "UU_16_Tahun_1997/sumber/1118",
+                    "UU_16_Tahun_1997/sumber/1121",
+                    "UU_16_Tahun_1997/sumber/1124",
+                    "UU_16_Tahun_1997/sumber/1127",
+                    "UU_16_Tahun_1997/sumber/1133"
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1135",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Penyampaian pemberitahuan sinopsis dapat dilakukan melalui pos komunikasi data, atau cara penyampaian lainnya yang dianggap mudah bagi penyelenggara kegiatan statistik.",
+                  "rentang_sumber": [
+                    1135,
+                    1155
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1156",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Kewajiban memberitahukan sinopsis sebagaimana dimaksud dalam ayat (1), tidak berlaku bagi statistik yang digunakan untuk memenuhi kebutuhan intern.",
+                  "rentang_sumber": [
+                    1156,
+                    1174
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/1047",
+                "UU_16_Tahun_1997/sumber/1067",
+                "UU_16_Tahun_1997/sumber/1100",
+                "UU_16_Tahun_1997/sumber/1135",
+                "UU_16_Tahun_1997/sumber/1156"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1045"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/905",
+        "UU_16_Tahun_1997/sumber/952",
+        "UU_16_Tahun_1997/sumber/1041"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1175",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PENGUMUMAN DAN PENYEBARLUASAN",
+      "rentang_sumber": [
+        1175,
+        1179
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1180",
+          "jenis": "pasal",
+          "label": "Pasal 15",
+          "rentang_sumber": [
+            1180,
+            1181
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1182",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Badan berwenang mengumumkan hasil statistik yang diselenggarakannya.",
+              "rentang_sumber": [
+                1182,
+                1189
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1190",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pengumuman hasil statistik dimuat dalam Berita Resmi Statistik.",
+              "rentang_sumber": [
+                1190,
+                1198
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1182",
+            "UU_16_Tahun_1997/sumber/1190"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1199",
+          "jenis": "pasal",
+          "label": "Pasal 16",
+          "teks": "Badan menyebarluaskan hasil statistik yang diselenggarakannya.",
+          "rentang_sumber": [
+            1199,
+            1206
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1180",
+        "UU_16_Tahun_1997/sumber/1199"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1207",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "KOORDINASI DAN KERJA SAMA",
+      "rentang_sumber": [
+        1207,
+        1212
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1213",
+          "jenis": "pasal",
+          "label": "Pasal 17",
+          "rentang_sumber": [
+            1213,
+            1214
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1215",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Koordinasi dan kerja sama penyelenggaraan statistik dilakukan oleh Badan dengan instansi pemerintah dan masyarakat, di tingkat pusat dan daerah.",
+              "rentang_sumber": [
+                1215,
+                1234
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1235",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Dalam rangka mewujudkan dan mengembangkan Sistem Statistik Nasional, Badan bekerja sama dengan instansi pemerintah dan masyarakat untuk membangun pembakuan konsep, defenisi, klasifikasi dan ukuran-ukuran.",
+              "rentang_sumber": [
+                1235,
+                1259
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1260",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Koordinasi dan kerja sama sebagaimana dimaksud dalam ayat (1) dilaksanakan atas dasar kemitraan dan dengan tetap mengantisipasi serta menerapkan perkembangan ilmu pengetahuan dan tehnologi.",
+              "rentang_sumber": [
+                1260,
+                1284
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1285",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Ketentuan mengenai tata cara dan lingkup koordinasi dan kerja sama penyelenggaraan statistik antara Badan, instansi pemerintah, dan masyarakat diatur lebih lanjut dengan Keputusan Presiden.",
+              "rentang_sumber": [
+                1285,
+                1309
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1215",
+            "UU_16_Tahun_1997/sumber/1235",
+            "UU_16_Tahun_1997/sumber/1260",
+            "UU_16_Tahun_1997/sumber/1285"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1310",
+          "jenis": "pasal",
+          "label": "Pasal 18",
+          "rentang_sumber": [
+            1310,
+            1311
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1312",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Kerja sama penyelenggaraan statistik dapat juga dilakukan oleh Badan, instansi pemerintah, dan atau masyarakat dengan lembaga internasional, negara asing, atau lembaga swasta asing sesuai dengan peraturan perundang-undangan yang berlaku.",
+              "rentang_sumber": [
+                1312,
+                1341
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1342",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kerja sama penyelenggara statistik sebagaimana dimaksud dalam ayat (1) didasarkan pada prinsip bahwa penyelenggara utama adalah Badan, instansi pemerintah atau masyarakat Indonesia.",
+              "rentang_sumber": [
+                1342,
+                1364
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1312",
+            "UU_16_Tahun_1997/sumber/1342"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1213",
+        "UU_16_Tahun_1997/sumber/1310"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1365",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "HAK DAN KEWAJIBAN",
+      "rentang_sumber": [
+        1365,
+        1369
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1370",
+          "jenis": "bagian",
+          "label": "Bagian Pertama",
+          "judul": "Penyelenggara Kegiatan Statistik",
+          "rentang_sumber": [
+            1370,
+            1374
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1375",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "teks": "Penyelenggaraan kegiatan statistik wajib berhak memperoleh keterangan dari responden mengenai karakteristik setiap unit populasi yang menjadi objek.",
+              "rentang_sumber": [
+                1375,
+                1393
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1394",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "teks": "Penyelenggara kegiatan statistik memberikan kesempatan yang sama kepada masyarakat untuk mengetahui dan memperoleh manfaat dari statistik yang tersedia, sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.",
+              "rentang_sumber": [
+                1394,
+                1420
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1421",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "teks": "Penyelenggara kegiatan statistik wajib menjamin kerahasiaan keterangan yang diperoleh dari responden.",
+              "rentang_sumber": [
+                1421,
+                1433
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1375",
+            "UU_16_Tahun_1997/sumber/1394",
+            "UU_16_Tahun_1997/sumber/1421"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1434",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Petugas Statistik",
+          "rentang_sumber": [
+            1434,
+            1437
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1438",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "teks": "Setiap petugas statistik Badan berhak memasuki wilayah kerja yang telah ditentukan untuk memperoleh keterangan yang diperlukan.",
+              "rentang_sumber": [
+                1438,
+                1455
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1456",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "teks": "Setiap petugas statistik wajib menyampaikan hasil pelaksanaan statistik sebagaimana adanya.",
+              "rentang_sumber": [
+                1456,
+                1467
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1468",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "teks": "Ketentuan mengenai jaminan kerahasiaan keterangan sebagaimana dimaksud dalam Pasal 21 berlaku juga bagi petugas statistik.",
+              "rentang_sumber": [
+                1468,
+                1484
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1485",
+              "jenis": "pasal",
+              "label": "Pasal 25",
+              "teks": "Setiap petugas statistik harus memperlihatkan surat tugas dan atau tanda pengenal, serta wajib memperhatikan nilai-nilai agama, adat istiadat setempat, tata krama dan ketertiban umum.",
+              "rentang_sumber": [
+                1485,
+                1510
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1438",
+            "UU_16_Tahun_1997/sumber/1456",
+            "UU_16_Tahun_1997/sumber/1468",
+            "UU_16_Tahun_1997/sumber/1485"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1511",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Responden",
+          "rentang_sumber": [
+            1511,
+            1513
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1514",
+              "jenis": "pasal",
+              "label": "Pasal 26",
+              "rentang_sumber": [
+                1514,
+                1515
+              ],
+              "anak": [
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1516",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Setiap orang berhak menolak untuk dijadikan responden, kecuali dalam penyelenggaraan statistik dasar oleh Badan.",
+                  "rentang_sumber": [
+                    1516,
+                    1530
+                  ]
+                },
+                {
+                  "id": "UU_16_Tahun_1997/sumber/1531",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Setiap reponden berhak menolak petugas statistik yang tidak dapat memenuhi ketentuan sebagaimana dimaksud dalam Pasal 25.",
+                  "rentang_sumber": [
+                    1531,
+                    1547
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_16_Tahun_1997/sumber/1516",
+                "UU_16_Tahun_1997/sumber/1531"
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1548",
+              "jenis": "pasal",
+              "label": "Pasal 27",
+              "teks": "Setiap responden wajib memberikan keterangan yang diperlukan dalam penyelenggaraan statistik dasar oleh Badan.",
+              "rentang_sumber": [
+                1548,
+                1562
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1514",
+            "UU_16_Tahun_1997/sumber/1548"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1370",
+        "UU_16_Tahun_1997/sumber/1434",
+        "UU_16_Tahun_1997/sumber/1511"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1563",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KELEMBAGAAN",
+      "rentang_sumber": [
+        1563,
+        1565
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1566",
+          "jenis": "pasal",
+          "label": "Pasal 28",
+          "rentang_sumber": [
+            1566,
+            1567
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1568",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemerintah membentuk Badan yang berada di bawah dan bertanggung jawab langsung kepada Presiden.",
+              "rentang_sumber": [
+                1568,
+                1581
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1582",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal.",
+              "rentang_sumber": [
+                1582,
+                1592
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1593",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja Badan sebagaimana dimaksud dalam ayat (1) dan ayat (2), diatur lebih lanjut dengan Keputusan Presiden.",
+              "rentang_sumber": [
+                1593,
+                1617
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1568",
+            "UU_16_Tahun_1997/sumber/1582",
+            "UU_16_Tahun_1997/sumber/1593"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1618",
+          "jenis": "pasal",
+          "label": "Pasal 29",
+          "rentang_sumber": [
+            1618,
+            1619
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1620",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemerintah membentuk Forum Masyarakat Statistik yang bertugas memberikan sarana dan pertimbangan di bidang statistik kepada Badan.",
+              "rentang_sumber": [
+                1620,
+                1636
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1637",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Forum sebagaimana dimaksud dalam ayat (1) bersifat nonstruktural dan independen, yang anggotanya terdiri atas unsur pemerintah, pakar, praktis dan tokoh masyarakat.",
+              "rentang_sumber": [
+                1637,
+                1658
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1620",
+            "UU_16_Tahun_1997/sumber/1637"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1659",
+          "jenis": "pasal",
+          "label": "Pasal 30",
+          "rentang_sumber": [
+            1659,
+            1660
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1661",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Instansi pemerintah dapat membentuk satuan organisasi di lingkungannya untuk melaksanakan statistik sektoral.",
+              "rentang_sumber": [
+                1661,
+                1673
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1674",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja satuan organisasi sebagaimana dimaksud dalam ayat (1) diatur oleh instansi yang bersangkutan berdasarkan peraturan perundang-undangan yang berlaku.",
+              "rentang_sumber": [
+                1674,
+                1700
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1701",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Dalam menyelenggarakan statistik sektoral, satuan organisasi sebagaimana dimaksud dalam ayat (1) harus mengadakan koordinasi dengan Badan untuk menerapkan penggunaan konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan dalam rangka pengembangan Sistem Statistik Nasional.",
+              "rentang_sumber": [
+                1701,
+                1734
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1661",
+            "UU_16_Tahun_1997/sumber/1674",
+            "UU_16_Tahun_1997/sumber/1701"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1566",
+        "UU_16_Tahun_1997/sumber/1618",
+        "UU_16_Tahun_1997/sumber/1659"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1735",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "PEMBINAAN",
+      "rentang_sumber": [
+        1735,
+        1737
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1738",
+          "jenis": "pasal",
+          "label": "Pasal 31",
+          "teks": "Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat, agar lebih meningkatkan kontribusi dan apresiasi masyarakat terhadap statistik, mengembangkan Sistem Statistik Nasional, dan mendukung pembangunan nasional.",
+          "rentang_sumber": [
+            1738,
+            1773
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1774",
+          "jenis": "pasal",
+          "label": "Pasal 32",
+          "teks": "Dalam rangka pembinaan sebagaimana dimaksud dalam Pasal 31, Badan melakukan upaya-upaya sebagai berikut :",
+          "rentang_sumber": [
+            1774,
+            1789
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1790",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "meningkatkan kemampuan sumber daya manusia dalam penyelenggaraan statistik;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1790,
+                1798
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1799",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "mengembangkann statistik sebagai ilmu;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1799,
+                1803
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1804",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "meningkatkan penguasaan ilmu pengetahuan dan teknologi yang dapat mendukung penyelenggaraan statistik;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1804,
+                1815
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1816",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "mewujudkan kondisi yang mendukung terbentuknya pembakuan dan pengembangan konsep, definisi, klasifikasi dan ukuran-ukuran dalam kerangka semangat kerja sama dengan para penyelenggara kegiatan statistik lainnya;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1816,
+                1840
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1841",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "mengembangkan sistem informasi statistik;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1841,
+                1845
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1846",
+              "jenis": "rincian",
+              "label": "f.",
+              "teks": "meningkatkan penyebarluasan informasi statistik;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1846,
+                1850
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1851",
+              "jenis": "rincian",
+              "label": "g.",
+              "teks": "meningkatkan kemampuan penggunaan dan pemanfaatan hasil statistik untuk mendukung pembangunan nasional; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1851,
+                1863
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/1864",
+              "jenis": "rincian",
+              "label": "h.",
+              "teks": "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1864,
+                1872
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1790",
+            "UU_16_Tahun_1997/sumber/1799",
+            "UU_16_Tahun_1997/sumber/1804",
+            "UU_16_Tahun_1997/sumber/1816",
+            "UU_16_Tahun_1997/sumber/1841",
+            "UU_16_Tahun_1997/sumber/1846",
+            "UU_16_Tahun_1997/sumber/1851",
+            "UU_16_Tahun_1997/sumber/1864"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1873",
+          "jenis": "pasal",
+          "label": "Pasal 33",
+          "teks": "Pelaksanaan pembinaan sebagaimana dimaksud dalam Pasal 31 diatur lebih lanjut dengan Peraturan Pemerintah.",
+          "rentang_sumber": [
+            1873,
+            1887
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1738",
+        "UU_16_Tahun_1997/sumber/1774",
+        "UU_16_Tahun_1997/sumber/1873"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/1888",
+      "jenis": "bab",
+      "label": "BAB X",
+      "judul": "KETENTUAN PIDANA",
+      "rentang_sumber": [
+        1888,
+        1891
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/1892",
+          "jenis": "pasal",
+          "label": "Pasal 34",
+          "teks": "Setiap orang yang tanpa hak menyelenggarakan sensus sebagaimana dimaksud dalam Pasal 11 ayat (2) huruf a, dipidana dengan penjara paling lama 2 (dua) tahun dan denda paling banyak Rp. 50.000.000,00 (lima puluh juta rupiah).",
+          "rentang_sumber": [
+            1892,
+            1927
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1928",
+          "jenis": "pasal",
+          "label": "Pasal 35",
+          "teks": "Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 14 ayat (1), dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah).",
+          "rentang_sumber": [
+            1928,
+            1963
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/1964",
+          "jenis": "pasal",
+          "label": "Pasal 36",
+          "rentang_sumber": [
+            1964,
+            1965
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/1966",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penyelenggara kegiatan statistik dengan sengaja dan tanpa alasan yang sah tidak memenuhi kewajiban sebagaimana dimaksud dalam Pasal 20, dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah).",
+              "rentang_sumber": [
+                1966,
+                2004
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/2005",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penyelenggara kegiatan statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 21 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah).",
+              "rentang_sumber": [
+                2005,
+                2036
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/1966",
+            "UU_16_Tahun_1997/sumber/2005"
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/2037",
+          "jenis": "pasal",
+          "label": "Pasal 37",
+          "teks": "Petugas statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 24, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan penjara dan denda paling banyak Rp. 15.000.000,00 (lima belas juta rupiah).",
+          "rentang_sumber": [
+            2037,
+            2073
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/2074",
+          "jenis": "pasal",
+          "label": "Pasal 38",
+          "teks": "Responden yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 27, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah).",
+          "rentang_sumber": [
+            2074,
+            2109
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/2110",
+          "jenis": "pasal",
+          "label": "Pasal 39",
+          "teks": "Setiap orang yang dengan sengaja dan tanpa alasan yang sah mencegah, menghalangi-halangi, atau menggagalkan jalannya penyelenggaraan statistik yang dilakukan oleh penyelenggara kegiatan statistik dasar dan atau statistik sektoral, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah).",
+          "rentang_sumber": [
+            2110,
+            2157
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/2158",
+          "jenis": "pasal",
+          "label": "Pasal 40",
+          "rentang_sumber": [
+            2158,
+            2159
+          ],
+          "anak": [
+            {
+              "id": "UU_16_Tahun_1997/sumber/2160",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Tindak pidana sebagaimana dimaksud dalam Pasal 34, Pasal 36 ayat (2), Pasal 37, Pasal 38, dan Pasal 39 adalah kejahatan.",
+              "rentang_sumber": [
+                2160,
+                2180
+              ]
+            },
+            {
+              "id": "UU_16_Tahun_1997/sumber/2181",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Tindak pidana sebagaimana dimaksud dalam Pasal 35 dan Pasal 36 ayat (1) adalah pelanggaran.",
+              "rentang_sumber": [
+                2181,
+                2195
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_16_Tahun_1997/sumber/2160",
+            "UU_16_Tahun_1997/sumber/2181"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/1892",
+        "UU_16_Tahun_1997/sumber/1928",
+        "UU_16_Tahun_1997/sumber/1964",
+        "UU_16_Tahun_1997/sumber/2037",
+        "UU_16_Tahun_1997/sumber/2074",
+        "UU_16_Tahun_1997/sumber/2110",
+        "UU_16_Tahun_1997/sumber/2158"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/2196",
+      "jenis": "bab",
+      "label": "BAB XI",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        2196,
+        2199
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/2200",
+          "jenis": "pasal",
+          "label": "Pasal 41",
+          "teks": "Semua peraturan pelaksanaan Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diganti dengan yang baru berdasarkan Undang-undang ini.",
+          "rentang_sumber": [
+            2200,
+            2234
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/2200"
+      ]
+    },
+    {
+      "id": "UU_16_Tahun_1997/sumber/2235",
+      "jenis": "bab",
+      "label": "BAB XII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2235,
+        2238
+      ],
+      "anak": [
+        {
+          "id": "UU_16_Tahun_1997/sumber/2239",
+          "jenis": "pasal",
+          "label": "Pasal 42",
+          "teks": "Pada saat mulai berlakunya Undang-undang ini, maka Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tidak berlaku.",
+          "rentang_sumber": [
+            2239,
+            2265
+          ]
+        },
+        {
+          "id": "UU_16_Tahun_1997/sumber/2266",
+          "jenis": "pasal",
+          "label": "Pasal 43",
+          "teks": "Undang-undang ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            2266,
+            2274
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_16_Tahun_1997/sumber/2239",
+        "UU_16_Tahun_1997/sumber/2266"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2275",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2275,
+          2290
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2291",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 19 Mei 1997",
+        "rentang_sumber": [
+          2291,
+          2298
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2304",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 19 Mei 1997",
+        "rentang_sumber": [
+          2304,
+          2311
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2320",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1997 NOMOR 39",
+        "rentang_sumber": [
+          2320,
+          2327
+        ]
+      }
+    ],
+    "tambahan_lembaran": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/4185",
+        "jenis": "tambahan_lembaran",
+        "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3683",
+        "rentang_sumber": [
+          4185,
+          4191
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_16_Tahun_1997/sumber/2340",
+        "jenis": "penjelasan_bagian",
+        "label": "UMUM",
+        "rentang_sumber": [
+          2340,
+          2340
+        ],
+        "anak": [
+          {
+            "id": "UU_16_Tahun_1997/sumber/2341",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik sudah tidak sesuai lagi dan tidak dapat menampung berbagai perkembangan keadaan, tuntutan masyarakat, dan kebutuhan pembangunan nasional. Kondisi kehidupan bangsa dan tingkat perkembangan ilmu pengetahuan dan teknologi, saat kedua Undang-undang tersebut diundangkan sangat berbeda dengan keadaan sekarang.",
+            "rentang_sumber": [
+              2341,
+              2392
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2393",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Selama lebih dari tiga puluh tahun ini telah terjadi perubahan mendasar yang mempengaruhi penyelenggaraan statistik. Pertama meningkatnya kesejahteraan masyarakat sebagai hasil dari pembangunan nasional menyebabkan data statistik yang dibutuhkan masyarakat semakin beragam. Kedua, ragam data yang pada awal tahun enam puluhan cukup dikumpulkan oleh Biro Pusat Statistik (BPS), sekarang memerlukan keterlibatan penyelenggara kegiatan statistik lainnya di luar Badan. Ketiga, kemajuan ilmu pengetahuan dan teknologi yang berdampak terhadap perkembangan kegiatan statistik. Keempat, adanya perubahan lingkungan strategis, seperti era globalisasi yang antara lain ditandai oleh keterbukaan, meningkatnya persaingan, pesatnya arus informasi statistik, dan semakin besarnya peranan informasi statistik baik pemerintah maupun masyarakat. Keempat perubahan tersebut mengakibatkan penyelenggraan statistik memerlukan pengaturan yang lebih memadai untuk dapat menjamin terhindarnya duplikasi, kemudahan akses oleh pengguna data, kepastian hukum bagi penyelenggraan kegiatan statistik, dan perlindungan kepada responden.",
+            "rentang_sumber": [
+              2393,
+              2523
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2524",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Prinsip pokok yang harus ditetapkan dan dipegang teguh dalam penyelenggaraan statistik adalah asas-asas pembangunan nasional yang meliputi asas keimanan dan ketaqwaan terhadap Tuhan Yang Maha Esa, asas manfaat, asas Demokrasi Pancasila, asas adil dan merata, asas hukum, asas kemandirian, asas kejuangan, serta asas ilmu pengetahuan dan teknologi dalam pelaksanaannya, Undang-undang ini juga berasaskan keterpaduan keakuratan, dan kemutakhiran agar dapat menyediakan data statistik yang andal dan terpercaya.",
+            "rentang_sumber": [
+              2524,
+              2589
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2590",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Pengertian statistik dalam Undang-undang ini adalah luas, baik statistik sebagai data atau informasi yang berupa angka, sebagai sistem yang memadukan penyelenggaraan statistik, maupun sebagai ilmu yang mempelajari cara pengumpulan, pengolahan, penyajian, dan analisis data. Ketiga pengertian tentang statistik tersebut menjadi landasan penyelenggaraan statistik dalam mendukung pembangunan nasional.",
+            "rentang_sumber": [
+              2590,
+              2636
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2637",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini mentapkan jenis statistik berdasarkan tujuan pemanfaatannya serta mengatur lingkup tugas dan fungsi para penyelenggara kegiatan statistik. Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas statistik dasar, statistik sektoral, dan statistik khusus. Pengaturan lingkup tugas dan fungsi para penyelenggara kegiatan statistik bertujuan untuk : pertama, menjamin kepastian hukum bagi para penyelenggara kegiatan statistik baik pemerintah maupun bagi masyarakat; kedua menjamin kepentingan masyarakat pengguna statistik atas nilai informasi yang diperolehnya; ketiga mengupayakan koordinasi dan kerja sama agar kegiatan statistik yang dilakukan oleh berbagai pihak berjalan secara efektif dan efisien, tidak/terjadi duplikasi, serta mengisi dan saling memperkuat; dan keempat, mengantisipasi perkembangan kemajuan ilmu pengetahuan dan teknologi yang berdampak pada penyelenggaraan statistik.",
+            "rentang_sumber": [
+              2637,
+              2745
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2746",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Badan sebagai instansi pemerintah yang mandiri berwenang mengumumkan hasil statistik yang diselenggarakannya secara teratur dan transparan melalui Berita Resmi Statistik. Kesahihan seluruh hasil statistik yang diumumkan tersebut sepenuhnya menjadi tanggung jawab Badan.",
+            "rentang_sumber": [
+              2746,
+              2777
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2778",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Koordinasi dan kerja sama yang diatur dalam Undang-undang ini menjadi sangat penting untuk dapat dikembangkan antara Badan dengan instansi pemerintah, lembaga, organisasi, perorangan, dan unsur masyarakat lainnya, serta kerja sama dengan lembaga asing yang bergerak dalam kegiatan statistik. Makin beranekaragam informasi statistik yang berkembang seiring dengan kebutuhan dan kemajuan kehidupan bangsa serta ilmu pengetahuan dan teknologi, maka pembakuan konsep, definisi, klasifikasi, dan ukuran-ukuran perlu memperoleh perhatian secara saksama.",
+            "rentang_sumber": [
+              2778,
+              2845
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2846",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Hak dan kewajiban penyelenggara kegiatan statistik, petugas statistik, responden, dan pengguna data statistik diatur secara seimbang. Sejalan dengan hal tersebut, sanksi terhadap pelanggaran norma dalam penyelenggaraan statistik ditetapkan dengan maksud memberikan perlindungan bagi pihak yang dirugikan.",
+            "rentang_sumber": [
+              2846,
+              2881
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2882",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal. Satuan organisasi di lingkungan instansi pemerintah yang melaksanakan statistik sektoral harus mengadakan koordinasi dengan Badan dalam rangka menerapkan keseragaman konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan.",
+            "rentang_sumber": [
+              2882,
+              2918
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2919",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Untuk mengoptimalkan penyelenggaraan statistik, Badan memperoleh saran dan pertimbangan dari Forum Masyarakat Statistik yang keanggotaannya terdiri atas unsur pemerintah, pakar, praktisi, dan tokoh masyarakat.",
+            "rentang_sumber": [
+              2919,
+              2942
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2943",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Badan melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat pada umumnya untuk meningkatan kontribusi dalam mendukung pembangunan nasional, mengembangkan Sistem Statistik Nasional, dan meningkatkan kesadaran masyarakat baik sebagai responden maupun pengguna data statistik akan arti kegunaan statistik. Dalam pelaksanaannya, Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat.",
+            "rentang_sumber": [
+              2943,
+              2990
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/2991",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Materi yang merupakan muatan baru dalam Undang-undang tentang Statistik ini, antara lain :",
+            "rentang_sumber": [
+              2991,
+              3003
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3004",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "Jenis statistik berdasarkan tujuan pemanfaatannya terdiri atas statistik dasar yang sepenuhnya diselenggarakan oleh Badan, statistik sektoral yang dilaksanakan oleh instansi pemerintah secara mandiri atau bersama dengan Badan, serta statistik khusus yang diselenggarakan oleh lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya secara mandiri atau bersama dengan Badan.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3004,
+              3051
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3052",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "Hasil statistik yang diselenggarakan oleh Badan diumumkan dalam Berita Resmi Statistik secara teratur dan transparan agar masyarakat dengan mudah mengetahui dan atau mendapatkan data yang diperlukan.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3052,
+              3078
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3079",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "Sistem Statistik Nasional yang andal, efektif, dan efisien.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3079,
+              3087
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3088",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "Dibentuknya Forum Masyarakat Statistik sebagai wadah untuk menampung aspirasi masyarakat statistik, yang bertugas memberikan saran dan pertimbangan kepada Badan.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              3088,
+              3107
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3108",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Ketentuan-ketentuan yang diatur dalam Undang-undang ini perlu dimasyarakatkan secara intensif.",
+            "rentang_sumber": [
+              3108,
+              3117
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3118",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Undang-undang ini hanya mengatur hal-hal yang pokok, karena itu ketentuan lebih lanjut akan diatur dalam pelaksanaannya.",
+            "rentang_sumber": [
+              3118,
+              3133
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_16_Tahun_1997/sumber/2341",
+          "UU_16_Tahun_1997/sumber/2393",
+          "UU_16_Tahun_1997/sumber/2524",
+          "UU_16_Tahun_1997/sumber/2590",
+          "UU_16_Tahun_1997/sumber/2637",
+          "UU_16_Tahun_1997/sumber/2746",
+          "UU_16_Tahun_1997/sumber/2778",
+          "UU_16_Tahun_1997/sumber/2846",
+          "UU_16_Tahun_1997/sumber/2882",
+          "UU_16_Tahun_1997/sumber/2919",
+          "UU_16_Tahun_1997/sumber/2943",
+          "UU_16_Tahun_1997/sumber/2991",
+          "UU_16_Tahun_1997/sumber/3004",
+          "UU_16_Tahun_1997/sumber/3052",
+          "UU_16_Tahun_1997/sumber/3079",
+          "UU_16_Tahun_1997/sumber/3088",
+          "UU_16_Tahun_1997/sumber/3108",
+          "UU_16_Tahun_1997/sumber/3118"
+        ]
+      },
+      {
+        "id": "UU_16_Tahun_1997/sumber/3134",
+        "jenis": "penjelasan_bagian",
+        "label": "PASAL DEMI PASAL",
+        "rentang_sumber": [
+          3134,
+          3136
+        ],
+        "anak": [
+          {
+            "id": "UU_16_Tahun_1997/sumber/3137",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3137,
+              3140
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/174"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3141",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Dengan berlandaskan asas-asas pembangunan nasional, secara operasional Undang-undang ini juga berasaskan keterpaduan, keakuratan dan kemutakhiran.",
+            "rentang_sumber": [
+              3141,
+              3157
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3158",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Yang dimaksud dengan \"asas keterpaduan\" ialah bahwa penyelenggaraan statistik yang dilakukan bersama-sama oleh pemerintah dan masyarakat harus saling mengisi dan saling memperkuat dalam memenuhi kebutuhan statistik, serta menghindari terjadinya duplikasi kegiatan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3158,
+                  3190
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3191",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Yang dimaksud dengan \"asas keakuratan\" ialah bahwa semua kegiatan statistik harus diupayakan untuk menghasilkan data statistik yang saksama, cermat, tepat dan benar.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3191,
+                  3214
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3215",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Yang dimaksud dengan \"asas kemuktakhiran\" ialah bahwa data statistik yang disajikan dan atau tersedia harus dapat menggambarkan fenomena dan atau perubahannya menurut keadaan yang terbaru. Oleh karena itu, pengumpulan, pengolahan, penyajian, dan analisis data statistik harus senantiasa diupayakan secara terus menerus, berkesinambungan dan runtun waktu.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3215,
+                  3261
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3158",
+              "UU_16_Tahun_1997/sumber/3191",
+              "UU_16_Tahun_1997/sumber/3215"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/540"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3262",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "rentang_sumber": [
+              3262,
+              3263
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3264",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3264,
+                  3267
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3268",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3268,
+                  3271
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3272",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Yang dimaksud dengan \"kesadaran masyarakat\" adalah tumbuh dan berkembang sadar statistik, sehingga meningkatkan kepedulian masyarakat terhadap pentingnya arti dan kegunaan statistik.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3272,
+                  3294
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3295",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf d",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3295,
+                  3298
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3264",
+              "UU_16_Tahun_1997/sumber/3268",
+              "UU_16_Tahun_1997/sumber/3272",
+              "UU_16_Tahun_1997/sumber/3295"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/559"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3299",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Unsur-unsur yang saling berkaitan dan sangat perlu diperhatikan dalam Sistem Statistik Nasional adalah unsur kelembagaan penyelenggaraan kegiatan statistik, cara yang digunakan, kualitas sumber daya manusia yang tersedia, perangkat keras dan perangkat lunak termasuk penunjangnya, serta jaminan hukum agar sistem itu mampu menyajikan data statistik yang lengkap, akurat dan mutakhir.",
+            "rentang_sumber": [
+              3299,
+              3349
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/597"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3350",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Jenis statistik berdasarkan tujuan pemanfaatannya, yang terdiri dari atas statistik dasar, statistik sektoral dan statistik khusus tersebut, mencakup statistik bidang ekonomi, bidang kesejahteraan dan bidang-bidang lainnya. Statistik bidang ekonomi meliputi antara lain statistik pertanian, statistik industri, statistik perdagangan dan statistik bidang ekonomi lainnya; sedangkan statistik bidang kesejahteraan rakyat meliputi antara lain statistik kependudukan dan statistik lingkungan hidup.",
+            "rentang_sumber": [
+              3350,
+              3408
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3409",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Hasil kompilasi produk administrasi dan atau pengolahan statistik dasar, statistik sektoral, atau statistik khusus tersebut dapat disajikan baik dalam bentuk statistik lintas sektoral maupun statistik regional, seperti angka produk domestik bruto, angka produk domestik regional bruto, angka pendapatan nasional, indikator ekonomi, indikator sosial serta statistik lintas sektoral dan statistik regional lainnya.",
+                "rentang_sumber": [
+                  3409,
+                  3459
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3460",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Untuk memenuhi kebutuhan data di tingkat wilayah dapat disajikan statistik regional.",
+                "rentang_sumber": [
+                  3460,
+                  3470
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3409",
+              "UU_16_Tahun_1997/sumber/3460"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/638"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3471",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "rentang_sumber": [
+              3471,
+              3472
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3473",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3473,
+                  3476
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3477",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Hak yang dilindungi oleh Undang-undang tersebut meliputi antara lain hak cipta.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3477,
+                  3489
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3473",
+              "UU_16_Tahun_1997/sumber/3477"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/658"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3490",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "rentang_sumber": [
+              3490,
+              3491
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3492",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3492,
+                  3495
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3496",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3496,
+                  3499
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3500",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3500,
+                  3503
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3504",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf d",
+                "teks": "Perkembangan ilmu pengetahuan teknologi, khususnya teknologi informasi, teknologi komunikasi memungkinkan dilakukannya cara lain dalam pengumpulan data yang sifatnya khas dan karena itu penyelenggara kegiatan statistik harus mengantisipasinya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3504,
+                  3532
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3492",
+              "UU_16_Tahun_1997/sumber/3496",
+              "UU_16_Tahun_1997/sumber/3500",
+              "UU_16_Tahun_1997/sumber/3504"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/706"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3533",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              3533,
+              3534
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3535",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Mengingat sensus akan menyentuh seluruh lapisan, masyarakat, maka sebelum sensus diselenggarakan, Badan wajib mengumumkannya kepada masyarakat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3535,
+                  3552
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3553",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Penetapan tahun penyelenggaraan sensus selain memperhatikan kebutuhan juga mengacu kepada berbagai konvensi internasional agar mempunyai aspek keterbandingan antarnegara. Berbagai sensus yang telah dilaksanakan adalah Sensus Penduduk 1930, 1961, 1971, 1980 dan 1990; Sensus Pertanian tahun 1963, 1973, 1983 dan 1993; sedangkan Sensus Ekonomi tahun 1986 dan 1996.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3553,
+                  3601
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3535",
+              "UU_16_Tahun_1997/sumber/3553"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/737"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3602",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              3602,
+              3603
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3604",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3604,
+                  3607
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3608",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Surveri antar sensus dilaksanakan dalam rangka pemutakhiran data, misalnya Survei Penduduk Antar sensus (Supas).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3608,
+                  3623
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3604",
+              "UU_16_Tahun_1997/sumber/3608"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/789"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3624",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3624,
+              3627
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/827"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3628",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "rentang_sumber": [
+              3628,
+              3629
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3630",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Mengingat pemanfaatan statistik dasar sangat luas, maka penyelenggaraannya menjadi tanggung jawab Badan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3630,
+                  3643
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3644",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3644,
+                  3645
+                ],
+                "anak": [
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3646",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3646,
+                      3649
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3650",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3650,
+                      3653
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3654",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Dalam rangka penyelenggaraan statistik dasar dengan cara kompilasi produk administrasi, Badan dapat memperoleh produk administrasi yang ada pada instansi pemerintah dan atau unsur masyarakat dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi peraturan perundang-undangan yang berlaku.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3654,
+                      3692
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3693",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3693,
+                      3696
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_16_Tahun_1997/sumber/3646",
+                  "UU_16_Tahun_1997/sumber/3650",
+                  "UU_16_Tahun_1997/sumber/3654",
+                  "UU_16_Tahun_1997/sumber/3693"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3630",
+              "UU_16_Tahun_1997/sumber/3644"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/909"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3697",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "rentang_sumber": [
+              3697,
+              3698
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3699",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan \"instansi pemerintah\" adalah instansi pemerintah di luar Badan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3699,
+                  3711
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3712",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3712,
+                  3715
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3716",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3716,
+                  3719
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3720",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3720,
+                  3723
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3699",
+              "UU_16_Tahun_1997/sumber/3712",
+              "UU_16_Tahun_1997/sumber/3716",
+              "UU_16_Tahun_1997/sumber/3720"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/956"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3724",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3724,
+              3727
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1045"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3728",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "rentang_sumber": [
+              3728,
+              3729
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3730",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Penyampaian sinopsis dimaksudkan untuk mewujudkan Badan sebagai pusat informasi statistik.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3730,
+                  3741
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3742",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat(2)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3742,
+                  3742
+                ],
+                "anak": [
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3743",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3743,
+                      3746
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3747",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3747,
+                      3750
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3751",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3751,
+                      3754
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3755",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf d",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3755,
+                      3758
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3759",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf e",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3759,
+                      3762
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3763",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf f",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3763,
+                      3766
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3767",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf g",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3767,
+                      3770
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3771",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf h",
+                    "teks": "Yang dimaksud dengan \"abstrak\" adalah ikhtisar singkat penyelenggaraan statistik secara kualitatif.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3771,
+                      3783
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_16_Tahun_1997/sumber/3743",
+                  "UU_16_Tahun_1997/sumber/3747",
+                  "UU_16_Tahun_1997/sumber/3751",
+                  "UU_16_Tahun_1997/sumber/3755",
+                  "UU_16_Tahun_1997/sumber/3759",
+                  "UU_16_Tahun_1997/sumber/3763",
+                  "UU_16_Tahun_1997/sumber/3767",
+                  "UU_16_Tahun_1997/sumber/3771"
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3784",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Untuk menyampaikan sinopsis kegiatan statistik dimaksud, penyelenggara tidak harus datang sendiri, tetapi penyelanggara dapat memilih cara yang mudah atau yang tidak memberatkan baginya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3784,
+                  3808
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3809",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Yang dimaksud dengan \"kebutuhan intern\" adalah kebutuhan akan statistik yang sifatnya untuk memenuhi kepentingan sendiri serta tidak untuk dipublikasikan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3809,
+                  3829
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3730",
+              "UU_16_Tahun_1997/sumber/3742",
+              "UU_16_Tahun_1997/sumber/3784",
+              "UU_16_Tahun_1997/sumber/3809"
+            ]
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3830",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "rentang_sumber": [
+              3830,
+              3831
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3832",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3832,
+                  3835
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3836",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Berita Resmi Statistik sepenuhnya dikelola oleh Badan untuk menjamin kelancaran penerbitan, keontentikan, dan kesinambungannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3836,
+                  3851
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3832",
+              "UU_16_Tahun_1997/sumber/3836"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1180"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3852",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "teks": "Penyebarluasan hasil statistik wajib dilakukan oleh Badan melalui berbagai media seperti media cetak, media elektronik, dan media informasi lainnya.",
+            "rentang_sumber": [
+              3852,
+              3872
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1199"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3873",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "rentang_sumber": [
+              3873,
+              3874
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/3875",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3875,
+                  3878
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3879",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3879,
+                  3882
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3883",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3883,
+                  3886
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/3887",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Dalam Keputusan Presiden diatur juga hal-hal pokok sebagai berikut :",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3887,
+                  3898
+                ],
+                "anak": [
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3899",
+                    "jenis": "penjelasan_rincian",
+                    "label": "a.",
+                    "teks": "kewajiban instansi pemerintah untuk memberitahukan kepada Badan sebelum penyelenggaraan statistik;",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3899,
+                      3909
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3910",
+                    "jenis": "penjelasan_rincian",
+                    "label": "b.",
+                    "teks": "kewajiban instansi pemerintah yang menyelenggarakan statistik untuk mengikuti rekomendasi Badan; dan",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3910,
+                      3921
+                    ]
+                  },
+                  {
+                    "id": "UU_16_Tahun_1997/sumber/3922",
+                    "jenis": "penjelasan_rincian",
+                    "label": "c.",
+                    "teks": "kewajiban instansi pemerintah untuk menyerahkan hasil penyelenggaraan statistik kepada Badan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      3922,
+                      3932
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_16_Tahun_1997/sumber/3899",
+                  "UU_16_Tahun_1997/sumber/3910",
+                  "UU_16_Tahun_1997/sumber/3922"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/3875",
+              "UU_16_Tahun_1997/sumber/3879",
+              "UU_16_Tahun_1997/sumber/3883",
+              "UU_16_Tahun_1997/sumber/3887"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1213"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3933",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3933,
+              3936
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1310"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3937",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3937,
+              3940
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1375"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3941",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3941,
+              3944
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1394"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3945",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "teks": "Keterangan individu yang disampaikan oleh responden dijamin kerahasiaannya, karena semua penyelenggara kegiatan statistik hanya menyajikan hasil penyelenggaraan statistik yang dilakukan dalam bentuk data statistik yang berupa agregat.",
+            "rentang_sumber": [
+              3945,
+              3973
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1421"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/3974",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "teks": "Yang dimaksud dengan \"wilayah kerja\" adalah domisili responden dalam bentuk wilayah administratif, wilayah pencacahan, atau bagian terkecil termasuk halaman atau bangunan fisik yang ada di dalamnya.",
+            "rentang_sumber": [
+              3974,
+              4001
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1438"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4002",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "teks": "Yang dimaksud dengan \"sebagaimana adanya\" ialah bahwa hasil pelaksanaan pengumpulan data statistik yang menugasinya, tanpa ada unsur rekayasa.",
+            "rentang_sumber": [
+              4002,
+              4021
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1456"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4022",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4022,
+              4025
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1468"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4026",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "teks": "Surat tugas dan atau tanda pengenal mutlak diperlukan oleh setiap petugas statistik, baik dalam rangka menjamin keabsahan petugas statistik yang bersangkutan maupun untuk menyakinkan responden.",
+            "rentang_sumber": [
+              4026,
+              4052
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1485"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4053",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 26",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4053,
+              4056
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1514"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4057",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 27",
+            "teks": "Yang dimaksud dengan \"keterangan yang diperlukan\" adalah keterangan yang diminta melalui kuesioner yang harus dijawab secara lengkap dan benar.",
+            "rentang_sumber": [
+              4057,
+              4077
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1548"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4078",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 28",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4078,
+              4081
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1566"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4082",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 29",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4082,
+              4085
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1618"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4086",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 30",
+            "rentang_sumber": [
+              4086,
+              4087
+            ],
+            "anak": [
+              {
+                "id": "UU_16_Tahun_1997/sumber/4088",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Dalam rangka mendukung terwujudnya Sistem Statistik Nasional dan untuk mengembangkannya lebih lanjut, instansi pemerintah dapat membentuk satuan organisasi untuk menyelenggarakan statistik sektoral, sedangkan lembaga swasta dapat pula mengupayakan terbentuknya satuan organisasi dalam penyelenggaraan statistik khusus.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4088,
+                  4124
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/4125",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4125,
+                  4128
+                ]
+              },
+              {
+                "id": "UU_16_Tahun_1997/sumber/4129",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  4129,
+                  4132
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_16_Tahun_1997/sumber/4088",
+              "UU_16_Tahun_1997/sumber/4125",
+              "UU_16_Tahun_1997/sumber/4129"
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1659"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4133",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 31",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4133,
+              4136
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1738"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4137",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 32",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4137,
+              4140
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1774"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4141",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 33",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4141,
+              4144
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1873"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4145",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 34",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4145,
+              4148
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1892"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4149",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 35",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4149,
+              4152
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1928"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4153",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 36",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4153,
+              4156
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/1964"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4157",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 37",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4157,
+              4160
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2037"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4161",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 38",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4161,
+              4164
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2074"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4165",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 39",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4165,
+              4168
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2110"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4169",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 40",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4169,
+              4172
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2158"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4173",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 41",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4173,
+              4176
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2200"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4177",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 42",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4177,
+              4180
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2239"
+          },
+          {
+            "id": "UU_16_Tahun_1997/sumber/4181",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 43",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              4181,
+              4184
+            ],
+            "rujukan": "UU_16_Tahun_1997/sumber/2266"
+          }
+        ],
+        "urutan_anak": [
+          "UU_16_Tahun_1997/sumber/3137",
+          "UU_16_Tahun_1997/sumber/3141",
+          "UU_16_Tahun_1997/sumber/3262",
+          "UU_16_Tahun_1997/sumber/3299",
+          "UU_16_Tahun_1997/sumber/3350",
+          "UU_16_Tahun_1997/sumber/3471",
+          "UU_16_Tahun_1997/sumber/3490",
+          "UU_16_Tahun_1997/sumber/3533",
+          "UU_16_Tahun_1997/sumber/3602",
+          "UU_16_Tahun_1997/sumber/3624",
+          "UU_16_Tahun_1997/sumber/3628",
+          "UU_16_Tahun_1997/sumber/3697",
+          "UU_16_Tahun_1997/sumber/3724",
+          "UU_16_Tahun_1997/sumber/3728",
+          "UU_16_Tahun_1997/sumber/3830",
+          "UU_16_Tahun_1997/sumber/3852",
+          "UU_16_Tahun_1997/sumber/3873",
+          "UU_16_Tahun_1997/sumber/3933",
+          "UU_16_Tahun_1997/sumber/3937",
+          "UU_16_Tahun_1997/sumber/3941",
+          "UU_16_Tahun_1997/sumber/3945",
+          "UU_16_Tahun_1997/sumber/3974",
+          "UU_16_Tahun_1997/sumber/4002",
+          "UU_16_Tahun_1997/sumber/4022",
+          "UU_16_Tahun_1997/sumber/4026",
+          "UU_16_Tahun_1997/sumber/4053",
+          "UU_16_Tahun_1997/sumber/4057",
+          "UU_16_Tahun_1997/sumber/4078",
+          "UU_16_Tahun_1997/sumber/4082",
+          "UU_16_Tahun_1997/sumber/4086",
+          "UU_16_Tahun_1997/sumber/4133",
+          "UU_16_Tahun_1997/sumber/4137",
+          "UU_16_Tahun_1997/sumber/4141",
+          "UU_16_Tahun_1997/sumber/4145",
+          "UU_16_Tahun_1997/sumber/4149",
+          "UU_16_Tahun_1997/sumber/4153",
+          "UU_16_Tahun_1997/sumber/4157",
+          "UU_16_Tahun_1997/sumber/4161",
+          "UU_16_Tahun_1997/sumber/4165",
+          "UU_16_Tahun_1997/sumber/4169",
+          "UU_16_Tahun_1997/sumber/4173",
+          "UU_16_Tahun_1997/sumber/4177",
+          "UU_16_Tahun_1997/sumber/4181"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK",
+    "id_judul": "UU_16_Tahun_1997/sumber/2328"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_16_Tahun_1997/sumber/1",
+    "UU_16_Tahun_1997/sumber/10",
+    "UU_16_Tahun_1997/sumber/19",
+    "UU_16_Tahun_1997/sumber/20",
+    "UU_16_Tahun_1997/sumber/64",
+    "UU_16_Tahun_1997/sumber/91",
+    "UU_16_Tahun_1997/sumber/123",
+    "UU_16_Tahun_1997/sumber/145",
+    "UU_16_Tahun_1997/sumber/146",
+    "UU_16_Tahun_1997/sumber/158",
+    "UU_16_Tahun_1997/sumber/160",
+    "UU_16_Tahun_1997/sumber/165",
+    "UU_16_Tahun_1997/sumber/166",
+    "UU_16_Tahun_1997/sumber/170",
+    "UU_16_Tahun_1997/sumber/534",
+    "UU_16_Tahun_1997/sumber/626",
+    "UU_16_Tahun_1997/sumber/901",
+    "UU_16_Tahun_1997/sumber/1175",
+    "UU_16_Tahun_1997/sumber/1207",
+    "UU_16_Tahun_1997/sumber/1365",
+    "UU_16_Tahun_1997/sumber/1563",
+    "UU_16_Tahun_1997/sumber/1735",
+    "UU_16_Tahun_1997/sumber/1888",
+    "UU_16_Tahun_1997/sumber/2196",
+    "UU_16_Tahun_1997/sumber/2235",
+    "UU_16_Tahun_1997/sumber/2275",
+    "UU_16_Tahun_1997/sumber/2291",
+    "UU_16_Tahun_1997/sumber/2299",
+    "UU_16_Tahun_1997/sumber/2304",
+    "UU_16_Tahun_1997/sumber/2312",
+    "UU_16_Tahun_1997/sumber/2320",
+    "UU_16_Tahun_1997/sumber/2328",
+    "UU_16_Tahun_1997/sumber/2340",
+    "UU_16_Tahun_1997/sumber/3134",
+    "UU_16_Tahun_1997/sumber/4185"
+  ]
+}

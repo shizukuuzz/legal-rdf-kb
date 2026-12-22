@@ -1,0 +1,55 @@
+Bukti validasi W3C RDF Validator untuk: uu-31-2014
+Layanan            : https://www.w3.org/RDF/Validator/rdfval (ARP (W3C RDF Validator))
+Run validasi       : 20261214_062707
+Berkas Turtle asal : D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926\ttl\uu-31-2014.ttl
+Triple Turtle      : 3533  | triple RDF/XML dibaca ulang rdflib: 3533
+Jumlah kiriman     : 4 (paling banyak 1000 triple, dipecah per subjek)
+
+Bagian 1:
+  waktu respons disimpan : 2026-12-14 06:36:59
+  HTTP                   : 200 (percobaan ke-1, 1.8 detik)
+  ukuran RDF/XML         : 110.4 KB
+  triple dikirim (rdflib): 999
+  triple menurut W3C     : 999
+  dokumen dikembalikan W3C dibaca ulang: 999 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 3516e73e878ba5c4fe9590d05fc2c835edf249977cb6ab2e32fd6dce9caf4e16
+
+Bagian 2:
+  waktu respons disimpan : 2026-12-14 06:37:06
+  HTTP                   : 200 (percobaan ke-1, 1.8 detik)
+  ukuran RDF/XML         : 110.1 KB
+  triple dikirim (rdflib): 999
+  triple menurut W3C     : 999
+  dokumen dikembalikan W3C dibaca ulang: 999 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : 86aa8aa452345c39c1b0b401c24bd3808a8e460cb5e3d8050454320c1bd920bf
+
+Bagian 3:
+  waktu respons disimpan : 2026-12-14 06:37:13
+  HTTP                   : 200 (percobaan ke-1, 2.0 detik)
+  ukuran RDF/XML         : 110.9 KB
+  triple dikirim (rdflib): 994
+  triple menurut W3C     : 994
+  dokumen dikembalikan W3C dibaca ulang: 994 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : a6d4ea227756c3ba3136b68f6820523b6784c026402b66b364c985444f480e3b
+
+Bagian 4:
+  waktu respons disimpan : 2026-12-14 06:37:19
+  HTTP                   : 200 (percobaan ke-1, 1.4 detik)
+  ukuran RDF/XML         : 62.7 KB
+  triple dikirim (rdflib): 541
+  triple menurut W3C     : 541
+  dokumen dikembalikan W3C dibaca ulang: 541 triple
+  hasil W3C              : Your RDF document validated successfully.
+  pesan error/peringatan : tidak ada
+  sha256 respons         : d84883282f244ecc30ad4d2023a05e12edb9f89a4e17069134b6efccbc981a2a
+
+Pemeriksaan isi:
+  gabungan dokumen yang dikembalikan W3C: 3533 triple; Turtle asal: 3533 triple
+  isi sama triple demi triple (graf isomorfik): YA
+KESIMPULAN: LOLOS (error 0, peringatan 0, kiriman gagal 0)

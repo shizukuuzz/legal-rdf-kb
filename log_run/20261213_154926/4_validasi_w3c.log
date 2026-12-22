@@ -1,0 +1,52 @@
+Validasi W3C lokal  ekstraksi=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\02_ekstraksi\hasil\20261213_154926  mulai=2026-12-13T15:50:37
+Uji kepekaan validator (berkas kontrol berisi kesalahan sengaja):
+  OK  V1 (berkas N-Triples rusak ditolak RIOT)
+  OK  V3 (IRI berspasi ditandai)
+  OK  V4 (12x sebagai xsd:integer dan 2020-02-30 ditandai)
+  OK  V5 (tag bahasa id-123456789 ditandai)
+  OK  V6 (kelas/predikat tak terdefinisi, domain/range dilanggar)
+  OK  V7 (Pasal tanpa nomor/induk, urutan 0 ditandai SHACL)
+  rincian: {'riot': {'V3': 2, 'V4': 2, 'V5': 1}, 'skrip': {'V3': 1, 'V5': 1, 'V4': 2}, 'v6': 4, 'v7': 5}
+V1/V2: 51/51 berkas Turtle lolos; 51/51 lolos bolak-balik N-Triples; gabungan.nt hasil ekstraksi: 80276 triple, galat RIOT 0
+{
+ "run_ekstraksi": "D:\\dataset ontology hukum\\project riset\\paket 50 peraturan fix\\paket_paper_python\\revisi_ijodas_rdf\\02_ekstraksi\\hasil\\20261213_154926",
+ "triple_gabungan": 80276,
+ "berkas_turtle": 51,
+ "V1_berkas_lolos": 51,
+ "V2_berkas_lolos": 51,
+ "riot_exit_turtle": 0,
+ "riot_exit_ntriples": 0,
+ "riot_pesan_total": 0,
+ "IRI_unik": 9992,
+ "literal": 46202,
+ "literal_bertag_bahasa": 17585,
+ "literal_bertipe_xsd": 28617,
+ "V3_triple_melanggar": 0,
+ "V3_persen_lolos": 100.0,
+ "V4_triple_melanggar": 0,
+ "V4_persen_lolos": 100.0,
+ "V5_triple_melanggar": 0,
+ "V5_persen_lolos": 100.0,
+ "V6_triple_melanggar": 0,
+ "V6_persen_lolos": 100.0,
+ "V7_sesuai": false,
+ "V7_hasil_per_tingkat": {
+  "Warning": 5,
+  "Violation": 1
+ },
+ "V7_simpul_violation": 1,
+ "uji_kepekaan": {
+  "V1 (berkas N-Triples rusak ditolak RIOT)": true,
+  "V3 (IRI berspasi ditandai)": true,
+  "V4 (12x sebagai xsd:integer dan 2020-02-30 ditandai)": true,
+  "V5 (tag bahasa id-123456789 ditandai)": true,
+  "V6 (kelas/predikat tak terdefinisi, domain/range dilanggar)": true,
+  "V7 (Pasal tanpa nomor/induk, urutan 0 ditandai SHACL)": true
+ }
+}
+Jenis pelanggaran V3-V6:
+Hasil V7 per jenis:
+  Warning       3  MinCountConstraintComponent judulUnit Bab/Bagian/Paragraf tanpa judul
+  Warning       2  MinCountConstraintComponent menjelaskan penjelasan pasal tidak terkait ke Pasal batang tubuh
+  Violation     1  MinCountConstraintComponent nomor Less than 1 values on <http://www.semanticweb.org/odh/data/uu-5-1973/pasal-u1>->
+selesai 2026-12-13T15:51:12  keluaran=D:\dataset ontology hukum\project riset\paket 50 peraturan fix\paket_paper_python\revisi_ijodas_rdf\03_validasi_w3c\hasil\20261213_154926

@@ -1,0 +1,4440 @@
+{
+ "id": "UU_13_Tahun_2006",
+ "meta": {
+  "id": "UU_13_Tahun_2006",
+  "jenis": "UU",
+  "nomor": "13",
+  "tahun": "2006",
+  "jumlah_halaman": "19",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "13",
+  "tahun": 2006,
+  "tentang": "PERLINDUNGAN SAKSI DAN KORBAN"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa salah satu alat bukti yang sah dalam proses peradilan pidana adalah keterangan Saksi dan/atau Korban yang mendengar, melihat, atau mengalami sendiri terjadinya suatu tindak pidana dalam upaya mencari dan menemukan kejelasan tentang tindak pidana yang dilakukan oleh pelaku tindak pidana;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa penegak hukum dalam mencari dan menemukan kejelasan tentang tindak pidana yang dilakukan oleh pelaku tindak pidana sering mengalami kesulitan karena tidak dapat menghadirkan Saksi dan/atau Korban disebabkan adanya ancaman, baik fisik maupun psikis dari pihak tertentu;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa sehubungan dengan hal tersebut, perlu dilakukan perlindungan bagi Saksi dan/atau Korban yang sangat penting keberadaannya dalam proses peradilan pidana;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perlindungan Saksi dan Korban;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 1 ayat (3), Pasal 20, Pasal 21, Pasal 28G, Pasal 28I, dan Pasal 28J Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76; Tambahan Lembaran Negara Republik Indonesia Nomor 3209);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan Bersama",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+     "dan",
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG PERLINDUNGAN SAKSI DAN KORBAN."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Undang-Undang ini yang dimaksud dengan:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Saksi adalah orang yang dapat memberikan keterangan guna kepentingan penyelidikan, penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu perkara pidana yang ia dengar sendiri, ia lihat sendiri, dan/atau ia alami sendiri."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Korban adalah seseorang yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang diakibatkan oleh suatu tindak pidana."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Lembaga Perlindungan Saksi dan Korban, yang selanjutnya disingkat LPSK, adalah lembaga yang bertugas dan berwenang untuk memberikan perlindungan dan hak-hak lain kepada Saksi dan/atau Korban sebagaimana diatur dalam Undang-Undang itu."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Ancaman adalah segala bentuk perbuatan yang menimbulkan akibat, baik langsung maupun tidak langsung, yang mengakibatkan Saksi dan/atau Korban merasa takut dan/atau dipaksa untuk melakukan atau tidak melakukan sesuatu hal yang berkenaan dengan pemberian kesaksiannya dalam suatu proses peradilan pidana."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Keluarga adalah orang yang mempunyai hubungan darah dalam garis lurus ke atas atau ke bawah dan garis menyamping sampai derajat ketiga, atau yang mempunyai hubungan perkawinan, atau orang yang menjadi tanggungan Saksi dan/atau Korban."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Perlindungan adalah segala upaya pemenuhan hak dan pemberian bantuan untuk memberikan rasa aman kepada Saksi dan/atau Korban yang wajib dilaksanakan oleh LPSK atau lembaga lainnya sesuai dengan ketentuan Undang-Undang ini."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1/rincian-6",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini memberikan perlindungan pada Saksi dan Korban dalam semua tahap proses peradilan pidana dalam lingkungan peradilan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [
+       "Perlindungan Saksi dan Korban berasaskan pada:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "penghargaan atas harkat dan martabat manusia;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "rasa aman;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "keadilan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "tidak diskriminatif; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3/rincian-d",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "e",
+        "label": "e.",
+        "judul": null,
+        "teks": [
+         "kepastian hukum."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3/rincian-e",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Perlindungan Saksi dan Korban bertujuan memberikan rasa aman kepada Saksi dan/atau Korban dalam memberikan keterangan pada setiap proses peradilan pidana."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II PERLINDUNGAN DAN HAK SAKSI DAN KORBAN",
+    "judul": "PERLINDUNGAN DAN HAK SAKSI DAN KORBAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Seorang Saksi dan Korban berhak:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "memperoleh perlindungan atas keamanan pribadi, keluarga, dan harta bendanya, serta bebas dari Ancaman yang berkenaan dengan kesaksian yang akan, sedang, atau telah diberikannya;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "ikut serta dalam proses memilih dan menentukan bentuk perlindungan dan dukungan keamanan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "memberikan keterangan tanpa tekanan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "mendapat penerjemah;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "bebas dari pertanyaan yang menjerat;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "mendapatkan informasi mengenai perkembangan kasus;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "g",
+          "label": "g.",
+          "judul": null,
+          "teks": [
+           "mendapatkan informasi mengenai putusan pengadilan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-g",
+          "urutan": 7
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "h",
+          "label": "h.",
+          "judul": null,
+          "teks": [
+           "mengetahui dalam hal terpidana dibebaskan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-h",
+          "urutan": 8
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "i",
+          "label": "i.",
+          "judul": null,
+          "teks": [
+           "mendapat identitas baru;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-i",
+          "urutan": 9
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "j",
+          "label": "j.",
+          "judul": null,
+          "teks": [
+           "mendapatkan tempat kediaman baru;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-j",
+          "urutan": 10
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "k",
+          "label": "k.",
+          "judul": null,
+          "teks": [
+           "memperoleh penggantian biaya transportasi sesuai dengan kebutuhan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-k",
+          "urutan": 11
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "l",
+          "label": "l.",
+          "judul": null,
+          "teks": [
+           "mendapat nasihat hukum; dan/atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-l",
+          "urutan": 12
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "m",
+          "label": "m.",
+          "judul": null,
+          "teks": [
+           "memperoleh bantuan biaya hidup sementara sampai batas waktu perlindungan berakhir."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1/rincian-m",
+          "urutan": 13
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Hak sebagaimana dimaksud pada ayat (1) diberikan kepada Saksi dan/atau Korban tindak pidana dalam kasus-kasus tertentu sesuai dengan keputusan LPSK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-5",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [
+       "Korban dalam pelanggaran hak asasi manusia yang berat, selain berhak atas hak sebagaimana dimaksud dalam Pasal 5, juga berhak untuk mendapatkan:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "bantuan medis; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-6/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "bantuan rehabilitasi psiko-sosial."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-6/rincian-b",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-6",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Korban melalui LPSK berhak mengajukan ke pengadilan berupa:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "hak atas kompensasi dalam kasus pelanggaran hak asasi manusia yang berat;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "hak atas restitusi atau ganti kerugian yang menjadi tanggung jawab pelaku tindak pidana."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7/ayat-1/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Keputusan mengenai kompensasi dan restitusi diberikan oleh pengadilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Ketentuan lebih lanjut mengenai pemberian kompensasi dan restitusi diatur dengan Peraturan Pemerintah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-7",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [
+       "Perlindungan dan hak Saksi dan Korban diberikan sejak tahap penyelidikan dimulai dan berakhir sesuai dengan ketentuan sebagaimana diatur dalam Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-8",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Saksi dan/atau Korban yang merasa dirinya berada dalam Ancaman yang sangat besar, atas persetujuan hakim dapat memberikan kesaksian tanpa hadir langsung di pengadilan tempat perkara tersebut scdang diperiksa."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Saksi dan/atau Korban sebagaimana dimaksud pada ayat (1) dapat memberikan kesaksiannya secara tertulis yang disampaikan di hadapan pejabat yang berwenang dan membubuhkan tanda tangannya pada berita acara yang memuat tentang kesaksian tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-9/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Saksi dan/atau Korban sebagaimana dimaksud pada ayat (1) dapat pula didengar kesaksiannya secara langsung melalui sarana elektronik dengan didampingi oleh pejabat yang berwenang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-9/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-9",
+      "urutan": 5
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Saksi, Korban, dan pelapor tidak dapat dituntut secara hukum baik pidana maupun perdata atas laporan, kesaksian yang akan, sedang, atau telah diberikannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-10/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Seorang Saksi yang juga tersangka dalam kasus yang sama tidak dapat dibebaskan dari tuntutan pidana apabila ia ternyata terbukti secara sah dan meyakinkan bersalah, tetapi kesaksiannya dapat dijadikan pertimbangan hakim dalam meringankan pidana yang akan dijatuhkan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-10/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku terhadap Saksi, Korban, dan pelapor yang memberikan keterangan tidak dengan itikad baik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-10/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-10",
+      "urutan": 6
+     }
+    ],
+    "dikutip": false,
+    "halaman": 3,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN",
+    "judul": "LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Umum",
+      "judul": "Umum",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "11",
+        "label": "Pasal 11",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "LPSK merupakan lembaga yang mandiri."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-11/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "LPSK berkedudukan di Ibu Kota Negara Republik Indonesia."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-11/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "LPSK mempunyai perwakilan di daerah sesuai dengan keperluan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-11/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-11",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "12",
+        "label": "Pasal 12",
+        "judul": null,
+        "teks": [
+         "LPSK bertanggung jawab untuk menangani pemberian perlindungan dan bantuan pada Saksi dan Korban berdasarkan tugas dan kewenangan sebagaimana diatur dalam Undang-Undang ini."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-12",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "13",
+        "label": "Pasal 13",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "LPSK bertanggung jawab kepada Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-13/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "LPSK membuat laporan secara berkala tentang pelaksanaan tugas LPSK kepada Dewan",
+           "Perwakilan Rakyat paling sedikit sekali dalam 1 (satu) tahun."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-13/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-13",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iii/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Kelembagaan",
+      "judul": "Kelembagaan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "14",
+        "label": "Pasal 14",
+        "judul": null,
+        "teks": [
+         "Anggota LPSK terdiri atas 7 (tujuh) orang yang berasal dari unsur profesional yang mempunyai pengalaman di bidang pemajuan, pemenuhan, perlindungan, penegakan hukum dan hak asasi manusia, kepolisian, kejaksaan, Departemen Hukum dan Hak Asasi Manusia, akademisi, advokat, atau lembaga swadaya masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-14",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "15",
+        "label": "Pasal 15",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Masa jabatan anggota LPSK adalah 5 (lima) tahun."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-15/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Setelah berakhir masa jabatan sebagaimana dimaksud pada ayat (1), anggota LPSK dapat dipilih kembali dalam jabatan yang sama, hanya untuk 1 (satu) kali masa jabatan berikutnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-15/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-15",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "16",
+        "label": "Pasal 16",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "LPSK terdiri atas Pimpinan dan Anggota."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-16/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pimpinan LPSK terdiri atas Ketua dan Wakil Ketua yang merangkap anggota."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-16/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Pimpinan LPSK dipilih dari dan oleh anggota LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-16/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara pemilihan Pimpinan LPSK diatur dengan Peraturan LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-16/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-16",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "17",
+        "label": "Pasal 17",
+        "judul": null,
+        "teks": [
+         "Masa jabatan Ketua dan Wakil Ketua LPSK selama 5 (lima) tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk 1 (satu) kali masa jabatan berikutnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-17",
+        "urutan": 4
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "18",
+        "label": "Pasal 18",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dalam pelaksanaan tugasnya, LPSK dibantu oleh sebuah sekretariat yang bertugas memberikan pelayanan administrasi bagi kegiatan LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Sekretariat LPSK dipimpin oleh seorang Sekretaris yang berasal dari Pegawai Negeri Sipil."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Sekretaris diangkat dan diberhentikan oleh Menteri Sekretaris Negara."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai kedudukan, susunan, organisasi, tugas, dan tanggung jawab sekretariat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Peraturan Presiden sebagaimana dimaksud pada ayat (4) ditetapkan dalam waktu paling lambat 3 (tiga) bulan sejak LPSK terbentuk."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-18",
+        "urutan": 5
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "19",
+        "label": "Pasal 19",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Untuk pertama kali seleksi dan pemilihan anggota LPSK dilakukan oleh Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan seleksi dan pemilihan sebagaimana dimaksud pada ayat (1), Presiden membentuk panitia seleksi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Panitia seleksi sebagaimana dimaksud pada ayat (2) terdiri atas 5 (lima) orang, dengan susunan sebagai berikut:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "2 (dua) orang berasal dari unsur pemerintah; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-3/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "3 (tiga) orang berasal dari unsur masyarakat."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-3/rincian-b",
+            "urutan": 2
+           }
+          ],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Anggota panitia seleksi tidak dapat dicalonkan sebagai anggota LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-4",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "5",
+          "label": "(5)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai susunan panitia seleksi, tata cara pelaksanaan scleksi, dan pemilihan calon anggota LPSK, diatur dengan Peraturan Presiden."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19/ayat-5",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-19",
+        "urutan": 6
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "20",
+        "label": "Pasal 20",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Panitia seleksi mengusulkan kepada Presiden sejumlah 21 (dua puluh satu) orang calon yang telah memenuhi persyaratan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-20/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Presiden memilih sebanyak 14 (empat belas) orang dari sejumlah calon sebagaimana dimaksud pada ayat (1) untuk diajukan kepada Dewan Perwakilan Rakyat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-20/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Dewan Perwakilan Rakyat memilih dan menyetujui 7 (tujuh) orang dari calon sebagaimana dimaksud pada ayat (2)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-20/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-20",
+        "urutan": 7
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "21",
+        "label": "Pasal 21",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dewan Perwakilan Rakyat memberikan persetujuan dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal pengajuan calon anggota LPSK diterima."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-21/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam hal Dewan Perwakilan Rakyat tidak memberikan persetujuan terhadap seorang calon atau lebih yang diajukan oleh Presiden, dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal diterimanya pengajuan calon anggota LPSK, Dewan Perwakilan Rakyat harus memberitahukan kepada Presiden disertai dengan alasan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-21/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Dalam hal Dewan Perwakilan Rakyat tidak memberikan persetujuan sebagaimana dimaksud pada ayat (2), Presiden mengajukan calon pengganti sebanyak 2 (dua) kali jumlah calon anggota yang tidak disetujui."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-21/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Dewan Perwakilan Rakyat wajib memberikan persetujuan terhadap calon pengganti sebagaimana dimaksud pada ayat (3), dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal pengajuan calon pengganti diterima."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-21/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-21",
+        "urutan": 8
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "22",
+        "label": "Pasal 22",
+        "judul": null,
+        "teks": [
+         "Presiden menetapkan anggota LPSK yang telah memperoleh persetujuan Dewan Perwakilan Rakyat, dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal persetujuan diterima Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-22",
+        "urutan": 9
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iii/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Pengangkatan dan Pemberhentian",
+      "judul": "Pengangkatan dan Pemberhentian",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "23",
+        "label": "Pasal 23",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Anggota LPSK diangkat oleh Presiden dengan persetujuan Dewan Perwakilan Rakyat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Untuk dapat diangkat menjadi anggota LPSK harus memenuhi syarat:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "warga negara Indonesia;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "sehat jasmani dan rohani;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "tidak pernah dijatuhi pidana karena melakukan tindak pidana kejahatan yang ancaman pidananya paling singkat 5 (lima) tahun;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "berusia paling rendah 40 (empat puluh) tahun dan paling tinggi 65 (enam puluh lima) tahun pada saat proses pemilihan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "berpendidikan paling rendah S 1 (strata satu);"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "berpengalaman di bidang hukum dan hak asasi manusia paling singkat 10 (sepuluh) tahun;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "memiliki integritas dan kepribadian yang tidak tercela; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "memiliki nomor pokok wajib pajak."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2/rincian-h",
+            "urutan": 8
+           }
+          ],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-23",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "24",
+        "label": "Pasal 24",
+        "judul": null,
+        "teks": [
+         "Anggota LPSK diberhentikan karena:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "meninggal dunia;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "masa tugasnya telah berakhir;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "atas permintaan sendiri;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "sakit jasmani atau rohani yang mengakibatkan tidak dapat menjalankan tugas selama 30 (tiga puluh) hari secara terus menerus;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "melakukan perbuatan tercela dan/atau hal-hal lain yang berdasarkan Keputusan LPSK yang bersangkutan harus diberhentikan karena telah mencemarkan martabat dan reputasi, dan/atau mengurangi kemandirian dan kredibilitas LPSK; atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "dipidana karena bersalah melakukan tindak pidana kejahatan yang ancaman pidananya paling singkat 5 (lima) tahun."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24/rincian-f",
+          "urutan": 6
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-24",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "25",
+        "label": "Pasal 25",
+        "judul": null,
+        "teks": [
+         "Ketentuan lebih lanjut mengenai tata cara pengangkatan dan pemberhentian anggota LPSK diatur dengan Peraturan Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-25",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iii/bagian-ketiga",
+      "urutan": 3
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Keempat",
+      "label": "Bagian Keempat Pengambilan Keputusan dan Pembiayaan",
+      "judul": "Pengambilan Keputusan dan Pembiayaan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "26",
+        "label": "Pasal 26",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Keputusan LPSK diambil berdasarkan musyawarah untuk mufakat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-26/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam hal keputusan sebagaimana dimaksud pada ayat (1) tidak dapat dicapai, keputusan diambil dengan suara terbanyak."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-26/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-26",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "27",
+        "label": "Pasal 27",
+        "judul": null,
+        "teks": [
+         "Biaya yang diperlukan untuk pelaksanaan tugas LPSK dibebankan kepada Anggaran Pendapatan dan Belanja Negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-27",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iii/bagian-keempat",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV SYARAT DAN TATA CARA PEMBERIAN PERLINDUNGAN DAN BANTUAN",
+    "judul": "SYARAT DAN TATA CARA PEMBERIAN PERLINDUNGAN DAN BANTUAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Kesatu",
+      "label": "Bagian Kesatu Syarat Pemberian Perlindungan dan Bantuan",
+      "judul": "Syarat Pemberian Perlindungan dan Bantuan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "28",
+        "label": "Pasal 28",
+        "judul": null,
+        "teks": [
+         "Perjanjian perlindungan LPSK terhadap Saksi dan/atau Korban tindak pidana sebagaimana dimaksud dalam Pasal 5 ayat (2) diberikan dengan mempertimbangkan syarat sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "sifat pentingnya keterangan Saksi dan/atau Korban;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-28/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "tingkat ancaman yang membahayakan Saksi dan/atau Korban;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-28/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "hasil analisis tim medis atau psikolog terhadap Saksi dan/atau Korban;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-28/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "rekam jejak kejahatan yang pernah dilakukan oleh Saksi dan/atau Korban."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-28/rincian-d",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-28",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iv/bagian-kesatu",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Tata Cara Pemberian Perlindungan",
+      "judul": "Tata Cara Pemberian Perlindungan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "29",
+        "label": "Pasal 29",
+        "judul": null,
+        "teks": [
+         "Tata cara memperoleh perlindungan sebagaimana dimaksud dalam Pasal 5 sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Saksi dan/atau Korban yang bersangkutan, baik atas inisiatif sendiri maupun atas permintaan pejabat yang berwenang, mengajukan permohonan secara tertulis kepada LPSK;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-29/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "LPSK segera melakukan pemeriksaan terhadap permohonan sebagaimana dimaksud pada huruf a;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-29/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "Keputusan LPSK diberikan secara tertulis paling lambat 7 (tujuh) hari sejak permohonan perlindungan diajukan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-29/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-29",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "30",
+        "label": "Pasal 30",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dalam hal LPSK menerima permohonan Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 29, Saksi dan/atau Korban menandatangani pernyataan kesediaan mengikuti syarat dan ketentuan perlindungan Saksi dan Korban."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Pernyataan kesediaan mengikuti syarat dan ketentuan perlindungan Saksi dan Korban sebagaimana dimaksud pada ayat (1) memuat:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "kesediaan Saksi dan/atau Korban untuk memberikan kesaksian dalam proses peradilan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "kesediaan Saksi dan/atau Korban untuk menaati aturan yang berkenaan dengan keselamatannya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "kesediaan Saksi dan/atau Korban untuk tidak berhubungan dengan cara apa pun dengan orang lain selain atas persetujuan LPSK, selama ia berada dalam perlindungan LPSK;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "kewajiban Saksi dan/atau Korban untuk tidak memberitahukan kepada siapa pun mengenai keberadaannya di bawah perlindungan LPSK; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "hal-hal lain yang dianggap perlu oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2/rincian-e",
+            "urutan": 5
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-30",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "31",
+        "label": "Pasal 31",
+        "judul": null,
+        "teks": [
+         "LPSK wajib memberikan perlindungan sepenuhnya kepada Saksi dan/atau Korban, termasuk keluarganya, sejak ditandatanganinya pernyataan kesediaan sebagaimana dimaksud dalam Pasal 30."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-31",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "32",
+        "label": "Pasal 32",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Perlindungan atas keamanan Saksi dan/atau Korban hanya dapat dihentikan berdasarkan alasan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "Saksi dan/atau Korban meminta agar perlindungan terhadapnya dihentikan dalam hal permohonan diajukan atas inisiatif sendiri;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "atas permintaan pejabat yang berwenang dalam hal permintaan perlindungan terhadap Saksi dan/atau Korban berdasarkan atas permintaan pejabat yang bersangkutan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "Saksi dan/atau Korban melanggar ketentuan sebagaimana tertulis dalam perjanjian; atau"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-1/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "LPSK berpendapat bahwa Saksi dan/atau Korban tidak lagi memerlukan perlindungan berdasarkan bukti-bukti yang meyakinkan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-1/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Penghentian perlindungan keamanan seorang Saksi dan/atau Korban harus dilakukan secara tertulis."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-32",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iv/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Tata Cara Pemberian Bantuan",
+      "judul": "Tata Cara Pemberian Bantuan",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "33",
+        "label": "Pasal 33",
+        "judul": null,
+        "teks": [
+         "Bantuan sebagaimana dimaksud dalam Pasal 6 diberikan kepada seorang Saksi dan/atau Korban atas permintaan tertulis dari yang bersangkutan ataupun orang yang mewakilinya kepada LPSK."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-33",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "34",
+        "label": "Pasal 34",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "LPSK menentukan kelayakan diberikannya bantuan kepada Saksi dan/atau Korban."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-34/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam hal Saksi dan/atau Korban layak diberi bantuan, LPSK menentukan jangka waktu dan",
+           "besaran biaya yang diperlukan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-34/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai kelayakan sebagaimana dimaksud pada ayat (1) serta jangka waktu dan besaran biaya sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Pemerintah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-34/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-34",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "35",
+        "label": "Pasal 35",
+        "judul": null,
+        "teks": [
+         "Keputusan LPSK mengenai pemberian bantuan kepada Saksi dan/atau Korban harus diberitahukan secara tertulis kepada yang bersangkutan dalam waktu paling lambat 7 (tujuh) hari kerja sejak diterimanya permintaan tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-35",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "36",
+        "label": "Pasal 36",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan pemberian perlindungan dan bantuan, LPSK dapat bekerja sama dengan instansi terkait yang berwenang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-36/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan perlindungan dan bantuan sebagaimana dimaksud pada ayat (1), instansi terkait sesuai dengan kewenangannya wajib melaksanakan keputusan LPSK sesuai dengan ketentuan yang diatur dalam Undang-Undang ini."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-36/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-36",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iv/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 8,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V KETENTUAN PIDANA",
+    "judul": "KETENTUAN PIDANA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Setiap orang yang memaksakan kehendaknya baik menggunakan kekerasan maupun cara-cara tertentu, yang menyebabkan Saksi dan/atau Korban tidak memperoleh perlindungan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a atau huruf d sehingga Saksi dan/atau Korban tidak memberikan kesaksiannya pada tahap pemeriksaan tingkat mana pun, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit Rp.40.000.000,00 (empat puluh juta rupiah) dan paling banyak Rp.200.000.000,00 (dua ratus juta rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-37/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Setiap orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga menimbulkan luka berat pada Saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-37/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Setiap orang yang melakukan pemaksaan kehendak sebagaimana dimaksud pada ayat (1) sehingga mengakibatkan matinya Saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama seumur hidup dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-37/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-37",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang menghalang-halangi dengan cara apapun, sehingga Saksi dan/atau Korban tidak memperoleh perlindungan atau bantuan, sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dan huruf d, Pasal 6, atau Pasal 7 ayat (1), dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-38",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang menyebabkan Saksi dan/atau Korban atau keluarganya kehilangan pekerjaan karena Saksi dan/atau Korban tersebut memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-39",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang menyebabkan dirugikannya atau dikuranginya hak-hak Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 5, Pasal 6, atau Pasal 7 ayat (1) karena Saksi dan/atau Korban memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun dan pidana denda paling sedikit Rp.30.000.000,00 (tiga puluh juta rupiah) dan paling banyak Rp.100.000.000,00 (seratus juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-40",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "41",
+      "label": "Pasal 41",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang memberitahukan keberadaan Saksi dan/atau Korban yang tengah dilindungi dalam suatu tempat khusus yang dirahasiakan oleh LPSK sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf j, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp.80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp.500.000.000,00 (lima ratus juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-41",
+      "urutan": 5
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "42",
+      "label": "Pasal 42",
+      "judul": null,
+      "teks": [
+       "Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 37, Pasal 38, Pasal 39, Pasal 40, dan Pasal 41 dilakukan oleh pejabat publik, ancaman pidananya ditambah dengan 1/3 (satu per tiga)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-42",
+      "urutan": 6
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "43",
+      "label": "Pasal 43",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Dalam hal terpidana tidak mampu membayar pidana denda sebagaimana dimaksud dalam Pasal 37, Pasal 38, Pasal 39, Pasal 40, Pasal 41, dan Pasal 42 pidana denda tersebut diganti dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-43/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Pidana penjara sebagai pengganti pidana denda sebagaimana dimaksud pada ayat (1) dicantumkan dalam amar putusan hakim."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-43/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-43",
+      "urutan": 7
+     }
+    ],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI KETENTUAN PERALIHAN",
+    "judul": "KETENTUAN PERALIHAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "44",
+      "label": "Pasal 44",
+      "judul": null,
+      "teks": [
+       "Pada saat Undang-Undang ini diundangkan, peraturan perundang-undangan yang mengatur mengenai perlindungan terhadap Saksi dan/atau Korban dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-44",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "45",
+      "label": "Pasal 45",
+      "judul": null,
+      "teks": [
+       "LPSK harus dibentuk dalam waktu paling lambat 1 (satu) tahun setelah Undang-Undang ini diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-45",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "46",
+      "label": "Pasal 46",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/pasal-46",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/bab-vii",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaga Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 12,
+  "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 13 TAHUN 2006 TENTANG PERLINDUNGAN SAKSI DAN KORBAN"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Keberhasilan suatu proses peradilan pidana sangat bergantung pada alat bukti yang berhasil diungkap atau ditemukan. Dalam proses persidangan, terutama yang berkenaan dengan Saksi, banyak kasus yang tidak terungkap akibat tidak adanya Saksi yang dapat mendukung tugas penegak hukum. Padahal, adanya Saksi dan Korban merupakan unsur yang sangat menentukan dalam proses peradilan pidana. Keberadaan Saksi dan Korban dalam proses peradilan pidana selama ini kurang mendapat perhatian masyarakat dan penegak hukum. Kasus-kasus yang tidak terungkap dan tidak terselesaikan banyak disebabkan oleh Saksi dan Korban takut memberikan kesaksian kepada penegak hukum karena mendapat ancaman dari pihak tertentu.",
+     "Dalam rangka menumbuhkan partisipasi masyarakat untuk mengungkap tindak pidana, perlu diciptakan iklim yang kondusif dengan cara memberikan perlindungan hukum dan keamanan kepada setiap orang yang mengetahui atau menemukan suatu hal yang dapat membantu mengungkap tindak pidana yang telah terjadi dan melaporkan hal tersebut kepada penegak hukum.",
+     "Pelapor yang demikian itu harus diberi perlindungan hukum dan keamanan yang memadai atas laporannya, sehingga ia tidak merasa terancam atau terintimidasi baik hak maupun jiwanya. Dengan jaminan perlindungan hukum dan keamanan tersebut, diharapkan tercipta suatu keadaan yang memungkinkan masyarakat tidak lagi merasa takut untuk melaporkan suatu tindak pidana yang diketahuinya kepada penegak hukum, karena khawatir atau takut jiwanya terancam oleh pihak tertentu.",
+     "Perlindungan Saksi dan Korban dalam proses peradilan pidana di Indonesia belum diatur secara khusus. Pasal 50 sampai dengan Pasal 68 Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana hanya mengatur perlindungan terhadap tersangka atau terdakwa untuk mendapat perlindungan dari berbagai kemungkinan pelanggaran hak asasi manusia. Oleh karena itu, sudah saatnya perlindungan Saksi dan Korban diatur dengan undang-undang tersendiri.",
+     "Berdasarkan asas kesamaan di depan hukum (equality before the law) yang menjadi salah satu ciri negara hukum, Saksi dan Korban dalam proses peradilan pidana harus diberi jaminan perlindungan hukum. Adapun pokok materi muatan yang diatur dalam Undang-Undang tentang Perlindungan Saksi dan Korban meliputi:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Perlindungan dan hak Saksi dan Korban;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/umum/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Lembaga Perlindungan Saksi dan Korban;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/umum/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Syarat dan tata cara pemberian perlindungan dan bantuan; dan"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/umum/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Ketentuan pidana."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/umum/rincian-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "1"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 13,
+      "cakupan": [
+       "2"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "3"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "4"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Perlindungan semacam ini merupakan perlindungan utama yang diperlukan Saksi dan Korban. Apabila perlu, Saksi dan Korban harus ditempatkan dalam suatu lokasi yang dirahasiakan dari siapa pun untuk menjamin agar Saksi dan Korban aman."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-a",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-b",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-c",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Hak ini diberikan kepada Saksi dan Korban yang tidak lancar berbahasa Indonesia untuk memperLancar persidangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-d",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-e",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf f",
+        "judul": null,
+        "teks": [
+         "Seringkali Saksi dan Korban hanya berperan dalam pemberian kesaksian di pengadilan, tetapi Saksi dan Korban tidak mengetahui perkembangan kasus yang bersangkutan. Oleh karen itu, sudah seharusnya informasi mengenai perkembangan kasus diberikan kepada Saksi dan Korban."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-f",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf g",
+        "judul": null,
+        "teks": [
+         "Informasi ini penting untuk diketahui Saksi dan Korban sebagai tanda penghargaan atas kesediaan Saksi dan Korban dalam proses peradilan tersebut."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-g",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf h",
+        "judul": null,
+        "teks": [
+         "Ketakutan Saksi dan Korban akan adanya balas dendam dari terdakwa cukup beralasan dan ia berhak diberi tahu apabila seorang terpidana yang dihukum penjara akan dibebaskan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-h",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf i",
+        "judul": null,
+        "teks": [
+         "Dalam berbagai kasus, terutama yang menyangkut kejahatan terorganisasi, Saksi dan Korban dapat terancam walaupun terdakwa sudah dihukum. Dalam kasus-kasus tertentu, Saksi dan Korban dapat diberi identitas baru."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-i",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf j",
+        "judul": null,
+        "teks": [
+         "-Apabila keamanan Saksi dan Korban sudah sangat mengkhawatirkan, pemberian tempat baru pada Saksi dan Korban harus dipertimbangkan agar Saksi dan Korban dapat meneruskan kehidupannya tanpa ketakutan.",
+         "-Yang dimaksud dengan \"tempat kediaman baru\" adalah tempat tertentu yang bersifat sementara dan dianggap aman."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-j",
+        "urutan": 11
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf k",
+        "judul": null,
+        "teks": [
+         "Saksi dan Korban yang tidak mampu membiayai dirinya untuk mendatangi lokasi, perlu mendapat bantuan biaya dari negara."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-k",
+        "urutan": 12
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf l",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"nasihat hukum\" adalah nasihat hukum yang dibutuhkan oleh Saksi dan Korban apabila diperlukan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-l",
+        "urutan": 13
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf m",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"biaya hidup sementara\" adalah biaya hidup yang sesuai dengan situasi yang dihadapi pada waktu itu, misalnya biaya untuk makan sehari-hari."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/huruf-m",
+        "urutan": 14
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"kasus-kasus tertentu\", antara lain, tindak pidana korupsi, tindak pidana narkotika/psikotropika, tindak pidana terorisme, dan tindak pidana lain yang mengakibatkan posisi Saksi dan Korban dihadapkan pada situasi yang sangat membahayakan jiwanya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5/ayat-2",
+        "urutan": 15
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "cakupan": [
+       "5"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-6/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"bantuan rehabilitasi psikososial\" adalah bantuan yang diberikan oleh psikolog kepada Korban yang menderita trauma atau masalah kejiwaan lainnya untuk memulihkan kembali kondisi kejiwaan Korban."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-6/huruf-b",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "6"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [
+       "Cukup Jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "7"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "8"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"ancaman sangat besar\" adalah ancaman yang menyebabkan Saksi dan/atau Korban tidak dapat memberikan kesaksiannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"pejabat yang berwenang\" adalah penyidik sesuai dengan ketentuan peraturan perundang-undangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Kehadiran pejabat ini untuk memastikan bahwa Saksi dan/atau Korban tidak dalam paksaan atau tekanan ketika Saksi dan/atau Korban memberikan keterangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-9/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "9"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"pelapor\" adalah orang yang memberikan informasi kepada penegak hukum mengenai terjadinya suatu tindak pidana."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"memberikan keterangan tidak dengan itikad baik\" dalam ketentuan ini antara lain memberikan keterangan palsu, sumpah palsu, dan permufakatan jahat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-10/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "cakupan": [
+       "10"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"lembaga yang mandiri\" adalah lembaga yang independen, tanpa campur tangan dari pihak mana pun."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-11/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-11/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-11/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "11"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "12"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "13"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-13",
+      "urutan": 13
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "14"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-14",
+      "urutan": 14
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "15"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-15",
+      "urutan": 15
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "16"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-16",
+      "urutan": 16
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "17"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-17",
+      "urutan": 17
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "18"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-18",
+      "urutan": 18
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "19"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-19",
+      "urutan": 19
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "20"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-20",
+      "urutan": 20
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "21"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-21",
+      "urutan": 21
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "22"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-22",
+      "urutan": 22
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "23"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-23",
+      "urutan": 23
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "24"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-24",
+      "urutan": 24
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "25"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-25",
+      "urutan": 25
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "26",
+      "label": "Pasal 26",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "26"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-26",
+      "urutan": 26
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "27",
+      "label": "Pasal 27",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "27"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-27",
+      "urutan": 27
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "28"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-28",
+      "urutan": 28
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "29",
+      "label": "Pasal 29",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "29"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-29",
+      "urutan": 29
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "30",
+      "label": "Pasal 30",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/huruf-a",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/huruf-b",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Ketentuan ini ditujukan untuk melindungi Saksi dan/atau Korban dari berbagai kemungkinan yang akan melemahkan perlindungan pada dirinya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/huruf-c",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/huruf-d",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30/huruf-e",
+        "urutan": 7
+       }
+      ],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "30"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-30",
+      "urutan": 30
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "31",
+      "label": "Pasal 31",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "31"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-31",
+      "urutan": 31
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "32",
+      "label": "Pasal 32",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "32"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-32",
+      "urutan": 32
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "33",
+      "label": "Pasal 33",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "cakupan": [
+       "33"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-33",
+      "urutan": 33
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "34",
+      "label": "Pasal 34",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "34"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-34",
+      "urutan": 34
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "35",
+      "label": "Pasal 35",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "35"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-35",
+      "urutan": 35
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "36",
+      "label": "Pasal 36",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"instansi terkait yang berwenang\" adalah lembaga pemerintah dan non pemerintah atau lembaga swadaya masyarakat yang memiliki kapasitas dan hak untuk memberikan bantuan baik langsung maupun tidak langsung yang dapat mendukung kerja LPSK, yang diperlukan dan disetujui keberadaannya oleh Saksi dan/atau Korban"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-36/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-36/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "36"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-36",
+      "urutan": 36
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "37"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-37",
+      "urutan": 37
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "38"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-38",
+      "urutan": 38
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "39"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-39",
+      "urutan": 39
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "40"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-40",
+      "urutan": 40
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "41",
+      "label": "Pasal 41",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "41"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-41",
+      "urutan": 41
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "42",
+      "label": "Pasal 42",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"pejabat publik\" adalah pejabat negara dan penyelenggara negara yang menjalankan fungsi eksekutif, legislatif, atau yudikatif, dan pejabat lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara sesuai dengan ketentuan peraturan perundang-undangan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "42"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-42",
+      "urutan": 42
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "43",
+      "label": "Pasal 43",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "43"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-43",
+      "urutan": 43
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "44",
+      "label": "Pasal 44",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "cakupan": [
+       "44"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-44",
+      "urutan": 44
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "45",
+      "label": "Pasal 45",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "45"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-45",
+      "urutan": 45
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "46",
+      "label": "Pasal 46",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "46"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal/pasal-46",
+      "urutan": 46
+     }
+    ],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 12,
+  "iri": "http://www.semanticweb.org/odh/data/uu-13-2006/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 11 Agustus 2006",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd",
+    "DR.H.SUSILO BAMBANG YUDHOYONO"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": "2006-08-11",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "DR.H.SUSILO BAMBANG YUDHOYONO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 11 Agustus 2006",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,",
+    "ttd",
+    "HAMID AWALUDIN"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": "2006-08-11",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "HAMID AWALUDIN"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2006,
+   "nomor": "64",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2006 NOMOR 64",
+   "halaman": 12
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "4635",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4635",
+   "halaman": 19
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 44,
+  "penutup": 416,
+  "penjelasan": 437,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2006-08-11",
+ "ragam_lama_aktif": false,
+ "slug": "uu-13-2006",
+ "iri": "http://www.semanticweb.org/odh/data/uu-13-2006",
+ "catatan": []
+}

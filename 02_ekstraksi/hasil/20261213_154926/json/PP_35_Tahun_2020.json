@@ -1,0 +1,5376 @@
+{
+ "id": "PP_35_Tahun_2020",
+ "meta": {
+  "id": "PP_35_Tahun_2020",
+  "jenis": "PP",
+  "nomor": "35",
+  "tahun": "2020",
+  "jumlah_halaman": "34",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 35 TAHUN 2020 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 7 TAHUN 2018 TENTANG PEMBERIAN KOMPENSASI, RESTITUSI, DAN BANTUAN KEPADA SAKSI DAN KORBAN",
+ "identitas": {
+  "kode": "pp",
+  "kelas": "PeraturanPemerintah",
+  "daerah": null,
+  "nomor": "35",
+  "tahun": 2020,
+  "tentang": "PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 7 TAHUN 2018 TENTANG PEMBERIAN KOMPENSASI, RESTITUSI, DAN BANTUAN KEPADA SAKSI DAN KORBAN"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "bahwa untuk melaksanakan ketentuan Pasal 36B dan Pasal 43L ayat (7) Undang-Undang Nomor 5 Tahun 2018 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/konsiderans/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang (Lembaran Negara Republik Indonesia"
+      ],
+      "teks_penutup": [
+       "Tahun 2003 Nomor 45, Tambahan Lembaran Negara Republik Indonesia Nomor 4284) sebagaimana telah diubah dengan Undang-Undang Nomor 5 Tahun 2018 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 92, Tambahan Lembaran Negara Republik Indonesia Nomor 6216);"
+      ],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 4635) sebagaimana telah diubah dengan Undang-Undang Nomor 31 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban (Lembaran Negara Republik lndonesia Tahun 2014 Nomor 293, Tambahan Lembaran Negara Republik Indonesia Nomor 5602);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/dasar-hukum/butir-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 24, Tambahan Lembaran Negara Republik Indonesia Nomor 6184);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/dasar-hukum/butir-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/memutuskan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 7 TAHUN 2018 TENTANG PEMBERIAN KOMPENSASI, RESTITUSI, DAN BANTUAN KEPADA SAKSI DAN KORBAN."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan/menetapkan",
+    "urutan": 6
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 24, Tambahan",
+     "Lembaran Negara Republik Indonesia Nomor 6184) diubah sebagai berikut:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 1 angka 4 diubah dan ditambahkan 1 (satu) angka, yakni angka 9 sehingga Pasal 1 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "1",
+          "label": "Pasal 1",
+          "judul": null,
+          "teks": [
+           "Dalam Peraturan Pemerintah ini yang dimaksud dengan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "1",
+            "label": "1.",
+            "judul": null,
+            "teks": [
+             "Saksi adalah orang yang dapat memberikan keterangan guna kepentingan penyelidikan, penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan tentang suatu tindak pidana yang ia dengar sendiri, ia lihat sendiri, dan/atau ia alami sendiri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "2",
+            "label": "2.",
+            "judul": null,
+            "teks": [
+             "Korban adalah orang yang mengalami penderitaan fisik, mental, dan/atau kerugian ekonomi yang diakibatkan oleh suatu tindak pidana."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "3",
+            "label": "3.",
+            "judul": null,
+            "teks": [
+             "Keluarga adalah orang yang mempunyai hubungan darah dalam garis lurus ke atas atau ke bawah dan garis menyamping sampai derajat ketiga, orang yang mempunyai hubungan perkawinan, atau orang yang menjadi tanggungan Saksi dan/atau Korban."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "4",
+            "label": "4.",
+            "judul": null,
+            "teks": [
+             "Kompensasi adalah ganti kerugian yang diberikan oleh negara karena pelaku tidak mampu memberikan ganti kerugian sepenuhnya yang menjadi tanggung jawabnya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "5",
+            "label": "5.",
+            "judul": null,
+            "teks": [
+             "Restitusi adalah ganti kerugian yang diberikan kepada Korban atau Keluarganya oleh pelaku atau pihak ketiga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "6",
+            "label": "6.",
+            "judul": null,
+            "teks": [
+             "Lembaga Perlindungan Saksi dan Korban yang selanjutnya disingkat LPSK adalah lembaga yang bertugas dan berwenang untuk memberikan perlindungan dan hak-hak lain kepada Saksi dan/atau Korban sesuai dengan ketentuan Undang-Undang mengenai perlindungan Saksi dan Korban."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "7",
+            "label": "7.",
+            "judul": null,
+            "teks": [
+             "Bantuan adalah layanan yang diberikan kepada Saksi dan/atau Korban oleh LPSK dalam bentuk bantuan medis serta bantuan rehabilitasi psikososial dan psikologis."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "8",
+            "label": "8.",
+            "judul": null,
+            "teks": [
+             "Hari adalah hari kerja."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "9",
+            "label": "9.",
+            "judul": null,
+            "teks": [
+             "Korban Tindak Pidana Terorisme Masa Lalu adalah Korban langsung yang diakibatkan dari tindak pidana terorisme yang terjadi sejak berlakunya Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme sampai dengan berlakunya Undang-Undang Nomor 5 Tahun 2018 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang yang belum mendapatkan Kompensasi, bantuan medis, atau rehabilitasi psikososial dan psikologis."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-9",
+            "urutan": 9
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1/pasal-1",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Judul Bagian Kesatu diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Bagian",
+          "nomor": "Kesatu",
+          "label": "Bagian Kesatu Pemberian Kompensasi Korban Pelanggaran Hak Asasi Manusia Yang Berat",
+          "judul": "Pemberian Kompensasi Korban Pelanggaran Hak Asasi Manusia Yang Berat",
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-2/kutipan-u1/bagian-kesatu",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-2/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Di antara Bagian Kesatu dan Bagian Kedua disisipkan 1 (satu) bagian, yakni Bagian Kesatu A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Bagian",
+          "nomor": "Kesatu",
+          "label": "Bagian Kesatu A Pemberian Kompensasi Korban Tindak Pidana Terorisme",
+          "judul": "A Pemberian Kompensasi Korban Tindak Pidana Terorisme",
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-3/kutipan-u1/bagian-kesatu",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-3/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 18 dan Pasal 19 ditambahkan 18 (delapan belas) pasal baru, yakni Pasal 18A, Pasal 18B, Pasal 18C, Pasal 18D, Pasal 18E, Pasal 18F, Pasal 18G, Pasal 18H, Pasal 18I, Pasal 18J, Pasal 18K, Pasal 18L, Pasal 18M, Pasal 18N, Pasal 18O, Pasal 18P, Pasal 18Q, dan Pasal 18R sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "18A",
+          "label": "Pasal 18A",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Korban tindak pidana terorisme berhak memperoleh Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18a/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan untuk memperoleh Kompensasi sebagaimana dimaksud pada ayat (1) diajukan oleh Korban tindak pidana terorisme, Keluarga, atau ahli warisnya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18a/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Dalam hal Korban tindak pidana terorisme, Keluarga, atau ahli warisnya menunjuk kuasa, permohonan sebagaimana dimaksud pada ayat (2) diajukan oleh kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18a/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (2) dan ayat (3) diajukan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18a/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18B",
+          "label": "Pasal 18B",
+          "judul": null,
+          "teks": [
+           "Permohonan Kompensasi sebagaimana dimaksud dalam Pasal 18A dapat diajukan sejak dimulainya penyidikan tindak pidana terorisme dan paling lambat sebelum pemeriksaan terdakwa."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18C",
+          "label": "Pasal 18C",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Permohonan Kompensasi sebagaimana dimaksud dalam Pasal 18B paling sedikit memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "identitas Korban tindak pidana terorisme;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "identitas ahli waris, Keluarga, atau kuasanya, jika permohonan tidak diajukan oleh Korban;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "uraian tentang peristiwa terjadinya tindak pidana terorisme; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "uraian tentang kerugian yang nyata-nyata diderita."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-1/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan Kompensasi sebagaimana dimaksud pada ayat (1) harus dilampiri dengan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "fotokopi identitas Korban tindak pidana terorisme yang disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 5,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "bukti kerugian yang nyata-nyata diderita oleh Korban tindak pidana terorisme yang dibuat dan disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "surat keterangan Korban tindak pidana terorisme yang ditetapkan oleh penyidik;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "fotokopi surat kematian, jika Korban tindak pidana terorisme meninggal dunia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "surat keterangan hubungan Keluarga, jika permohonan diajukan oleh Keluarga;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "surat keterangan waris yang dibuat atau disahkan oleh pejabat yang berwenang, jika permohonan diajukan oleh ahli waris; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-f",
+              "urutan": 6
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "g",
+              "label": "g.",
+              "judul": null,
+              "teks": [
+               "surat kuasa khusus, jika permohonan Kompensasi diajukan oleh kuasa Korban tindak pidana terorisme, kuasa Keluarga atau kuasa ahli waris."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2/rincian-g",
+              "urutan": 7
+             }
+            ],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18D",
+          "label": "Pasal 18D",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK memeriksa kelengkapan permohonan Kompensasi sebagaimana dimaksud dalam Pasal 18C dalam jangka waktu paling lama 7 (tujuh) Hari terhitung sejak tanggal permohonan Kompensasi diterima."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18d/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam hal terdapat kekuranglengkapan permohonan sebagaimana dimaksud pada ayat (1), LPSK memberitahukan secara tertulis kepada Korban tindak pidana terorisme, Keluarga, ahli warisnya, atau kuasanya untuk melengkapi permohonan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18d/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Korban tindak pidana terorisme, Keluarga, ahli warisnya, atau kuasanya melengkapi permohonan sebagaimana dimaksud pada ayat (2) dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak tanggal Korban tindak pidana terorisme, Keluarga, ahli warisnya, atau kuasanya menerima pemberitahuan dari LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18d/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (3) Korban tindak pidana terorisme, Keluarga, ahli warisnya, atau kuasanya tidak",
+             "melengkapi permohonan, permohonannya ditindaklanjuti oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18d/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18E",
+          "label": "Pasal 18E",
+          "judul": null,
+          "teks": [
+           "Terhadap permohonan sebagaimana dimaksud dalam Pasal 18D, LPSK melakukan pemeriksaan substantif."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18F",
+          "label": "Pasal 18F",
+          "judul": null,
+          "teks": [
+           "Untuk keperluan pemeriksaan substantif sebagaimana dimaksud dalam Pasal 18E, LPSK dapat meminta keterangan dari Korban tindak pidana terorisme, Keluarga, ahli waris, kuasa, kementerian/lembaga, dan pihak lain yang terkait."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18G",
+          "label": "Pasal 18G",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Selain melakukan pemeriksaan substantif sebagaimana dimaksud dalam Pasal 18E, LPSK juga melakukan rincian penghitungan kerugian yang nyata-nyata diderita oleh Korban tindak pidana terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Rincian penghitungan kerugian sebagaimana dimaksud pada ayat (1) meliputi:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "Korban luka;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "Korban meninggal dunia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "hilangnya penghasilan/pendapatan; dan/atau"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "hilang atau rusaknya harta benda."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-2/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Penghitungan sebagaimana dimaksud pada ayat (2) dilakukan secara rasional dan proporsional dengan mempertimbangkan kerugian baik secara materiil maupun imateriel."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Besaran penghitungan nilai kerugian sebagaimana dimaksud pada ayat (3) ditetapkan oleh LPSK setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18g",
+          "urutan": 7
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18H",
+          "label": "Pasal 18H",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Hasil pemeriksaan substantif sebagaimana dimaksud dalam Pasal 18E dan penghitungan kerugian sebagaimana dimaksud dalam Pasal 18G ditetapkan dengan Keputusan LPSK disertai dengan pertimbangannya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18h/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pertimbangan LPSK sebagaimana dimaksud pada ayat (1) disertai dengan rekomendasi untuk mengabulkan permohonan Kompensasi atau menolak permohonan Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18h/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18h",
+          "urutan": 8
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18I",
+          "label": "Pasal 18I",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK menyampaikan permohonan Kompensasi beserta Keputusan LPSK dan pertimbangannya sebagaimana dimaksud dalam Pasal 18H kepada penyidik."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam pertimbangan sebagaimana dimaksud pada ayat (1), LPSK menyampaikan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "uraian mengenai penghitungan besaran nilai Kompensasi sesuai yang telah ditetapkan oleh LPSK; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "agar penuntut umum dalam tuntutannya meminta Hakim untuk memutuskan terlebih dahulu pemberian Kompensasi."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-2/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Setelah menerima permohonan Kompensasi sebagaimana dimaksud pada ayat (1), penyidik melampirkan permohonan Kompensasi dalam berkas perkara."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dalam hal penyidik sebagaimana dimaksud pada ayat (1) telah menyerahkan berkas perkara kepada penuntut umum, permohonan Kompensasi beserta Keputusan LPSK dan pertimbangannya disampaikan langsung kepada penuntut umum paling lambat sebelum pemeriksaan terdakwa."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Salinan surat pengantar penyampaian permohonan Kompensasi beserta Keputusan LPSK dan pertimbangannya sebagaimana dimaksud pada ayat (1)",
+             "atau ayat (4), disampaikan oleh LPSK kepada Korban tindak pidana terorisme, Keluarga, ahli waris, atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i/ayat-5",
+            "urutan": 5
+           }
+          ],
+          "dikutip": true,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18i",
+          "urutan": 9
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18J",
+          "label": "Pasal 18J",
+          "judul": null,
+          "teks": [
+           "Penuntut umum mencantumkan jumlah Kompensasi berdasarkan jumlah kerugian dalam tuntutan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18j",
+          "urutan": 10
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18K",
+          "label": "Pasal 18K",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Dalam hal tersangka atau terdakwa tindak pidana terorisme tidak ditemukan atau meninggal dunia, permohonan Kompensasi beserta Keputusan LPSK dan pertimbangannya disampaikan secara langsung oleh LPSK kepada pengadilan untuk mendapatkan penetapan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18k/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan penetapan sebagaimana dimaksud pada ayat (1) diajukan paling singkat 1 (satu) tahun sejak terjadinya peristiwa tindak pidana terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18k/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18k",
+          "urutan": 11
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18L",
+          "label": "Pasal 18L",
+          "judul": null,
+          "teks": [
+           "Ketentuan mengenai tata cara penetapan Kompensasi sebagaimana dimaksud dalam Pasal 18K diatur oleh Mahkamah Agung setelah berkoordinasi dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia, LPSK, dan instansi terkait lainnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18l",
+          "urutan": 12
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18M",
+          "label": "Pasal 18M",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Dalam hal Korban tindak pidana terorisme, Keluarga atau ahli warisnya tidak mengajukan permohonan Kompensasi, Kompensasi diajukan oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pengajuan Kompensasi sebagaimana dimaksud pada ayat (1), dilakukan berdasarkan surat keterangan penetapan Korban tindak pidana terorisme yang dikeluarkan oleh penyidik berdasarkan hasil olah tempat kejadian tindak pidana terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Pengajuan Kompensasi sebagaimana dimaksud pada ayat (1) dihitung berdasarkan nilai kerugian yang ditetapkan oleh LPSK setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Hasil penghitungan kerugian ditetapkan dengan Keputusan LPSK disertai dengan pertimbangan yang memuat rekomendasi untuk mengabulkan permohonan Kompensasi atau menolak permohonan Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Ketentuan mengenai penyampaian permohonan kompensasi sebagaimana dimaksud dalam Pasal 18I sampai dengan Pasal 18K berlaku secara *mutatis mutandis* terhadap permohonan Kompensasi yang diajukan oleh LPSK sebagaimana dimaksud pada ayat (1)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m/ayat-5",
+            "urutan": 5
+           }
+          ],
+          "dikutip": true,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18m",
+          "urutan": 13
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18N",
+          "label": "Pasal 18N",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Jaksa melaksanakan putusan pengadilan yang memuat pemberian Kompensasi dengan menyampaikan salinan putusan pengadilan yang telah memperoleh kekuatan hukum tetap kecuali pengadilan menetapkan lain terkait dengan pembayaran Kompensasi kepada LPSK dalam waktu paling lama 7 (tujuh) Hari terhitung sejak tanggal salinan putusan pengadilan diterima."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18n/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Penyampaian salinan putusan pengadilan sebagaimana dimaksud pada ayat (1) dilakukan dengan membuat berita acara penyerahan salinan putusan pengadilan kepada LPSK untuk melaksanakan pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18n/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "LPSK menyampaikan salinan putusan pengadilan sebagaimana dimaksud pada ayat (2) kepada Korban tindak pidana terorisme, Keluarga, ahli waris, atau kuasanya dalam waktu paling lama 7 (tujuh) Hari terhitung sejak tanggal salinan putusan pengadilan diterima."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18n/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18n",
+          "urutan": 14
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18O",
+          "label": "Pasal 18O",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK melaksanakan pemberian Kompensasi kepada Korban tindak pidana terorisme, Keluarga, ahli waris, atau kuasanya berdasarkan putusan pengadilan sebagaimana dimaksud dalam Pasal 18N ayat (2) atau penetapan pengadilan sebagaimana dimaksud dalam Pasal 18K dalam waktu paling lama 90 (sembilan puluh) Hari terhitung sejak tanggal salinan putusan pengadilan atau penetapan pengadilan diterima LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18o/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (1), LPSK membuat berita acara pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18o/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18o",
+          "urutan": 15
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18P",
+          "label": "Pasal 18P",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK melaporkan pelaksanaan pemberian Kompensasi berdasarkan putusan pengadilan sebagaimana dimaksud dalam Pasal 18O ayat (1) kepada ketua pengadilan dan jaksa disertai dengan tanda bukti pelaksanaan pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18p/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "LPSK melaporkan pelaksanaan pemberian Kompensasi berdasarkan penetapan pengadilan sebagaimana dimaksud dalam Pasal 18O ayat (1) kepada ketua pengadilan disertai dengan tanda bukti pelaksanaan pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18p/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Salinan tanda bukti pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (1) dan ayat (2) disampaikan oleh LPSK kepada Korban tindak pidana terorisme, Keluarga, ahli waris, atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18p/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "LPSK mengumumkan tanda bukti pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (3) melalui media elektronik maupun nonelektronik."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18p/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18p",
+          "urutan": 16
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18Q",
+          "label": "Pasal 18Q",
+          "judul": null,
+          "teks": [
+           "Dalam hal pemberian Kompensasi sebagaimana dimaksud dalam Pasal 18O ayat (1) tidak dapat dilakukan pada tahun",
+           "berjalan, pemberian Kompensasi dilaksanakan pada tahun anggaran berikutnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18q",
+          "urutan": 17
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "18R",
+          "label": "Pasal 18R",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara penghitungan kerugian, pemberian, dan pelaporan Kompensasi diatur dengan Peraturan LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1/pasal-18r",
+          "urutan": 18
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "5",
+      "label": "5.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 37 ditambahkan 1 (satu) ayat, yakni ayat (5) sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "37",
+          "label": "Pasal 37",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Saksi dan/atau Korban pelanggaran hak asasi manusia yang berat, tindak pidana terorisme, tindak pidana perdagangan orang, tindak pidana penyiksaan, tindak pidana kekerasan seksual, dan penganiayaan berat berhak memperoleh Bantuan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Bantuan sebagaimana dimaksud pada ayat (1) berupa:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "bantuan medis; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 12,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "bantuan rehabilitasi psikososial dan psikologis."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 12,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-2/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Permohonan Bantuan sebagaimana dimaksud pada ayat (2) diajukan oleh Saksi dan/atau Korban, Keluarga, atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Permohonan Bantuan sebagaimana dimaksud pada ayat (3) diajukan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Bantuan medis sebagaimana dimaksud pada ayat (2) huruf a bagi Korban tindak pidana terorisme dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (3)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37/ayat-5",
+            "urutan": 5
+           }
+          ],
+          "dikutip": true,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1/pasal-37",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "6",
+      "label": "6.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 37 dan Pasal 38 disisipkan 1 (satu) pasal, yaitu Pasal 37A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "37A",
+          "label": "Pasal 37A",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Korban tindak pidana terorisme selain mendapatkan Bantuan sebagaimana dimaksud dalam Pasal 37 ayat (2), juga mendapatkan santunan bagi keluarga dalam hal Korban meninggal dunia."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 13,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-6/kutipan-u1/pasal-37a/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Besaran santunan sebagaimana dimaksud pada ayat (1) ditetapkan oleh LPSK setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 13,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-6/kutipan-u1/pasal-37a/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-6/kutipan-u1/pasal-37a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-6/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "7",
+      "label": "7.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 44 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "44",
+          "label": "Pasal 44",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan pemberian Bantuan, LPSK dapat bekerja sama dengan kementerian/lembaga, pemerintah daerah, swasta, dan/atau organisasi nonpemerintah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-7/kutipan-u1/pasal-44",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-7/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "8",
+      "label": "8.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 44 dan Pasal 45 disisipkan 1 (satu) pasal, yakni Pasal 44A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "44A",
+          "label": "Pasal 44A",
+          "judul": null,
+          "teks": [
+           "Ketentuan lebih lanjut mengenai tata cara pemberian Bantuan dan santunan diatur dengan Peraturan LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-8/kutipan-u1/pasal-44a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-8/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "9",
+      "label": "9.",
+      "judul": null,
+      "teks": [
+       "Di antara BAB III dan BAB IV disisipkan 1 (satu) bab, yakni BAB IIIA sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Bab",
+          "nomor": "IIIA",
+          "label": "BAB IIIA PEMBERIAN KOMPENSASI, BANTUAN MEDIS, ATAU REHABILITASI PSIKOSOSIAL DAN PSIKOLOGIS BAGI KORBAN TINDAK PIDANA TERORISME MASA LALU",
+          "judul": "PEMBERIAN KOMPENSASI, BANTUAN MEDIS, ATAU REHABILITASI PSIKOSOSIAL DAN PSIKOLOGIS BAGI KORBAN TINDAK PIDANA TERORISME MASA LALU",
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 13,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-9/kutipan-u1/bab-iiia",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-9/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "10",
+      "label": "10.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 44A dan Pasal 45 disisipkan 7 (tujuh) pasal, yakni Pasal 44B, Pasal 44C, Pasal 44D, Pasal 44E, Pasal 44F, Pasal 44G, dan Pasal 44H sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "44B",
+          "label": "Pasal 44B",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Korban Tindak Pidana Terorisme Masa Lalu berhak mendapatkan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "Kompensasi;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "bantuan medis; atau"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "rehabilitasi psikososial dan psikologis."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b/ayat-1/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pemberian hak sebagaimana dimaksud pada ayat (1) dilakukan oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 14,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44b",
+          "urutan": 1
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44C",
+          "label": "Pasal 44C",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Untuk mendapatkan hak sebagaimana dimaksud dalam Pasal 44B ayat (1), Korban Tindak Pidana Terorisme Masa Lalu, mengajukan permohonan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44c/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam hal Korban Tindak Pidana Terorisme Masa Lalu menunjuk Keluarga, ahli warisnya atau kuasanya, permohonan sebagaimana dimaksud pada ayat (1) diajukan oleh Keluarga, ahli warisnya atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44c/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (1) dan ayat (2) diajukan paling lambat tanggal 22 Juni 2021."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44c/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 14,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44c",
+          "urutan": 2
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44D",
+          "label": "Pasal 44D",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud dalam Pasal 44C harus memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "identitas Korban Tindak Pidana Terorisme Masa Lalu;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "identitas ahli waris, Keluarga, atau kuasanya, jika permohonan tidak diajukan oleh Korban Tindak Pidana Terorisme Masa Lalu; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 14,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "uraian tentang peristiwa terjadinya tindak pidana terorisme masa lalu."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-1/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 14,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (1) dengan melampirkan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "fotokopi identitas Korban Tindak Pidana Terorisme Masa Lalu;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "fotokopi surat kematian, jika Korban Tindak Pidana Terorisme Masa Lalu meninggal dunia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "surat keterangan hubungan Keluarga, jika permohonan diajukan oleh Keluarga;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "surat keterangan waris yang dibuat atau disahkan oleh pejabat yang berwenang, jika permohonan diajukan oleh ahli waris;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "surat penetapan Korban Tindak Pidana Terorisme Masa Lalu yang dikeluarkan oleh Badan Nasional Penanggulangan Terorisme; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "surat kuasa khusus, jika permohonan Kompensasi diajukan oleh kuasa Korban Tindak Pidana Terorisme Masa Lalu atau kuasa Keluarga."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 15,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2/rincian-f",
+              "urutan": 6
+             }
+            ],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tata cara permohonan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 14,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44d",
+          "urutan": 3
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44E",
+          "label": "Pasal 44E",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Surat penetapan Korban Tindak Pidana Terorisme Masa Lalu sebagaimana dimaksud dalam Pasal 44D ayat (2) huruf e diajukan oleh Korban Tindak Pidana Terorisme Masa Lalu, Keluarga, ahli warisnya atau kuasanya kepada Badan Nasional Penanggulangan Terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44e/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Badan Nasional Penanggulangan Terorisme menerbitkan surat penetapan Korban Tindak Pidana Terorisme Masa Lalu sebagaimana dimaksud dalam Pasal 44D ayat (2) huruf e dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak permintaan diterima."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 15,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44e/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 15,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44e",
+          "urutan": 4
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44F",
+          "label": "Pasal 44F",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK melakukan pemeriksaan terhadap permohonan sebagaimana dimaksud dalam Pasal 44D."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pemeriksaan permohonan sebagaimana dimaksud pada ayat (1) dilakukan secara:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "administratif; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 16,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "substantif."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 16,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f/ayat-2/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai pemeriksaan permohonan sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 16,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44f",
+          "urutan": 5
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44G",
+          "label": "Pasal 44G",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Pemberian Kompensasi diberikan kepada Korban, Keluarga, ahli waris atau kuasanya oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44g/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (1) dilakukan dalam waktu paling lama 30 (tiga puluh) Hari terhitung sejak ditetapkannya Keputusan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44g/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (2) dapat diperpanjang untuk jangka waktu paling lama 30 (tiga puluh) Hari."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44g/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dalam pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (2) dan ayat (3), LPSK membuat berita acara pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44g/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 16,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44g",
+          "urutan": 6
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44H",
+          "label": "Pasal 44H",
+          "judul": null,
+          "teks": [
+           "Dalam hal pemberian Kompensasi sebagaimana dimaksud dalam Pasal 44G ayat (2) dan ayat (3) tidak dapat dilakukan pada tahun berjalan, pemberian Kompensasi dilaksanakan pada tahun anggaran berikutnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 16,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1/pasal-44h",
+          "urutan": 7
+         }
+        ],
+        "dikutip": true,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "11",
+      "label": "11.",
+      "judul": null,
+      "teks": [
+       "Di antara BAB IIIA dan BAB IV disisipkan 1 (satu) bab, yakni BAB IIIB sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Bab",
+          "nomor": "IIIB",
+          "label": "BAB IIIB PEMBERIAN BANTUAN MEDIS, REHABILITASI PSIKOSOSIAL DAN PSIKOLOGIS, SANTUNAN, DAN KOMPENSASI BAGI WARGA NEGARA INDONESIA YANG MENJADI KORBAN TINDAK PIDANA TERORISME DI LUAR WILAYAH NEGARA REPUBLIK INDONESIA",
+          "judul": "PEMBERIAN BANTUAN MEDIS, REHABILITASI PSIKOSOSIAL DAN PSIKOLOGIS, SANTUNAN, DAN KOMPENSASI BAGI WARGA NEGARA INDONESIA YANG MENJADI KORBAN TINDAK PIDANA TERORISME DI LUAR WILAYAH NEGARA REPUBLIK INDONESIA",
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 17,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-11/kutipan-u1/bab-iiib",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-11/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "12",
+      "label": "12.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 44H dan Pasal 45 disisipkan 9 (sembilan) pasal, yakni Pasal 44I, Pasal 44J, Pasal 44K, Pasal 44L, Pasal 44M, Pasal 44N, Pasal 44O, Pasal 44P, dan Pasal 44Q sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "44I",
+          "label": "Pasal 44I",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia berhak mendapatkan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "bantuan medis;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 17,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "rehabilitasi psikososial dan psikologis;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 17,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "santunan bagi Keluarga dalam hal Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia meninggal dunia; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 17,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "Kompensasi."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 17,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-1/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam memberikan hak sebagaimana dimaksud pada ayat (1), LPSK bekerja sama dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri dan/atau instansi atau lembaga terkait."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 17,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44i",
+          "urutan": 1
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44J",
+          "label": "Pasal 44J",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Bantuan medis sebagaimana dimaksud dalam Pasal 44I ayat (1) huruf a diberikan kepada Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia sesaat setelah terjadinya tindak pidana terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Bantuan medis sebagaimana dimaksud pada ayat (1) pada saat Warga Negara Indonesia yang menjadi korban tindak pidana terorisme berada di luar wilayah negara Republik Indonesia dikoordinasikan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Dalam hal Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme sebagaimana dimaksud pada ayat (2), pada saat telah kembali ke Indonesia masih membutuhkan bantuan medis, Warga Negara Indonesia yang bersangkutan dapat mengajukan permohonan kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Permohonan bantuan medis sebagaimana dimaksud pada ayat (3) diajukan oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme, Keluarga, atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Permohonan bantuan medis sebagaimana dimaksud pada ayat (4) diajukan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (5) paling sedikit memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 18,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-6/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "identitas Keluarga atau kuasanya, jika permohonan tidak diajukan oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 18,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-6/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "uraian tentang peristiwa terjadinya tindak pidana terorisme."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 18,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-6/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (6) harus melampirkan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "fotokopi identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia yang disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 18,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-7/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "surat keterangan dari Perwakilan Republik Indonesia di luar negeri yang menyatakan bahwa yang bersangkutan adalah Korban tindak pidana terorisme berdasarkan ketentuan yang berlaku di negara tempat terjadinya tindak pidana terorisme dengan melampirkan resume medis;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 19,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-7/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "surat keterangan hubungan Keluarga, jika permohonan diajukan oleh Keluarga; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 19,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-7/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "surat kuasa khusus, jika permohonan diajukan oleh kuasa Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia atau kuasa Keluarga."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 19,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-7/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "8",
+            "label": "(8)",
+            "judul": null,
+            "teks": [
+             "Dalam hal di negara tempat terjadinya tindak pidana terorisme tidak menggunakan istilah tindak pidana terorisme, penerbitan surat keterangan sebagaimana dimaksud pada ayat (7) huruf b oleh Perwakilan Republik Indonesia di luar negeri dapat dilakukan dengan berkoordinasi dengan Badan Nasional Penanggulangan Terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "9",
+            "label": "(9)",
+            "judul": null,
+            "teks": [
+             "LPSK melakukan pemeriksaan administratif dan substantif terhadap permohonan sebagaimana dimaksud pada ayat (6)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-9",
+            "urutan": 9
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "10",
+            "label": "(10)",
+            "judul": null,
+            "teks": [
+             "Dalam hal permohonan bantuan medis disetujui, pemberian bantuan medis ditetapkan dengan Keputusan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-10",
+            "urutan": 10
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "11",
+            "label": "(11)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tata cara permohonan dan pemberian bantuan medis diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j/ayat-11",
+            "urutan": 11
+           }
+          ],
+          "dikutip": true,
+          "halaman": 17,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44j",
+          "urutan": 2
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44K",
+          "label": "Pasal 44K",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Rehabilitasi psikososial dan psikologis sebagaimana dimaksud dalam Pasal 44I ayat (1) huruf b diberikan oleh LPSK setelah Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia kembali ke negara Republik Indonesia."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan rehabilitasi psikososial dan psikologis sebagaimana dimaksud pada ayat (1) diajukan oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia, Keluarga, atau kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 20,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Permohonan rehabilitasi psikososial dan psikologis sebagaimana dimaksud pada ayat (2) diajukan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 20,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (3) paling sedikit memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-4/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "identitas Keluarga atau kuasanya, jika permohonan tidak diajukan oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-4/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "uraian tentang peristiwa terjadinya tindak pidana terorisme."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-4/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 20,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Permohonan sebagaimana dimaksud pada ayat (4) harus melampirkan:"
+            ],
+            "teks_penutup": [
+             "tindak pidana terorisme di luar wilayah negara Republik Indonesia atau kuasa Keluarga."
+            ],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "fotokopi identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia yang disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-5/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "surat keterangan dari Perwakilan Republik Indonesia di luar negeri yang menyatakan bahwa yang bersangkutan adalah Korban tindak pidana terorisme berdasarkan ketentuan yang berlaku di negara tempat terjadinya tindak pidana terorisme;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-5/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "surat keterangan hubungan Keluarga, jika permohonan diajukan oleh Keluarga; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-5/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "surat kuasa khusus, jika permohonan diajukan oleh kuasa Warga Negara Indonesia yang menjadi Korban"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 20,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-5/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 20,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Dalam hal di negara tempat terjadinya tindak pidana terorisme tidak menggunakan istilah tindak pidana terorisme, penerbitan surat keterangan sebagaimana dimaksud pada ayat (5) huruf b oleh Perwakilan Republik Indonesia di luar negeri dapat dilakukan dengan berkoordinasi dengan Badan Nasional Penanggulangan Terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "LPSK melakukan pemeriksaan administratif dan substantif terhadap permohonan sebagaimana dimaksud pada ayat (4)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "8",
+            "label": "(8)",
+            "judul": null,
+            "teks": [
+             "Dalam hal permohonan rehabilitasi psikososial dan psikologis disetujui, pemberian rehabilitasi psikososial dan psikologis ditetapkan dengan Keputusan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "9",
+            "label": "(9)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tata cara permohonan dan pemberian rehabilitasi psikososial dan psikologis diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k/ayat-9",
+            "urutan": 9
+           }
+          ],
+          "dikutip": true,
+          "halaman": 19,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44k",
+          "urutan": 3
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44L",
+          "label": "Pasal 44L",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Santunan sebagaimana dimaksud dalam Pasal 44I ayat (1) huruf c diberikan oleh LPSK kepada Keluarga dalam hal Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia meninggal dunia."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44l/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Besaran santunan sebagaimana dimaksud pada ayat (1) ditetapkan oleh LPSK setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44l/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai pemberian santunan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44l/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 21,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44l",
+          "urutan": 4
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44M",
+          "label": "Pasal 44M",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Kompensasi sebagaimana dimaksud dalam Pasal 44I ayat (1) huruf d diberikan oleh LPSK kepada Warga",
+             "Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 21,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Permohonan untuk memperoleh Kompensasi sebagaimana dimaksud pada ayat (1) diajukan oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia, Keluarga, atau ahli warisnya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 22,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Permohonan kompensasi sebagaimana dimaksud pada ayat (2) diajukan secara tertulis dalam bahasa Indonesia di atas kertas bermeterai cukup kepada LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 22,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dalam hal Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia, Keluarga, atau ahli warisnya menunjuk kuasa, permohonan sebagaimana dimaksud pada ayat (3) diajukan oleh kuasanya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 22,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "5",
+            "label": "(5)",
+            "judul": null,
+            "teks": [
+             "Permohonan Kompensasi sebagaimana dimaksud pada ayat (3) paling sedikit memuat:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-5/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "identitas ahli waris, Keluarga, atau kuasanya, jika permohonan tidak diajukan oleh Korban;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-5/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "uraian tentang peristiwa terjadinya tindak pidana terorisme; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-5/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "uraian tentang kerugian yang nyata-nyata diderita."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-5/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 22,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "6",
+            "label": "(6)",
+            "judul": null,
+            "teks": [
+             "Permohonan Kompensasi sebagaimana dimaksud pada ayat (5) dengan melampirkan:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "fotokopi identitas Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia yang disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "bukti kerugian yang nyata-nyata diderita oleh Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia yang dibuat dan disahkan oleh pejabat yang berwenang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 22,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "surat keterangan dari Perwakilan Republik Indonesia di luar negeri yang menyatakan bahwa yang bersangkutan adalah Korban berdasarkan ketentuan yang berlaku di negara tempat terjadinya tindak pidana terorisme;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 23,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "fotokopi surat kematian dari pejabat yang berwenang, jika Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia meninggal dunia;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 23,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "surat keterangan hubungan Keluarga, jika permohonan diajukan oleh Keluarga;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 23,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "surat keterangan waris yang dibuat atau disahkan oleh pejabat yang berwenang, jika permohonan diajukan oleh ahli waris; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 23,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-f",
+              "urutan": 6
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "g",
+              "label": "g.",
+              "judul": null,
+              "teks": [
+               "surat kuasa khusus, jika permohonan Kompensasi diajukan oleh kuasa Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia, kuasa Keluarga, atau kuasa ahli waris."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 23,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6/rincian-g",
+              "urutan": 7
+             }
+            ],
+            "dikutip": true,
+            "halaman": 22,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "7",
+            "label": "(7)",
+            "judul": null,
+            "teks": [
+             "Dalam hal di negara tempat terjadinya tindak pidana terorisme tidak menggunakan istilah tindak pidana terorisme, penerbitan surat keterangan sebagaimana dimaksud pada ayat (6) huruf c oleh Perwakilan Republik Indonesia di Luar Negeri dapat dilakukan dengan berkoordinasi dengan Badan Nasional Penanggulangan Terorisme."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 23,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "8",
+            "label": "(8)",
+            "judul": null,
+            "teks": [
+             "LPSK melakukan pemeriksaan administratif dan substantif terhadap permohonan sebagaimana dimaksud pada ayat (5)."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 23,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "9",
+            "label": "(9)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tata cara permohonan, penghitungan besaran, dan pemberian Kompensasi diatur dengan Peraturan LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 23,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m/ayat-9",
+            "urutan": 9
+           }
+          ],
+          "dikutip": true,
+          "halaman": 21,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44m",
+          "urutan": 5
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44N",
+          "label": "Pasal 44N",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Pemberian Kompensasi sebagaimana dimaksud dalam Pasal 44M dilakukan berdasarkan penetapan pengadilan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 23,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44n/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Untuk mendapatkan penetapan Kompensasi sebagaimana dimaksud pada ayat (1) LPSK mengajukan permohonan penetapan beserta pertimbangannya kepada pengadilan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 24,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44n/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Ketentuan mengenai tata cara penetapan Kompensasi sebagaimana dimaksud pada ayat (2) diatur oleh Mahkamah Agung setelah berkoordinasi dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia, LPSK, dan instansi terkait lainnya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 24,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44n/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 23,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44n",
+          "urutan": 6
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44O",
+          "label": "Pasal 44O",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "LPSK melaksanakan pemberian Kompensasi kepada Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia, Keluarga, ahli waris, atau kuasanya sebagaimana dimaksud dalam Pasal 44N dalam jangka waktu paling lama 90 (sembilan puluh) Hari terhitung sejak tanggal salinan penetapan pengadilan diterima."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 24,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44o/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Dalam pelaksanaan pemberian Kompensasi sebagaimana dimaksud pada ayat (1), LPSK membuat berita acara pemberian Kompensasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 24,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44o/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 24,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44o",
+          "urutan": 7
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44P",
+          "label": "Pasal 44P",
+          "judul": null,
+          "teks": [
+           "Dalam hal pemberian Kompensasi sebagaimana dimaksud dalam Pasal 44O ayat (1) tidak dapat dilakukan pada tahun berjalan, pemberian Kompensasi dilaksanakan pada tahun anggaran berikutnya."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 24,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44p",
+          "urutan": 8
+         },
+         {
+          "jenis": "Pasal",
+          "nomor": "44Q",
+          "label": "Pasal 44Q",
+          "judul": null,
+          "teks": [
+           "Pemberian fasilitasi repatriasi bagi Warga Negara Indonesia Korban tindak pidana terorisme di luar negeri dikoordinasikan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang luar negeri."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 24,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1/pasal-44q",
+          "urutan": 9
+         }
+        ],
+        "dikutip": true,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "13",
+      "label": "13.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 45 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "45",
+          "label": "Pasal 45",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Pendanaan dalam rangka pelaksanaan pemberian Kompensasi yang bersumber dari Anggaran Pendapatan dan Belanja Negara dibebankan pada Bagian Anggaran LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 25,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Pendanaan dalam rangka pelaksanaan pemberian Bantuan dan santunan dapat bersumber dari:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "Anggaran Pendapatan dan Belanja Negara;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 25,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "Anggaran Pendapatan dan Belanja Daerah; dan/atau"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 25,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "sumber pendanaan lain yang sah dan tidak mengikat sesuai dengan ketentuan peraturan perundang-undangan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 25,
+              "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-2/rincian-c",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 25,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Besaran Kompensasi yang berasal dari Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1), ditetapkan oleh LPSK setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 25,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 25,
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1/pasal-45",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 25,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i/rincian-13",
+      "urutan": 13
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pada saat Peraturan Pemerintah ini mulai berlaku, ketentuan mengenai surat penetapan Korban sebagaimana dimaksud dalam Pasal 44D ayat (2) huruf e dikecualikan bagi Korban Tindak Pidana Terorisme Masa Lalu yang telah ditetapkan oleh penyidik."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 25,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-ii/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 25,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-ii/rincian-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 25,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 26,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 26,
+  "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 35 TAHUN 2020 TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 7 TAHUN 2018 TENTANG PEMBERIAN KOMPENSASI, RESTITUSI, DAN BANTUAN KEPADA SAKSI DAN KORBAN"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Pemerintah telah menetapkan Peraturan Pemerintah Nomor 44 Tahun 2008 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban sebagai pelaksanaan ketentuan Pasal 7 ayat (3) dan Pasal 34 ayat (3) Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban.",
+     "Dalam perkembangannya, Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban telah diubah dengan Undang-Undang Nomor 31 Tahun 20l4 tentang Perubahan atas Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban sehingga peraturan pelaksanaanya perlu disesuaikan dengan perubahan Undang-Undang dimaksud, karenanya telah ditetapkan Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban.",
+     "Lahirnya Undang-Undang Nomor 5 Tahun 2018 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang memberikan landasan normatif bahwa negara bertanggung jawab",
+     "melindungi Korban dalam bentuk bantuan medis, rehabilitasi psikososial dan psikologis, dan santunan bagi yang meninggal dunia serta Kompensasi. Bentuk tanggung jawab negara dalam melindungi Korban tindak pidana terorisme tersebut tidak menghilangkan hak Korban untuk mendapatkan Restitusi sebagai ganti kerugian oleh pelaku kepada Korban, karena itu Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban harus diubah untuk menyesuaikan dengan amanat ketentuan Pasal 36B dan Pasal 43L ayat (7) Undang-Undang tersebut.",
+     "Adapun materi yang diatur dalam Peraturan Pemerintah ini adalah:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pemberian Kompensasi bagi Korban tindak pidana terorisme yang meliputi tata cara permohonan, penentuan jumlah kerugian, dan pembayaran Kompensasi;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/umum/rincian-u1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pemberian Kompensasi, bantuan medis, atau rehabilitasi psikososial dan psikologis bagi Korban Tindak Pidana Terorisme Masa Lalu yang meliputi syarat dan tata cara pengajuan permohonan serta pelaksanaannya;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/umum/rincian-u2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pemberian bantuan medis, rehabilitasi psikososial dan psikologis, santunan, dan Kompensasi bagi Warga Negara Indonesia yang menjadi Korban tindak pidana terorisme di luar wilayah negara Republik Indonesia."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/umum/rincian-u3",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "I",
+      "label": "Pasal I",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 1",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "1",
+          "label": "Pasal 1",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 2,
+          "cakupan": [
+           "1"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-1",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 2",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 3",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18A",
+          "label": "Pasal 18A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "18A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18a",
+          "urutan": 1
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18B",
+          "label": "Pasal 18B",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "18B"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18b",
+          "urutan": 2
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18C",
+          "label": "Pasal 18C",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan \"identitas\" antara lain nama lengkap, jenis kelamin, tempat dan tanggal lahir, status perkawinan, pekerjaan, dan alamat."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/huruf-a",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/huruf-b",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/huruf-c",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan \"kerugian yang nyata-nyata diderita\" adalah kerugian terhadap Korban baik secara materiil maupun imateriel."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/huruf-d",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c/ayat-2",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "18C"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18c",
+          "urutan": 3
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18D",
+          "label": "Pasal 18D",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18d/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18d/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18d/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan \"ditindaklanjuti\" adalah terhadap permohonan baik lengkap maupun tidak lengkap tetap dilakukan pemeriksaan substantif oleh LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18d/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 3,
+          "cakupan": [
+           "18D"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18d",
+          "urutan": 4
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18E",
+          "label": "Pasal 18E",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18E"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18e",
+          "urutan": 5
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18F",
+          "label": "Pasal 18F",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18F"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18f",
+          "urutan": 6
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18G",
+          "label": "Pasal 18G",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18G"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18g",
+          "urutan": 7
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18H",
+          "label": "Pasal 18H",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18H"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18h",
+          "urutan": 8
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18I",
+          "label": "Pasal 18I",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18I"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18i",
+          "urutan": 9
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18J",
+          "label": "Pasal 18J",
+          "judul": null,
+          "teks": [
+           "Yang dimaksud dengan “jumlah kompensasi berdasarkan jumlah kerugian” adalah jumlah besaran kompensasi yang dicantumkan dalam Keputusan LPSK."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18J"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18j",
+          "urutan": 10
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18K",
+          "label": "Pasal 18K",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18K"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18k",
+          "urutan": 11
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18L",
+          "label": "Pasal 18L",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18L"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18l",
+          "urutan": 12
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18M",
+          "label": "Pasal 18M",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18M"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18m",
+          "urutan": 13
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18N",
+          "label": "Pasal 18N",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18N"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18n",
+          "urutan": 14
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18O",
+          "label": "Pasal 18O",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 4,
+          "cakupan": [
+           "18O"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18o",
+          "urutan": 15
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18P",
+          "label": "Pasal 18P",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18p/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18p/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18p/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “media elektronik” antara lain, laman resmi LPSK.",
+             "Yang dimaksud dengan “media nonelektronik” antara lain, papan pengumuman di pengadilan yang memutus perkara atau di LPSK."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18p/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "cakupan": [
+           "18P"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18p",
+          "urutan": 16
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18Q",
+          "label": "Pasal 18Q",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 5,
+          "cakupan": [
+           "18Q"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18q",
+          "urutan": 17
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "18R",
+          "label": "Pasal 18R",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 5,
+          "cakupan": [
+           "18R"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-18r",
+          "urutan": 18
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37",
+          "label": "Pasal 37",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (4)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37/ayat-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (5)",
+            "judul": null,
+            "teks": [
+             "Dalam ketentuan ini pemberian bantuan medis Korban tindak pidana terorisme diberikan sesaat setelah terjadinya tindak pidana terorisme sehingga tanpa melalui permohonan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37/ayat-5",
+            "urutan": 5
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "cakupan": [
+           "37"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-37",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37A",
+          "label": "Pasal 37A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "37A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-37a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 7",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44",
+          "label": "Pasal 44",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-44",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44A",
+          "label": "Pasal 44A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-8/pasal-44a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 9",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 10",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44B",
+          "label": "Pasal 44B",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44B"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44b",
+          "urutan": 1
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44C",
+          "label": "Pasal 44C",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44C"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44c",
+          "urutan": 2
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44D",
+          "label": "Pasal 44D",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44D"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44d",
+          "urutan": 3
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44E",
+          "label": "Pasal 44E",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44E"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44e",
+          "urutan": 4
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44F",
+          "label": "Pasal 44F",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44F"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44f",
+          "urutan": 5
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44G",
+          "label": "Pasal 44G",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44G"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44g",
+          "urutan": 6
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44H",
+          "label": "Pasal 44H",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 6,
+          "cakupan": [
+           "44H"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-44h",
+          "urutan": 7
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 11",
+        "judul": null,
+        "teks": [
+         "Cukup jelas."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-11",
+        "urutan": 11
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 12",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44I",
+          "label": "Pasal 44I",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44I"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44i",
+          "urutan": 1
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44J",
+          "label": "Pasal 44J",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44J"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44j",
+          "urutan": 2
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44K",
+          "label": "Pasal 44K",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44K"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44k",
+          "urutan": 3
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44L",
+          "label": "Pasal 44L",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44L"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44l",
+          "urutan": 4
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44M",
+          "label": "Pasal 44M",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44M"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44m",
+          "urutan": 5
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44N",
+          "label": "Pasal 44N",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44N"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44n",
+          "urutan": 6
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44O",
+          "label": "Pasal 44O",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44O"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44o",
+          "urutan": 7
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44P",
+          "label": "Pasal 44P",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44P"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44p",
+          "urutan": 8
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44Q",
+          "label": "Pasal 44Q",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "44Q"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12/pasal-44q",
+          "urutan": 9
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-12",
+        "urutan": 12
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 13",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "45",
+          "label": "Pasal 45",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 7,
+          "cakupan": [
+           "45"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-13/pasal-45",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i/angka-13",
+        "urutan": 13
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "cakupan": [
+       "I"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-i",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "II",
+      "label": "Pasal II",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 8,
+      "cakupan": [
+       "II"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal/pasal-ii",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-35-2020/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 7 Juli 2020",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd",
+    "JOKO WIDODO"
+   ],
+   "halaman": 26,
+   "tempat": "Jakarta",
+   "tanggal": "2020-07-07",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "JOKO WIDODO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 8 Juli 2020",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+    "AD INTERIM,",
+    "ttd",
+    "MOHAMMAD MAHFUD MD"
+   ],
+   "halaman": 26,
+   "tempat": "Jakarta",
+   "tanggal": "2020-07-08",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA AD INTERIM",
+   "nama": "MOHAMMAD MAHFUD MD"
+  }
+ ],
+ "penempatan": [],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 38,
+  "penutup": 532,
+  "penjelasan": 555,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2020-07-08",
+ "ragam_lama_aktif": true,
+ "slug": "pp-35-2020",
+ "iri": "http://www.semanticweb.org/odh/data/pp-35-2020",
+ "catatan": []
+}

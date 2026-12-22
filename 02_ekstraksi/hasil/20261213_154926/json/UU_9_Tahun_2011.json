@@ -1,0 +1,3695 @@
+{
+ "id": "UU_9_Tahun_2011",
+ "meta": {
+  "id": "UU_9_Tahun_2011",
+  "jenis": "UU",
+  "nomor": "9",
+  "tahun": "2011",
+  "jumlah_halaman": "19",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "9",
+  "tahun": 2011,
+  "tentang": "PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa Sistem Resi Gudang bertujuan untuk meningkatkan kesejahteraan masyarakat yang berkeadilan sosial berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa untuk memenuhi kebutuhan pelaku usaha di bidang Sistem Resi Gudang perlu adanya pengaturan mengenai Lembaga Jaminan Resi Gudang;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pasal 20, Pasal 21, dan Pasal 33 ayat (1) dan ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/dasar-hukum/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan Bersama",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA",
+     "dan",
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Beberapa ketentuan dalam Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4630) diubah sebagai berikut:"
+    ],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 1 angka 12 diubah dan ditambahkan 2 (dua) angka, yakni angka 14 dan angka 15 sehingga Pasal 1 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "1",
+          "label": "Pasal 1",
+          "judul": null,
+          "teks": [
+           "Dalam Undang-Undang ini yang dimaksud dengan:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "1",
+            "label": "1.",
+            "judul": null,
+            "teks": [
+             "Sistem Resi Gudang adalah kegiatan yang berkaitan dengan penerbitan, pengalihan, penjaminan, dan penyelesaian transaksi Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "2",
+            "label": "2.",
+            "judul": null,
+            "teks": [
+             "Resi Gudang adalah dokumen bukti kepemilikan atas barang yang disimpan di Gudang yang diterbitkan oleh Pengelola Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "3",
+            "label": "3.",
+            "judul": null,
+            "teks": [
+             "Derivatif Resi Gudang adalah turunan Resi Gudang yang dapat berupa kontrak berjangka Resi Gudang, Opsi atas Resi Gudang, indeks atas Resi Gudang, surat berharga diskonto Resi Gudang, unit Resi Gudang, atau derivatif lainnya dari Resi Gudang sebagai instrumen keuangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "4",
+            "label": "4.",
+            "judul": null,
+            "teks": [
+             "Gudang adalah semua ruangan yang tidak bergerak dan tidak dapat dipindah-pindahkan dengan tujuan tidak dikunjungi oleh umum, tetapi untuk dipakai khusus sebagai tempat penyimpanan barang yang dapat diperdagangkan secara umum dan memenuhi syarat-syarat lain yang ditetapkan oleh Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-4",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "5",
+            "label": "5.",
+            "judul": null,
+            "teks": [
+             "Barang adalah setiap benda bergerak yang dapat disimpan dalam jangka waktu tertentu dan diperdagangkan secara umum."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-5",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "6",
+            "label": "6.",
+            "judul": null,
+            "teks": [
+             "Barang Bercampur adalah barang-barang yang secara alami atau kebiasaan dalam praktik perdagangan dianggap setara serta sama satuan unitnya dan dapat disimpan secara bercampur."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-6",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "7",
+            "label": "7.",
+            "judul": null,
+            "teks": [
+             "Pemegang Resi Gudang adalah pemilik barang atau pihak yang menerima pengalihan dari pemilik barang atau pihak lain yang menerima pengalihan lebih lanjut."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 2,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-7",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "8",
+            "label": "8.",
+            "judul": null,
+            "teks": [
+             "Pengelola Gudang adalah pihak yang melakukan usaha pergudangan, baik Gudang milik sendiri maupun milik orang lain, yang melakukan penyimpanan, pemeliharaan, dan pengawasan barang yang disimpan oleh pemilik barang serta berhak menerbitkan Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-8",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "9",
+            "label": "9.",
+            "judul": null,
+            "teks": [
+             "Hak Jaminan atas Resi Gudang, yang selanjutnya disebut Hak Jaminan, adalah hak jaminan yang dibebankan pada Resi Gudang untuk pelunasan utang, yang memberikan kedudukan untuk diutamakan bagi penerima hak jaminan terhadap kreditor yang lain."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-9",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "10",
+            "label": "10.",
+            "judul": null,
+            "teks": [
+             "Menteri adalah Menteri yang melaksanakan urusan pemerintahan di bidang perdagangan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-10",
+            "urutan": 10
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "11",
+            "label": "11.",
+            "judul": null,
+            "teks": [
+             "Badan Pengawas Sistem Resi Gudang yang selanjutnya disebut Badan Pengawas adalah unit organisasi di bawah Menteri yang diberi wewenang untuk melakukan pembinaan, pengaturan, dan pengawasan pelaksanaan Sistem Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-11",
+            "urutan": 11
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "12",
+            "label": "12.",
+            "judul": null,
+            "teks": [
+             "Lembaga Penilaian Kesesuaian adalah lembaga yang telah mendapat persetujuan Badan Pengawas untuk melakukan serangkaian kegiatan untuk menilai atau membuktikan bahwa persyaratan tertentu yang berkaitan dengan produk, proses, sistem, dan/atau personel terpenuhi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-12",
+            "urutan": 12
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "13",
+            "label": "13.",
+            "judul": null,
+            "teks": [
+             "Pusat Registrasi Resi Gudang yang selanjutnya disebut Pusat Registrasi adalah badan usaha berbadan hukum yang mendapat persetujuan Badan Pengawas untuk melakukan penatausahaan Resi Gudang dan Derivatif Resi Gudang yang meliputi pencatatan, penyimpanan, pemindahbukuan kepemilikan, pembebanan hak jaminan, pelaporan, serta penyediaan sistem dan jaringan informasi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-13",
+            "urutan": 13
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "14",
+            "label": "14.",
+            "judul": null,
+            "teks": [
+             "Lembaga Jaminan Resi Gudang yang selanjutnya disebut Lembaga Jaminan adalah badan hukum Indonesia yang menjamin hak dan kepentingan pemegang Resi Gudang atau Penerima Hak Jaminan terhadap kegagalan, kelalaian, atau ketidakmampuan Pengelola Gudang dalam melaksanakan kewajibannya dalam menyimpan dan menyerahkan barang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 3,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-14",
+            "urutan": 14
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "15",
+            "label": "15.",
+            "judul": null,
+            "teks": [
+             "Penerima Hak Jaminan adalah pihak yang memegang atau berhak atas Hak Jaminan atas Resi Gudang sesuai dengan Akta Pembebanan Hak Jaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1/rincian-15",
+            "urutan": 15
+           }
+          ],
+          "dikutip": true,
+          "halaman": 2,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1/pasal-1",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 5 huruf b dan huruf g diubah serta huruf k dihapus sehingga Pasal 5 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "5",
+          "label": "Pasal 5",
+          "judul": null,
+          "teks": [
+           "Resi Gudang harus memuat sekurang-kurangnya:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "judul Resi Gudang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "jenis Resi Gudang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "nama dan alamat pihak pemilik barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "lokasi gudang tempat penyimpanan barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "tanggal penerbitan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "nomor penerbitan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "waktu jatuh tempo simpan barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "deskripsi barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-h",
+            "urutan": 8
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "i",
+            "label": "i.",
+            "judul": null,
+            "teks": [
+             "biaya penyimpanan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-i",
+            "urutan": 9
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "j",
+            "label": "j.",
+            "judul": null,
+            "teks": [
+             "tanda tangan pemilik barang dan Pengelola Gudang; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-j",
+            "urutan": 10
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "k",
+            "label": "k.",
+            "judul": null,
+            "teks": [
+             "dihapus."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5/rincian-k",
+            "urutan": 11
+           }
+          ],
+          "dikutip": true,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1/pasal-5",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 21 huruf b diubah sehingga Pasal 21 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "21",
+          "label": "Pasal 21",
+          "judul": null,
+          "teks": [
+           "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 20 ayat (1), Badan Pengawas berwenang:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "memberikan persetujuan sebagai Pengelola Gudang, Lembaga Penilaian Kesesuaian, dan Pusat Registrasi serta bank, lembaga keuangan nonbank, dan pedagang berjangka sebagai penerbit Derivatif Resi Gudang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "melakukan pemeriksaan teknis terhadap Pengelola Gudang, Lembaga Penilaian Kesesuaian, Pusat Registrasi, dan pedagang berjangka;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 4,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "memerintahkan pemeriksaan dan penyidikan terhadap setiap pihak yang diduga melakukan pelanggaran terhadap ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "menunjuk pihak lain untuk melakukan pemeriksaan tertentu;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "melakukan tindakan yang diperlukan untuk mencegah kerugian masyarakat sebagai akibat pelanggaran ketentuan Undang-Undang ini dan/atau peraturan pelaksanaannya; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "membuat penjelasan lebih lanjut yang bersifat teknis berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21/rincian-f",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1/pasal-21",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 29 huruf d dihapus dan huruf g diubah sehingga Pasal 29 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "29",
+          "label": "Pasal 29",
+          "judul": null,
+          "teks": [
+           "Lembaga Penilaian Kesesuaian mengeluarkan sertifikat untuk barang yang sekurang-kurangnya memuat:"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "nomor dan tanggal penerbitan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "identitas pemilik barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "jenis dan jumlah barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "dihapus;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "metode pengujian mutu barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "tingkat mutu dan kelas barang;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "jangka waktu sertifikat untuk barang; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "tanda tangan pihak yang berwenang mewakili lembaga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 5,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29/rincian-h",
+            "urutan": 8
+           }
+          ],
+          "dikutip": true,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1/pasal-29",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "5",
+      "label": "5.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 32 huruf e diubah dan ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 32 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "32",
+          "label": "Pasal 32",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang meliputi:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "penyusunan kebijakan nasional untuk mempercepat pengembangan Sistem Resi Gudang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "pengoordinasian antarsektor pertanian, keuangan, perbankan, dan sektor terkait lainnya untuk pengembangan Sistem Resi Gudang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pengoordinasian antara Sistem Resi Gudang dan Perdagangan Berjangka Komoditi;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "pengembangan standardisasi komoditas dan pengembangan infrastruktur teknologi informasi;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "pemberian kemudahan bagi sektor koperasi, usaha kecil dan menengah, serta kelompok tani di bidang Sistem Resi Gudang; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "penguatan kelembagaan Sistem Resi Gudang dan infrastruktur pendukungnya, khususnya sektor keuangan dan pasar lelang komoditas."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1/rincian-f",
+              "urutan": 6
+             }
+            ],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Urusan Pemerintah Pusat di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dilaksanakan dan dikoordinasikan oleh Menteri."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1/pasal-32",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "6",
+      "label": "6.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 33 ditambahkan 1 (satu) ayat, yakni ayat (2) sehingga Pasal 33 berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "33",
+          "label": "Pasal 33",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang meliputi:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "pembuatan kebijakan daerah untuk mempercepat pelaksanaan Sistem Resi Gudang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "pengembangan komoditas unggulan di daerah;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "penguatan peran pelaku usaha ekonomi kerakyatan untuk mengembangkan pelaksanaan Sistem Resi Gudang; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 6,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "pemfasilitasian pengembangan pasar lelang komoditas."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1/rincian-d",
+              "urutan": 4
+             }
+            ],
+            "dikutip": true,
+            "halaman": 6,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Urusan Pemerintah Daerah di bidang pembinaan Sistem Resi Gudang sebagaimana dimaksud pada ayat (1) dikoordinasikan dengan Badan Pengawas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1/pasal-33",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "7",
+      "label": "7.",
+      "judul": null,
+      "teks": [
+       "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Bab",
+          "nomor": "IVA",
+          "label": "BAB IVA LEMBAGA JAMINAN RESI GUDANG",
+          "judul": "LEMBAGA JAMINAN RESI GUDANG",
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Pasal",
+            "nomor": "37A",
+            "label": "Pasal 37A",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Berdasarkan Undang-Undang ini dibentuk Lembaga Jaminan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Lembaga Jaminan melaksanakan tugas dan wewenangnya secara independen, transparan, dan akuntabel."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-2",
+              "urutan": 2
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "3",
+              "label": "(3)",
+              "judul": null,
+              "teks": [
+               "Lembaga Jaminan bertanggung jawab kepada Menteri."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a/ayat-3",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37B",
+            "label": "Pasal 37B",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Lembaga Jaminan berkedudukan di ibu kota Negara Republik Indonesia."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Lembaga Jaminan dapat memiliki kantor perwakilan di wilayah Negara Republik Indonesia."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-2",
+              "urutan": 2
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "3",
+              "label": "(3)",
+              "judul": null,
+              "teks": [
+               "Ketentuan mengenai persyaratan dan tata cara pembentukan kantor perwakilan diatur dalam Peraturan Pemerintah."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 7,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b/ayat-3",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37C",
+            "label": "Pasal 37C",
+            "judul": null,
+            "teks": [
+             "Modal awal Lembaga Jaminan diatur dalam Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37D",
+            "label": "Pasal 37D",
+            "judul": null,
+            "teks": [
+             "Lembaga Jaminan memiliki fungsi:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "melindungi hak Pemegang Resi Gudang dan/atau Penerima Hak Jaminan apabila terjadi kegagalan, ketidakmampuan, dan/atau kebangkrutan Pengelola Gudang dalam menjalankan kewajibannya; dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "memelihara stabilitas dan integritas Sistem Resi Gudang sesuai dengan kewenangannya."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37E",
+            "label": "Pasal 37E",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf a, Lembaga Jaminan mempunyai tugas:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "a",
+                "label": "a.",
+                "judul": null,
+                "teks": [
+                 "merumuskan dan menetapkan kebijakan pelaksanaan penjaminan pengelolaan barang oleh Pengelola Gudang; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1/rincian-a",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "b",
+                "label": "b.",
+                "judul": null,
+                "teks": [
+                 "melaksanakan penjaminan pengelolaan barang oleh Pengelola Gudang."
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1/rincian-b",
+                "urutan": 2
+               }
+              ],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Dalam menjalankan fungsi sebagaimana dimaksud dalam Pasal 37D huruf b, Lembaga Jaminan mempunyai tugas sebagai berikut:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "a",
+                "label": "a.",
+                "judul": null,
+                "teks": [
+                 "merumuskan dan menetapkan kebijakan dalam rangka memelihara stabilitas dan integritas Sistem Resi Gudang;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-a",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "b",
+                "label": "b.",
+                "judul": null,
+                "teks": [
+                 "merumuskan, menetapkan, dan melaksanakan kebijakan penyelesaian Pengelola Gudang gagal yang tidak berdampak luas (sistemik); dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-b",
+                "urutan": 2
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "c",
+                "label": "c.",
+                "judul": null,
+                "teks": [
+                 "melaksanakan penanganan Pengelola Gudang gagal yang berdampak luas (sistemik)."
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2/rincian-c",
+                "urutan": 3
+               }
+              ],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e/ayat-2",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37F",
+            "label": "Pasal 37F",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Dalam rangka melaksanakan tugas sebagaimana dimaksud dalam Pasal 37E, Lembaga Jaminan mempunyai wewenang sebagai berikut:"
+              ],
+              "teks_penutup": [],
+              "anak": [
+               {
+                "jenis": "Rincian",
+                "nomor": "a",
+                "label": "a.",
+                "judul": null,
+                "teks": [
+                 "menetapkan dan memungut kontribusi pada saat Pengelola Gudang pertama kali menjadi peserta;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 8,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-a",
+                "urutan": 1
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "b",
+                "label": "b.",
+                "judul": null,
+                "teks": [
+                 "menetapkan dan memungut uang jaminan atas setiap barang yang disimpan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-b",
+                "urutan": 2
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "c",
+                "label": "c.",
+                "judul": null,
+                "teks": [
+                 "melakukan pengelolaan kekayaan dan kewajiban Lembaga Jaminan;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-c",
+                "urutan": 3
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "d",
+                "label": "d.",
+                "judul": null,
+                "teks": [
+                 "mendapatkan dan memastikan data barang yang disimpan pemilik barang pada Pengelola Gudang sesuai dengan data dalam Resi Gudang, data dan laporan keadaan keuangan Pengelola Gudang;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-d",
+                "urutan": 4
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "e",
+                "label": "e.",
+                "judul": null,
+                "teks": [
+                 "melakukan pencocokan (rekonsiliasi), verifikasi, dan/atau konfirmasi atas data sebagaimana dimaksud pada huruf d;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-e",
+                "urutan": 5
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "f",
+                "label": "f.",
+                "judul": null,
+                "teks": [
+                 "menetapkan syarat, tata cara, dan ketentuan pembayaran klaim;"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-f",
+                "urutan": 6
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "g",
+                "label": "g.",
+                "judul": null,
+                "teks": [
+                 "menunjuk, menguasakan, dan/atau menugaskan pihak lain untuk bertindak bagi kepentingan dan/atau atas nama Lembaga Jaminan, guna melaksanakan sebagian tugas tertentu; dan"
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-g",
+                "urutan": 7
+               },
+               {
+                "jenis": "Rincian",
+                "nomor": "h",
+                "label": "h.",
+                "judul": null,
+                "teks": [
+                 "menjatuhkan sanksi administratif."
+                ],
+                "teks_penutup": [],
+                "anak": [],
+                "dikutip": true,
+                "halaman": 9,
+                "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1/rincian-h",
+                "urutan": 8
+               }
+              ],
+              "dikutip": true,
+              "halaman": 8,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Lembaga Jaminan dapat melakukan penyelesaian dan penanganan Pengelola Gudang gagal."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-2",
+              "urutan": 2
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "3",
+              "label": "(3)",
+              "judul": null,
+              "teks": [
+               "Dalam melakukan penyelesaian dan penanganan Pengelola Gudang gagal sebagaimana dimaksud pada ayat (2), Lembaga Jaminan dapat bertindak sebagai kreditur terhadap Pengelola Gudang berdasarkan hak subrogasi dari pemegang Resi Gudang dan/atau pemegang Hak Jaminan yang dapat mengajukan permohonan pailit kepada Pengadilan Niaga."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f/ayat-3",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37G",
+            "label": "Pasal 37G",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Dalam menjalankan tugas dan wewenangnya, Lembaga Jaminan dapat meminta data, informasi, dan/atau dokumen kepada pihak lain."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Setiap pihak yang dimintai data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (1), wajib memberikannya kepada Lembaga Jaminan, sepanjang tidak bertentangan dengan peraturan perundang-undangan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 9,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-2",
+              "urutan": 2
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "3",
+              "label": "(3)",
+              "judul": null,
+              "teks": [
+               "Setiap pihak yang karena jabatannya dilarang untuk memberitahukan data, informasi, dan/atau dokumen sebagaimana dimaksud pada ayat (2) dapat memberikan data, informasi, atau dokumen tersebut setelah mendapat izin dari pihak yang berwenang sesuai dengan ketentuan peraturan perundang-undangan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g/ayat-3",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37H",
+            "label": "Pasal 37H",
+            "judul": null,
+            "teks": [
+             "Setiap Pengelola Gudang yang melakukan kegiatan usaha di wilayah Republik Indonesia wajib menjadi peserta penjaminan yang dilaksanakan Lembaga Jaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37h",
+            "urutan": 8
+           },
+           {
+            "jenis": "Pasal",
+            "nomor": "37I",
+            "label": "Pasal 37I",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Ayat",
+              "nomor": "1",
+              "label": "(1)",
+              "judul": null,
+              "teks": [
+               "Ketentuan mengenai pembinaan, pengawasan, persyaratan dan kepesertaan penjaminan, pengumpulan dana, pengelolaan dana, serta struktur organisasi dan fungsi administrasi Lembaga Jaminan serta hal-hal yang terkait dengan pelaksanaan penjaminan Lembaga Jaminan akan diatur dengan Peraturan Pemerintah."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-1",
+              "urutan": 1
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "2",
+              "label": "(2)",
+              "judul": null,
+              "teks": [
+               "Dana yang terkumpul dalam Lembaga Jaminan hanya dapat digunakan untuk melindungi kepentingan pemegang Resi Gudang dan keamanan Penerima Hak Jaminan terhadap kegagalan atau ketidakmampuan dari Pengelola Gudang untuk melaksanakan kewajiban dengan baik terkait dengan diterbitkannya Resi Gudang."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-2",
+              "urutan": 2
+             },
+             {
+              "jenis": "Ayat",
+              "nomor": "3",
+              "label": "(3)",
+              "judul": null,
+              "teks": [
+               "Ketentuan mengenai penatausahaan rekening dalam kaitannya dengan jenis barang yang dijamin oleh Lembaga Jaminan diatur dengan Peraturan Pemerintah."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 10,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i/ayat-3",
+              "urutan": 3
+             }
+            ],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva/pasal-37i",
+            "urutan": 9
+           }
+          ],
+          "dikutip": true,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1/bab-iva",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "8",
+      "label": "8.",
+      "judul": null,
+      "teks": [
+       "Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "40",
+          "label": "Pasal 40",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Badan Pengawas berwenang mengenakan sanksi administratif atas pelanggaran terhadap ketentuan Undang-Undang ini dan peraturan pelaksanaannya oleh setiap pihak yang memperoleh persetujuan dari Badan Pengawas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Sanksi administratif sebagaimana dimaksud pada ayat (1) dapat berupa:"
+            ],
+            "teks_penutup": [],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "peringatan tertulis;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "denda administratif;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-b",
+              "urutan": 2
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "c",
+              "label": "c.",
+              "judul": null,
+              "teks": [
+               "pembatasan kegiatan usaha;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-c",
+              "urutan": 3
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "d",
+              "label": "d.",
+              "judul": null,
+              "teks": [
+               "perintah penggantian barang yang rusak dan/atau hilang dengan barang dengan mutu dan jumlah yang sama sesuai dengan yang tercantum dalam dokumen Resi Gudang;"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-d",
+              "urutan": 4
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "e",
+              "label": "e.",
+              "judul": null,
+              "teks": [
+               "pembekuan kegiatan usaha; dan/atau"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-e",
+              "urutan": 5
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "f",
+              "label": "f.",
+              "judul": null,
+              "teks": [
+               "pembatalan persetujuan."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 11,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2/rincian-f",
+              "urutan": 6
+             }
+            ],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40/ayat-2",
+            "urutan": 2
+           }
+          ],
+          "dikutip": true,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1/pasal-40",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "9",
+      "label": "9.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 40 dan Pasal 41 disisipkan 1 (satu) pasal, yakni Pasal 40A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "40A",
+          "label": "Pasal 40A",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Lembaga Jaminan menjatuhkan sanksi administratif kepada Pengelola Gudang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 37H."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa denda administratif dan/atau bunga."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif diatur dengan peraturan Lembaga Jaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 11,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1/pasal-40a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "10",
+      "label": "10.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 42 dan Pasal 43 disisipkan 1 (satu) pasal, yakni Pasal 42A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "42A",
+          "label": "Pasal 42A",
+          "judul": null,
+          "teks": [
+           "Setiap orang yang menolak memberikan data, informasi, dan/atau dokumen sebagaimana dimaksud dalam Pasal 37G ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp250.000.000,00 (dua ratus lima puluh juta rupiah)."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1/pasal-42a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "11",
+      "label": "11.",
+      "judul": null,
+      "teks": [
+       "Di antara Pasal 44 dan Pasal 45 disisipkan 1 (satu) pasal, yakni Pasal 44A sehingga berbunyi sebagai berikut:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "KutipanPerubahan",
+        "nomor": null,
+        "label": null,
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Pasal",
+          "nomor": "44A",
+          "label": "Pasal 44A",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Ayat",
+            "nomor": "1",
+            "label": "(1)",
+            "judul": null,
+            "teks": [
+             "Urusan Sistem Resi Gudang yang pada saat berlakunya Undang-Undang ini belum dapat diselesaikan, penyelesaiannya dilakukan berdasarkan ketentuan perundang-undangan di bidang Sistem Resi Gudang yang meringankan setiap orang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "2",
+            "label": "(2)",
+            "judul": null,
+            "teks": [
+             "Sebelum Lembaga Jaminan dibentuk berdasarkan Undang-Undang ini dan/atau peraturan pelaksanaannya, fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan dilaksanakan oleh lembaga yang melaksanakan kegiatan penjaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "3",
+            "label": "(3)",
+            "judul": null,
+            "teks": [
+             "Persyaratan dan tata cara penetapan lembaga yang melaksanakan fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-3",
+            "urutan": 3
+           },
+           {
+            "jenis": "Ayat",
+            "nomor": "4",
+            "label": "(4)",
+            "judul": null,
+            "teks": [
+             "Dengan berlakunya Undang-Undang ini, segala bentuk dan jenis Resi Gudang dan/atau sejenisnya wajib menyesuaikan dengan Undang-Undang dan/atau peraturan pelaksanaannya dalam jangka waktu paling lama 1 (satu) tahun setelah diundangkannya Undang-Undang ini."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 12,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a/ayat-4",
+            "urutan": 4
+           }
+          ],
+          "dikutip": true,
+          "halaman": 12,
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1/pasal-44a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": true,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11/kutipan-u1",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i/rincian-11",
+      "urutan": 11
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pada saat Undang-Undang ini mulai berlaku, semua peraturan pelaksanaan dalam Sistem Resi Gudang yang telah ada tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Semua peraturan perundang-undangan yang diperlukan untuk melaksanakan Undang-Undang ini harus diselesaikan paling lambat 1 (satu) tahun sejak diundangkannya Undang-Undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii/rincian-3",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penutup/rumusan",
+    "urutan": 1
+   },
+   {
+    "jenis": "Autentikasi",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Salinan sesuai dengan aslinya",
+     "KEMENTERIAN SEKRETARIAT NEGARA",
+     "REPUBLIK INDONESIA",
+     "Asisten Deputi Perundang-undangan",
+     "Bidang Perekonomian,",
+     "ttd",
+     "Setio Sapto Nugroho"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 13,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penutup/autentikasi",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 13,
+  "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 2011 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 9 TAHUN 2006 TENTANG SISTEM RESI GUDANG"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Salah satu tujuan pembangunan nasional adalah mewujudkan masyarakat adil dan makmur berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam wadah Negara Kesatuan Republik Indonesia yang merdeka, bersatu, dan berkedaulatan rakyat dalam suasana perikehidupan bangsa yang aman, tenteram, tertib, dan dinamis. Pembangunan nasional sebagai pengamalan Pancasila yang mencakup seluruh aspek kehidupan bangsa diselenggarakan bersama oleh masyarakat dan pemerintah. Masyarakat sebagai pelaku utama pembangunan bersama pemerintah berkewajiban mengarahkan, membimbing, melindungi, serta menumbuhkan suasana yang kondusif.",
+     "Dalam menghadapi persaingan yang semakin ketat pada era globalisasi diperlukan kesiapan dunia usaha untuk menghadapi perubahan yang sangat cepat di bidang ekonomi khususnya perdagangan. Salah satu upaya untuk menghadapi persaingan tersebut diperlukan instrumen dalam penataan sistem perdagangan yang efektif dan efisien sehingga harga barang yang ditawarkan dapat bersaing di pasar global.",
+     "Efisiensi perdagangan dapat tercapai apabila didukung oleh iklim usaha yang kondusif dengan tersedianya dan tertatanya sistem pembiayaan perdagangan yang dapat diakses oleh setiap pelaku usaha secara tepat waktu. Sistem pembiayaan perdagangan sangat diperlukan bagi dunia usaha untuk menjamin kelancaran usahanya, terutama bagi petani serta usaha kecil dan menengah yang berbasis pertanian yang umumnya menghadapi masalah pembiayaan karena keterbatasan akses dan jaminan kredit. Dalam konteks pemberdayaan dan pembinaan kepada petani serta usaha kecil dan menengah yang berbasis pertanian tersebut, Resi Gudang merupakan salah satu solusi untuk memperoleh pembiayaan dengan jaminan komoditi yang tersimpan di gudang.",
+     "Melalui Resi Gudang, akses untuk memperoleh pembiayaan dengan mekanisme yang sederhana dapat diperoleh petani serta usaha kecil dan menengah yang berbasis pertanian. Kata kunci dari Sistem Resi Gudang adalah kelaikan gudang (*warehouse ability*). Diharapkan dengan Sistem Resi Gudang ini dapat meningkatkan produktivitas dan kualitas produk yang dihasilkan para petani, serta menetapkan strategi jadwal tanam dan pemasarannya.",
+     "Setelah diundangkannya Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 14 Juli 2006 dan Peraturan Pemerintah Nomor 36 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang pada tanggal 22 Juni 2007, Sistem Resi Gudang di Indonesia diharapkan dapat berjalan dengan baik dan meningkat dengan cepat. Namun, dalam perkembangannya terdapat beberapa kelemahan di lapangan yang sangat menghambat perkembangan Resi Gudang, di antaranya adalah dengan tidak tersedianya mekanisme jaminan yang relatif terjangkau bagi pelaku usaha apabila Pengelola Gudang mengalami pailit atau melakukan kelalaian dalam pengelolaan (*mishandling*) sehingga tidak dapat melaksanakan kewajibannya mengembalikan barang yang disimpan di gudang sesuai dengan kualitas dan kuantitas yang tertera dalam Resi Gudang.",
+     "Mekanisme jaminan yang relatif terjangkau bagi pelaku usaha dapat diatasi dengan membentuk Lembaga Jaminan Resi Gudang. Pembentukan Lembaga Jaminan Resi Gudang (*Guarantee Fund*) ini memerlukan dasar hukum yang kuat berupa Undang-Undang karena mewajibkan Pengelola Gudang untuk menjadi anggota Lembaga Jaminan Resi Gudang dan membayar sejumlah uang (iuran) ke Lembaga Jaminan Resi Gudang. Lembaga Jaminan Resi Gudang inilah yang akan bertindak sebagai penjamin apabila terdapat Pengelola Gudang yang mengalami kegagalan (wanprestasi) terhadap pemegang Resi Gudang dan pemegang Hak Jaminan atas Resi Gudang.",
+     "Dengan dibentuknya Lembaga Jaminan Resi Gudang diharapkan kepercayaan pelaku usaha (pemegang Resi Gudang, bank, dan Pengelola Gudang) terhadap integritas Sistem Resi Gudang akan makin meningkat. Dengan demikian, seluruh pelaku usaha dari skala besar (pedagang, prosesor, eksportir, dan perusahaan perkebunan) sampai skala kecil (petani, kelompok tani, gabungan kelompok tani, dan koperasi) merasa terlindungi dengan mempergunakan Sistem Resi Gudang sehingga dalam waktu singkat diharapkan jumlah pelaku usaha yang terlibat, volume barang yang disimpan di gudang, jumlah kredit yang dikucurkan oleh bank dapat meningkat dengan cepat."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "I",
+      "label": "Pasal I",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 1",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "1",
+          "label": "Pasal 1",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 16,
+          "cakupan": [
+           "1"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-1",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 2",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "5",
+          "label": "Pasal 5",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “jenis Resi Gudang” adalah Resi Gudang Atas Nama atau Resi Gudang Atas Perintah."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf e",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf f",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf g",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “waktu jatuh tempo simpan barang” adalah masa jatuh tempo penyimpanan barang. Berakhirnya masa jatuh tempo tidak bisa dianggap sebagai berakhirnya hak atas Resi Gudang oleh Pemegang Resi Gudang untuk menuntut hak atas barang.",
+             "Ada 2 metode penyimpanan barang:"
+            ],
+            "teks_penutup": [
+             "Metode tersebut harus dinyatakan oleh Pengelola Gudang. Jika barang disimpan dengan metode menjaga identitas barang, tanggal kadaluarsa dari tanggal jatuh tempo akan menyebabkan Resi Gudang tidak berlaku untuk dikuasakan, ditransfer, atau diperjualbelikan."
+            ],
+            "anak": [
+             {
+              "jenis": "Rincian",
+              "nomor": "a",
+              "label": "a.",
+              "judul": null,
+              "teks": [
+               "metode pencampuran (*co-mingled*); dan"
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 16,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g/rincian-a",
+              "urutan": 1
+             },
+             {
+              "jenis": "Rincian",
+              "nomor": "b",
+              "label": "b.",
+              "judul": null,
+              "teks": [
+               "metode menjaga identitas barang (*identity preserve*)."
+              ],
+              "teks_penutup": [],
+              "anak": [],
+              "dikutip": true,
+              "halaman": 16,
+              "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g/rincian-b",
+              "urutan": 2
+             }
+            ],
+            "dikutip": true,
+            "halaman": 16,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf h",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-h",
+            "urutan": 8
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf i",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-i",
+            "urutan": 9
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf j",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5/huruf-j",
+            "urutan": 10
+           }
+          ],
+          "dikutip": true,
+          "halaman": 16,
+          "cakupan": [
+           "5"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-5",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 3",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "21",
+          "label": "Pasal 21",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “pemeriksaan teknis” adalah rangkaian kegiatan mencari, mengumpulkan, dan mengolah data dan/atau keterangan lain yang dilakukan oleh pemeriksa untuk menentukan ada atau tidaknya pelanggaran terhadap ketentuan peraturan perundang-undangan dalam Sistem Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf e",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf f",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 17,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21/huruf-f",
+            "urutan": 6
+           }
+          ],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "21"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3/pasal-21",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 4",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "29",
+          "label": "Pasal 29",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "29"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-29",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 5",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "32",
+          "label": "Pasal 32",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "32"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-5/pasal-32",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "33",
+          "label": "Pasal 33",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "33"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-33",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 7",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37A",
+          "label": "Pasal 37A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 17,
+          "cakupan": [
+           "37A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37a",
+          "urutan": 1
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37B",
+          "label": "Pasal 37B",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "37B"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37b",
+          "urutan": 2
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37C",
+          "label": "Pasal 37C",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "37C"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37c",
+          "urutan": 3
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37D",
+          "label": "Pasal 37D",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "37D"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37d",
+          "urutan": 4
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37E",
+          "label": "Pasal 37E",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-a",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “tidak berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang tidak menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-b",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “berdampak luas” adalah suatu kondisi sulit yang ditimbulkan oleh pengelolaan Gudang yang menyebabkan hilangnya kepercayaan terhadap Sistem Resi Gudang."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e/huruf-c",
+            "urutan": 5
+           }
+          ],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "37E"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37e",
+          "urutan": 5
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37F",
+          "label": "Pasal 37F",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf a",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-a",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf b",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-b",
+            "urutan": 3
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf c",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-c",
+            "urutan": 4
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf d",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-d",
+            "urutan": 5
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf e",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-e",
+            "urutan": 6
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf f",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 18,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-f",
+            "urutan": 7
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf g",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-g",
+            "urutan": 8
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Huruf h",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/huruf-h",
+            "urutan": 9
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-2",
+            "urutan": 10
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f/ayat-3",
+            "urutan": 11
+           }
+          ],
+          "dikutip": true,
+          "halaman": 18,
+          "cakupan": [
+           "37F"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37f",
+          "urutan": 6
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37G",
+          "label": "Pasal 37G",
+          "judul": null,
+          "teks": [],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (1)",
+            "judul": null,
+            "teks": [
+             "Yang dimaksud dengan “pihak lain” adalah pihak-pihak yang berkaitan dengan tugas dan kewenangan Lembaga Jaminan."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-1",
+            "urutan": 1
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (2)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-2",
+            "urutan": 2
+           },
+           {
+            "jenis": "PenjelasanUnit",
+            "nomor": null,
+            "label": "Ayat (3)",
+            "judul": null,
+            "teks": [
+             "Cukup jelas."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": true,
+            "halaman": 19,
+            "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g/ayat-3",
+            "urutan": 3
+           }
+          ],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "37G"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37g",
+          "urutan": 7
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37H",
+          "label": "Pasal 37H",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "37H"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37h",
+          "urutan": 8
+         },
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "37I",
+          "label": "Pasal 37I",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "37I"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7/pasal-37i",
+          "urutan": 9
+         }
+        ],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "40",
+          "label": "Pasal 40",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "40"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-8/pasal-40",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 9",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "40A",
+          "label": "Pasal 40A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "40A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-9/pasal-40a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 10",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "42A",
+          "label": "Pasal 42A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "42A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-10/pasal-42a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Angka 11",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "PenjelasanPasal",
+          "nomor": "44A",
+          "label": "Pasal 44A",
+          "judul": null,
+          "teks": [
+           "Cukup jelas."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": true,
+          "halaman": 19,
+          "cakupan": [
+           "44A"
+          ],
+          "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-11/pasal-44a",
+          "urutan": 1
+         }
+        ],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i/angka-11",
+        "urutan": 11
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "cakupan": [
+       "I"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-i",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "II",
+      "label": "Pasal II",
+      "judul": null,
+      "teks": [
+       "Cukup jelas."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "cakupan": [
+       "II"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal/pasal-ii",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 14,
+  "iri": "http://www.semanticweb.org/odh/data/uu-9-2011/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 8 Agustus 2911",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd",
+    "DR. H. SUSILO BAMBANG YUDHOYONO"
+   ],
+   "halaman": 13,
+   "tempat": "Jakarta",
+   "tanggal": "2911-08-08",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "DR. H. SUSILO BAMBANG YUDHOYONO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 8 Agustus 2011",
+    "MENTERI HUKUM DAN HAK ASASI MANUSIA",
+    "REPUBLIK INDONESIA,",
+    "ttd",
+    "PATRIALIS AKBAR"
+   ],
+   "halaman": 13,
+   "tempat": "Jakarta",
+   "tanggal": "2011-08-08",
+   "jabatan": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA",
+   "nama": "PATRIALIS AKBAR"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2011,
+   "nomor": "78",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 78",
+   "halaman": 13
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "5231",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 5231",
+   "halaman": 19
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 43,
+  "penutup": 300,
+  "penjelasan": 336,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2011-08-08",
+ "ragam_lama_aktif": true,
+ "slug": "uu-9-2011",
+ "iri": "http://www.semanticweb.org/odh/data/uu-9-2011",
+ "catatan": []
+}

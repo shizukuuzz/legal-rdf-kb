@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#idSumber">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">id berkas sumber</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPresiden">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Presiden</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KeputusanPresiden">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Keputusan Presiden</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#TambahanLembaranDaerah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Tambahan Lembaran Daerah</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Rumusan perintah pengundangan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BagianKhusus">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Bagian bertajuk selain Bab</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">urutan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanMA">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Mahkamah Agung</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bagian">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Bagian</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Memutuskan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Bab</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Butir dasar hukum</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Pasal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#TambahanLembaranNegara">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Tambahan Lembaran Negara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasalDemiPasal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penjelasan pasal demi pasal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Pengundangan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JudulPenjelasan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Judul penjelasan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BeritaNegara">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Berita Negara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">bersumber dari unit</rdfs:label>
+    <rdfs:comment xml:lang="id">Unit tempat sebuah peristiwa dinyatakan.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">tanggal</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/startDate"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teksRujukan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">teks rujukan yang tidak terselesaikan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">memiliki peristiwa</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tentang">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">tentang</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penutup</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#menjelaskan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">menjelaskan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">termasuk peraturan</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/isPartOf"/>
+    <rdfs:comment xml:lang="id">Dokumen peraturan tempat unit itu berada.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penjelasan ayat/huruf/angka</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUmum">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penjelasan umum</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranNegara">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Lembaran Negara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Konsiderans (Menimbang)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Unit peraturan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+    <rdfs:comment xml:lang="id">Bagian dari dokumen peraturan: zona, unit struktur, unit penjelasan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penjelasan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penjelasan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Perundang-undangan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Legislation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">nomor</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Paragraf">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Paragraf</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Undang-Undang Dasar</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ditempatkanDalam">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">ditempatkan dalam</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">halaman sumber</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">merujuk peraturan</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/citation"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KetetapanMPR">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Ketetapan MPR</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahKabupatenKota">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Kabupaten/Kota</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Rincian (huruf/angka)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judul">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">judul peraturan</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/name"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Menetapkan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#dikutip">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">bagian dari kutipan perubahan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Buku">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Buku</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Perppu">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Pemerintah Pengganti Undang-Undang</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Autentikasi">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Autentikasi salinan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Kutipan bunyi baru pada peraturan perubahan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomorPenempatan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">nomor penempatan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#namaPejabat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">nama pejabat</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#mencabut">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">mencabut</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penempatan dalam lembaran/berita</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judulUnit">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">judul unit</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#InstruksiPresiden">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Instruksi Presiden</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">bagian dari</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/isPartOf"/>
+    <rdfs:comment xml:lang="id">Induk langsung sebuah unit (unit lain atau dokumen peraturan).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerahProvinsi">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah Provinsi</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Persetujuan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Persetujuan bersama</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">teks</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/text"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Jabatan pembentuk</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum">
+    <dct:title xml:lang="id">Kosakata RDF dokumen peraturan (RDFS)</dct:title>
+    <dct:description xml:lang="id">Kosakata RDFS untuk mengubah dokumen peraturan Indonesia menjadi triple RDF secara berbasis aturan.</dct:description>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-13</dct:created>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">tahun</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peristiwa</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">merujuk unit</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/citation"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KeputusanMenteri">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Keputusan Menteri</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanDaerah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Daerah</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahunPenempatan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">tahun penempatan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Dasar hukum (Mengingat)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#jabatanPejabat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">jabatan pejabat</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Butir konsiderans</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ketentuanPencabutan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">unit yang memuat pencabutan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomorRegister">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">nomor register</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanKepalaDaerah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Gubernur/Bupati/Wali Kota</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Pembukaan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Lampiran">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Lampiran</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">berdasarkan (dasar hukum)</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Batang Tubuh</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ketentuanPerubahan">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">unit yang memuat perubahan</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tempat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">tempat</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Frasa pembuka</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teksPenutup">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">teks penutup sesudah rincian</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://schema.org/text"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penjelasan pasal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#caraMulaiBerlaku">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">cara mulai berlaku</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">di luar korpus</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Penetapan/pengesahan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Peristiwa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Ayat</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanMenteri">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Menteri</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanLain">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Bagian lain penjelasan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BeritaDaerah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Berita Daerah</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPemerintah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan Pemerintah</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Unit yang dirujuk dari peraturan di luar korpus</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitPeraturan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanLainnya">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Peraturan lainnya</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#mengubah">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="id">mengubah</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Undang-Undang</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPerundangUndangan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranDaerah">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="id">Lembaran Daerah</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penempatan"/>
+  </rdf:Description>
+</rdf:RDF>

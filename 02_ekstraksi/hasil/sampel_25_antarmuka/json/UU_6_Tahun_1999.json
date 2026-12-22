@@ -1,0 +1,463 @@
+{
+ "id": "UU_6_Tahun_1999",
+ "meta": {
+  "id": "UU_6_Tahun_1999",
+  "jenis": "UU",
+  "nomor": "6",
+  "tahun": "1999",
+  "jumlah_halaman": "4",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "6",
+  "tahun": 1999,
+  "tentang": "PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa Pasal 37 Undang-Undang Dasar 1945 telah menetapkan prosedur perubahan Undang-Undang Dasar yakni perubahan dapat dilakukan oleh Majelis Permusyawaratan Rakyat dengan syarat sekurang-kurangnya 2/3 dari jumlah anggota Majelis harus hadir, dan putusan diambil dengan persetujuan sekurang-kurangnya 2/3 dari jumlah yang hadir;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan tentang Referendum;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Republik Indonesia Nomor IV/MPR/1983 tentang Referendum, sehingga Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, perlu membentuk Undang-undang yang mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 37 Undang-Undang Dasar 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 tentang Pencabutan Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Dengan Persetujuan",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Pasal",
+    "nomor": "I",
+    "label": "Pasal I",
+    "judul": null,
+    "teks": [
+     "Mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum (Lembaran Negara Tahun 1985 Nomor 29, Tambahan Lembaran Negara Nomor 3288)."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Pasal",
+    "nomor": "II",
+    "label": "Pasal II",
+    "judul": null,
+    "teks": [
+     "Undang-undang ini mulai berlaku pada tanggal diundangkan."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii",
+    "urutan": 2
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 3,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 3,
+  "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "I. UMUM",
+    "judul": null,
+    "teks": [
+     "Dalam Pasal 37 Undang-Undang Dasar 1945 telah ditentukan secara jelas prosedur untuk mengubah Undang-Undang Dasar 1945, sedangkan dalam Undang-undang Nomor 5 Tahun 1985 tentang Referendum, ketentuan mengenai perubahan Undang-Undang Dasar tidak sesuai dengan jiwa dan semangat serta prinsip perwakilan sebagaimana diamanatkan Undang-Undang Dasar 1945. Selain itu hal yang sangat mendasar bahwa di dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan mengenai Referendum.",
+     "Selanjutnya, ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.",
+     "Berdasarkan berbagai pertimbangan tersebut, maka sebagai tindak lanjut yang konkret, Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "II. PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "I",
+      "label": "Pasal I",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "cakupan": [
+       "I"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "II",
+      "label": "Pasal II",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 4,
+      "cakupan": [
+       "II"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 4,
+  "iri": "http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 23 Maret 1999",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd.",
+    "BACHARUDDIN JUSUF HABIBIE"
+   ],
+   "halaman": 3,
+   "tempat": "Jakarta",
+   "tanggal": "1999-03-23",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "BACHARUDDIN JUSUF HABIBIE"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 23 Maret 1999",
+    "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA,",
+    "ttd.",
+    "AKBAR TANDJUNG"
+   ],
+   "halaman": 3,
+   "tempat": "Jakarta",
+   "tanggal": "1999-03-23",
+   "jabatan": "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "AKBAR TANDJUNG"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 1999,
+   "nomor": "34",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 34",
+   "halaman": 3
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "3818",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3818",
+   "halaman": 4
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 42,
+  "penutup": 52,
+  "penjelasan": 78,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "1999-03-23",
+ "ragam_lama_aktif": true,
+ "slug": "uu-6-1999",
+ "iri": "http://www.semanticweb.org/odh/data/uu-6-1999",
+ "catatan": []
+}

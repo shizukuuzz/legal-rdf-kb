@@ -1,0 +1,2556 @@
+{
+  "id": "PP_29_Tahun_1980",
+  "jenis": "PP",
+  "nomor": "29",
+  "tahun": 1980,
+  "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 29 TAHUN 1980 TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN",
+  "id_judul": "PP_29_Tahun_1980/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/13",
+        "jenis": "frasa_pembuka",
+        "teks": "Presiden Republik Indonesia,",
+        "rentang_sumber": [
+          13,
+          15
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/16",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          16,
+          16
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/17",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa pengumpulan sumbangan untuk pembangunan dalam bidang kesejahteraan sosial sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273), merupakan salah satu unsur penunjang usaha kesejahteraan sosial yang dilandasi oleh jiwa kegotong royongan;",
+        "rentang_sumber": [
+          17,
+          64
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/65",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa pengumpulan sumbangan tersebut termasuk salah satu usaha pengerahan dan penggunaan dana bagi kegiatan kesejahteraan sosial di dalam masyarakat, sebagaimana dimaksud dalam Pasal 10 Undang-undang Nomor 6 Tahun 1974 (Lembaran Negara Tahun 1974 Nomor 53);",
+        "rentang_sumber": [
+          65,
+          100
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/101",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa untuk kelancaran dan ketertiban pelaksanaan yang menyangkut pengerahan dan penggunaan dana bagi kesejahteraan sosial di dalam masyarakat, maka pelaksanaan pengumpulan sumbangan perlu diatur dengan Peraturan Pemerintah;",
+        "rentang_sumber": [
+          101,
+          128
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/129",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          129,
+          129
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/130",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 5 ayat (2) Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          130,
+          137
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/138",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273);",
+        "rentang_sumber": [
+          138,
+          159
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/160",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037);",
+        "rentang_sumber": [
+          160,
+          181
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/182",
+        "jenis": "mengingat",
+        "label": "4.",
+        "teks": "Undang-undang Nomor 6 Tahun 1974 tentang Ketentuan-ketentuan Pokok Kesejahteraan Sosial (Lembaran Negara Tahun 1974 Nomor 53, Tambahan Lembaran Negara Nomor 3039);",
+        "rentang_sumber": [
+          182,
+          203
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/204",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          204,
+          204
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/205",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN PEMERINTAH TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN.",
+        "rentang_sumber": [
+          205,
+          211
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1425",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO",
+        "rentang_sumber": [
+          1425,
+          1429
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/1438",
+        "jenis": "pejabat",
+        "teks": "MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH",
+        "rentang_sumber": [
+          1438,
+          1444
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PP_29_Tahun_1980/sumber/212",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        212,
+        215
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/216",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Peraturan Pemerintah ini yang dimaksud dengan :",
+          "rentang_sumber": [
+            216,
+            225
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/226",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Usaha Kesejahteraan Sosial adalah semua program, upaya, dan kegiatan yang ditujukan untuk mewujudkan, membina, memelihara, memulihkan, dan mengembangkan kesejahteraan sosial, sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 6 Tahun 1974 tentang Ketentuan ketentuan Pokok Kesejahteraan Sosial;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                226,
+                264
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/265",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Organisasi adalah organisasi kemasyarakatan Indonesia yang memenuhi persyaratan tertentu yang mempunyai program, upaya, dan kegiatan yang ditujukan untuk mewujudkan, membina, memelihara, dan meningkatkan kesejahteraan sosial masyarakat;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                265,
+                291
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/292",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Pengumpulan sumbangan adalah setiap usaha mendapatkan uang atau barang untuk pembangunan dalam bidang kesejahteraan sosial, mental/ agama/kerokhanian, kejasmanian, pendidikan dan bidang kebudayaan, sebagaimana dimaksud dalam Pasal 1 Undang-undang Nomor 9 Tahun 1961 tentang Pengumpulan Uang atau Barang;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                292,
+                329
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/330",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Usaha pengumpulan sumbangan adalah semua program, upaya, dan kegiatan dalam rangka pengumpulan sumbangan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                330,
+                343
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/344",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Pejabat yang berwenang adalah Pejabat yang berwenang memberi izin yakni Menteri Sosial, Gubernur/Kepala Daerah Tingkat I, dan Bupati/ Walikotamadya Kepala Daerah Tingkat II;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                344,
+                367
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/368",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Menteri adalah Menteri Sosial.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                368,
+                372
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/226",
+            "PP_29_Tahun_1980/sumber/265",
+            "PP_29_Tahun_1980/sumber/292",
+            "PP_29_Tahun_1980/sumber/330",
+            "PP_29_Tahun_1980/sumber/344",
+            "PP_29_Tahun_1980/sumber/368"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/216"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/373",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "USAHA PENGUMPULAN SUMBANGAN",
+      "rentang_sumber": [
+        373,
+        377
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/378",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "teks": "Pengumpulan sumbangan dilaksanakan berdasarkan izin dari Pejabat yang berwenang.",
+          "rentang_sumber": [
+            378,
+            388
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/389",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "rentang_sumber": [
+            389,
+            390
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/391",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Usaha pengumpulan sumbangan dilakukan oleh organisasi dan berdasarkan sukarela tanpa paksaan langsung atau tidak langsung.",
+              "rentang_sumber": [
+                391,
+                406
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/407",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Persyaratan organisasi sebagaimana dimaksud dalam ayat (1), ditetapkan oleh Menteri.",
+              "rentang_sumber": [
+                407,
+                417
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/391",
+            "PP_29_Tahun_1980/sumber/407"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/418",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "teks": "Tujuan pengumpulan sumbangan adalah untuk menunjang kegiatan dalam bidang :",
+          "rentang_sumber": [
+            418,
+            429
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/430",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "sosial;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                430,
+                431
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/432",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "pendidikan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                432,
+                433
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/434",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "kesehatan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                434,
+                435
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/436",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "olah raga;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                436,
+                438
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/439",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "agama/kerokhanian;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                439,
+                440
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/441",
+              "jenis": "rincian",
+              "label": "f.",
+              "teks": "kebudayaan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                441,
+                442
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/443",
+              "jenis": "rincian",
+              "label": "g.",
+              "teks": "bidang kesejahteraan sosial lainnya; yang tidak bertentangan dengan peraturan perundang-undangan dan program Pemerintah dalam bidang kesejahteraan sosial.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                443,
+                460
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/430",
+            "PP_29_Tahun_1980/sumber/432",
+            "PP_29_Tahun_1980/sumber/434",
+            "PP_29_Tahun_1980/sumber/436",
+            "PP_29_Tahun_1980/sumber/439",
+            "PP_29_Tahun_1980/sumber/441",
+            "PP_29_Tahun_1980/sumber/443"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/461",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "rentang_sumber": [
+            461,
+            462
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/463",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pengumpulan sumbangan dapat diselenggarakan dengan cara :",
+              "rentang_sumber": [
+                463,
+                470
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/471",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "mengadakan pertunjukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    471,
+                    473
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/474",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "mengadakan bazar;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    474,
+                    476
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/477",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "penjualan barang secara lelang;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    477,
+                    481
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/482",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "penjualan kartu undangan menghadiri suatu pertunjukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    482,
+                    488
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/489",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "penjualan perangko amal;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    489,
+                    492
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/493",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "pengedaran daftar (les) derma;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    493,
+                    497
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/498",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "penjualan kupon-kupon sumbangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    498,
+                    501
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/502",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "penempatan kotak-kotak sumbangan di tempat-tempat umum;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    502,
+                    508
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/509",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "penjualan barang/bahan atau jasa dengan harga atau pembayaran yang melebihi harga yang sebenarnya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    509,
+                    522
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/523",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "pengiriman blangko poswesel untuk meminta sumbangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    523,
+                    529
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/530",
+                  "jenis": "rincian",
+                  "label": "k.",
+                  "teks": "permintaan secara langsung kepada yang bersangkutan tertulis atau lisan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    530,
+                    539
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/471",
+                "PP_29_Tahun_1980/sumber/474",
+                "PP_29_Tahun_1980/sumber/477",
+                "PP_29_Tahun_1980/sumber/482",
+                "PP_29_Tahun_1980/sumber/489",
+                "PP_29_Tahun_1980/sumber/493",
+                "PP_29_Tahun_1980/sumber/498",
+                "PP_29_Tahun_1980/sumber/502",
+                "PP_29_Tahun_1980/sumber/509",
+                "PP_29_Tahun_1980/sumber/523",
+                "PP_29_Tahun_1980/sumber/530"
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/540",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Jenis cara pengumpulan sumbangan selain yang tersebut dalam ayat (1), ditetapkan oleh Menteri.",
+              "rentang_sumber": [
+                540,
+                553
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/463",
+            "PP_29_Tahun_1980/sumber/540"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/554",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "rentang_sumber": [
+            554,
+            555
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/556",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pembiayaan usaha pengumpulan sumbangan sebanyak-banyaknya 10% (sepuluh persen) dari hasil pengumpulan sumbangan yang bersangkutan.",
+              "rentang_sumber": [
+                556,
+                570
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/571",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Hasil pendapatan pengumpulan sumbangan tersebut dalam Pasal 5 demikian pula dengan jumlah uang yang disumbangkan, dengan izin Menteri Keuangan. dapat dibebaskan dari pajak dan pungutan-pungutan lainnya.",
+              "rentang_sumber": [
+                571,
+                597
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/598",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Pelaksanaan ketentuan ayat (2) diatur lebih lanjut oleh Menteri Keuangan.",
+              "rentang_sumber": [
+                598,
+                608
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/556",
+            "PP_29_Tahun_1980/sumber/571",
+            "PP_29_Tahun_1980/sumber/598"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/378",
+        "PP_29_Tahun_1980/sumber/389",
+        "PP_29_Tahun_1980/sumber/418",
+        "PP_29_Tahun_1980/sumber/461",
+        "PP_29_Tahun_1980/sumber/554"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/609",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "TATACARA PERMOHONAN IZIN",
+      "rentang_sumber": [
+        609,
+        613
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/614",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "teks": "Surat permohonan izin penyelenggaraan pengumpulan sumbangan diajukan oleh organisasi pemohon kepada :",
+          "rentang_sumber": [
+            614,
+            627
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/628",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Menteri,dalam hal pengumpulan sumbangan meliputi:",
+              "tingkat": 1,
+              "rentang_sumber": [
+                628,
+                633
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/634",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "seluruh wilayah Republik Indonesia;",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    634,
+                    638
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/639",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "lebih dari satu wilayah Propinsi;",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    639,
+                    644
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/645",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "satu wilayah Propinsi, tetapi pemohon berkedudukan di Propinsi lain.",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    645,
+                    654
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/634",
+                "PP_29_Tahun_1980/sumber/639",
+                "PP_29_Tahun_1980/sumber/645"
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/655",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Gubernur/Kepala Daerah Tingkat I, dalam hal pengumpulan sumbangan itu meliputi :",
+              "tingkat": 1,
+              "rentang_sumber": [
+                655,
+                666
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/667",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "seluruh wilayah Propinsi yang bersangkutan;",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    667,
+                    672
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/673",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "lebih dari satu wilayah Kabupaten/Kotamadya dari wilayah Propinsi yang bersangkutan.",
+                  "tingkat": 2,
+                  "rentang_sumber": [
+                    673,
+                    683
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/667",
+                "PP_29_Tahun_1980/sumber/673"
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/684",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Bupati/Walikotamadya Kepala Daerah Tingkat II, dalam hal pengumpulan sumbangan diselenggarakan dalam wilayah Kabupaten/ Kotamadya yang bersangkutan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                684,
+                700
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/628",
+            "PP_29_Tahun_1980/sumber/655",
+            "PP_29_Tahun_1980/sumber/684"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/701",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "teks": "Surat Permohonan izin penyelenggaraan pengumpulan sumbangan sebagaimana dimaksuda dalam Pasal 7, harus dengan jelas memuat :",
+          "rentang_sumber": [
+            701,
+            718
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/719",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Nama dan alamat organisasi pemohon;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                719,
+                724
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/725",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "waktu pendirian;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                725,
+                727
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/728",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "susunan pengurus;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                728,
+                730
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/731",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "kegiatan sosial yang telah dilaksanakan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                731,
+                736
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/737",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "maksud dan tujuan pengumpulan sumbangan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                737,
+                742
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/743",
+              "jenis": "rincian",
+              "label": "f.",
+              "teks": "usaha-usaha yang telah dilaksanakan untuk tujuan tersebut;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                743,
+                750
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/751",
+              "jenis": "rincian",
+              "label": "g.",
+              "teks": "waktu penyelenggaraan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                751,
+                753
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/754",
+              "jenis": "rincian",
+              "label": "h.",
+              "teks": "luas penyelenggaraan (wilayah, golongan);",
+              "tingkat": 1,
+              "rentang_sumber": [
+                754,
+                758
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/759",
+              "jenis": "rincian",
+              "label": "i.",
+              "teks": "cara penyelenggaraan dan penyaluran;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                759,
+                763
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/764",
+              "jenis": "rincian",
+              "label": "j.",
+              "teks": "rencana pelaksanaan proyek dan rencana pembiayaan secara terperinci.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                764,
+                772
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/719",
+            "PP_29_Tahun_1980/sumber/725",
+            "PP_29_Tahun_1980/sumber/728",
+            "PP_29_Tahun_1980/sumber/731",
+            "PP_29_Tahun_1980/sumber/737",
+            "PP_29_Tahun_1980/sumber/743",
+            "PP_29_Tahun_1980/sumber/751",
+            "PP_29_Tahun_1980/sumber/754",
+            "PP_29_Tahun_1980/sumber/759",
+            "PP_29_Tahun_1980/sumber/764"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/773",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "rentang_sumber": [
+            773,
+            774
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/775",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Surat Permohonan izin pengumpulan sumbangan yang ditujukan kepada Menteri, harus disertai:",
+              "rentang_sumber": [
+                775,
+                786
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/787",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Surat persetujuan Gubernur Kepala Daerah Tingkat I tempat organisasi pemohon berkedudukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    787,
+                    798
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/799",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Bagi pemohon yang berkedudukan di Propinsi lain, disamping persetujuan sebagaimana dimaksud dalam huruf a harus disertai pula persetujuan Gubernur Kepala Daerah Tingkat I tempat pengumpulan sumbangan akan diselenggarakan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    799,
+                    827
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/828",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Surat keterangan dari Instansi Kepolisian setempat, mengenai loyalitas para pengurusnya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    828,
+                    838
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/787",
+                "PP_29_Tahun_1980/sumber/799",
+                "PP_29_Tahun_1980/sumber/828"
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/839",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Surat permohonan izin pengumpulan sumbangan yang diajukan kepada Gubernur Kepala Daerah Tingkat I, harus disertai :",
+              "rentang_sumber": [
+                839,
+                855
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/856",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Surat persetujuan dari Bupati/Walikotamadya Kepala Daerah Tingkat II tempat organisasi pemohon berkedudukan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    856,
+                    868
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/869",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Surat keterangan dari Instansi Kepolisian setempat, mengenai loyalitas dari para pengurusnya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    869,
+                    880
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/856",
+                "PP_29_Tahun_1980/sumber/869"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/775",
+            "PP_29_Tahun_1980/sumber/839"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/614",
+        "PP_29_Tahun_1980/sumber/701",
+        "PP_29_Tahun_1980/sumber/773"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/881",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PERIZINAN",
+      "rentang_sumber": [
+        881,
+        883
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/884",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "teks": "Izin pengumpulan sumbangan hanya dapat diberikan kepada organisasi pemohon setelah memenuhi persyaratan sebagaimana yang diatur dalam Pasal 3, Pasal 4, dan Pasal 5.",
+          "rentang_sumber": [
+            884,
+            908
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/909",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "rentang_sumber": [
+            909,
+            910
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/911",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Izin pengumpulan sumbangan diberikan dalam bentuk Surat Keputusan dan untuk jangka waktu selama-lamanya 3 (tiga) bulan.",
+              "rentang_sumber": [
+                911,
+                927
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/928",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Apabila dianggap perlu izin dapat diperpanjang 1 (satu) kali untuk jangka waktu paling lama 1 (satu) bulan.",
+              "rentang_sumber": [
+                928,
+                945
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/911",
+            "PP_29_Tahun_1980/sumber/928"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/946",
+          "jenis": "pasal",
+          "label": "Pasal 12",
+          "rentang_sumber": [
+            946,
+            947
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/948",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Surat Keputusan Izin pengumpulan sumbangan memuat ketentuan- ketentuan yang mengatur tatacara penyelenggaraan, antara lain:",
+              "rentang_sumber": [
+                948,
+                962
+              ],
+              "anak": [
+                {
+                  "id": "PP_29_Tahun_1980/sumber/963",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "batas wilayah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    963,
+                    965
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/966",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "batas waktu;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    966,
+                    968
+                  ]
+                },
+                {
+                  "id": "PP_29_Tahun_1980/sumber/969",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "wajib lapor kepada Kepala Pemerintahan setempat, Lurah, RT/RW setempat, tempat kegiatan pengumpulan sumbangan dilakukan.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    969,
+                    983
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PP_29_Tahun_1980/sumber/963",
+                "PP_29_Tahun_1980/sumber/966",
+                "PP_29_Tahun_1980/sumber/969"
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/984",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Persyaratan-persyaratan penyelenggaraan selain tersebut ayat (1 ) diberikan oleh Pejabat pemberi izin berdasarkan kebutuhan, kondisi dan situasi daerah.",
+              "rentang_sumber": [
+                984,
+                1002
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/948",
+            "PP_29_Tahun_1980/sumber/984"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1003",
+          "jenis": "pasal",
+          "label": "Pasal 13",
+          "teks": "Menteri setelah mengadakan koordinasi dan konsultasi dengan Menteri dalam Negeri mengatur dan mengawasi pelaksanaan pemberian izin pengumpulan sumbangan yang dikeluarkan oleh Gubernur/Kepala Daerah Tingkat I dan Bupati/Walikotamadya Kepala Daerah Tingkat II.",
+          "rentang_sumber": [
+            1003,
+            1035
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1036",
+          "jenis": "pasal",
+          "label": "Pasal 14",
+          "rentang_sumber": [
+            1036,
+            1037
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/1038",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pemegang izin/penyelenggara pengumpulan sumbangan, wajib mempertanggungjawabkan usahanya serta penggunaannya kepada pemberi izin.",
+              "rentang_sumber": [
+                1038,
+                1050
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1051",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pejabat pemberi izin berkewajiban membuat laporan berkala kepada Menteri secara hierarkis.",
+              "rentang_sumber": [
+                1051,
+                1062
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1063",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Tata cara pelaksanaan sebagaimana dimaksud dalam ayat (2) diatur oleh Menteri.",
+              "rentang_sumber": [
+                1063,
+                1074
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/1038",
+            "PP_29_Tahun_1980/sumber/1051",
+            "PP_29_Tahun_1980/sumber/1063"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/884",
+        "PP_29_Tahun_1980/sumber/909",
+        "PP_29_Tahun_1980/sumber/946",
+        "PP_29_Tahun_1980/sumber/1003",
+        "PP_29_Tahun_1980/sumber/1036"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/1075",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PELAKSANAAN",
+      "rentang_sumber": [
+        1075,
+        1077
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/1078",
+          "jenis": "pasal",
+          "label": "Pasal 15",
+          "teks": "Dalam menentukan kebijaksanaan di bidang pengumpulan sumbangan, Menteri mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri.",
+          "rentang_sumber": [
+            1078,
+            1095
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1096",
+          "jenis": "pasal",
+          "label": "Pasal 16",
+          "teks": "Dalam rangka pelaksanaan pengumpulan sumbangan di dalam wilayah Propinsi, Gubernur/Kepala Daerah Tingkat I mengadakan musyawarah dengan Musyawarah Pimpinan Daerah (MUSPIDA) Tingkat I dan Kepala Kantor Wilayah Departemen Sosial.",
+          "rentang_sumber": [
+            1096,
+            1125
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1126",
+          "jenis": "pasal",
+          "label": "Pasal 17",
+          "teks": "Dalam rangka pelaksanaan pengumpulan sumbangan di dalam wilayah Kabupaten atau Kotamadya, Bupati/Kepala Daerah Tingkat II atau Kotamadya mengadakan musyawarah dengan Musyawarah Pimpinan Daerah (MUSPIDA) Tingkat II dan unsur Departemen Sosial setempat.",
+          "rentang_sumber": [
+            1126,
+            1158
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/1078",
+        "PP_29_Tahun_1980/sumber/1096",
+        "PP_29_Tahun_1980/sumber/1126"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/1159",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "USAHA PENERTIBAN",
+      "rentang_sumber": [
+        1159,
+        1162
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/1163",
+          "jenis": "pasal",
+          "label": "Pasal 18",
+          "rentang_sumber": [
+            1163,
+            1164
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/1165",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Usaha penertiban terhadap penyelenggaraan pengumpulan sumbangan meliputi tindakan preventif dan represif.",
+              "rentang_sumber": [
+                1165,
+                1176
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1177",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Usaha penertiban dilakukan oleh Pejabat yang secara fungsional berwenang dalam bidang tersebut.",
+              "rentang_sumber": [
+                1177,
+                1189
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/1165",
+            "PP_29_Tahun_1980/sumber/1177"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1190",
+          "jenis": "pasal",
+          "label": "Pasal 19",
+          "teks": "Pejabat pemberi izin berkewajiban untuk melakukan usaha penertiban di dalam batas-batas kewenangannya.",
+          "rentang_sumber": [
+            1190,
+            1203
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1204",
+          "jenis": "pasal",
+          "label": "Pasal 20",
+          "rentang_sumber": [
+            1204,
+            1205
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/1206",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Pegawai-pegawai Departemen Sosial yang telah ditunjuk oleh Menteri sebagai Satuan Pengamanan Sosial melaksanakan tugas di bidang pengawasan terhadap pelaksanaan pengumpulan sumbangan.",
+              "rentang_sumber": [
+                1206,
+                1227
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1228",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Apabila Satuan Pengamanan Sosial sebagaimana dimaksud dalam ayat (1) mengetahui perbuatan yang menurut Undang-undang Nomor 9 Tahun 1961 dapat dipidana, maka ia harus segera melaporkan kepada Pejabat Penyidik yang ditetapkan berdasarkan Undang-undang untuk melakukan penyidikan.",
+              "rentang_sumber": [
+                1228,
+                1263
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/1206",
+            "PP_29_Tahun_1980/sumber/1228"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/1163",
+        "PP_29_Tahun_1980/sumber/1190",
+        "PP_29_Tahun_1980/sumber/1204"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/1264",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "KETENTUAN KHUSUS",
+      "rentang_sumber": [
+        1264,
+        1267
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/1268",
+          "jenis": "pasal",
+          "label": "Pasal 21",
+          "teks": "Pengumpulan sumbangan yang diwajibkan oleh Hukum Agama, Hukum Adat, Adat Kebiasaan, atau yang diselenggarakan dalam lingkungan terbatas tidak memerlukan izin penyelenggaraan.",
+          "rentang_sumber": [
+            1268,
+            1290
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1291",
+          "jenis": "pasal",
+          "label": "Pasal 22",
+          "teks": "Pengumpulan sumbangan sebagaimana dimaksud dalam Pasal 21 yang tidak memerlukan izin penyelenggaraan ialah :",
+          "rentang_sumber": [
+            1291,
+            1306
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/1307",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Untuk melaksanakan kewajiban Hukum Agama;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1307,
+                1312
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1313",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Untuk amal peribadatan yang dilakukan khusus di tempat-tempat ibadat;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1313,
+                1322
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1323",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "Untuk menjalankan Hukum Adat atau Adat Kebiasaan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1323,
+                1330
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1331",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "Dalam lingkungan suatu organisasi terhadap anggota-anggotanya.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                1331,
+                1337
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/1307",
+            "PP_29_Tahun_1980/sumber/1313",
+            "PP_29_Tahun_1980/sumber/1323",
+            "PP_29_Tahun_1980/sumber/1331"
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1338",
+          "jenis": "pasal",
+          "label": "Pasal 23",
+          "rentang_sumber": [
+            1338,
+            1339
+          ],
+          "anak": [
+            {
+              "id": "PP_29_Tahun_1980/sumber/1340",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Berdasarkan pertimbangan kebutuhan yang sangat mendesak, Menteri dapat menunjuk sesuatu organisasi untuk melaksanakan pengumpulan sumbangan.",
+              "rentang_sumber": [
+                1340,
+                1355
+              ]
+            },
+            {
+              "id": "PP_29_Tahun_1980/sumber/1356",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Organisasi sebagaimana dimaksud dalam ayat (1) wajib mempertanggung-jawabkan usaha serta penggunaannya kepada Menteri.",
+              "rentang_sumber": [
+                1356,
+                1369
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PP_29_Tahun_1980/sumber/1340",
+            "PP_29_Tahun_1980/sumber/1356"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/1268",
+        "PP_29_Tahun_1980/sumber/1291",
+        "PP_29_Tahun_1980/sumber/1338"
+      ]
+    },
+    {
+      "id": "PP_29_Tahun_1980/sumber/1370",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        1370,
+        1373
+      ],
+      "anak": [
+        {
+          "id": "PP_29_Tahun_1980/sumber/1374",
+          "jenis": "pasal",
+          "label": "Pasal 24",
+          "teks": "Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini diatur lebih lanjut oleh Menteri.",
+          "rentang_sumber": [
+            1374,
+            1389
+          ]
+        },
+        {
+          "id": "PP_29_Tahun_1980/sumber/1390",
+          "jenis": "pasal",
+          "label": "Pasal 25",
+          "teks": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            1390,
+            1399
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PP_29_Tahun_1980/sumber/1374",
+        "PP_29_Tahun_1980/sumber/1390"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1400",
+        "jenis": "penutup",
+        "teks": "Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          1400,
+          1416
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1417",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di Jakarta pada tanggal 28 Agustus 1980",
+        "rentang_sumber": [
+          1417,
+          1424
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1430",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 28 Agustus 1980",
+        "rentang_sumber": [
+          1430,
+          1437
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1445",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1980 NOMOR 49",
+        "rentang_sumber": [
+          1445,
+          1452
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "PP_29_Tahun_1980/sumber/1467",
+        "jenis": "penjelasan_bagian",
+        "label": "A.UMUM",
+        "rentang_sumber": [
+          1467,
+          1467
+        ],
+        "anak": [
+          {
+            "id": "PP_29_Tahun_1980/sumber/1468",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Bahwa usaha pengumpulan sumbangan, yaitu pengumpulan uang atau barang untuk keperluan pembangunan di bidang kesejahteraan sosial sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1961 (Lembaran Negara Tahun 1961 Nomor 214, Tambahan Lembaran Negara Nomor 2273). adalah salah satu kegiatan kesejahteraan sosial yang diselenggarakan oleh, dari, dan untuk masyarakat dengan berlandaskan semangat kegotong-royongan, yang mempunyai tujuan untuk mewujudkan dan meningkatkan taraf kesejahteraan sosial, baik dalam kehidupan orang seorang maupun dalam kehidupan bersama di dalam masyarakat.",
+            "rentang_sumber": [
+              1468,
+              1541
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1542",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Agar usaha pengumpulan sumbangan sebagaimana tersebut di atas dapat bermanfaat, terarah dan berkembang, maka Pemerintah berkewajiban untuk :",
+            "rentang_sumber": [
+              1542,
+              1559
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1560",
+            "jenis": "penjelasan_rincian",
+            "label": "a.",
+            "teks": "a.membina kesadaran dan tanggungjawab sosial serta memelihara semangat kegotong royongan masyarakat Indonesia, sehingga setiap Warga Negara Indonesia merasa berkewajiban untuk dan dapat ikut serta dalam kegiatan kesejahteraan sosial tersebut menurut kemampuan masing-masing;",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1560,
+              1592
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1593",
+            "jenis": "penjelasan_rincian",
+            "label": "b.",
+            "teks": "melakukan usaha penertiban. pengamanan, dan pengawasan agar kegiatan-kegiatan kesejahteraan sosial tersebut dapat diselenggarakan dengan tertib, tanpa menimbulkan gangguan dan kegelisahan di dalam masyarakat, serta memperlancar pelaksanaan Operasi Tertib.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1593,
+              1621
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1622",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Berdasarkan ketentuan Pasal 3 jo. Pasal 7 Undang-undang Nomor 6 Tahun 1974 (Lembaran Negara 1974 Nomor 53) usaha-usaha Pemerintah tersebut di atas merupakan sebagian dari tugas Departemen Sosial yang penyelenggaraannya dilakukan dengan koordinasi yang sesuai dengan alat-alat kelengkapan Pemerintah yang lain, baik di tingkat Pusat maupun di tingkat Daerah.",
+            "rentang_sumber": [
+              1622,
+              1670
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1671",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Dalam pelaksanaan Peraturan Pemerintah ini koordinasi dimaksud dicerminkan pada masalah tatacara pengajuan permohonan izin, kebijaksanaan pemberian izin. dan masalah penertiban penyelenggaraan pengumlan sumbangan termasuk pengawasan penggunaannya.",
+            "rentang_sumber": [
+              1671,
+              1696
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "PP_29_Tahun_1980/sumber/1468",
+          "PP_29_Tahun_1980/sumber/1542",
+          "PP_29_Tahun_1980/sumber/1560",
+          "PP_29_Tahun_1980/sumber/1593",
+          "PP_29_Tahun_1980/sumber/1622",
+          "PP_29_Tahun_1980/sumber/1671"
+        ]
+      },
+      {
+        "id": "PP_29_Tahun_1980/sumber/1697",
+        "jenis": "penjelasan_bagian",
+        "label": "B.PASAL DEMI PASAL",
+        "rentang_sumber": [
+          1697,
+          1699
+        ],
+        "anak": [
+          {
+            "id": "PP_29_Tahun_1980/sumber/1700",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "rentang_sumber": [
+              1700,
+              1701
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/1702",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 1",
+                "teks": "Cukup jelas",
+                "rentang_sumber": [
+                  1702,
+                  1705
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1706",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 2",
+                "teks": "Yang dimaksud dengan organisasi kemasyarakatan Indonesia. dalam ketentuan ini ialah suatu organisasi kemasyarakatan yang berada di wilayah Negara Republik Indonesia, yang pembentukannya tidak bertentangan dengan ketentuan peraturan perundang- undangan yang berlaku.",
+                "rentang_sumber": [
+                  1706,
+                  1738
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1739",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 3",
+                "teks": "Yang dimaksud dengan sumbangan dalam ketentuan ini, ialah sumbangan yang terbatas dalam bentuk barang/bahan atau uang.",
+                "rentang_sumber": [
+                  1739,
+                  1756
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1757",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 4",
+                "teks": "Cukup jelas",
+                "rentang_sumber": [
+                  1757,
+                  1760
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1761",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 5",
+                "teks": "Cukup jelas",
+                "rentang_sumber": [
+                  1761,
+                  1764
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1765",
+                "jenis": "penjelasan_angka",
+                "label": "Angka 6",
+                "teks": "Cukup jelas",
+                "rentang_sumber": [
+                  1765,
+                  1768
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/1702",
+              "PP_29_Tahun_1980/sumber/1706",
+              "PP_29_Tahun_1980/sumber/1739",
+              "PP_29_Tahun_1980/sumber/1757",
+              "PP_29_Tahun_1980/sumber/1761",
+              "PP_29_Tahun_1980/sumber/1765"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/216"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1769",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "teks": "Untuk dapat melaksanakan pengumpulan sumbangan harus ada izin terlebih dahulu dari Pejabat yang berwenang, kecuali dalam hal-hal sebagaimana tersebut dalam Pasal 21, Pasal 22, dan Pasal 23. Hal ini dimaksudkan sebagai tindakan preventif, agar keamanan, ketertiban, dan keselamatan masyarakat tidak terganggu dari perbuatan orang-orang yang tidak bertanggungjawab.",
+            "rentang_sumber": [
+              1769,
+              1817
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/378"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1818",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "rentang_sumber": [
+              1818,
+              1819
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/1820",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Usaha pengumpulan sumbangan oleh organisasi dapat dilimpahkan kepada anggota-anggotanya atau kepada orang lain dalam bentuk surat tugas atau surat kuasa dari Pimpinan organisasi yang bersangkutan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  1820,
+                  1846
+                ],
+                "anak": [
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/1847",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Yang dimaksud dengan paksaan, ialah usaha mendapatkan sumbangan yang dikaitkan langsung maupun tidak langsung dengan pelaksanaan tugas dan jabatan, misalnya dengan cara-cara mempengaruhi, menekan. memberikan janji-janji bohong dan sebagainya, sehingga sifat sukarela dan rasa ikhlas dari pihak penyumbang menjadi kabur. Sumbangan sukarela adalah sumbangan yang diberikan tanpa paksaan langsung atau tidak langsung.",
+                    "rentang_sumber": [
+                      1847,
+                      1898
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "PP_29_Tahun_1980/sumber/1847"
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/1899",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  1899,
+                  1902
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/1820",
+              "PP_29_Tahun_1980/sumber/1899"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/389"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1903",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Ketentuan pasal ini dimaksudkan untuk mengarahkan penggunaan hasil pengumpulan sumbangan dari masyarakat, sehingga perlu adanya penelitian sesuai atau tidaknya tujuan pengumpulan sumbangan itu dengan program Pemerintah yang sedang berjalan, atau dengan peraturan perundang-undangan yang berlaku, disamping mempertimbangkan perlu atau tidaknya sasaran yang direncanakan itu dengan kebutuhan masyarakat setempat di bidang kesejahteraan sosial dimaksud.",
+            "rentang_sumber": [
+              1903,
+              1957
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/418"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/1958",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "rentang_sumber": [
+              1958,
+              1959
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/1960",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Perincian cara-cara penyelenggaraan pengumpulan sumbangan yang disebut dalam ayat ini terbatas pada cara-cara yang dilakukan oleh masyarakat pada dewasa ini. Izin untuk penyelenggaraan pengumpulan sumbangan tidak membebaskan penyelenggara dari kewajiban-kewajiban yang ditetapkan peraturan perundang-undangan lain. misalnya untuk menyelenggarakan pertunjukkan amal, penyelenggara tidak terlepas dari kewajiban yang ditetapkan dan harus mengikuti ketentuan peraturan perundang-undangan tentang penyelenggaraan pertunjukan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  1960,
+                  2017
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2018",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Ketentuan ayat ini dimaksudkan untuk tidak menutup kemungkinan timbulnya cara-cara pengumpulan sumbangan yang lain, sesuai dengan perkembangan masyarakat dimasa-masa yang akan datang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2018,
+                  2041
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/1960",
+              "PP_29_Tahun_1980/sumber/2018"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/461"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2042",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "rentang_sumber": [
+              2042,
+              2043
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2044",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2044,
+                  2047
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2048",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Berdasarkan ketentuan perpajakan, maka hasil setiap usaha dikenakan pajak pendapatan. Mengingat bahwa tujuan pengumpulan sumbangan adalah untuk membiayai usaha kegiatan kesejahteraan sosial masyarakat, maka atas permohonan dari yang bersangkutan Menteri Keuangan dapat membebaskan dari pajak atau pungutan-pungutan lainnya, baik atas uang hasil sumbangan yang dikumpulkan itu, maupun atas sejumlah uang yang disumbangkan oleh penderma sebagai pengurangan pajak pendapatannya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2048,
+                  2107
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2108",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2108,
+                  2111
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2044",
+              "PP_29_Tahun_1980/sumber/2048",
+              "PP_29_Tahun_1980/sumber/2108"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/554"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2112",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "teks": "Surat permohonan izin untuk menyelenggarakan pengumpulan sumbangan diajukan tanpa meterai kepada Pejabat pemberi izin.",
+            "rentang_sumber": [
+              2112,
+              2127
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/614"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2128",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              2128,
+              2131
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/701"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2132",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              2132,
+              2133
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2134",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2134,
+                  2137
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2138",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2138,
+                  2141
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2142",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2142,
+                  2145
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2134",
+              "PP_29_Tahun_1980/sumber/2138",
+              "PP_29_Tahun_1980/sumber/2142"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/773"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2146",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              2146,
+              2149
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/884"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2150",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "rentang_sumber": [
+              2150,
+              2151
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2152",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1) dan ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2152,
+                  2158
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2152"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/909"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2159",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "rentang_sumber": [
+              2159,
+              2160
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2161",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2161,
+                  2162
+                ],
+                "anak": [
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2163",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf a",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2163,
+                      2166
+                    ]
+                  },
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2167",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf b",
+                    "teks": "Cukup jelas",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2167,
+                      2170
+                    ]
+                  },
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2171",
+                    "jenis": "penjelasan_rincian",
+                    "label": "Huruf c",
+                    "teks": "Menyadari bahwa sasaran usaha pengumpulan sumbangan adalah masyarakat dalam kedudukan sebagai penduduk atau warga dari pada satuan daerah administrasi pemerintahan yang terkecil, ialah warga Kelurahan, maka ketentuan ini dimaksudkan untuk mencegah beredarnya kegiatan pengumpulan sumbangan yang berlebihan di suatu tempat. Dalam pelaksanaannya, maka baik Lurah, Ketua RW. maupun Ketua RT. akan mengatur dan ikut mengawasi agar kegiatan pengumpulan sumbangan tidak menimbulkan hal-hal negatif terhadap warga/penduduk di wilayahnya.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2171,
+                      2239
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "PP_29_Tahun_1980/sumber/2163",
+                  "PP_29_Tahun_1980/sumber/2167",
+                  "PP_29_Tahun_1980/sumber/2171"
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2240",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Pejabat pemberi izin dianggap mengetahui hal ikhwal yang menyangkut kehidupan dan penghidupan masyarakat, baik pada waktu lampau, waktu yang sedang berjalan, maupun masa yang akan datang, sehingga disamping pedoman yang telah diatur dalam ayat (1), kepada Pejabat pemberi izin diberikan wewenang untuk menambah persyaratan bagi penyelenggara pengumpulan sumbangan dengan tujuan untuk memperlancar usaha pembangunan yang sesuai dengan program Pemerintah, tanpa menggagu stabilitas politik, sosial dan ekonomi di dalam masyarakat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2240,
+                  2310
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2161",
+              "PP_29_Tahun_1980/sumber/2240"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/946"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2311",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Sesuai dengan ketentuan Pasal 3 yat (1) dan Pasal 7 ayat (1) Undang-undang Nomor 6 Tahun 1974 Menteri mempunyai tugas,antara lain, menentukan garis kebijaksanaan yang diperlukan untuk memelihara, membimbing, dan meningkatkan usaha kesejahteraan sosial.",
+            "rentang_sumber": [
+              2311,
+              2346
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2347",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Wewenang Menteri untuk mengatur dan mengawasi pelaksanaan pemberian izin dimaksud dalam pasal ini, adalah sebagai rangkaian pelaksanaan tugas tersebut dan untuk keseragaman dalam pelaksanaan pemberian izin pengumpulan sumbangan di seluruh wilayah Republik Indonesia.",
+                "rentang_sumber": [
+                  2347,
+                  2379
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2380",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Oleh sebab itu pejabat pemberi izin sebagaimana dimaksud dalam pasal ini, di dalam rangka pemberian sesuatu izin, terlebih dahulu mengadakan konsultasi dengan Menteri Sosial atau pejabat yang ditunjuk.",
+                "rentang_sumber": [
+                  2380,
+                  2407
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2408",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Wewenang Menteri untuk mengatur dan mengawasi pelaksanaan pemberian izin tersebut dilakukan setelah mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri.",
+                "rentang_sumber": [
+                  2408,
+                  2427
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2347",
+              "PP_29_Tahun_1980/sumber/2380",
+              "PP_29_Tahun_1980/sumber/2408"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1003"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2428",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "rentang_sumber": [
+              2428,
+              2429
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2430",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Ketentuan ini dimaksudkan untuk menjamin agar hasil pengumpulan sumbangan yang diperoleh dari masyarakat benar-benar dipergunakan sebagaimana dimaksud dalam surat permohonan izinnya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2430,
+                  2452
+                ],
+                "anak": [
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2453",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Laporan hasil pengumpulan sumbangan diberikan oleh penyelenggara kepada Pejabat pemberi izin selambat-lambatnya dalam jangka waktu 2 (dua) bulan, sedangkan laporan penggunaan hasil sumbangan diberikan sesuai dengan petunjuk dari Pejabat pemberi izin yang bersangkutan, selambat-lambatnya dalam jangka waktu 4 (empat) bulan, terhitung setelah tanggal berakhirnya usaha pengumpulan sumbangan.",
+                    "rentang_sumber": [
+                      2453,
+                      2499
+                    ]
+                  },
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2500",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Dalam hal penyelenggara terlambat untuk memberikan laporan pertanggungjawaban, Pejabat pemberi izin dapat menugaskan pegawai-pegawai di bawah pimpinannya untuk melakukan pemeriksaan pembukuan.",
+                    "rentang_sumber": [
+                      2500,
+                      2520
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "PP_29_Tahun_1980/sumber/2453",
+                  "PP_29_Tahun_1980/sumber/2500"
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2521",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2521,
+                  2524
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2525",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2525,
+                  2528
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2430",
+              "PP_29_Tahun_1980/sumber/2521",
+              "PP_29_Tahun_1980/sumber/2525"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1036"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2529",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "teks": "Ruang lingkup kegiatan, sasaran, dan tujuan pengumpulan sumbangan meliputi hampir seluruh tata kehidupan masyarakat, mencakup aspek-aspek pendidikan, kesehatan, agama/kerokhanian, tenaga kerja, kebudayaan, dan kegiatan kesejahteraan sosial lainnya yang menyangkut tugas dan wewenang berbagai Departemen/instansi Pemerintah. Oleh karena itu, Menteri selaku Pejabat pemberi izin dalam menentukan kebijaksanaan perizinan, khususnya dalam mengambil keputusan diizinkan atau ditolaknya sesuatu permohonan izin pengumpulan sumbangan, perlu mempertimbangkan permasalahan-permasalahan yang menyangkut bidang, tugas Departemen/Instansi Pemerintah yang lain, yang ada hubungannya dengan penyelenggaraan pengumpulan sumbangan tersebut. Untuk menentukan kebijaksanaan tersebut Menteri mengadakan koordinasi dan konsultasi dengan Menteri Dalam Negeri.",
+            "rentang_sumber": [
+              2529,
+              2621
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1078"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2622",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              2622,
+              2625
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1096"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2626",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1 7",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              2626,
+              2630
+            ]
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2631",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "rentang_sumber": [
+              2631,
+              2632
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2633",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Tindakan preventif meliputi pengawasan dan pengamanan, termasuk pemeriksaan sewaktu-waktu terhadap penyelenggaraan pengumpulan sumbangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2633,
+                  2647
+                ],
+                "anak": [
+                  {
+                    "id": "PP_29_Tahun_1980/sumber/2648",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Tindakan represif meliputi penyidikan dan penuntutan perkara.",
+                    "rentang_sumber": [
+                      2648,
+                      2654
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "PP_29_Tahun_1980/sumber/2648"
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2655",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan Pejabat yang secara fungsional berwenang dalam bidang penertiban terhadap penyelenggaraan pengumpulan sumbanguan dalam ayat ini, ialah pegawai-pegawai yang pada umumnya ditugaskan untuk menyidik perbuatan-perbuatan yang menurut Undang-undang dapat dipidana (Polisi dan Jaksa), dan juga Pegawai yang oleh Undang-undang atau atas kuasa Undang-undang diberi wewenang kepolisian/penyidikan terbatas (Keputusan Presiden Republik Indonesia Nomor 372 Tahun 1962).",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2655,
+                  2713
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2633",
+              "PP_29_Tahun_1980/sumber/2655"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1163"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2714",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              2714,
+              2717
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1190"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2718",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "rentang_sumber": [
+              2718,
+              2719
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2720",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan Satuan Pengamanan Sosial dalam ayat ini adalah pegawai-pegawai Departemen Sosial yang berdasarkan persyaratan tertentu ditunjuk oleh Menteri Sosial dan mempunyai tugas yang bersifat preventif dan represif di bidang pengumpulan uang dan barang.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2720,
+                  2756
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2757",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan Pejabat Penyidik yang ditetapkan berdasarkan Undang-undang adalah Polisi Negara Republik Indonesia.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2757,
+                  2772
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2720",
+              "PP_29_Tahun_1980/sumber/2757"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1204"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2773",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "teks": "Pengumpulan sumbangan yang dimaksud dalam pasal ini adalah pengumpulan sumbangan yang dijiwai pengertian yang bersumber dari kaidah hukum tertentu atau norma-norma ikatan khusus, yang bersifat wajib atau keharusan yang disadari oleh mereka yang tunduk kepada hukum atau norma-norma yang mengikatnya.",
+            "rentang_sumber": [
+              2773,
+              2814
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2815",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Pelaksanaan pengumpulan sumbangan terbatas dalam lingkungannya diatur antara/dengan persetujuan mereka sendiri berdasarkan kaidah hukum, norma-norma yang berlaku, atau berdasarkan musyawarah.",
+                "rentang_sumber": [
+                  2815,
+                  2834
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2835",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Dengan demikian pengamanan dari gangguan orang-orang yang tidak bertanggungjawab dari luar lingkungan mereka dianggap cukup terpelihara.",
+                "rentang_sumber": [
+                  2835,
+                  2850
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2851",
+                "jenis": "penjelasan_paragraf",
+                "teks": "Berdasarkan pengertian tersebut di atas, maka pengumpulan sumbangan dimaksud dalam pasal ini dipandang tidak memerlukan izin penyelenggaraan.",
+                "rentang_sumber": [
+                  2851,
+                  2867
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2815",
+              "PP_29_Tahun_1980/sumber/2835",
+              "PP_29_Tahun_1980/sumber/2851"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1268"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/2868",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "rentang_sumber": [
+              2868,
+              2869
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/2870",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf a",
+                "teks": "Yang dimaksud dengan melaksanakan kewajiban hukum agama, misalnya : pembayaran zakat dan zakat fitrah, bagi pemeluk Agama Islam, pembayaran persepuluhan bagi pemeluk Agama Kristen, yang pelaksanaannya diatur oleh Panitia khusus untuk keperluan tersebut.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2870,
+                  2904
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2905",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf b",
+                "teks": "Yang dimaksud untuk amal peribadatan, misalnya pengumpulan sumbangan/derma di Mesjid, di Gereja, di Pura, dan tempat-tempat peribadatan lainnya, yang pelaksanaannya terbatas dalam lingkungan jema'ah di tempat-tempat peribadatan tersebut.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2905,
+                  2934
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/2935",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf c",
+                "teks": "Yang dimaksud untuk menjalankan adat kebiasaan, termasuk pula menjalankan hukum Adat, misalnya : pengumpulan sumbangan untuk biaya kematian. untuk biaya keselamatan desa, untuk mengatasi keadaan darurat akibat timbulnya wabah, kebakaran, taufan. banjir, dan becana alam lainnya, untuk keselamatan lingkungan, dan lain sebagainya, yang pelaksanaannya diatur secara gotong-royong dalam lingkungan terbatas. Pengertian lingkungan terbatas, ialah lingkungan kampung, desa, atau daerah yang termasuk/di bawah naungan hukum Adat atau Adat kebiasaan setempat, yang pelaksanannya dikoordinasikan oleh Kepala Kampung / Desa atau Ketua Adat setempat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2935,
+                  3017
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/3018",
+                "jenis": "penjelasan_rincian",
+                "label": "Huruf d.",
+                "teks": "Yang dimaksud dengan lingkungan suatu organisasi terhadap anggota-anggotanya ialah lingkungan golongan masyarakat dalam ikatan suatu wadah kegiatan tertentu, misalnya suatu perkumpulan terhadap anggota-anggotanya, suatu rapat/pertemuan terhadap para hadirin, suatu kantor terhadap pegawai/karyawannya, suatu sekolah terhadap murid-muridnya, suatu kampung/desa terhadap Warga kampung/desanya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3018,
+                  3060
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/2870",
+              "PP_29_Tahun_1980/sumber/2905",
+              "PP_29_Tahun_1980/sumber/2935",
+              "PP_29_Tahun_1980/sumber/3018"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1291"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/3061",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 23",
+            "rentang_sumber": [
+              3061,
+              3062
+            ],
+            "anak": [
+              {
+                "id": "PP_29_Tahun_1980/sumber/3063",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan kebutuhan yang sangat mendesak ialah suatu kebutuhan untuk segera memberikan pertolongan/bantuan kepada masyarakat dalam suatu wilayah tertentu yang mengalami bencana alam dan atau musibah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3063,
+                  3091
+                ]
+              },
+              {
+                "id": "PP_29_Tahun_1980/sumber/3092",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  3092,
+                  3095
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "PP_29_Tahun_1980/sumber/3063",
+              "PP_29_Tahun_1980/sumber/3092"
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1338"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/3096",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 24",
+            "teks": "Cukup jelas",
+            "rentang_sumber": [
+              3096,
+              3099
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1374"
+          },
+          {
+            "id": "PP_29_Tahun_1980/sumber/3100",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 25",
+            "teks": "Cukup jelas TAMBAHAN LEMBTARAN NEGARA REPUBLIK INDONESIA NOMOR 3175",
+            "rentang_sumber": [
+              3100,
+              3110
+            ],
+            "rujukan": "PP_29_Tahun_1980/sumber/1390"
+          }
+        ],
+        "urutan_anak": [
+          "PP_29_Tahun_1980/sumber/1700",
+          "PP_29_Tahun_1980/sumber/1769",
+          "PP_29_Tahun_1980/sumber/1818",
+          "PP_29_Tahun_1980/sumber/1903",
+          "PP_29_Tahun_1980/sumber/1958",
+          "PP_29_Tahun_1980/sumber/2042",
+          "PP_29_Tahun_1980/sumber/2112",
+          "PP_29_Tahun_1980/sumber/2128",
+          "PP_29_Tahun_1980/sumber/2132",
+          "PP_29_Tahun_1980/sumber/2146",
+          "PP_29_Tahun_1980/sumber/2150",
+          "PP_29_Tahun_1980/sumber/2159",
+          "PP_29_Tahun_1980/sumber/2311",
+          "PP_29_Tahun_1980/sumber/2428",
+          "PP_29_Tahun_1980/sumber/2529",
+          "PP_29_Tahun_1980/sumber/2622",
+          "PP_29_Tahun_1980/sumber/2626",
+          "PP_29_Tahun_1980/sumber/2631",
+          "PP_29_Tahun_1980/sumber/2714",
+          "PP_29_Tahun_1980/sumber/2718",
+          "PP_29_Tahun_1980/sumber/2773",
+          "PP_29_Tahun_1980/sumber/2868",
+          "PP_29_Tahun_1980/sumber/3061",
+          "PP_29_Tahun_1980/sumber/3096",
+          "PP_29_Tahun_1980/sumber/3100"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 29 TAHUN 1980 TENTANG PELAKSANAAN PENGUMPULAN SUMBANGAN",
+    "id_judul": "PP_29_Tahun_1980/sumber/1453"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PP_29_Tahun_1980/sumber/1",
+    "PP_29_Tahun_1980/sumber/13",
+    "PP_29_Tahun_1980/sumber/16",
+    "PP_29_Tahun_1980/sumber/17",
+    "PP_29_Tahun_1980/sumber/65",
+    "PP_29_Tahun_1980/sumber/101",
+    "PP_29_Tahun_1980/sumber/129",
+    "PP_29_Tahun_1980/sumber/130",
+    "PP_29_Tahun_1980/sumber/138",
+    "PP_29_Tahun_1980/sumber/160",
+    "PP_29_Tahun_1980/sumber/182",
+    "PP_29_Tahun_1980/sumber/204",
+    "PP_29_Tahun_1980/sumber/205",
+    "PP_29_Tahun_1980/sumber/212",
+    "PP_29_Tahun_1980/sumber/373",
+    "PP_29_Tahun_1980/sumber/609",
+    "PP_29_Tahun_1980/sumber/881",
+    "PP_29_Tahun_1980/sumber/1075",
+    "PP_29_Tahun_1980/sumber/1159",
+    "PP_29_Tahun_1980/sumber/1264",
+    "PP_29_Tahun_1980/sumber/1370",
+    "PP_29_Tahun_1980/sumber/1400",
+    "PP_29_Tahun_1980/sumber/1417",
+    "PP_29_Tahun_1980/sumber/1425",
+    "PP_29_Tahun_1980/sumber/1430",
+    "PP_29_Tahun_1980/sumber/1438",
+    "PP_29_Tahun_1980/sumber/1445",
+    "PP_29_Tahun_1980/sumber/1453",
+    "PP_29_Tahun_1980/sumber/1467",
+    "PP_29_Tahun_1980/sumber/1697"
+  ]
+}

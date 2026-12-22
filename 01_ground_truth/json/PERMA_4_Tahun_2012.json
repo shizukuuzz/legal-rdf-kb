@@ -1,0 +1,1076 @@
+{
+  "id": "PERMA_4_Tahun_2012",
+  "jenis": "PERMA",
+  "nomor": "4",
+  "tahun": 2012,
+  "judul": "PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 4 TAHUN 2012 TENTANG PERINTAH PENANGGUHAN SEMENTARA",
+  "id_judul": "PERMA_4_Tahun_2012/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/14",
+        "jenis": "frasa_pembuka",
+        "teks": "MAHKAMAH AGUNG REPUBLIK INDONESIA",
+        "rentang_sumber": [
+          14,
+          17
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/18",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          18,
+          18
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/19",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang No.10 Tahun 1995 tentang Kepabeanan, perlu ditetapkan Peraturan Mahkamah Agung RI yang mengatur tentang syarat dan tata cara pengajuan permohonan perintah penangguhan sementara;",
+        "rentang_sumber": [
+          19,
+          61
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/62",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa Undang-Undang Kepabeanan belum mengatur dengan jelas dan rinci tentang syarat-syarat dan tata cara pengajuan permohonan perintah penangguhan sementara waktu pengeluaran barang impor atau ekspor yang diduga merupakan hasil pelanggaran merek atau hak cipta dari kawasan pabean;",
+        "rentang_sumber": [
+          62,
+          99
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/100",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa untuk kelancaran pemeriksaan permohonan penetapan perintah penangguhan sementara tersebut, Mahkamah Agung RI memandang perlu untuk mengatur tentang syarat-syarat, tata cara, pemeriksaan dan penerbitan perintah penangguhan sementara.",
+        "rentang_sumber": [
+          100,
+          127
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/128",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          128,
+          128
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/129",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 24 Undang-Undang Dasar Negara Republik indonesia Tahun 1945 Perubahan Ketiga",
+        "rentang_sumber": [
+          129,
+          140
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/141",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang No 48 Tahun 2009 tentang Kekuasaan Kehakiman.",
+        "rentang_sumber": [
+          141,
+          149
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/150",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Pasal 79 Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung Republik Indonesia sebagaimana telah diubah dan ditambah dengan Undang-Undang Nomor 5 Tahun 2004 dan perubahan kedua dengan Undang-Undang Nomor 3 Tahun 2009.",
+        "rentang_sumber": [
+          150,
+          182
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/183",
+        "jenis": "mengingat",
+        "label": "4.",
+        "teks": "Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia (Agreement Establishing the World Trade Organization), yang mencakup Persetujuan TRIPs (Agreement on Trade Related Aspects of Intellectual Property Rights).",
+        "rentang_sumber": [
+          183,
+          214
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/215",
+        "jenis": "mengingat",
+        "label": "5.",
+        "teks": "Undang-Undang Nomor 15 Tahun 2001 tentang Merek dan Undang-Undang Nomor 19 Tahun 2002 tentang Hak Cipta.",
+        "rentang_sumber": [
+          215,
+          231
+        ]
+      },
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/232",
+        "jenis": "mengingat",
+        "label": "6.",
+        "teks": "Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana diubah dengan Undang-Undang Nomor 17 Tahun 2006.",
+        "rentang_sumber": [
+          232,
+          247
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/248",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          248,
+          248
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/249",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA TENTANG PERINTAH PENANGGUHAN SEMENTARA",
+        "rentang_sumber": [
+          249,
+          258
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/1499",
+        "jenis": "pejabat",
+        "teks": "KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA Dr. H.M HATTA ALI, SH.MH",
+        "rentang_sumber": [
+          1499,
+          1508
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/259",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        259,
+        262
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/263",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Peraturan Mahkamah Agung ini, yang dimaksud dengan :",
+          "rentang_sumber": [
+            263,
+            273
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/274",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Perintah Penangguhan Sementara, adalah suatu perintah tertulis berupa penetapan dari Ketua Pengadilan Niaga pada Pengadilan Negeri setempat kepada Pejabat Bea dan Cukai untuk menangguhkan sementara waktu, pengeluaran barang impor atau ekspor dari Kawasan Pabean, berdasarkan bukti yang cukup, diduga merupakan hasil pelanggaran merek atau hak cipta yang dilindungi di Indonesia;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                274,
+                324
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/325",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                325,
+                339
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/340",
+              "jenis": "rincian",
+              "label": "3.",
+              "teks": "Permohonan adalah permintaan pemohon untuk menangguhkan sementara waktu pengeluaran barang impor atau ekspor sebagaimana disebutkan pada angka 1.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                340,
+                358
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/359",
+              "jenis": "rincian",
+              "label": "4.",
+              "teks": "Pemohon adalah pemilik atau pemegang hak atas merek atau hak cipta yang meminta perintah penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                359,
+                382
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/383",
+              "jenis": "rincian",
+              "label": "5.",
+              "teks": "Termohon adalah orang yang menguasai barang impor atau ekspor yang dimintakan penangguhan pengeluaran barang impor atau ekspor dari Kawasan Pabean.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                383,
+                403
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/404",
+              "jenis": "rincian",
+              "label": "6.",
+              "teks": "Hari adalah hari kerja.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                404,
+                408
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/409",
+              "jenis": "rincian",
+              "label": "7.",
+              "teks": "Juru Sita adalah juru sita pada Pengadilan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                409,
+                416
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/417",
+              "jenis": "rincian",
+              "label": "8.",
+              "teks": "Pejabat Bea dan Cukai adalah pegawai Direktorat Jendral Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                417,
+                440
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/274",
+            "PERMA_4_Tahun_2012/sumber/325",
+            "PERMA_4_Tahun_2012/sumber/340",
+            "PERMA_4_Tahun_2012/sumber/359",
+            "PERMA_4_Tahun_2012/sumber/383",
+            "PERMA_4_Tahun_2012/sumber/404",
+            "PERMA_4_Tahun_2012/sumber/409",
+            "PERMA_4_Tahun_2012/sumber/417"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/263"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/441",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "SYARAT DAN TATA CARA PENGAJUAN PERMOHONAN",
+      "rentang_sumber": [
+        441,
+        448
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/449",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "teks": "Permohonan perintah penangguhan sementara harus dilengkapi dengan:",
+          "rentang_sumber": [
+            449,
+            457
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/458",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Bukti kepemilikan merek atau hak cipta;",
+              "rentang_sumber": [
+                458,
+                464
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/465",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Bukti pendukung yang dapat digunakan sebagai petunjuk awal adanya pelanggaran merek atau hak cipta;",
+              "rentang_sumber": [
+                465,
+                479
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/480",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Perincian dan keterangan yang jelas mengenai barang impor atau ekspor yang dimintakan penangguhan sementara pengeluarannya antara lain Nomor Surat Muatan Angkutan Laut (bill of lading) atau Nomor Surat Muatan Angkutan Udara (airway bill), Nomor Sarana Pengangkut, jenis dan jumlah barang, pelabuhan tujuan, negara asal;",
+              "rentang_sumber": [
+                480,
+                524
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/525",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Membayar jaminan berupa uang tunai atau jaminan bank setara dengan nilai barang yang akan ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya perintah penangguhan sementara; dan",
+              "rentang_sumber": [
+                525,
+                552
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/553",
+              "jenis": "ayat",
+              "label": "(5).",
+              "teks": "Biaya yang akan timbul akibat adanya perintah penangguhan sementara sebagaimana dimaksud pada angka 4 antara lain meliputi perkiraan sewa gudang, sewa kontainer (demorages), ongkos angkut pindah tempat penimbunan.",
+              "rentang_sumber": [
+                553,
+                581
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/458",
+            "PERMA_4_Tahun_2012/sumber/465",
+            "PERMA_4_Tahun_2012/sumber/480",
+            "PERMA_4_Tahun_2012/sumber/525",
+            "PERMA_4_Tahun_2012/sumber/553"
+          ]
+        },
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/582",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "rentang_sumber": [
+            582,
+            583
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/584",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Permohonan dibuat secara tertulis ditujukan kepada Ketua Pengadilan yang ditanda tangani oleh Pemohon atau kuasanya disertai lampiran surat kuasa khusus.",
+              "rentang_sumber": [
+                584,
+                604
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/605",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Permohonan didaftarkan pada Kepaniteraan Pengadilan, setelah membayar biaya perkara dan uang jaminan.",
+              "rentang_sumber": [
+                605,
+                617
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/584",
+            "PERMA_4_Tahun_2012/sumber/605"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/449",
+        "PERMA_4_Tahun_2012/sumber/582"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/618",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "PEMERIKSAAN PERMOHONAN",
+      "rentang_sumber": [
+        618,
+        621
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/622",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "rentang_sumber": [
+            622,
+            623
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/624",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Setelah permohonan didaftarkan, pada hari itu juga Panitera menyerahkan surat permohonan kepada Ketua Pengadilan.",
+              "rentang_sumber": [
+                624,
+                638
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/639",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Ketua Pengadilan dapat menunjuk seorang hakim untuk memeriksa permohonan.",
+              "rentang_sumber": [
+                639,
+                648
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/624",
+            "PERMA_4_Tahun_2012/sumber/639"
+          ]
+        },
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/649",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "rentang_sumber": [
+            649,
+            650
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/651",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Hakim Pengadilan wajib mempelajari, memeriksa, dan mempertimbangkan alat bukti serta mendengarkan keterangan Pemohon.",
+              "rentang_sumber": [
+                651,
+                664
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/665",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Hakim harus mempertimbangkan besarnya jumlah uang jaminan sebanding dengan nilai barang yang ditangguhkan pengeluarannya serta biaya yang akan timbul akibat adanya penangguhan sementara.",
+              "rentang_sumber": [
+                665,
+                688
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/689",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Selambat-lambatnya dalam waktu 2 (dua) hari setelah pendaftaran permohonan, Pengadilan memberikan penetapan.",
+              "rentang_sumber": [
+                689,
+                701
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/702",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Pengadilan menetapkan mengabulkan atau menolak permohonan Pemohon.",
+              "rentang_sumber": [
+                702,
+                709
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/651",
+            "PERMA_4_Tahun_2012/sumber/665",
+            "PERMA_4_Tahun_2012/sumber/689",
+            "PERMA_4_Tahun_2012/sumber/702"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/622",
+        "PERMA_4_Tahun_2012/sumber/649"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/710",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "PENETAPAN PERMOHONAN PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        710,
+        716
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/717",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "teks": "Dalam hal Pengadilan mengabulkan permohonan, di dalam penetapan mencantumkan amar :",
+          "rentang_sumber": [
+            717,
+            729
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/730",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Mengabulkan permohonan Pemohon.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                730,
+                733
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/734",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Menangguhkan sementara waktu pengeluaran barang dari kawasan pabean selama 10 (sepuluh) hari terhitung sejak tanggal diterimanya penetapan oleh Pejabat Bea Cukai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                734,
+                755
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/756",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "Memerintahkan kepada Pejabat Bea Cukai setempat untuk melaksanakan penetapan perintah penangguhan sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                756,
+                768
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/769",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "Memberi izin kepada Pemilik atau pemegang hak merek atau hak cipta untuk memeriksa barang impor atau ekspor yang diminta penangguhan pengeluarannya dengan sepengetahuan Pejabat Bea Cukai.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                769,
+                795
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/730",
+            "PERMA_4_Tahun_2012/sumber/734",
+            "PERMA_4_Tahun_2012/sumber/756",
+            "PERMA_4_Tahun_2012/sumber/769"
+          ]
+        },
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/796",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "teks": "Dalam hal Pengadilan menolak permohonan, di dalam penetapan mencantumkan amar :",
+          "rentang_sumber": [
+            796,
+            808
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/809",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "Menolak permohonan Pemohon.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                809,
+                812
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/813",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "Mengembalikan uang jaminan kepada Pemohon berikut biaya lain yang timbul akibat adanya perintah penangguhan sementara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                813,
+                828
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/829",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "Membebankan biaya perkara kepada Pemohon.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                829,
+                834
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/809",
+            "PERMA_4_Tahun_2012/sumber/813",
+            "PERMA_4_Tahun_2012/sumber/829"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/717",
+        "PERMA_4_Tahun_2012/sumber/796"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/835",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "TINDAKAN SETELAH PENERBITAN PENETAPAN",
+      "rentang_sumber": [
+        835,
+        840
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/841",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "rentang_sumber": [
+            841,
+            842
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/843",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Setelah Ketua Pengadilan memberikan penetapan perintah penangguhan sementara maka perintah tersebut segera pada hari yang sama, diberitahukan secara sah kepada pejabat bea dan cukai pada kantor pabean tempat pemasukan atau pengeluaran barang oleh juru sita Pengadilan dengan tembusan kepada Direktorat Penindakan dan Penyidikan Kantor Pusat Direktorat Jenderal Bea dan Cukai.",
+              "rentang_sumber": [
+                843,
+                893
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/894",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Pejabat bea dan cukai yang bersangkutan setelah menerima pemberitahuan sebagaimana dimaksud dalam ayat (1) langsung melakukan pencegahan atas barang sesuai ketentuan kepabeanan yang berlaku.",
+              "rentang_sumber": [
+                894,
+                918
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/919",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Pejabat bea dan cukai yang bersangkutan paling lambat 1 (satu) hari setelah menerima penetapan perintah penangguhan sementara memberitahukan secara tertulis kepada importir, eksportir atau pemilik barang mengenai adanya perintah penangguhan sementara pengeluaran barang impor dan ekspor tersebut.",
+              "rentang_sumber": [
+                919,
+                956
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/957",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Dalam hal penetapan perintah penangguhan sementara waktu tidak dapat dilaksanakan karena barang impor atau ekspor tidak berada di dalam Kawasan Pabean, Pejabat bea dan cukai segera memberitahukan secara tertulis kepada Ketua Pengadilan.",
+              "rentang_sumber": [
+                957,
+                989
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/843",
+            "PERMA_4_Tahun_2012/sumber/894",
+            "PERMA_4_Tahun_2012/sumber/919",
+            "PERMA_4_Tahun_2012/sumber/957"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/841"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/990",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA",
+      "rentang_sumber": [
+        990,
+        996
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/997",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "rentang_sumber": [
+            997,
+            998
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/999",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Sesuai dengan izin Ketua Pengadilan sebagaimana dimaksud dalam pasal 6 huruf d, Pemohon melakukan pemeriksaan dengan sepengetahuan pejabat bea dan cukai dihadiri juru sita dan Termohon atau kuasanya dengan memperhatikan kepentingan yang wajar dari Termohon.",
+              "rentang_sumber": [
+                999,
+                1034
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1035",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Pemeriksaan tersebut dilakukan dalam rangka identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak yang diduga telah dilanggar.",
+              "rentang_sumber": [
+                1035,
+                1057
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1058",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Pelaksanaan pemeriksaan dibuat berita acara oleh juru sita.",
+              "rentang_sumber": [
+                1058,
+                1066
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/999",
+            "PERMA_4_Tahun_2012/sumber/1035",
+            "PERMA_4_Tahun_2012/sumber/1058"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/997"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/1067",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "JANGKA WAKTU PENANGGUHAN",
+      "rentang_sumber": [
+        1067,
+        1071
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/1072",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "rentang_sumber": [
+            1072,
+            1073
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1074",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Penangguhan pengeluaran barang sebagaimana dimaksud dalam Pasal 6 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari.",
+              "rentang_sumber": [
+                1074,
+                1091
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1092",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Atas permintaan Pemohon karena proses pemeriksaan belum selesai, Ketua Pengadilan dapat memberikan perpanjangan penangguhan untuk paling lama 10 (sepuluh) hari berdasarkan alasan disertai dengan syarat yang dapat diterima oleh Pengadilan.",
+              "rentang_sumber": [
+                1092,
+                1122
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1123",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Perpanjangan penangguhan terhadap pengeluaran barang impor atau ekspor sebagaimana dimaksud dalam ayat 2 disertai dengan perpanjangan jaminan.",
+              "rentang_sumber": [
+                1123,
+                1140
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1141",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Jangka waktu sebagaimana dimaksud dalam ayat 1 berdasarkan alasan dan dengan syarat tertentu, dapat diperpanjang satu kali untuk paling lama 10 (sepuluh) hari dengan perintah tertulis Ketua Pengadilan.",
+              "rentang_sumber": [
+                1141,
+                1169
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/1074",
+            "PERMA_4_Tahun_2012/sumber/1092",
+            "PERMA_4_Tahun_2012/sumber/1123",
+            "PERMA_4_Tahun_2012/sumber/1141"
+          ]
+        },
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/1170",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "teks": "BERAKHIRNYA PENANGGUHAN",
+          "rentang_sumber": [
+            1170,
+            1173
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1174",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Apabila dalam jangka waktu 10 (sepuluh) hari, Pejabat bea dan cukai tidak menerima pemberitahuan dari Pemohon, bahwa tindakan hukum yang diperlukan untuk mempertahankan haknya telah dilakukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, Pejabat bea dan cukai wajib mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikannya sesuai dengan ketentuan kepabeanan yang berlaku.",
+              "rentang_sumber": [
+                1174,
+                1232
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1233",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Ketentuan sebagaimana dimaksud dalam ayat (1) juga berlaku terhadap berakhirnya jangka waktu penangguhan yang telah diperpanjang oleh Pengadilan.",
+              "rentang_sumber": [
+                1233,
+                1251
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1252",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Apabila dalam jangka waktu 10 (sepuluh) hari Pemohon telah mulai melakukan tindakan hukum untuk mempertahankan haknya, Pemohon wajib segera melaporkan kepada pejabat bea dan cukai.",
+              "rentang_sumber": [
+                1252,
+                1277
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1278",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Dalam hal tindakan hukum sebagaimana dimaksud dalam ayat 3 telah diberitahukan dan Ketua Pengadilan tidak memperpanjang secara tertulis perintah penangguhan, pejabat bea dan cukai mengakhiri tindakan penangguhan pengeluaran barang impor atau ekspor yang bersangkutan dan menyelesaikan sesuai dengan ketentuan kepabeanan yang berlaku, terutama yang berkaitan dengan tindakan hukum oleh Pemohon.",
+              "rentang_sumber": [
+                1278,
+                1328
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1329",
+              "jenis": "ayat",
+              "label": "(5).",
+              "teks": "Dalam hal keadaan barang cepat rusak Termohon dapat mengajukan permintaan secara tertulis kepada Ketua Pengadilan untuk mengakhiri penangguhan kepada pejabat bea dan cukai dengan menyerahkan jaminan yang sama.",
+              "rentang_sumber": [
+                1329,
+                1357
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1358",
+              "jenis": "ayat",
+              "label": "(6).",
+              "teks": "Kewenangan pengajuan permintaan sebagaimana dimaksud dalam ayat 5 dapat juga diajukan oleh pejabat bea dan cukai dalam rangka pelaksanaan tugasnya tanpa menyerahkan jaminan.",
+              "rentang_sumber": [
+                1358,
+                1381
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/1174",
+            "PERMA_4_Tahun_2012/sumber/1233",
+            "PERMA_4_Tahun_2012/sumber/1252",
+            "PERMA_4_Tahun_2012/sumber/1278",
+            "PERMA_4_Tahun_2012/sumber/1329",
+            "PERMA_4_Tahun_2012/sumber/1358"
+          ]
+        },
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/1382",
+          "jenis": "pasal",
+          "label": "Pasal 12",
+          "rentang_sumber": [
+            1382,
+            1383
+          ],
+          "anak": [
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1384",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Apabila dari hasil pemeriksaan barang diduga terjadi pelanggaran dan terhadap barang dimaksud telah dilakukan tindakan hukum oleh Pemohon, jaminan dikembalikan kepada Pemohon.",
+              "rentang_sumber": [
+                1384,
+                1406
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1407",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Apabila dari hasil pemeriksaan barang diduga tidak ada pelanggaran merek atau hak cipta, maka uang jaminan diserahkan kepada Termohon,",
+              "rentang_sumber": [
+                1407,
+                1426
+              ]
+            },
+            {
+              "id": "PERMA_4_Tahun_2012/sumber/1427",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Apabila Termohon menderita kerugian melebihi dari nilai jaminan yang diserahkan Pemohon, Termohon dapat mengajukan gugatan.",
+              "rentang_sumber": [
+                1427,
+                1442
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERMA_4_Tahun_2012/sumber/1384",
+            "PERMA_4_Tahun_2012/sumber/1407",
+            "PERMA_4_Tahun_2012/sumber/1427"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/1072",
+        "PERMA_4_Tahun_2012/sumber/1170",
+        "PERMA_4_Tahun_2012/sumber/1382"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/1443",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "TINDAKAN HUKUM LANJUTAN",
+      "rentang_sumber": [
+        1443,
+        1447
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/1448",
+          "jenis": "pasal",
+          "label": "Pasal 13",
+          "teks": "Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran merek atau hak cipta, Pemohon dapat mengajukan tindakan hukum sebagaimana diatur dalam undang-undang yang berlaku.",
+          "rentang_sumber": [
+            1448,
+            1475
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/1448"
+      ]
+    },
+    {
+      "id": "PERMA_4_Tahun_2012/sumber/1476",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "PENUTUP",
+      "rentang_sumber": [
+        1476,
+        1478
+      ],
+      "anak": [
+        {
+          "id": "PERMA_4_Tahun_2012/sumber/1479",
+          "jenis": "pasal",
+          "label": "Pasal 14",
+          "teks": "Peraturan Mahkamah Agung ini berlaku sejak tanggal ditetapkan.",
+          "rentang_sumber": [
+            1479,
+            1488
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERMA_4_Tahun_2012/sumber/1479"
+      ]
+    }
+  ],
+  "penutup": {
+    "pengesahan": [
+      {
+        "id": "PERMA_4_Tahun_2012/sumber/1489",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di : JAKARTA Pada tanggal : 30 Juli 2012",
+        "rentang_sumber": [
+          1489,
+          1498
+        ]
+      }
+    ]
+  },
+  "penjelasan": null,
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PERMA_4_Tahun_2012/sumber/1",
+    "PERMA_4_Tahun_2012/sumber/14",
+    "PERMA_4_Tahun_2012/sumber/18",
+    "PERMA_4_Tahun_2012/sumber/19",
+    "PERMA_4_Tahun_2012/sumber/62",
+    "PERMA_4_Tahun_2012/sumber/100",
+    "PERMA_4_Tahun_2012/sumber/128",
+    "PERMA_4_Tahun_2012/sumber/129",
+    "PERMA_4_Tahun_2012/sumber/141",
+    "PERMA_4_Tahun_2012/sumber/150",
+    "PERMA_4_Tahun_2012/sumber/183",
+    "PERMA_4_Tahun_2012/sumber/215",
+    "PERMA_4_Tahun_2012/sumber/232",
+    "PERMA_4_Tahun_2012/sumber/248",
+    "PERMA_4_Tahun_2012/sumber/249",
+    "PERMA_4_Tahun_2012/sumber/259",
+    "PERMA_4_Tahun_2012/sumber/441",
+    "PERMA_4_Tahun_2012/sumber/618",
+    "PERMA_4_Tahun_2012/sumber/710",
+    "PERMA_4_Tahun_2012/sumber/835",
+    "PERMA_4_Tahun_2012/sumber/990",
+    "PERMA_4_Tahun_2012/sumber/1067",
+    "PERMA_4_Tahun_2012/sumber/1443",
+    "PERMA_4_Tahun_2012/sumber/1476",
+    "PERMA_4_Tahun_2012/sumber/1489",
+    "PERMA_4_Tahun_2012/sumber/1499"
+  ]
+}

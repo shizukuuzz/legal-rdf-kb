@@ -1,0 +1,4421 @@
+{
+ "id": "UU_16_Tahun_1997",
+ "meta": {
+  "id": "UU_16_Tahun_1997",
+  "jenis": "UU",
+  "nomor": "16",
+  "tahun": "1997",
+  "jumlah_halaman": "34",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK",
+ "identitas": {
+  "kode": "uu",
+  "kelas": "UndangUndang",
+  "daerah": null,
+  "nomor": "16",
+  "tahun": 1997,
+  "tentang": "STATISTIK"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "FrasaPembuka",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/frasa-pembuka",
+    "urutan": 1
+   },
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/jabatan-pembentuk",
+    "urutan": 2
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "a",
+      "label": "a.",
+      "judul": null,
+      "teks": [
+       "bahwa statistik penting artinya bagi perencanaan, pelaksanaan, pemantauan, dan eveluasi penyelenggaraan berbagai kegiatan di segenap aspek kehidupan bermasyarakat, berbangsa dan bernegara dalam pembangunan nasional sebagai pengamalan Pancasila, untuk memajukan kesejahteraan rakyat dalam rangka mencapai cita-cita bangsa sebagaimana tercantum dalam Pembukaan Undang-Undang Dasar 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-a",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "b",
+      "label": "b.",
+      "judul": null,
+      "teks": [
+       "bahwa dengan memperhatikan pentingnya peranan statistik tersebut, diperlukan langkah-langkah untuk mengatur penyelenggaraan statistik nasional terpadu dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-b",
+      "urutan": 2
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "c",
+      "label": "c.",
+      "judul": null,
+      "teks": [
+       "bahwa Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik pada saat ini tidak sesuai lagi dengan perkembangan keadaan tuntutan masyarakat, dan kebutuhan pembangunan nasional;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-c",
+      "urutan": 3
+     },
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": "d",
+      "label": "d.",
+      "judul": null,
+      "teks": [
+       "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, di atas dipandang perlu membentuk Undang-undang tentang Statistik yang baru;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans/butir-d",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/konsiderans",
+    "urutan": 3
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (1) dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/dasar-hukum/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/dasar-hukum",
+    "urutan": 4
+   },
+   {
+    "jenis": "Persetujuan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "DENGAN PERSETUJUAN",
+     "DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/persetujuan",
+    "urutan": 5
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/memutuskan",
+    "urutan": 6
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "UNDANG-UNDANG TENTANG STATISTIK"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan/menetapkan",
+    "urutan": 7
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Undang-undang ini yang dimaksud dengan :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Statistik adalah data yang diperoleh dengan cara pengumpulan, pengolahan, penyajian, dan analisis serta sebagai sistem yang mengatur keterkaitan antar unsur dalam penyelenggaraan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Data adalah informasi yang berupa angka tentang karakteristik (ciri-ciri khusus) suatu populasi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Sistem Statistik Nasional adalah suatu tatanan yang terdiri atas unsur-unsur yang secara teratur saling berkaitan, sehingga membentuk totalitas dalam penyelenggaraan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Kegiatan statistik adalah tindakan yang meliputi upaya penyediaan dan penyebarluasan data, upaya pengembangan ilmu statistik, dan upaya yang mengarah pada berkembangnya Sistem Statistik Nasional."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Statistik dasar adalah statistik yang pemanfaatannya ditujukan untuk keperluan yang bersifat luas, baik bagi pemerintah maupun masyarakat, yang memiliki ciri-ciri lintas sektoral, berskala nasional, makro dan yang penyelenggaraannya menjadi tanggung jawab Badan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Statistik sektoral adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan instansi tertentu dalam rangka penyelenggaraan tugas-tugas pemerintahan dan pembangunan yang merupakan tugas pokok intansi yang bersangkutan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "7",
+        "label": "7.",
+        "judul": null,
+        "teks": [
+         "Statistik khusus adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan spesifik dunia usaha, pendidikan, sosial budaya, dan kepentingan lain dalam kehidupan masyarakat, yang penyelanggaraannya dilakukan oleh Lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "8",
+        "label": "8.",
+        "judul": null,
+        "teks": [
+         "Sensus adalah pengumpulan data yang dilakukan melalui pencacahan semua unit populasi di seluruh wilayah Republik Indonesia untuk memperoleh karakteristik suatu populasi pada saat tertentu."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "9",
+        "label": "9.",
+        "judul": null,
+        "teks": [
+         "Survei adalah cara pengumpulan data dilakukan melalui pencacahan sampel untuk memperkirakan karakteristik suatu populasi pada saat tertentu."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "10",
+        "label": "10.",
+        "judul": null,
+        "teks": [
+         "Kompilasi produk administrasi adalah cara pengumpulan, pengolahan, penyajian, dan analisis data didasarkan pada catatan administrasi yang ada pada pemerintah dan atau masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "11",
+        "label": "11.",
+        "judul": null,
+        "teks": [
+         "Badan adalah Badan Pusat Statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-11",
+        "urutan": 11
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "12",
+        "label": "12.",
+        "judul": null,
+        "teks": [
+         "Populasi adalah keseluruhan unit yang menjadi objek kegiatan statistik baik berupa instansi pemerintah, lembaga, organisasi, orang, benda maupun objek lainnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-12",
+        "urutan": 12
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "13",
+        "label": "13.",
+        "judul": null,
+        "teks": [
+         "Sampel adalah sebagian unit yang menjadi penelitian untuk memperkirakan karakteristik suatu populasi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-13",
+        "urutan": 13
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "14",
+        "label": "14.",
+        "judul": null,
+        "teks": [
+         "Sinopsis adalah ikhtisar penyelenggaraan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-14",
+        "urutan": 14
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "15",
+        "label": "15.",
+        "judul": null,
+        "teks": [
+         "Penyelenggara kegiatan statistik adalah instansi pemerintah. Lembaga, organisasi, perorangan dan unsur masyarakat lainnya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-15",
+        "urutan": 15
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "16",
+        "label": "16.",
+        "judul": null,
+        "teks": [
+         "Petugas statistik adalah orang yang diberi tugas penyelenggara kegiatan statistik untuk melaksanakan pengumpulan data, baik melalui wawancara, pengukuran, maupun cara lain terhadap objek kegiatan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-16",
+        "urutan": 16
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "17",
+        "label": "17.",
+        "judul": null,
+        "teks": [
+         "Responden adalah instansi pemerintah, lembaga, organisasi, organisasi, orang dan atau unsur masyarakat lainnya, yang ditentukan sebagai objek kegiatan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1/rincian-17",
+        "urutan": 17
+       }
+      ],
+      "dikutip": false,
+      "halaman": 2,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 2,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II ASAS, ARAH DAN TUJUAN",
+    "judul": "ASAS, ARAH DAN TUJUAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Selain berlandaskan asas-asas pembangunan nasional, Undang-undang ini juga berdasarkan :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "keterpaduan;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "keakuratan; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "kemutkhiran."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2/rincian-c",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-2",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [
+       "Kegiatan statistik diarahkan untuk :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "mendukung pembangunan nasional;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "mengembangkan Sistem Statistik Nasional yang andal, efektif dan efisien;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "mendukung pengembangan ilmu pengetahuan dan teknologi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3/rincian-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-3",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Kegiatan statistik bertujuan untuk menyediakan data statistik yang lengkap, akurat, dan mutakhir dalam rangka mewujudkan Sistem Statistik Nasional yang andal, efektif dan efisien guna mendukung pembangunan nasional."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-4",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 4,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III JENIS STATISTIK DAN CARA PENGUMPULAN DATA",
+    "judul": "JENIS STATISTIK DAN CARA PENGUMPULAN DATA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Pertama",
+      "label": "Bagian Pertama Jenis Statistik",
+      "judul": "Jenis Statistik",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "5",
+        "label": "Pasal 5",
+        "judul": null,
+        "teks": [
+         "Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "statistik dasar;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "statistik sektoral; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "statistik khusus."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-5",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "6",
+        "label": "Pasal 6",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Statistik dasar dan statistik sektoral terbuka pemanfataannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Setiap orang memiliki kesempatan yang sama untuk mengetahui dan menfaatkan statistik khusus dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-6",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 5,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-pertama",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Cara Pengumpulan Data",
+      "judul": "Cara Pengumpulan Data",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "7",
+        "label": "Pasal 7",
+        "judul": null,
+        "teks": [
+         "Statistik diselenggarakan melalui pengumpulan data yang dilakukan dengan cara :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "sensus;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "survei;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "kompilasi produk administrasi; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7/rincian-d",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-7",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "8",
+        "label": "Pasal 8",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Sensus sebagaimana dimaksud dalam Pasal 7 huruf a diselenggarakan sekurang-kurangnya sekali dalam 10 (sepuluh) tahun oleh Badan, yang meliputi :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "sensus penduduk;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "sensus pertanian; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "sensus ekonomi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 7,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Penetapan tahun penyelenggaraan dan perubahan jenis sensus sebagaimana dimaksud dalam ayat (1), diatur lebih lanjut dengan Peraturan Pemerintah."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 6,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-8",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "9",
+        "label": "Pasal 9",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Survei sebagaimana dimaksud dalam Pasal 7 huruf b diselenggarakan secara berkala dan sewaktu-waktu untuk memperoleh data yang rinci."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Survei antar sensus dilakukan pada pertengahan 2 (dua) sensus sejenis untuk menjembatani 2 (dua) sensus tersebut."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-9",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "10",
+        "label": "Pasal 10",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Kompilasi produk administrasi sebagaimana dimaksud dalam Pasal 7 huruf c dilaksanakan dengan memanfaatkan berbagai dokumen produk administrasi."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Hasil kompilasi produk administrasi milik instansi pemerintah terbuka pemanfaatannya untuk umum, kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Setiap orang mempunyai kesempatan yang sama untuk mengetahui dan memanfaatkan hasil kompilasi produk administrasi milik lembaga, organisasi, perorangan dan atau unsur masyarakat lainnya dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi undang-undang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10/ayat-3",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-10",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 6,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii/bagian-kedua",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 5,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iii",
+    "urutan": 3
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IV",
+    "label": "BAB IV PENYELENGGARAAN STATISTIK",
+    "judul": "PENYELENGGARAAN STATISTIK",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Pertama",
+      "label": "Bagian Pertama Statistik Dasar",
+      "judul": "Statistik Dasar",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "11",
+        "label": "Pasal 11",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Statistik dasar diselenggarakan oleh Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam menyelenggarakan statistik dasar sebagaimana dimaksud dalam ayat (1), Badan memperoleh data dengan cara :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "sensus;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "survei;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "kompilasi produk administrasi; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2/rincian-d",
+            "urutan": 4
+           }
+          ],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-11",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-pertama",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Statistik Sektoral",
+      "judul": "Statistik Sektoral",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "12",
+        "label": "Pasal 12",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Statistik sektoral diselenggarakan oleh instansi pemerintah sesuai lingkup tugas dan fungsinya, secara mandiri atau bersama dengan Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Dalam menyelenggarakan statistik, sektoral instansi pemerintah memperoleh data dengan cara :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "sensus;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 8,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "kompilasi produk administrasi; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Statistik sektoral harus diselenggarakan bersama dengan Badan apabila statistik tersebut hanya dapat diperoleh dengan cara sensus dan dengan jangkauan bersekala nasional."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-3",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Hasil statistik sektoral yang diselenggarakan sendiri oleh instansi pemerintah wajib diserahkan kepada Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12/ayat-4",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-12",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Statistik Khusus",
+      "judul": "Statistik Khusus",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "13",
+        "label": "Pasal 13",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Statistik khusus diselenggarakan oleh masyarakat baik lembaga, organisasi, perorangan maupun unsur masyarakat lainnya secara mandiri atau bersama dengan Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "dalam menyelenggarakan statistik khusus sebagaimana dimaksud dalam ayat (1), masyarakat memperoleh data dengan cara :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "sensus;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "kompilasi produk administrasi; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2/rincian-c",
+            "urutan": 3
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2",
+          "urutan": 2
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Sinopsis sebagaimana dimaksud dalam ayat (1) memuat :"
+          ],
+          "teks_penutup": [],
+          "anak": [
+           {
+            "jenis": "Rincian",
+            "nomor": "a",
+            "label": "a.",
+            "judul": null,
+            "teks": [
+             "judul;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-a",
+            "urutan": 1
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "b",
+            "label": "b.",
+            "judul": null,
+            "teks": [
+             "wilayah kegiatan statistik;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-b",
+            "urutan": 2
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "c",
+            "label": "c.",
+            "judul": null,
+            "teks": [
+             "objek populasi;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 9,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-c",
+            "urutan": 3
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "d",
+            "label": "d.",
+            "judul": null,
+            "teks": [
+             "jumlah responden;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-d",
+            "urutan": 4
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "e",
+            "label": "e.",
+            "judul": null,
+            "teks": [
+             "waktu pelaksanaan;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-e",
+            "urutan": 5
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "f",
+            "label": "f.",
+            "judul": null,
+            "teks": [
+             "metode statistik;"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-f",
+            "urutan": 6
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "g",
+            "label": "g.",
+            "judul": null,
+            "teks": [
+             "nama dan alamat penyelenggara; dan"
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-g",
+            "urutan": 7
+           },
+           {
+            "jenis": "Rincian",
+            "nomor": "h",
+            "label": "h.",
+            "judul": null,
+            "teks": [
+             "abstrak."
+            ],
+            "teks_penutup": [],
+            "anak": [],
+            "dikutip": false,
+            "halaman": 10,
+            "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2/rincian-h",
+            "urutan": 8
+           }
+          ],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2",
+          "urutan": 3
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "3",
+          "label": "(3)",
+          "judul": null,
+          "teks": [
+           "Penyampaian pemberitahuan sinopsis dapat dilakukan melalui pos komunikasi data, atau cara penyampaian lainnya yang dianggap mudah bagi penyelenggara kegiatan statistik."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-3",
+          "urutan": 4
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "4",
+          "label": "(4)",
+          "judul": null,
+          "teks": [
+           "Kewajiban memberitahukan sinopsis sebagaimana dimaksud dalam ayat (1), tidak berlaku bagi statistik yang digunakan untuk memenuhi kebutuhan intern."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 10,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-4",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13",
+        "urutan": 1
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 8,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-iv",
+    "urutan": 4
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "V",
+    "label": "BAB V PENGUMUMAN DAN PENYEBARLUASAN",
+    "judul": "PENGUMUMAN DAN PENYEBARLUASAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Badan berwenang mengumumkan hasil statistik yang diselenggarakannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Pengumuman hasil statistik dimuat dalam Berita Resmi Statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-15",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Badan menyebarluaskan hasil statistik yang diselenggarakannya."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-16",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 10,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-v",
+    "urutan": 5
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VI",
+    "label": "BAB VI KOORDINASI DAN KERJA SAMA",
+    "judul": "KOORDINASI DAN KERJA SAMA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Koordinasi dan kerja sama penyelenggaraan statistik dilakukan oleh Badan dengan instansi pemerintah dan masyarakat, di tingkat pusat dan daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Dalam rangka mewujudkan dan mengembangkan Sistem Statistik Nasional, Badan bekerja sama dengan instansi pemerintah dan masyarakat untuk membangun pembakuan konsep, defenisi, klasifikasi dan ukuran-ukuran."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Koordinasi dan kerja sama sebagaimana dimaksud dalam ayat (1) dilaksanakan atas dasar kemitraan dan dengan tetap mengantisipasi serta menerapkan perkembangan ilmu pengetahuan dan tehnologi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Ketentuan mengenai tata cara dan lingkup koordinasi dan kerja sama penyelenggaraan statistik antara Badan, instansi pemerintah, dan masyarakat diatur lebih lanjut dengan Keputusan Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-17",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Kerja sama penyelenggaraan statistik dapat juga dilakukan oleh Badan, instansi pemerintah, dan atau masyarakat dengan lembaga internasional, negara asing, atau lembaga swasta asing sesuai dengan peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Kerja sama penyelenggara statistik sebagaimana dimaksud dalam ayat (1) didasarkan pada prinsip bahwa penyelenggara utama adalah Badan, instansi pemerintah atau masyarakat Indonesia."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-18",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-vi",
+    "urutan": 6
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VII",
+    "label": "BAB VII HAK DAN KEWAJIBAN",
+    "judul": "HAK DAN KEWAJIBAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Bagian",
+      "nomor": "Pertama",
+      "label": "Bagian Pertama Penyelenggara Kegiatan Statistik",
+      "judul": "Penyelenggara Kegiatan Statistik",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "19",
+        "label": "Pasal 19",
+        "judul": null,
+        "teks": [
+         "Penyelenggaraan kegiatan statistik wajib berhak memperoleh keterangan dari responden mengenai karakteristik setiap unit populasi yang menjadi objek."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-19",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "20",
+        "label": "Pasal 20",
+        "judul": null,
+        "teks": [
+         "Penyelenggara kegiatan statistik memberikan kesempatan yang sama kepada masyarakat untuk mengetahui dan memperoleh manfaat dari statistik yang tersedia, sesuai dengan ketentuan peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-20",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "21",
+        "label": "Pasal 21",
+        "judul": null,
+        "teks": [
+         "Penyelenggara kegiatan statistik wajib menjamin kerahasiaan keterangan yang diperoleh dari responden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 12,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-21",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-pertama",
+      "urutan": 1
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Kedua",
+      "label": "Bagian Kedua Petugas Statistik",
+      "judul": "Petugas Statistik",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "22",
+        "label": "Pasal 22",
+        "judul": null,
+        "teks": [
+         "Setiap petugas statistik Badan berhak memasuki wilayah kerja yang telah ditentukan untuk memperoleh keterangan yang diperlukan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-22",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "23",
+        "label": "Pasal 23",
+        "judul": null,
+        "teks": [
+         "Setiap petugas statistik wajib menyampaikan hasil pelaksanaan statistik sebagaimana adanya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-23",
+        "urutan": 2
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "24",
+        "label": "Pasal 24",
+        "judul": null,
+        "teks": [
+         "Ketentuan mengenai jaminan kerahasiaan keterangan sebagaimana dimaksud dalam Pasal 21 berlaku juga bagi petugas statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-24",
+        "urutan": 3
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "25",
+        "label": "Pasal 25",
+        "judul": null,
+        "teks": [
+         "Setiap petugas statistik harus memperlihatkan surat tugas dan atau tanda pengenal, serta wajib memperhatikan nilai-nilai agama, adat istiadat setempat, tata krama dan ketertiban umum."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 13,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-25",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 13,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-kedua",
+      "urutan": 2
+     },
+     {
+      "jenis": "Bagian",
+      "nomor": "Ketiga",
+      "label": "Bagian Ketiga Responden",
+      "judul": "Responden",
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Pasal",
+        "nomor": "26",
+        "label": "Pasal 26",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Ayat",
+          "nomor": "1",
+          "label": "(1)",
+          "judul": null,
+          "teks": [
+           "Setiap orang berhak menolak untuk dijadikan responden, kecuali dalam penyelenggaraan statistik dasar oleh Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 14,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26/ayat-1",
+          "urutan": 1
+         },
+         {
+          "jenis": "Ayat",
+          "nomor": "2",
+          "label": "(2)",
+          "judul": null,
+          "teks": [
+           "Setiap reponden berhak menolak petugas statistik yang tidak dapat memenuhi ketentuan sebagaimana dimaksud dalam Pasal 25."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 14,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26/ayat-2",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-26",
+        "urutan": 1
+       },
+       {
+        "jenis": "Pasal",
+        "nomor": "27",
+        "label": "Pasal 27",
+        "judul": null,
+        "teks": [
+         "Setiap responden wajib memberikan keterangan yang diperlukan dalam penyelenggaraan statistik dasar oleh Badan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-27",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii/bagian-ketiga",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-vii",
+    "urutan": 7
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "VIII",
+    "label": "BAB VIII KELEMBAGAAN",
+    "judul": "KELEMBAGAAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemerintah membentuk Badan yang berada di bawah dan bertanggung jawab langsung kepada Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja Badan sebagaimana dimaksud dalam ayat (1) dan ayat (2), diatur lebih lanjut dengan Keputusan Presiden."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 14,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 14,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-28",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "29",
+      "label": "Pasal 29",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pemerintah membentuk Forum Masyarakat Statistik yang bertugas memberikan sarana dan pertimbangan di bidang statistik kepada Badan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Forum sebagaimana dimaksud dalam ayat (1) bersifat nonstruktural dan independen, yang anggotanya terdiri atas unsur pemerintah, pakar, praktis dan tokoh masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-29",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "30",
+      "label": "Pasal 30",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Instansi pemerintah dapat membentuk satuan organisasi di lingkungannya untuk melaksanakan statistik sektoral."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Ketentuan mengenai tugas, fungsi, susunan organisasi dan tata kerja satuan organisasi sebagaimana dimaksud dalam ayat (1) diatur oleh instansi yang bersangkutan berdasarkan peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Dalam menyelenggarakan statistik sektoral, satuan organisasi sebagaimana dimaksud dalam ayat (1) harus mengadakan koordinasi dengan Badan untuk menerapkan penggunaan konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan dalam rangka pengembangan Sistem Statistik Nasional."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 15,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 15,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-30",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 14,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-viii",
+    "urutan": 8
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "IX",
+    "label": "BAB IX PEMBINAAN",
+    "judul": "PEMBINAAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "31",
+      "label": "Pasal 31",
+      "judul": null,
+      "teks": [
+       "Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat, agar lebih meningkatkan kontribusi dan apresiasi masyarakat terhadap statistik, mengembangkan Sistem Statistik Nasional, dan mendukung pembangunan nasional."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 16,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-31",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "32",
+      "label": "Pasal 32",
+      "judul": null,
+      "teks": [
+       "Dalam rangka pembinaan sebagaimana dimaksud dalam Pasal 31, Badan melakukan upaya-upaya sebagai berikut :"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "meningkatkan kemampuan sumber daya manusia dalam penyelenggaraan statistik;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "mengembangkann statistik sebagai ilmu;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "meningkatkan penguasaan ilmu pengetahuan dan teknologi yang dapat mendukung penyelenggaraan statistik;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "mewujudkan kondisi yang mendukung terbentuknya pembakuan dan pengembangan konsep, definisi, klasifikasi dan ukuran-ukuran dalam kerangka semangat kerja sama dengan para penyelenggara kegiatan statistik lainnya;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-d",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "e",
+        "label": "e.",
+        "judul": null,
+        "teks": [
+         "mengembangkan sistem informasi statistik;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-e",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "f",
+        "label": "f.",
+        "judul": null,
+        "teks": [
+         "meningkatkan penyebarluasan informasi statistik;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 16,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-f",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "g",
+        "label": "g.",
+        "judul": null,
+        "teks": [
+         "meningkatkan kemampuan penggunaan dan pemanfaatan hasil statistik untuk mendukung pembangunan nasional; dan"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-g",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "h",
+        "label": "h.",
+        "judul": null,
+        "teks": [
+         "meningkatkan kesadaran masyarakat akan arti dan kegunaan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 17,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32/rincian-h",
+        "urutan": 8
+       }
+      ],
+      "dikutip": false,
+      "halaman": 16,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-32",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "33",
+      "label": "Pasal 33",
+      "judul": null,
+      "teks": [
+       "Pelaksanaan pembinaan sebagaimana dimaksud dalam Pasal 31 diatur lebih lanjut dengan Peraturan Pemerintah."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-33",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 16,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-ix",
+    "urutan": 9
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "X",
+    "label": "BAB X KETENTUAN PIDANA",
+    "judul": "KETENTUAN PIDANA",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "34",
+      "label": "Pasal 34",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang tanpa hak menyelenggarakan sensus sebagaimana dimaksud dalam Pasal 11 ayat (2) huruf a, dipidana dengan penjara paling lama 2 (dua) tahun dan denda paling banyak Rp. 50.000.000,00 (lima puluh juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-34",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "35",
+      "label": "Pasal 35",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 14 ayat (1), dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 17,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-35",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "36",
+      "label": "Pasal 36",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Penyelenggara kegiatan statistik dengan sengaja dan tanpa alasan yang sah tidak memenuhi kewajiban sebagaimana dimaksud dalam Pasal 20, dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penyelenggara kegiatan statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 21 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 18,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 18,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-36",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [
+       "Petugas statistik yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 24, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan penjara dan denda paling banyak Rp. 15.000.000,00 (lima belas juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-37",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Responden yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 27, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan denda paling banyak Rp. 25.000.000,00 (dua puluh lima juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 18,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-38",
+      "urutan": 5
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Setiap orang yang dengan sengaja dan tanpa alasan yang sah mencegah, menghalangi-halangi, atau menggagalkan jalannya penyelenggaraan statistik yang dilakukan oleh penyelenggara kegiatan statistik dasar dan atau statistik sektoral, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp. 100.000.000,00 (seratus juta rupiah)."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-39",
+      "urutan": 6
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Tindak pidana sebagaimana dimaksud dalam Pasal 34, Pasal 36 ayat (2), Pasal 37, Pasal 38, dan Pasal 39 adalah kejahatan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Tindak pidana sebagaimana dimaksud dalam Pasal 35 dan Pasal 36 ayat (1) adalah pelanggaran."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 19,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 19,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-40",
+      "urutan": 7
+     }
+    ],
+    "dikutip": false,
+    "halaman": 17,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-x",
+    "urutan": 10
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "XI",
+    "label": "BAB XI KETENTUAN PERALIHAN",
+    "judul": "KETENTUAN PERALIHAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "41",
+      "label": "Pasal 41",
+      "judul": null,
+      "teks": [
+       "Semua peraturan pelaksanaan Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diganti dengan yang baru berdasarkan Undang-undang ini."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 19,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-41",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 19,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-xi",
+    "urutan": 11
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "XII",
+    "label": "BAB XII KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "42",
+      "label": "Pasal 42",
+      "judul": null,
+      "teks": [
+       "Pada saat mulai berlakunya Undang-undang ini, maka Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik dinyatakan tidak berlaku."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 20,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-42",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "43",
+      "label": "Pasal 43",
+      "judul": null,
+      "teks": [
+       "Undang-undang ini mulai berlaku pada tanggal diundangkan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 20,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/pasal-43",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 20,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/bab-xii",
+    "urutan": 12
+   }
+  ],
+  "dikutip": false,
+  "halaman": 2,
+  "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 20,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 20,
+  "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penutup",
+  "urutan": 3
+ },
+ "penjelasan": {
+  "jenis": "Penjelasan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JudulPenjelasan",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 16 TAHUN 1997 TENTANG STATISTIK"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 21,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/judul",
+    "urutan": 1
+   },
+   {
+    "jenis": "PenjelasanUmum",
+    "nomor": null,
+    "label": "UMUM",
+    "judul": null,
+    "teks": [
+     "Undang-undang Nomor 6 Tahun 1960 tentang Sensus dan Undang-undang Nomor 7 Tahun 1960 tentang Statistik sudah tidak sesuai lagi dan tidak dapat menampung berbagai perkembangan keadaan, tuntutan masyarakat, dan kebutuhan pembangunan nasional. Kondisi kehidupan bangsa dan tingkat perkembangan ilmu pengetahuan dan teknologi, saat kedua Undang-undang tersebut diundangkan sangat berbeda dengan keadaan sekarang.",
+     "Selama lebih dari tiga puluh tahun ini telah terjadi perubahan mendasar yang mempengaruhi penyelenggaraan statistik. Pertama meningkatnya kesejahteraan masyarakat sebagai hasil dari pembangunan nasional menyebabkan data statistik yang dibutuhkan masyarakat semakin beragam. Kedua, ragam data yang pada awal tahun enam puluhan cukup dikumpulkan oleh Biro Pusat Statistik (BPS), sekarang memerlukan keterlibatan penyelenggara kegiatan statistik lainnya di luar Badan. Ketiga, kemajuan ilmu pengetahuan dan teknologi yang berdampak terhadap perkembangan kegiatan statistik. Keempat, adanya perubahan lingkungan strategis, seperti era globalisasi yang antara lain ditandai oleh keterbukaan, meningkatnya persaingan, pesatnya arus informasi statistik, dan semakin besarnya peranan informasi statistik baik pemerintah maupun masyarakat. Keempat perubahan tersebut mengakibatkan penyelenggraan statistik memerlukan pengaturan yang lebih memadai untuk dapat menjamin terhindarnya duplikasi, kemudahan akses oleh pengguna data, kepastian hukum bagi penyelenggraan kegiatan statistik, dan perlindungan kepada responden.",
+     "Prinsip pokok yang harus ditetapkan dan dipegang teguh dalam penyelenggaraan statistik adalah asas-asas pembangunan nasional yang meliputi asas keimanan dan ketaqwaan terhadap Tuhan Yang Maha Esa, asas manfaat, asas Demokrasi Pancasila, asas adil dan merata, asas hukum, asas kemandirian, asas kejuangan, serta asas ilmu pengetahuan dan teknologi dalam pelaksanaannya, Undang-undang ini juga berasaskan keterpaduan keakuratan, dan kemutakhiran agar dapat menyediakan data statistik yang andal dan terpercaya.",
+     "Pengertian statistik dalam Undang-undang ini adalah luas, baik statistik sebagai data atau informasi yang berupa angka, sebagai sistem yang memadukan penyelenggaraan statistik, maupun sebagai ilmu yang mempelajari cara pengumpulan, pengolahan, penyajian, dan analisis data. Ketiga pengertian tentang statistik tersebut menjadi landasan penyelenggaraan statistik dalam mendukung pembangunan nasional.",
+     "Undang-undang ini mentapkan jenis statistik berdasarkan tujuan pemanfaatannya serta mengatur lingkup tugas dan fungsi para penyelenggara kegiatan statistik. Berdasarkan tujuan pemanfaatannya, jenis statistik terdiri atas statistik dasar, statistik sektoral, dan statistik khusus. Pengaturan lingkup tugas dan fungsi para penyelenggara kegiatan statistik bertujuan untuk : pertama, menjamin kepastian hukum bagi para penyelenggara kegiatan statistik baik pemerintah maupun bagi masyarakat; kedua menjamin kepentingan masyarakat pengguna statistik atas nilai informasi yang diperolehnya; ketiga mengupayakan koordinasi dan kerja sama agar kegiatan statistik yang dilakukan oleh berbagai pihak berjalan secara efektif dan efisien, tidak/terjadi duplikasi, serta mengisi dan saling memperkuat; dan keempat, mengantisipasi perkembangan kemajuan ilmu pengetahuan dan teknologi yang berdampak pada penyelenggaraan statistik.",
+     "Badan sebagai instansi pemerintah yang mandiri berwenang mengumumkan hasil statistik yang diselenggarakannya secara teratur dan transparan melalui Berita Resmi Statistik. Kesahihan seluruh hasil statistik yang diumumkan tersebut sepenuhnya menjadi tanggung jawab Badan.",
+     "Koordinasi dan kerja sama yang diatur dalam Undang-undang ini menjadi sangat penting untuk dapat dikembangkan antara Badan dengan instansi pemerintah, lembaga, organisasi, perorangan, dan unsur masyarakat lainnya, serta kerja sama dengan lembaga asing yang bergerak dalam kegiatan statistik. Makin beranekaragam informasi statistik yang berkembang seiring dengan kebutuhan dan kemajuan kehidupan bangsa serta ilmu pengetahuan dan teknologi, maka pembakuan konsep, definisi, klasifikasi, dan ukuran-ukuran perlu memperoleh perhatian secara saksama.",
+     "Hak dan kewajiban penyelenggara kegiatan statistik, petugas statistik, responden, dan pengguna data statistik diatur secara seimbang. Sejalan dengan hal tersebut, sanksi terhadap pelanggaran norma dalam penyelenggaraan statistik ditetapkan dengan maksud memberikan perlindungan bagi pihak yang dirugikan.",
+     "Badan mempunyai perwakilan wilayah di Daerah yang merupakan instansi vertikal. Satuan organisasi di lingkungan instansi pemerintah yang melaksanakan statistik sektoral harus mengadakan koordinasi dengan Badan dalam rangka menerapkan keseragaman konsep, definisi, klasifikasi dan ukuran-ukuran yang telah dibakukan.",
+     "Untuk mengoptimalkan penyelenggaraan statistik, Badan memperoleh saran dan pertimbangan dari Forum Masyarakat Statistik yang keanggotaannya terdiri atas unsur pemerintah, pakar, praktisi, dan tokoh masyarakat.",
+     "Badan melakukan pembinaan terhadap penyelenggara kegiatan statistik dan masyarakat pada umumnya untuk meningkatan kontribusi dalam mendukung pembangunan nasional, mengembangkan Sistem Statistik Nasional, dan meningkatkan kesadaran masyarakat baik sebagai responden maupun pengguna data statistik akan arti kegunaan statistik. Dalam pelaksanaannya, Badan bekerja sama dengan instansi pemerintah dan unsur masyarakat.",
+     "Materi yang merupakan muatan baru dalam Undang-undang tentang Statistik ini, antara lain :",
+     "Undang-undang ini hanya mengatur hal-hal yang pokok, karena itu ketentuan lebih lanjut akan diatur dalam pelaksanaannya."
+    ],
+    "teks_penutup": [
+     "Ketentuan-ketentuan yang diatur dalam Undang-undang ini perlu dimasyarakatkan secara intensif."
+    ],
+    "anak": [
+     {
+      "jenis": "Rincian",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Jenis statistik berdasarkan tujuan pemanfaatannya terdiri atas statistik dasar yang sepenuhnya diselenggarakan oleh Badan, statistik sektoral yang dilaksanakan oleh instansi pemerintah secara mandiri atau bersama dengan Badan, serta statistik khusus yang diselenggarakan oleh lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya secara mandiri atau bersama dengan Badan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Hasil statistik yang diselenggarakan oleh Badan diumumkan dalam Berita Resmi Statistik secara teratur dan transparan agar masyarakat dengan mudah mengetahui dan atau mendapatkan data yang diperlukan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "3",
+      "label": "3.",
+      "judul": null,
+      "teks": [
+       "Sistem Statistik Nasional yang andal, efektif, dan efisien."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "Rincian",
+      "nomor": "4",
+      "label": "4.",
+      "judul": null,
+      "teks": [
+       "Dibentuknya Forum Masyarakat Statistik sebagai wadah untuk menampung aspirasi masyarakat statistik, yang bertugas memberikan saran dan pertimbangan kepada Badan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum/rincian-4",
+      "urutan": 4
+     }
+    ],
+    "dikutip": false,
+    "halaman": 21,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/umum",
+    "urutan": 2
+   },
+   {
+    "jenis": "PenjelasanPasalDemiPasal",
+    "nomor": null,
+    "label": "PASAL DEMI PASAL",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "1"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [
+       "Dengan berlandaskan asas-asas pembangunan nasional, secara operasional Undang-undang ini juga berasaskan keterpaduan, keakuratan dan kemutakhiran."
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"asas keterpaduan\" ialah bahwa penyelenggaraan statistik yang dilakukan bersama-sama oleh pemerintah dan masyarakat harus saling mengisi dan saling memperkuat dalam memenuhi kebutuhan statistik, serta menghindari terjadinya duplikasi kegiatan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"asas keakuratan\" ialah bahwa semua kegiatan statistik harus diupayakan untuk menghasilkan data statistik yang saksama, cermat, tepat dan benar."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"asas kemuktakhiran\" ialah bahwa data statistik yang disajikan dan atau tersedia harus dapat menggambarkan fenomena dan atau perubahannya menurut keadaan yang terbaru. Oleh karena itu, pengumpulan, pengolahan, penyajian, dan analisis data statistik harus senantiasa diupayakan secara terus menerus, berkesinambungan dan runtun waktu."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2/huruf-c",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 24,
+      "cakupan": [
+       "2"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-2",
+      "urutan": 2
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"kesadaran masyarakat\" adalah tumbuh dan berkembang sadar statistik, sehingga meningkatkan kepedulian masyarakat terhadap pentingnya arti dan kegunaan statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 25,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3/huruf-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 25,
+      "cakupan": [
+       "3"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-3",
+      "urutan": 3
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [
+       "Unsur-unsur yang saling berkaitan dan sangat perlu diperhatikan dalam Sistem Statistik Nasional adalah unsur kelembagaan penyelenggaraan kegiatan statistik, cara yang digunakan, kualitas sumber daya manusia yang tersedia, perangkat keras dan perangkat lunak termasuk penunjangnya, serta jaminan hukum agar sistem itu mampu menyajikan data statistik yang lengkap, akurat dan mutakhir."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 26,
+      "cakupan": [
+       "4"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-4",
+      "urutan": 4
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [
+       "Jenis statistik berdasarkan tujuan pemanfaatannya, yang terdiri dari atas statistik dasar, statistik sektoral dan statistik khusus tersebut, mencakup statistik bidang ekonomi, bidang kesejahteraan dan bidang-bidang lainnya. Statistik bidang ekonomi meliputi antara lain statistik pertanian, statistik industri, statistik perdagangan dan statistik bidang ekonomi lainnya; sedangkan statistik bidang kesejahteraan rakyat meliputi antara lain statistik kependudukan dan statistik lingkungan hidup.",
+       "Hasil kompilasi produk administrasi dan atau pengolahan statistik dasar, statistik sektoral, atau statistik khusus tersebut dapat disajikan baik dalam bentuk statistik lintas sektoral maupun statistik regional, seperti angka produk domestik bruto, angka produk domestik regional bruto, angka pendapatan nasional, indikator ekonomi, indikator sosial serta statistik lintas sektoral dan statistik regional lainnya.",
+       "Untuk memenuhi kebutuhan data di tingkat wilayah dapat disajikan statistik regional."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 26,
+      "cakupan": [
+       "5"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-5",
+      "urutan": 5
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 26,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Hak yang dilindungi oleh Undang-undang tersebut meliputi antara lain hak cipta."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 26,
+      "cakupan": [
+       "6"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-6",
+      "urutan": 6
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Perkembangan ilmu pengetahuan teknologi, khususnya teknologi informasi, teknologi komunikasi memungkinkan dilakukannya cara lain dalam pengumpulan data yang sifatnya khas dan karena itu penyelenggara kegiatan statistik harus mengantisipasinya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7/huruf-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 27,
+      "cakupan": [
+       "7"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-7",
+      "urutan": 7
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Mengingat sensus akan menyentuh seluruh lapisan, masyarakat, maka sebelum sensus diselenggarakan, Badan wajib mengumumkannya kepada masyarakat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Penetapan tahun penyelenggaraan sensus selain memperhatikan kebutuhan juga mengacu kepada berbagai konvensi internasional agar mempunyai aspek keterbandingan antarnegara. Berbagai sensus yang telah dilaksanakan adalah Sensus Penduduk 1930, 1961, 1971, 1980 dan 1990; Sensus Pertanian tahun 1963, 1973, 1983 dan 1993; sedangkan Sensus Ekonomi tahun 1986 dan 1996."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 27,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 27,
+      "cakupan": [
+       "8"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-8",
+      "urutan": 8
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Surveri antar sensus dilaksanakan dalam rangka pemutakhiran data, misalnya Survei Penduduk Antar sensus (Supas)."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 28,
+      "cakupan": [
+       "9"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-9",
+      "urutan": 9
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 28,
+      "cakupan": [
+       "10"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-10",
+      "urutan": 10
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Mengingat pemanfaatan statistik dasar sangat luas, maka penyelenggaraannya menjadi tanggung jawab Badan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-a",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-b",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Dalam rangka penyelenggaraan statistik dasar dengan cara kompilasi produk administrasi, Badan dapat memperoleh produk administrasi yang ada pada instansi pemerintah dan atau unsur masyarakat dengan tetap memperhatikan hak seseorang atau lembaga yang dilindungi peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-c",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 28,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11/huruf-d",
+        "urutan": 6
+       }
+      ],
+      "dikutip": false,
+      "halaman": 28,
+      "cakupan": [
+       "11"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-11",
+      "urutan": 11
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"instansi pemerintah\" adalah instansi pemerintah di luar Badan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (4)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 29,
+      "cakupan": [
+       "12"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-12",
+      "urutan": 12
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 29,
+      "cakupan": [
+       "13"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-13",
+      "urutan": 13
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Penyampaian sinopsis dimaksudkan untuk mewujudkan Badan sebagai pusat informasi statistik."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat(2)",
+        "judul": null,
+        "teks": [],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf a",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-a",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf b",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-b",
+        "urutan": 4
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf c",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-c",
+        "urutan": 5
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf d",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-d",
+        "urutan": 6
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf e",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 29,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-e",
+        "urutan": 7
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf f",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-f",
+        "urutan": 8
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf g",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-g",
+        "urutan": 9
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Huruf h",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"abstrak\" adalah ikhtisar singkat penyelenggaraan statistik secara kualitatif."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/huruf-h",
+        "urutan": 10
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Untuk menyampaikan sinopsis kegiatan statistik dimaksud, penyelenggara tidak harus datang sendiri, tetapi penyelanggara dapat memilih cara yang mudah atau yang tidak memberatkan baginya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-3",
+        "urutan": 11
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (4)",
+        "judul": null,
+        "teks": [
+         "Yang dimaksud dengan \"kebutuhan intern\" adalah kebutuhan akan statistik yang sifatnya untuk memenuhi kepentingan sendiri serta tidak untuk dipublikasikan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14/ayat-4",
+        "urutan": 12
+       }
+      ],
+      "dikutip": false,
+      "halaman": 29,
+      "cakupan": [
+       "14"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-14",
+      "urutan": 14
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Berita Resmi Statistik sepenuhnya dikelola oleh Badan untuk menjamin kelancaran penerbitan, keontentikan, dan kesinambungannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 30,
+      "cakupan": [
+       "15"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-15",
+      "urutan": 15
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [
+       "Penyebarluasan hasil statistik wajib dilakukan oleh Badan melalui berbagai media seperti media cetak, media elektronik, dan media informasi lainnya."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 30,
+      "cakupan": [
+       "16"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-16",
+      "urutan": 16
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 30,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 31,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 31,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (4)",
+        "judul": null,
+        "teks": [
+         "Dalam Keputusan Presiden diatur juga hal-hal pokok sebagai berikut :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "kewajiban instansi pemerintah untuk memberitahukan kepada Badan sebelum penyelenggaraan statistik;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 31,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "kewajiban instansi pemerintah yang menyelenggarakan statistik untuk mengikuti rekomendasi Badan; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 31,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "kewajiban instansi pemerintah untuk menyerahkan hasil penyelenggaraan statistik kepada Badan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 31,
+          "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 31,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 30,
+      "cakupan": [
+       "17"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-17",
+      "urutan": 17
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 31,
+      "cakupan": [
+       "18"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-18",
+      "urutan": 18
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 31,
+      "cakupan": [
+       "19"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-19",
+      "urutan": 19
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "20",
+      "label": "Pasal 20",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 31,
+      "cakupan": [
+       "20"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-20",
+      "urutan": 20
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "21",
+      "label": "Pasal 21",
+      "judul": null,
+      "teks": [
+       "Keterangan individu yang disampaikan oleh responden dijamin kerahasiaannya, karena semua penyelenggara kegiatan statistik hanya menyajikan hasil penyelenggaraan statistik yang dilakukan dalam bentuk data statistik yang berupa agregat."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 31,
+      "cakupan": [
+       "21"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-21",
+      "urutan": 21
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "22",
+      "label": "Pasal 22",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"wilayah kerja\" adalah domisili responden dalam bentuk wilayah administratif, wilayah pencacahan, atau bagian terkecil termasuk halaman atau bangunan fisik yang ada di dalamnya."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "22"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-22",
+      "urutan": 22
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "23",
+      "label": "Pasal 23",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"sebagaimana adanya\" ialah bahwa hasil pelaksanaan pengumpulan data statistik yang menugasinya, tanpa ada unsur rekayasa."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "23"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-23",
+      "urutan": 23
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "24",
+      "label": "Pasal 24",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "24"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-24",
+      "urutan": 24
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "25",
+      "label": "Pasal 25",
+      "judul": null,
+      "teks": [
+       "Surat tugas dan atau tanda pengenal mutlak diperlukan oleh setiap petugas statistik, baik dalam rangka menjamin keabsahan petugas statistik yang bersangkutan maupun untuk menyakinkan responden."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "25"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-25",
+      "urutan": 25
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "26",
+      "label": "Pasal 26",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "26"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-26",
+      "urutan": 26
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "27",
+      "label": "Pasal 27",
+      "judul": null,
+      "teks": [
+       "Yang dimaksud dengan \"keterangan yang diperlukan\" adalah keterangan yang diminta melalui kuesioner yang harus dijawab secara lengkap dan benar."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "27"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-27",
+      "urutan": 27
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "28",
+      "label": "Pasal 28",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "28"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-28",
+      "urutan": 28
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "29",
+      "label": "Pasal 29",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 32,
+      "cakupan": [
+       "29"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-29",
+      "urutan": 29
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "30",
+      "label": "Pasal 30",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (1)",
+        "judul": null,
+        "teks": [
+         "Dalam rangka mendukung terwujudnya Sistem Statistik Nasional dan untuk mengembangkannya lebih lanjut, instansi pemerintah dapat membentuk satuan organisasi untuk menyelenggarakan statistik sektoral, sedangkan lembaga swasta dapat pula mengupayakan terbentuknya satuan organisasi dalam penyelenggaraan statistik khusus."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 33,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (2)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 33,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "PenjelasanUnit",
+        "nomor": null,
+        "label": "Ayat (3)",
+        "judul": null,
+        "teks": [
+         "Cukup jelas"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 33,
+        "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "30"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-30",
+      "urutan": 30
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "31",
+      "label": "Pasal 31",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "31"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-31",
+      "urutan": 31
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "32",
+      "label": "Pasal 32",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "32"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-32",
+      "urutan": 32
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "33",
+      "label": "Pasal 33",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "33"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-33",
+      "urutan": 33
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "34",
+      "label": "Pasal 34",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "34"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-34",
+      "urutan": 34
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "35",
+      "label": "Pasal 35",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "35"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-35",
+      "urutan": 35
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "36",
+      "label": "Pasal 36",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 33,
+      "cakupan": [
+       "36"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-36",
+      "urutan": 36
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "37",
+      "label": "Pasal 37",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "37"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-37",
+      "urutan": 37
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "38",
+      "label": "Pasal 38",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "38"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-38",
+      "urutan": 38
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "39",
+      "label": "Pasal 39",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "39"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-39",
+      "urutan": 39
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "40",
+      "label": "Pasal 40",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "40"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-40",
+      "urutan": 40
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "41",
+      "label": "Pasal 41",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "41"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-41",
+      "urutan": 41
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "42",
+      "label": "Pasal 42",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "42"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-42",
+      "urutan": 42
+     },
+     {
+      "jenis": "PenjelasanPasal",
+      "nomor": "43",
+      "label": "Pasal 43",
+      "judul": null,
+      "teks": [
+       "Cukup jelas"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 34,
+      "cakupan": [
+       "43"
+      ],
+      "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal/pasal-43",
+      "urutan": 43
+     }
+    ],
+    "dikutip": false,
+    "halaman": 24,
+    "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan/pasal-demi-pasal",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 21,
+  "iri": "http://www.semanticweb.org/odh/data/uu-16-1997/penjelasan",
+  "urutan": 4
+ },
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Disahkan",
+   "baris": [
+    "Disahkan di Jakarta",
+    "pada tanggal 19 Mei 1997",
+    "PRESIDEN REPUBLIK INDONESIA",
+    "ttd",
+    "SOEHARTO"
+   ],
+   "halaman": 20,
+   "tempat": "Jakarta",
+   "tanggal": "1997-05-19",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "SOEHARTO"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal 19 Mei 1997",
+    "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA",
+    "ttd.",
+    "MOERDIONO"
+   ],
+   "halaman": 20,
+   "tempat": "Jakarta",
+   "tanggal": "1997-05-19",
+   "jabatan": "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "MOERDIONO"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 1997,
+   "nomor": "39",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1997 NOMOR 39",
+   "halaman": 20
+  },
+  {
+   "kelas": "TambahanLembaranNegara",
+   "slug": "tambahan-lembaran-negara",
+   "tahun": null,
+   "nomor": "3683",
+   "teks": "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3683",
+   "halaman": 34
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 41,
+  "penutup": 410,
+  "penjelasan": 432,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "1997-05-19",
+ "ragam_lama_aktif": false,
+ "slug": "uu-16-1997",
+ "iri": "http://www.semanticweb.org/odh/data/uu-16-1997",
+ "catatan": [
+  "IRI ganda diberi akhiran: http://www.semanticweb.org/odh/data/uu-16-1997/pasal-13/ayat-2-2",
+  "penjelasan Pasal 14 tidak menemukan Pasal di batang tubuh"
+ ]
+}

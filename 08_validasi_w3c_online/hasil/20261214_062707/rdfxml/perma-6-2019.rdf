@@ -1,0 +1,2075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bukti kepemilikan HKI yang cukup;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-17-2006"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4661);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB XII KETENTUAN PENUTUP</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">KETENTUAN PENUTUP</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">XII</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanMA"/>
+    <rdfs:label xml:lang="id">Peraturan Mahkamah Agung Nomor 6 Tahun 2019</rdfs:label>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/perma-1-2019"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/pp-20-2017"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-13-2016"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-14-1985"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-17-2006"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-2-1986"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-20-2016"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-28-2014"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-29-2000"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-3-2009"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-31-2000"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-32-2000"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-48-2009"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-49-2009"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-7-1994"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/penempatan/berita-negara"/>
+    <odh:idSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PERMA_6_Tahun_2019</odh:idSumber>
+    <odh:judul xml:lang="id">PERATURAN MAHKAMAH AGUNG REPUBLIK INDONESIA NOMOR 6 TAHUN 2019 TENTANG PERINTAH PENANGGUHAN SEMENTARA</odh:judul>
+    <odh:ketentuanPencabutan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-18"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/mulai-berlaku"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/penetapan"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/pengundangan"/>
+    <odh:mencabut rdf:resource="http://www.semanticweb.org/odh/data/perma-4-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</odh:tahun>
+    <odh:tentang xml:lang="id">PERINTAH PENANGGUHAN SEMENTARA</odh:tentang>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">data yang memuat spesifikasi dan karakteristik barang;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pengadilan menyampaikan Penetapan Perintah Penangguhan sementara kepada Pejabat Bea dan Cukai pada kantor pabean setempat secara elektronik pada hari yang sama dengan pengucapan Penetapan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 5</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">desain tata letak sirkuit terpadu; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">9.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-28-2014"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">menolak permohonan Pemohon;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">memerintahkan Pemohon untuk segera mengajukan permohonan pemeriksaan bersama kepada Bea dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Hakim memberikan penetapan Penangguhan Sementara paling lambat 2 (dua) hari setelah pendaftaran permohonan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 9</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Dalam hal Hakim menolak permohonan, di dalam penetapan memuat amar:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Penegahan bukan merupakan objek dalam sengketa Tata Usaha Negara dan praperadilan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-14">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">14.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:teks xml:lang="id">Perintah Penangguhan Sementara adalah perintah tertulis dari Hakim dalam bentuk penetapan yang memerintahkan Pejabat Bea dan Cukai untuk menangguhkan sementara waktu pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang berdasarkan bukti yang cukup diduga merupakan atau berasal dari hasil pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-16">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">16.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16</odh:nomor>
+    <odh:teks xml:lang="id">Perintah Penangguhan Sementara Yudisial adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang bukan berasal dari Penegahan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">data yang memuat spesifikasi dan karakteristik barang;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Panitera Pengadilan mendaftarkan permohonan ke dalam buku register Permohonan Penangguhan Sementara, setelah Pemohon membayar Panjar Biaya Perkara dan uang Jaminan atas Barang.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-18">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">18.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:teks xml:lang="id">Jaminan atas Barang adalah jaminan pembayaran sejumlah uang sebesar nilai harga barang yang menjadi objek Penangguhan Sementara dalam bentuk bank garansi untuk membayar kerugian yang timbul akibat Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-17">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 17</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-xi"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-5"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+    <odh:teks xml:lang="id">Setelah dilakukan pemeriksaan barang dan terdapat bukti yang cukup adanya pelanggaran HKI sebagaimana dimaksud dalam Pasal 14 ayat (4) dan ayat (5), Pemohon dapat melakukan tindakan hukum sesuai dengan ketentuan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-x">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB X BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">BERAKHIRNYA PERINTAH PENANGGUHAN SEMENTARA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">X</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-18">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 18</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-4-2012"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18</odh:nomor>
+    <odh:teks xml:lang="id">Pada saat Peraturan Mahkamah Agung ini mulai berlaku, Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara, dicabut dan dinyatakan tidak berlaku.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-h">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">h.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">h</odh:nomor>
+    <odh:teks xml:lang="id">bukti pembayaran Jaminan atas Barang yang akan ditangguhkan sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">merek dan indikasi geografis;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 3</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kedua"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB IV PENETAPAN PERINTAH PENANGGUHAN SEMENTARA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">PENETAPAN PERINTAH PENANGGUHAN SEMENTARA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IV</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 12</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Penetapan Perintah Penangguhan Sementara bersifat final dan mengikat.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-h">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">h.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">h</odh:nomor>
+    <odh:teks xml:lang="id">bukti pembayaran Jaminan Biaya Operasional;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi meterai yang cukup sesuai dengan ketentuan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-f">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">f.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">f</odh:nomor>
+    <odh:teks xml:lang="id">bukti yang cukup adanya pelanggaran Hak Cipta dan Hak Merek;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ix">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB IX UPAYA HUKUM DAN LANGKAH HUKUM</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">UPAYA HUKUM DAN LANGKAH HUKUM</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IX</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-g">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">g.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">g</odh:nomor>
+    <odh:teks xml:lang="id">surat keterangan dari perusahaan penilai (*appraisal*) independen yang tersumpah mengenai besarnya nilai barang yang akan ditangguhkan sementara sebagai dasar pembayaran Jaminan atas Barang; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Permohonan Perintah Penangguhan Sementara Karena Jabatan harus dilengkapi dengan dokumen sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Hakim menerbitkan penetapan yang menguatkan Perintah Penangguhan Sementara apabila berdasarkan pemeriksaan bersama, terjadi pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-2-1986"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-49-2009"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3327) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5077);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-7-1994"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 7 Tahun 1994 tentang Pengesahan Persetujuan Pembentukan Organisasi Perdagangan Dunia (*Agreement Establishing the World Trade Organization*), yang mencakup Persetujuan TRIPs (*Agreement on Trade Related Aspects of Intellectual Property Rights*) Lembaran Negara Republik Indonesia Tahun 1994 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3564);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">7.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:teks xml:lang="id">Penangguhan Sementara adalah penundaan untuk sementara waktu terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari hasil pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-24">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">24.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24</odh:nomor>
+    <odh:teks xml:lang="id">Juru Sita adalah juru sita Pengadilan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Ruang lingkup pengaturan dalam Peraturan Mahkamah Agung ini meliputi syarat dan tata cara permohonan, tata cara pemeriksaan, serta penerbitan penetapan perintah penangguhan sementara terhadap pengeluaran barang Impor atau Ekspor dari Kawasan Pabean yang diduga merupakan atau berasal dari pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Penegahan Barang yang selanjutnya disebut Penegahan adalah tindakan administratif oleh Pejabat Bea dan Cukai untuk menunda pengeluaran, pemuatan dan pengangkutan barang Impor atau Ekspor sampai dipenuhinya kewajiban pabean.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-48-2009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 48 Tahun 2009</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">48</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-26">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">26.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26</odh:nomor>
+    <odh:teks xml:lang="id">Orang adalah orang perseorangan, badan hukum dan badan usaha.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan Landas Kontinen yang di dalamnya berlaku Undang-Undang Kepabeanan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-29-2000"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-3"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Pelaksanaan pemeriksaan bersama sebagaimana dimaksud pada ayat (3) dibuat berita acara yang ditandatangani oleh Hakim dan Panitera Pengganti.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/pengundangan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan"/>
+    <rdfs:label xml:lang="id">Diundangkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WIDODO EKATJAHJANA</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2019-12-10</odh:tanggal>
+    <odh:teks xml:lang="id">Diundangkan di Jakarta
+pada tanggal 10 Desember 2019
+DIREKTUR JENDERAL
+PERATURAN PERUNDANG-UNDANGAN
+KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+TTD
+WIDODO EKATJAHJANA</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Atas permintaan Pemohon karena proses pemeriksaan bersama belum selesai, Hakim dapat memberikan perpanjangan jangka waktu penangguhan untuk paling
+lama 10 (sepuluh) hari terhitung sejak berakhirnya masa penangguhan tahap pertama berdasarkan alasan dan syarat yang dapat diterima oleh Hakim.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Termohon dapat mengajukan gugatan ganti rugi atas dasar perbuatan melanggar hukum kepada Pemohon, dalam hal Termohon menderita kerugian melebihi nilai jaminan atas barang yang diserahkan oleh Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kesatu">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bagian"/>
+    <rdfs:label xml:lang="id">Bagian Kesatu Ruang Lingkup</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">Ruang Lingkup</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kesatu</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Ekspor adalah kegiatan mengeluarkan barang dari Daerah Pabean.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-5"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Permohonan sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dibuat oleh Pemohon atau kuasanya secara tertulis dalam rangkap 3 (tiga) atau secara elektronik dan ditujukan kepada Ketua Pengadilan di daerah hukumnya.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 15</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ix"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-28">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">28.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28</odh:nomor>
+    <odh:teks xml:lang="id">Hari adalah hari kerja.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 4</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 7</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kedua">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bagian"/>
+    <rdfs:label xml:lang="id">Bagian Kedua Persyaratan Perintah Penangguhan Sementara Karena Jabatan</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">Persyaratan Perintah Penangguhan Sementara Karena Jabatan</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kedua</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">ringkasan mengenai barang Impor atau Ekspor yang merupakan atau berasal dari pelanggaran Hak Cipta dan Hak Merek;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-vii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VII JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">JANGKA WAKTU PERINTAH PENANGGUHAN SEMENTARA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VII</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-15"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Penetapan Perintah Penangguhan Sementara tidak dapat diajukan upaya hukum banding, kasasi maupun peninjauan kembali.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(6)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Direktorat Jenderal Bea dan Cukai harus dan segera memberitahukan secara tertulis atau melalui sistem elektronik kepada Ketua Pengadilan tentang pelaksanaan Penetapan Perintah Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-54"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-55"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-56"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-57"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-58"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-59"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-60"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-61"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-62"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-63"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-64"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-4-2012"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-17-2006"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bahwa untuk melaksanakan ketentuan Pasal 54 sampai dengan Pasal 64 Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan, Mahkamah Agung telah mengeluarkan Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">surat Pemberitahuan Dugaan Pelanggaran Hak Cipta dan Hak Merek dari Direktorat Jenderal Bea dan Cukai;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/penetapan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan"/>
+    <rdfs:label xml:lang="id">Ditetapkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MUHAMMAD HATTA ALI</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2019-12-09</odh:tanggal>
+    <odh:teks xml:lang="id">Ditetapkan di Jakarta
+pada tanggal 9 Desember 2019
+KETUA MAHKAMAH AGUNG
+REPUBLIK INDONESIA,
+TTD
+MUHAMMAD HATTA ALI</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Penetapan penghentian Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (1) memuat pula perintah agar uang jaminan atas barang diserahkan kepada Termohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/frasa-pembuka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">DENGAN RAHMAT TUHAN YANG MAHA ESA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">11.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-20-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis (Lembaran Negara Republik Indonesia</odh:teks>
+    <odh:teksPenutup xml:lang="id">Tahun 2016 Nomor 252, Tambahan Lembaran Negara Republik Indonesia Nomor 5953);</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dokumen sebagaimana dimaksud pada ayat (1) harus dibubuhi materai yang cukup sesuai dengan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Kawasan Pabean adalah kawasan dengan batas-batas tertentu di pelabuhan laut, bandar udara atau tempat lain yang ditetapkan untuk lalu lintas barang yang sepenuhnya berada di bawah pengawasan Direktorat Jenderal Bea dan Cukai.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Salinan Penetapan disampaikan juga kepada direktur yang melakukan pengawasan di bidang HKI pada Direktorat Jenderal Bea dan Cukai secara elektronik.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">inisiatif Pemohon dalam hal Perintah Penangguhan Sementara Yudisial.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">10.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-13-2016"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 13 Tahun 2016 tentang Paten (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5922);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Ketua Pengadilan menunjuk seorang Hakim untuk memeriksa permohonan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-f">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">f.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">f</odh:nomor>
+    <odh:teks xml:lang="id">menangguhkan biaya perkara sampai dengan Penetapan akhir.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/penutup/rumusan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:teks xml:lang="id">Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Mahkamah Agung ini dengan penempatannya dalam Berita Negara Republik Indonesia.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-20-2016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 20 Tahun 2016</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-32-2000">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 32 Tahun 2000</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 11</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-4-2012"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/pp-20-2017"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">bahwa dengan berlakunya Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual maka Peraturan Mahkamah Agung Nomor 4 Tahun 2012 tentang Perintah Penangguhan Sementara tidak sesuai lagi dengan perkembangan dan kebutuhan hukum;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-25">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">25.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25</odh:nomor>
+    <odh:teks xml:lang="id">Pejabat Bea dan Cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Pemohon menyerahkan Jaminan Biaya Operasional sejumlah Rp100.000.000,00 (seratus juta rupiah) berupa jaminan bank atau jaminan dari perusahaan asuransi kepada Pejabat Bea dan Cukai yang menangani perbendaharaan pada Kantor Pabean yang mengawasi barang diduga melanggar HKI dalam hal penangguhan sementara yudisial.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Dalam hal Hakim mengabulkan Permohonan, di dalam penetapan memuat amar:</odh:teks>
+    <odh:teksPenutup xml:lang="id">Cukai paling lama 2 (dua) hari sejak menerima penetapan;</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-viii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VIII HASIL PEMERIKSAAN BARANG</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">HASIL PEMERIKSAAN BARANG</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VIII</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Hari pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus diberitahukan oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI kepada Pemohon, Termohon, Ketua Pengadilan dan Direktorat Jenderal HKI paling lambat 2 (dua) Hari setelah menerima Penetapan Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 1</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Dalam Peraturan Mahkamah Agung ini yang dimaksud dengan:</odh:teks>
+    <odh:teksPenutup xml:lang="id">Aplikasi Direktorat Jenderal Bea dan Cukai dengan portal khusus.</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-59">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 59</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">59</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">bukti yang cukup adanya pelanggaran HKI;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-f">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">f.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">f</odh:nomor>
+    <odh:teks xml:lang="id">surat Pernyataan Kesanggupan Membayar Jaminan Biaya Operasional;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Hakim mengabulkan atau menolak Permohonan Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">10.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:teks xml:lang="id">Hakim adalah hakim niaga yang melakukan pemeriksaan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum"/>
+    <rdfs:label xml:lang="id">Mengingat:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Perpanjangan Perintah Penangguhan Sementara diajukan oleh Pemohon paling lambat 3 (tiga) Hari sebelum berakhirnya jangka waktu Penangguhan Sementara tahap pertama.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Setelah permohonan didaftarkan dalam buku register, Panitera Pengadilan segera menyampaikan surat permohonan kepada Ketua Pengadilan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-31-2000"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor 4045);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-9">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">9.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9</odh:nomor>
+    <odh:teks xml:lang="id">Pengadilan adalah Pengadilan Niaga pada Pengadilan Negeri di wilayah hukum Kawasan Pabean setempat berada.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">mengembalikan uang Jaminan atas Barang kepada Pemohon; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">12.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:teks xml:lang="id">Pemohon adalah Pemilik atau Pemegang HKI yang mengajukan Permohonan Perintah Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-14-1985"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-3-2009"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 3 Tahun 2009 tentang Perubahan Kedua atas Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB III PEMERIKSAAN PERMOHONAN</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">PEMERIKSAAN PERMOHONAN</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">III</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-j">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">j.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">j</odh:nomor>
+    <odh:teks xml:lang="id">surat permohonan izin pemeriksaan fisik barang impor atau ekspor yang dimintakan Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/penutup/autentikasi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Autentikasi"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</odh:halamanSumber>
+    <odh:teks xml:lang="id">SALINAN SESUAI DENGAN ASLINYA
+KEPALA BIRO HUKUM DAN HUMAS
+BADAN URUSAN ADMINISTRASI
+MAHKAMAH AGUNG
+REPUBLIK INDONESIA,
+TTD
+ABDULLAH</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">13.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:teks xml:lang="id">Termohon adalah orang yang menguasai barang Impor atau Ekspor yang dimintakan Permohonan Perintah Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-27">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">27.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27</odh:nomor>
+    <odh:teks xml:lang="id">Pemberitahuan adalah pemberitahuan yang dilakukan melalui surat tercatat dan/atau sistem elektronik.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Pemohon dapat mengajukan permohonan Perintah Penangguhan Sementara berdasarkan:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-29-2000">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 29 Tahun 2000</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Hakim mendengarkan keterangan Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">hak cipta dan hak terkait;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">pemberitahuan Pejabat Bea dan Cukai dalam hal Perintah Penangguhan Sementara Karena Jabatan; atau</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Hakim dapat menerbitkan penetapan perpanjangan Perintah Penangguhan Sementara dan perpanjangan uang jaminan paling lambat 2 (dua) Hari sebelum berakhirnya Perintah Penangguhan Sementara tahap pertama.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Setelah menerima pemberitahuan sebagaimana dimaksud pada ayat (1) dan jaminan operasional, Pejabat Bea dan Cukai segera melakukan penundaan sementara pengeluaran atas barang sesuai dengan ketentuan kepabeanan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-g">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">g.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">g</odh:nomor>
+    <odh:teks xml:lang="id">surat pernyataan pertanggungjawaban dari Pemohon atas segala akibat yang timbul dari Penangguhan Sementara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">8.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Pemilik atau Pemegang HKI adalah pemilik atau pemegang HKI yang dilindungi di Indonesia berdasarkan peraturan perundang-undangan di bidang HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-55">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 55</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">55</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-17">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">17.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+    <odh:teks xml:lang="id">Jaminan Biaya Operasional adalah jaminan pembayaran sebesar Rp100.000.000,00 (seratus juta rupiah) dalam bentuk jaminan bank atau jaminan dari perusahaan asuransi yang digunakan untuk membayar biaya pemeriksaan, biaya pembongkaran, biaya penimbunan, biaya pengangkutan *(handling cost)*, biaya sewa container dan/atau biaya lain yang berkaitan dengan kegiatan operasional yang timbul akibat adanya Penegahan dan/atau Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">Hakim tidak memperpanjang jangka waktu Penangguhan Sementara sebagaimana dimaksud dalam Pasal 13 ayat (2); dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">hasil Perekaman (*Recordation*) Hak Cipta dan Hak Merek berikut perpanjangannya;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB I KETENTUAN UMUM</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">KETENTUAN UMUM</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-1"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-3"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Penyampaian surat permohonan kepada Ketua Pengadilan, penunjukan Hakim dan penetapan hari sidang sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dilakukan pada Hari yang sama dengan pendaftaran permohonan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 8 dilaksanakan untuk jangka waktu paling lama 10 (sepuluh) hari terhitung sejak Penetapan Penangguhan Sementara diterima oleh Pejabat Bea dan Cukai.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Termohon dapat mengajukan permohonan kepada Ketua Pengadilan untuk mengakhiri Penangguhan Sementara terhadap barang cepat rusak dengan menyerahkan uang jaminan atas barang yang nilainya sama dengan nilai jaminan yang dibayarkan Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB II RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">RUANG LINGKUP DAN SYARAT PENGAJUAN PERMOHONAN</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-2-1986">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 2 Tahun 1986</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1986</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Pemeriksaan bersama atas barang sebagaimana dimaksud pada ayat (2) harus telah dilaksanakan paling lama 5 (lima) Hari sejak Penetapan Penangguhan Sementara diterima oleh Kantor Pabean yang mengawasi barang diduga melanggar HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 2</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-kesatu"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-54">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 54</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">54</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-13-2016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 13 Tahun 2016</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Pejabat Bea dan Cukai dapat mengajukan Permohonan sebagaimana dimaksud pada ayat (2) dalam pelaksanaan tugasnya tanpa menyerahkan uang Jaminan atas Barang.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">memerintahkan kepada Pejabat Bea dan Cukai setempat untuk melaksanakan Penetapan Perintah Penangguhan Sementara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-2"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Hakim yang ditunjuk oleh Ketua Pengadilan sebagaimana dimaksud pada ayat (2) menetapkan hari sidang.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">13.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-1-2019"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Mahkamah Agung Nomor 1 Tahun 2019 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik (Berita Negara Republik Indonesia Tahun 2019 Nomor 894);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-58">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 58</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">58</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-11">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">11.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11</odh:nomor>
+    <odh:teks xml:lang="id">Permohonan adalah permintaan kepada Pengadilan untuk menerbitkan Penetapan Perintah Penangguhan Sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">15.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:teks xml:lang="id">Perintah Penangguhan Sementara Karena Jabatan adalah Perintah Penangguhan Sementara atas permohonan pemilik atau pemegang HKI yang berasal dari Penegahan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-31-2000">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 31 Tahun 2000</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(5)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-4"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Penetapan yang menguatkan Perintah Penangguhan Sementara sebagaimana dimaksud pada ayat (4) memuat pula perintah agar uang Jaminan atas Barang dikembalikan kepada Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/menetapkan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan"/>
+    <rdfs:label xml:lang="id">Menetapkan:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:teks xml:lang="id">PERATURAN MAHKAMAH AGUNG TENTANG PERINTAH PENANGGUHAN SEMENTARA.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-9"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">membebankan biaya perkara kepada Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-xi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB XI TINDAKAN HUKUM LANJUTAN</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">TINDAKAN HUKUM LANJUTAN</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">XI</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Pemeriksaan barang sebagaimana dimaksud pada ayat (1) dilakukan untuk identifikasi atau pencacahan untuk kepentingan pengambilan tindakan hukum atau langkah-langkah untuk mempertahankan hak Pemohon yang diduga telah dilanggar oleh Termohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-57">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 57</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">57</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Kantor Pabean yang mengawasi barang diduga melanggar HKI harus menentukan hari pemeriksaan bersama atas barang paling lambat 2 (dua) Hari setelah menerima permohonan dari Pemohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">8.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-48-2009"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-62">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 62</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">62</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">paten dan paten sederhana;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-f">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">f.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">f</odh:nomor>
+    <odh:teks xml:lang="id">varietas tanaman.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-v">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB V TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">TINDAKAN SETELAH PENETAPAN PENANGGUHAN SEMENTARA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">V</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pemeriksaan Permohonan dilakukan tanpa memanggil dan tanpa dihadiri Termohon.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">i.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">i</odh:nomor>
+    <odh:teks xml:lang="id">surat keterangan dari Pemohon mengenai besarnya Jaminan atas Barang yang akan ditangguhkan sementara yang dihitung berdasarkan nilai pabean, bea masuk dan pajak; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 6</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">menangguhkan sementara pengeluaran barang dari Kawasan Pabean selama 10 (sepuluh) Hari terhitung sejak tanggal diterimanya Penetapan oleh Pejabat Bea dan Cukai;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-12">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">12.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/pp-20-2017"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 6059);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Hak Kekayaan Intelektual yang selanjutnya disingkat HKI adalah hak eksklusif yang diberikan oleh negara berdasarkan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-23">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">23.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23</odh:nomor>
+    <odh:teks xml:lang="id">Panitera Pengganti adalah panitera pengganti pengadilan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10/ayat-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(5)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Pejabat Bea dan Cukai harus memberitahukan secara tertulis atau melalui sistem elektronik kepada importir, eksportir, pemilik atau pemegang hak dan Direktorat Jenderal Kekayaan Intelektual mengenai adanya Penetapan Perintah Penangguhan Sementara paling lambat 1 (satu) hari setelah menerima Penetapan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 16</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-x"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-13">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 13</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-vii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Permohonan Perintah Penangguhan Sementara Yudisial harus dilengkapi dengan dokumen sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(5)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-6/ayat-4"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Pemohon atau kuasanya harus hadir pada saat hari sidang yang telah ditetapkan sebagaimana dimaksud pada ayat (4).</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-64">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 64</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">64</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-vi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VI PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">PELAKSANAAN PENETAPAN PERINTAH PENANGGUHAN SEMENTARA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VI</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-a"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-c"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu menetapkan Peraturan Mahkamah Agung tentang Perintah Penangguhan Sementara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-61">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 61</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">61</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">mengabulkan Permohonan Pemohon;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii/bagian-ketiga">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bagian"/>
+    <rdfs:label xml:lang="id">Bagian Ketiga Persyaratan Perintah Penangguhan Sementara Yudisial</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">Persyaratan Perintah Penangguhan Sementara Yudisial</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ketiga</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dalam pemeriksaan barang, Hakim mendengarkan keterangan Pemohon (Pemilik/Pemegang Hak/Eksaminer) dan Termohon atau kuasanya, Pejabat Bea dan Cukai, dan/atau Pejabat Direktorat Jenderal HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3/rincian-e">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">e.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8/ayat-3"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e</odh:nomor>
+    <odh:teks xml:lang="id">menyatakan uang jaminan tetap berada pada Kepaniteraan Pengadilan sampai dengan Penetapan akhir; dan</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Hakim menerbitkan penetapan penghentian Perintah Penangguhan Sementara apabila berdasarkan hasil pemeriksaan bersama, tidak ditemukan pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/jabatan-pembentuk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">KETUA MAHKAMAH AGUNG REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2/rincian-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">desain industri;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1/rincian-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-3/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bukti kepemilikan Hak Cipta dan Hak Merek yang cukup;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 14</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-viii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-1-2019">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanMA"/>
+    <rdfs:label xml:lang="id">Peraturan Mahkamah Agung Nomor 1 Tahun 2019</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-49-2009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 49 Tahun 2009</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">49</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/pp-20-2017">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeraturanPemerintah"/>
+    <rdfs:label xml:lang="id">Peraturan Pemerintah Nomor 20 Tahun 2017</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-12"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pemeriksaan barang dipimpin Hakim dibantu oleh panitera pengganti bersama-sama dengan Pejabat Bea dan Cukai, Pejabat Direktorat Jenderal HKI, Pemohon dan Termohon atau kuasanya.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Impor adalah kegiatan memasukkan barang ke dalam Daerah Pabean.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/penutup">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-22">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">22.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22</odh:nomor>
+    <odh:teks xml:lang="id">Perekaman *(Recordation)* adalah kegiatan memasukkan data HKI oleh Pejabat Bea dan Cukai ke dalam *database* kepabeanan Direktorat Jenderal Bea dan Cukai.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum/butir-7">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">7.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-32-2000"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 32 Tahun 2000 tentang Tata Letak Sirkuit Terpadu (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 4046);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-28-2014">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 28 Tahun 2014</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 10 Tahun 1995</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1995</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1/rincian-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">Hakim menerbitkan penetapan yang mencabut Perintah Penangguhan Sementara sebagaimana dimaksud dalam Pasal 14 ayat (1).</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-11"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pemohon setelah menerima Penetapan Perintah Penangguhan Sementara harus mengajukan Permohonan jadwal pemeriksaan fisik barang Impor atau Ekspor kepada Kantor Pabean yang mengawasi barang diduga melanggar HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans/butir-b"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">bahwa untuk kelancaran penyelesaian permohonan perintah penangguhan sementara sebagaimana dimaksud dalam huruf b, Mahkamah Agung perlu mengatur kembali</odh:teks>
+    <odh:teksPenutup xml:lang="id">syarat dan tata cara permohonan, tata cara pemeriksaan serta penerbitan perintah penangguhan sementara;</odh:teksPenutup>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-16"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pejabat Bea dan Cukai harus mengakhiri tindakan Penangguhan Sementara dalam hal:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-8">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 8</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-iv"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/memutuskan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan"/>
+    <rdfs:label xml:lang="id">MEMUTUSKAN:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:teks xml:lang="id">MEMUTUSKAN:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-60">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 60</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">60</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-3-2009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 3 Tahun 2009</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-14-1985">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 14 Tahun 1985</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1985</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-20">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">20.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+    <odh:teks xml:lang="id">Eksaminer adalah orang yang memahami dan berkompeten mengenai keaslian dari barang, nama dagang, tampilan produk, kemasan, rute distribusi dan pemasaran serta jumlah produk yang dipasarkan dalam suatu wilayah berupa merek dan indikasi geografis, hak cipta, paten, desain industri, varietas tanaman dan desain tata letak sirkuit terpadu yang ditunjuk oleh Pemilik atau Pemegang HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Hakim mempelajari, memeriksa dan mempertimbangkan bukti permulaan yang cukup terkait kepemilikan dan dugaan pelanggaran HKI.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-19">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 19</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-xii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19</odh:nomor>
+    <odh:teks xml:lang="id">Peraturan Mahkamah Agung ini mulai berlaku pada tanggal diundangkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-7-1994">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 7 Tahun 1994</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1994</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14/ayat-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(6)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-14"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Hakim dengan penetapan mengubah jumlah nilai jaminan, dalam hal uang jaminan yang disetorkan oleh Pemohon berbeda dengan nilai barang yang ditangguhkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-56">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 56</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">56</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/peristiwa/mulai-berlaku">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-19"/>
+    <odh:caraMulaiBerlaku xml:lang="id">pada tanggal diundangkan</odh:caraMulaiBerlaku>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2019-12-10</odh:tanggal>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-7"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Hakim mempertimbangkan besarnya jumlah uang Jaminan atas Barang sebanding dengan nilai barang yang ditangguhkan sementara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-21">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">21.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21</odh:nomor>
+    <odh:teks xml:lang="id">Sistem Aplikasi Penangguhan Sementara adalah sistem pendaftaran Permohonan Penangguhan Sementara melalui daring *(online)* yang terkoneksi dengan Sistem</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-10-1995/pasal-63">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 63</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-10-1995"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">63</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1/rincian-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-4/ayat-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">perincian dan keterangan yang jelas mengenai barang Impor atau Ekspor yang dimintakan Penangguhan Sementara, agar dengan cepat dapat dikenali oleh Pejabat Bea dan Cukai yang terdiri atas nama importir atau eksportir dan dilengkapi dengan nomor surat muatan angkutan laut (*bill of lading*) dan/atau nomor surat muatan angkutan udara (*airway bill*) dan/atau nomor kontainer dan/atau nomor sarana pengangkutan dan/atau perkiraan jenis dan jumlah barang dan/atau pelabuhan tujuan dan negara asal;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-2/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">HKI sebagaimana dimaksud pada ayat (1) meliputi:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-17-2006">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 17 Tahun 2006</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1/rincian-19">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">19.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-1"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19</odh:nomor>
+    <odh:teks xml:lang="id">Panjar Biaya Perkara adalah biaya yang harus dibayar oleh Pemohon sesuai dengan Keputusan Ketua Pengadilan setempat tentang Panjar Biaya Perkara untuk membayar biaya proses berperkara dan pemeriksaan fisik barang.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan/konsiderans">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans"/>
+    <rdfs:label xml:lang="id">Menimbang:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/penempatan/berita-negara">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BeritaNegara"/>
+    <rdfs:label xml:lang="id">BERITA NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 1589</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1589</odh:nomorPenempatan>
+    <odh:tahunPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</odh:tahunPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/perma-6-2019/pasal-10">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 10</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019/bab-v"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/perma-6-2019"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+</rdf:RDF>

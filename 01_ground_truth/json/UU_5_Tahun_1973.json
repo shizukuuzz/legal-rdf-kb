@@ -1,0 +1,1987 @@
+{
+  "id": "UU_5_Tahun_1973",
+  "jenis": "UU",
+  "nomor": "5",
+  "tahun": 1973,
+  "judul": "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973 TENTANG BADAN PEMERIKSA KEUANGAN",
+  "id_judul": "UU_5_Tahun_1973/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/12",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          12,
+          20
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/21",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          21,
+          21
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/22",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa dianggap perlu untuk mendudukkan Badan Pemeriksa Keuangan pada posisi dan fungsinya sesuai dengan Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          22,
+          39
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/40",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa Undang-undang Nomor 17 Tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 tentang Pembentukan Badan Pemeriksa Keuangan (Lembaran Negara Tahun 1964 Nomor 41) menjadi Undang-undang (Lembaran Negara Tahun 1965 Nomor 79) adalah tidak sesuai dengan jiwa Undang-Undang Dasar 1945 dan Ketetapan Majelis Permusyawaratan Rakyat Nomor YI/MPR/ 1973;",
+        "rentang_sumber": [
+          40,
+          91
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/92",
+        "jenis": "menimbang",
+        "label": "c.",
+        "teks": "bahwa berhubung dengan hal-hal tersebut pada ad. a dan b diatas, dianggap perlu untuk meninjau kembali Undang-undang Nomor 17 Tahun 1965 tersebut dan menetapkan Undang-undang baru tentang Badan Pemeriksa Keuangan.",
+        "rentang_sumber": [
+          92,
+          122
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/123",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          123,
+          123
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/124",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 5, Pasal 70 dan Pasal 23 Undang-Undang Dasar 1945;",
+        "rentang_sumber": [
+          124,
+          134
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/135",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Ketetapan Majelis Permusyawaratan Rakyat Nomor VI/MPR/1973;",
+        "rentang_sumber": [
+          135,
+          141
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/142",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet, Stbl. 1925 No. 448), sebagaimana telah diubah dan ditambah. Dengan persetujuan Dewan Perwakilan Rakyat Republik Indonesia.",
+        "rentang_sumber": [
+          142,
+          163
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/164",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          164,
+          164
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/165",
+        "jenis": "menetapkan",
+        "teks": "Mencabut : Undang-undang Nomor 17 Tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 tentang Pembentukan Badan Pemeriksa Keuangan (Lembaran Negara Tahun 1964 Nomor 41) menjadi Undang-undang (Lembaran Negara Tahun 1965 Nomor 79).",
+        "rentang_sumber": [
+          165,
+          200
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/201",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN.",
+        "rentang_sumber": [
+          201,
+          206
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/1517",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA SOEHARTO JENDERAL TNI.",
+        "rentang_sumber": [
+          1517,
+          1522
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/1531",
+        "jenis": "pejabat",
+        "teks": "MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, SH. MAYOR JENDERAL TNI.",
+        "rentang_sumber": [
+          1531,
+          1539
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "UU_5_Tahun_1973/sumber/207",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KEDUDUKAN",
+      "rentang_sumber": [
+        207,
+        209
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/210",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Badan Pemeriksa Keuangan adalah Lembaga Tinggi Negara yang dalam pelaksanaan tugasnya terlepas dari pengaruh dan kekuasaan Pemerintah, akan tetapi tidak berdiri diatas Pemerintah.",
+          "rentang_sumber": [
+            210,
+            234
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/210"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/235",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "TUGAS, KEWAJIBAN DAN WEWENANG BADAN PEMERIKSA KEUANGAN",
+      "rentang_sumber": [
+        235,
+        243
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/244",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "rentang_sumber": [
+            244,
+            245
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/246",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Badan Pemeriksa Keuangan bertugas untuk memeriksa tanggung-jawab Pemerintah tentang Keuangan Negara.",
+              "rentang_sumber": [
+                246,
+                257
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/258",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Badan Pemeriksa Keuangan bertugas untuk memeriksa semua pelaksanaan Anggaran Pendapatan dan Belanja Negara.",
+              "rentang_sumber": [
+                258,
+                271
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/272",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Pelaksanaan pemeriksaan seperti dimaksud dalam ayat (1) dan (2) pasal ini dilakukan berdasarkan ketentuan-ketentuan Undang-undang.",
+              "rentang_sumber": [
+                272,
+                287
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/288",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Hasil pemeriksaan dan Pemeriksa Keuangan diberitahukan kepada Dewan Perwakilan Rakyat.",
+              "rentang_sumber": [
+                288,
+                298
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/246",
+            "UU_5_Tahun_1973/sumber/258",
+            "UU_5_Tahun_1973/sumber/272",
+            "UU_5_Tahun_1973/sumber/288"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/299",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "teks": "Apabila suatu pemeriksaan mengungkapkan hal-hal yang menimbulkan sangkaan tindak pidana atau perbuatan yang merugikan keuangan Negara, maka Badan Pemeriksa Keuangan memberitahukan persoalan tersebut kepada Pemerintah.",
+          "rentang_sumber": [
+            299,
+            325
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/326",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "teks": "Sehubungan dengan penunaian tugasnya Badan Pemeriksa Keuangan berwenang meminta keterangan yang wajib diberikan oleh setiap orang, badan / instansi Pemerintah atau badan swasta, sepanjang tidak bertentangan dengan Undang-undang.",
+          "rentang_sumber": [
+            326,
+            355
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/244",
+        "UU_5_Tahun_1973/sumber/299",
+        "UU_5_Tahun_1973/sumber/326"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/356",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "TEMPAT, BENTUK, SUSUNAN DAN KEANGGOTAAN BADAN PEMERIKSA KEUANGAN",
+      "rentang_sumber": [
+        356,
+        365
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/366",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "teks": "Badan Pemeriksa Keuangan berkedudukan di lbu-kota Negara Republik Indonesia.",
+          "rentang_sumber": [
+            366,
+            376
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/377",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "teks": "Badan Pemeriksa Keuangan berbentuk dewan yang terdiri atas seorang Ketua merangkap Anggota, seorang Wakil Ketua merangkap Anggota dan 5 (lima) orang Anggota.",
+          "rentang_sumber": [
+            377,
+            400
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/401",
+          "jenis": "pasal",
+          "label": "Pasal 7",
+          "teks": "Ketua, Wakil Ketua dan Anggota Badan Pemeriksa Keuangan, diangkat oleh Presiden atas usul Dewan Perwakilan Rakyat.",
+          "rentang_sumber": [
+            401,
+            418
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/419",
+          "jenis": "pasal",
+          "label": "Pasal 8",
+          "rentang_sumber": [
+            419,
+            420
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/421",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Untuk setiap lowongan keanggotaan Badan Pemeriksa Keuangan, oleh Dewan Perwakilan Rakyat diusulkan 3 (tiga) orang calon.",
+              "rentang_sumber": [
+                421,
+                437
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/438",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Untuk dapat diusulkan sebagai Anggota Badan Pemeriksa Keuangan, maka seorang calon harus memenuhi syarat-syarat yang berikut:",
+              "rentang_sumber": [
+                438,
+                454
+              ],
+              "anak": [
+                {
+                  "id": "UU_5_Tahun_1973/sumber/455",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Warganegara Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    455,
+                    457
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/458",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Bertaqwa kepada Tuhan Yang Mahaesa;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    458,
+                    463
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/464",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Sekurang-kurangnya berusia 35 (tiga puluh lima) tahun;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    464,
+                    471
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/472",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "Setia terhadap Negara dan Haluan Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar 1945;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    472,
+                    488
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/489",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "Mempunyai kecakapan dan pengalaman dalam bidang Keuangan dan Administrasi Negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    489,
+                    499
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/500",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "Tidak diragukan tentang integritas dan tentang kejujurannya.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    500,
+                    507
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_5_Tahun_1973/sumber/455",
+                "UU_5_Tahun_1973/sumber/458",
+                "UU_5_Tahun_1973/sumber/464",
+                "UU_5_Tahun_1973/sumber/472",
+                "UU_5_Tahun_1973/sumber/489",
+                "UU_5_Tahun_1973/sumber/500"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/421",
+            "UU_5_Tahun_1973/sumber/438"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/508",
+          "jenis": "pasal",
+          "label": "Pasal 9",
+          "rentang_sumber": [
+            508,
+            509
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/510",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Anggota Badan Pemeriksa Keuangan diangkat untuk masa jabatan selama 5 (lima) tahun dan dapat diangkat kembali sebagai Anggota Badan Pemeriksa Keuangan setiap kali untuk masa jabatan 5 (lima) tahun.",
+              "rentang_sumber": [
+                510,
+                539
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/540",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Apabila karena berakhirnya masa jabatan Anggota-anggota Badan Pemeriksa Keuangan akan terjadi kekosongan dalam keanggotaan Badan Pemeriksa Keuangan, maka masa jabatan Anggota-anggota Badan Pemeriksa Keuangan diperpanjang sampai terselenggaranya pengangkatan atas sekurang-kurangnya 3 (tiga) orang Anggota Badan Pemeriksa Keuangan.",
+              "rentang_sumber": [
+                540,
+                577
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/578",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Untuk menjamin kontinuitas kerja Badan Pemeriksa Keuangan dan tanpa mengabaikan kebutuhan akan penyegaran, maka untuk setiap pergantian keanggotaan Badan Pemeriksa Keuangan sedapat-dapatnya 3 (tiga)orang anggota lama diangkat kembali.",
+              "rentang_sumber": [
+                578,
+                606
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/510",
+            "UU_5_Tahun_1973/sumber/540",
+            "UU_5_Tahun_1973/sumber/578"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/607",
+          "jenis": "pasal",
+          "label": "Pasal 10",
+          "teks": "Anggota Badan Pemeriksa Keuangan. berhenti/diberhentikan oleh Presiden:",
+          "rentang_sumber": [
+            607,
+            615
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/616",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "karena meninggal dunia;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                616,
+                619
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/620",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "atas permintaan sendiri;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                620,
+                623
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/624",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "karena masa jabatannya berakhir;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                624,
+                628
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/629",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "karena mencapai usia 65 (enam puluh lima) tahun;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                629,
+                637
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/638",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "karena tidak dapat lagi secara aktif menjalankan tugasnya karena sedang menjalani hukuman penjara berdasarkan keputusan pengadilan yang tidak dapat diubah lagi, karena tindak pidana yang dikenakan ancaman hukuman sekurang-kurangnya 5 (lima) tahun;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                638,
+                670
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/671",
+              "jenis": "rincian",
+              "label": "f.",
+              "teks": "karena tidak memenuhi lagi syarat-syarat tersebut dalam Pasal 8 ayat (2) Undang-undang ini berdasarkan keterangan Pemerintah;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                671,
+                687
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/688",
+              "jenis": "rincian",
+              "label": "g.",
+              "teks": "karena menurut pertimbangan Mahkamah Agung dan Dewan Perwakilan Rakyat telah melanggar sumpah/janjinya;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                688,
+                700
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/701",
+              "jenis": "rincian",
+              "label": "h.",
+              "teks": "karena penyakit jiwa atau penyakit badan atau ketidak-mampuan yang terus menerus, tidak dapat melakukan kewajibannya dengan baik;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                701,
+                718
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/719",
+              "jenis": "rincian",
+              "label": "i.",
+              "teks": "karena ternyata melanggar larangan-larangan tersebut dalam Pasal 11 Undang-undang ini.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                719,
+                729
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/616",
+            "UU_5_Tahun_1973/sumber/620",
+            "UU_5_Tahun_1973/sumber/624",
+            "UU_5_Tahun_1973/sumber/629",
+            "UU_5_Tahun_1973/sumber/638",
+            "UU_5_Tahun_1973/sumber/671",
+            "UU_5_Tahun_1973/sumber/688",
+            "UU_5_Tahun_1973/sumber/701",
+            "UU_5_Tahun_1973/sumber/719"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/730",
+          "jenis": "pasal",
+          "label": "Pasal 11",
+          "rentang_sumber": [
+            730,
+            731
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/732",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Anggota Badan Pemeriksa Keuangan tidak boleh, langsung maupun tidak langsung, menjadi pemilik seluruh atau sebagian ataupun menjadi penjamin badan usaha yang berdasarkan perjanjian dengan tujuan untuk mendapat laba atau keuntungan dari Negara Republik Indonesia.",
+              "rentang_sumber": [
+                732,
+                766
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/767",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Agggota Badan Pemeriksa Keuangan tidak boleh merangkap jabatan dalam lingkungan Lembaga-lembaga Tinggi Negara yang lain, jabatan dalam lingkungan Pemerintahan Negara, ataupun jabatan dalam lingkungan Lembaga Tertinggi Negara.",
+              "rentang_sumber": [
+                767,
+                794
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/795",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Anggota Badan Pemeriksa Keuangan tidak boleh berniaga dan atau mempunyai kepentingan dalam usaha perniagaan pihak-pihak, baik langsung maupun tidak langsung.",
+              "rentang_sumber": [
+                795,
+                815
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/816",
+              "jenis": "ayat",
+              "label": "(4).",
+              "teks": "Anggota Badan Pemeriksa Keuangan tidak boleh memiliki piutang atas beban keuangan Negara, terkecuali surat-surat obligasi umum.",
+              "rentang_sumber": [
+                816,
+                832
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/732",
+            "UU_5_Tahun_1973/sumber/767",
+            "UU_5_Tahun_1973/sumber/795",
+            "UU_5_Tahun_1973/sumber/816"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/833",
+          "jenis": "pasal",
+          "label": "Pasal 12",
+          "rentang_sumber": [
+            833,
+            834
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/835",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Sebelum memangku jabatannya Anggota Badan Pemeriksa Keuangan diambil sumpah atau janjinya yang sungguh-sungguh menurut agama atau kepercayaannya kepada Tuhan Yang Mahaesa oleh Ketua Mahkamah Agung dihadapan Presiden.",
+              "rentang_sumber": [
+                835,
+                862
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/863",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Sumpah/janji tersebut,pada ayat (1) pasal ini berbunyi sebagai berikut:",
+              "rentang_sumber": [
+                863,
+                872
+              ],
+              "anak": [
+                {
+                  "id": "UU_5_Tahun_1973/sumber/873",
+                  "jenis": "teks",
+                  "teks": "\"Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk menjadi Anggota (Ketua/Wakil Ketua), Badan Pemeriksa Keuangan langsung atau tidak langsung dengan nama dan dalih apapun tidak memberikan atau menjanjikan ataupun akan memberikan atau menjanjikan sesuatu kepada siapapun juga.",
+                  "rentang_sumber": [
+                    873,
+                    908
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/909",
+                  "jenis": "teks",
+                  "teks": "Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak akan menerima, langsung ataupun tidak langsung, dari siapapun juga, sesuatu janji atau pemberian.",
+                  "rentang_sumber": [
+                    909,
+                    937
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/938",
+                  "jenis": "teks",
+                  "teks": "Saya bersumpah/berjanji, dengan sunguh-sungguh bahwa saya akan memenuhi kewajiban Anggota (Ketua/Wakil Ketua) Badan Pemeriksa Keuangan dengan sebaik-baiknya dan dengan penuh rasa tanggung-jawab berdasarkan Undang-undang Dasar 1945 dan peraturan perundangan lain yang berkenaan dengan tugas kewajiban tersebut.",
+                  "rentang_sumber": [
+                    938,
+                    973
+                  ]
+                },
+                {
+                  "id": "UU_5_Tahun_1973/sumber/974",
+                  "jenis": "teks",
+                  "teks": "Saya bersumpah berjanji dengan sungguh-sungguh bahwa gaya akan setia terhadap Negara, Undang-undang Dasar 1945 dan Haluan Negara\".",
+                  "rentang_sumber": [
+                    974,
+                    990
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_5_Tahun_1973/sumber/873",
+                "UU_5_Tahun_1973/sumber/909",
+                "UU_5_Tahun_1973/sumber/938",
+                "UU_5_Tahun_1973/sumber/974"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/835",
+            "UU_5_Tahun_1973/sumber/863"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/366",
+        "UU_5_Tahun_1973/sumber/377",
+        "UU_5_Tahun_1973/sumber/401",
+        "UU_5_Tahun_1973/sumber/419",
+        "UU_5_Tahun_1973/sumber/508",
+        "UU_5_Tahun_1973/sumber/607",
+        "UU_5_Tahun_1973/sumber/730",
+        "UU_5_Tahun_1973/sumber/833"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/991",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "HAK KEUANGAN/ADMINISTRATIF DAN KEDUDUKAN PROTOKOLER",
+      "rentang_sumber": [
+        991,
+        997
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/998",
+          "jenis": "pasal",
+          "label": "Pasal 13",
+          "teks": "Hak Keuangan/Administratif dan kedudukan Protokoler dari Anggota Badan Pemeriksa Keuangan diatur dengan Undang-undang.",
+          "rentang_sumber": [
+            998,
+            1012
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/998"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1013",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PEMBAGIAN TUGAS DAN TATA KERJA BADAN PEMERIKSA KEUANGAN",
+      "rentang_sumber": [
+        1013,
+        1022
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1023",
+          "jenis": "pasal",
+          "label": "Pasal 14",
+          "teks": "Pembagian tugas, tata kerja dan pengambilan keputusan Badan Pemeriksa Keuangan ditetapkan oleh Badan Pemeriksa Keuangan.",
+          "rentang_sumber": [
+            1023,
+            1039
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1023"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1040",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "TINDAKAN KEPOLISIAN TERHADAP ANGGOTA BADAN PEMERIKSA KEUANGAN",
+      "rentang_sumber": [
+        1040,
+        1048
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1049",
+          "jenis": "pasal",
+          "label": "Pasal I5",
+          "rentang_sumber": [
+            1049,
+            1050
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/1051",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Terhadap Anggota Badan Pemeriksa Keuangan tidak dapat dikenakan tindakan kepolisian guna pemeriksaan suatu perkara kecuali atas perintah Jaksa Agung setelah terlebih dahulu diperoleh persetujuan Presiden.",
+              "rentang_sumber": [
+                1051,
+                1076
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1077",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Dalam hal Anggota Badan Pemeriksa Keuangan tertangkap tangan melakukan suatu tindak pidana yang diancam dengan hukuman lebih dari satu tahun penjara; maka ia dapat ditangkap ketika itu dan ditahan untuk paling lama dua kali duapuluh empat jam, dengan ketentuan bahwa penahanan tersebut ketika itu juga harus dilaporkan kepada Jaksa Agung yang berkewajiban untuk memberitahukan penahanan tersebut kepada Presiden.",
+              "rentang_sumber": [
+                1077,
+                1135
+              ],
+              "anak": [
+                {
+                  "id": "UU_5_Tahun_1973/sumber/1136",
+                  "jenis": "teks",
+                  "teks": "Penahanan lebih lanjut hanya dapat dilaksanakan atas perintah Jaksa Agung setelah terlebih dahulu diperoleh persetujuan Presiden.",
+                  "rentang_sumber": [
+                    1136,
+                    1151
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "UU_5_Tahun_1973/sumber/1136"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/1051",
+            "UU_5_Tahun_1973/sumber/1077"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1049"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1152",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "SEKRETARIAT JENDERAL BADAN PEMERIKSA KEUANGAN",
+      "rentang_sumber": [
+        1152,
+        1158
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1159",
+          "jenis": "pasal",
+          "label": "Pasal 16",
+          "rentang_sumber": [
+            1159,
+            1160
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/1161",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Badan Pemeriksa Keuangan mempunyai suatu Sekretariat Jenderal yang dipimpin oleh seorang Sekretaris Jenderal.",
+              "rentang_sumber": [
+                1161,
+                1174
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1175",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Sekretaris Jenderal diangkat dan diberhentikan oleh Presiden atas usul Badan Pemeriksa Keuangan.",
+              "rentang_sumber": [
+                1175,
+                1187
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1188",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Susunan organisasi dan tata kerja Sekretariat Jenderal diatur oleh Badan Pemeriksa Keuangan.",
+              "rentang_sumber": [
+                1188,
+                1200
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/1161",
+            "UU_5_Tahun_1973/sumber/1175",
+            "UU_5_Tahun_1973/sumber/1188"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/1201",
+          "jenis": "pasal",
+          "label": "Pasal 17",
+          "teks": "Sekretaris Jenderal dan pegawai Sekretariat Jenderal lainnya adalah Pegawai Negeri.",
+          "rentang_sumber": [
+            1201,
+            1212
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1159",
+        "UU_5_Tahun_1973/sumber/1201"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1213",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KETENTUAN PIDANA",
+      "rentang_sumber": [
+        1213,
+        1216
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1217",
+          "jenis": "pasal",
+          "label": "Pasal 18",
+          "rentang_sumber": [
+            1217,
+            1218
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/1219",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Barang siapa dengan sengaja tidak memenuhi kewajiban untuk memberi keterangan dan bahan-bahan pemeriksaan lainnya sebagai yang dimaksud dalam Pasal 4 Undang-undang ini dengan jalan menolak atau menghindarkan diri untuk memberikan keterangan, demikian pula mencegah, menghalang-halangi atau menggagalkan pemeriksaan, dipidana dengan hukuman penjara selama-lamanya 1 (satu) tahun 6 (enam) bulan atau dengan hukuman denda sebanyak-banyaknya Rp. 1.000.000,(satu juta rupiah).",
+              "rentang_sumber": [
+                1219,
+                1277
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1278",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Barang siapa dengan sengaja memberikan keterangan dan bahan-bahan pemeriksaan palsu dalam rangka pemeriksaan dimaksud dalam Pasal 4 Undang-undang ini, dipidana dengan hukuman penjara selama-lamanya 3 (tiga) tahun atau dengan hukuman denda sebanyak-banyaknya Rp. 2.000.000,- (dua juta rupiah).",
+              "rentang_sumber": [
+                1278,
+                1315
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1316",
+              "jenis": "ayat",
+              "label": "(3).",
+              "teks": "Perbuatan yang dimaksud dalam ayat (1) dan (2) pasal ini adalah kejahatan.",
+              "rentang_sumber": [
+                1316,
+                1328
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/1219",
+            "UU_5_Tahun_1973/sumber/1278",
+            "UU_5_Tahun_1973/sumber/1316"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/1329",
+          "jenis": "pasal",
+          "label": "Pasal 19",
+          "rentang_sumber": [
+            1329,
+            1330
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/1331",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Barang siapa dengan sengaja mempergunakan keterangan yang diperolehnya pada waktu menunaikan tugas Badan Pemeriksa Keuangan dengan melampaui batas wewenangnya, dipidana dengan hukuman penjara selama-lamanya 6 (enam) tahun atau dengan hukuman denda sebanyak-banyaknya Rp. 4.000.000,- (empat juta rupiah).",
+              "rentang_sumber": [
+                1331,
+                1368
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1369",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Perbuatan yang dimaksud dalam ayat (1) pasal ini adalah kejahatan.",
+              "rentang_sumber": [
+                1369,
+                1379
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/1331",
+            "UU_5_Tahun_1973/sumber/1369"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1217",
+        "UU_5_Tahun_1973/sumber/1329"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1380",
+      "jenis": "bab",
+      "label": "BAB IX",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        1380,
+        1383
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1384",
+          "jenis": "pasal",
+          "label": "Pasal 20",
+          "rentang_sumber": [
+            1384,
+            1385
+          ],
+          "anak": [
+            {
+              "id": "UU_5_Tahun_1973/sumber/1386",
+              "jenis": "ayat",
+              "label": "(1).",
+              "teks": "Selama susunan Badan Pemeriksa Keuangan belum memenuhi ketentuan- ketentuan dalam Undang-undang ini, maka susunan Badan Pemeriksa Keuangan yang ada pada waktu berlakunya Undang-undang ini berkedudukan sebagai susunan Badan Pemeriksa Keuangan yang dimaksud dalam Undang-undang ini.",
+              "rentang_sumber": [
+                1386,
+                1421
+              ]
+            },
+            {
+              "id": "UU_5_Tahun_1973/sumber/1422",
+              "jenis": "ayat",
+              "label": "(2).",
+              "teks": "Penyesuaian susunan Keanggotaan Badan Pemeriksa Keuangan pada ketentuan Undang-undang ini diselenggarakan dalam waktu 6 (enam) bulan setelah saat berlakunya Undang-undang ini.",
+              "rentang_sumber": [
+                1422,
+                1443
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "UU_5_Tahun_1973/sumber/1386",
+            "UU_5_Tahun_1973/sumber/1422"
+          ]
+        },
+        {
+          "id": "UU_5_Tahun_1973/sumber/1444",
+          "jenis": "pasal",
+          "label": "Pasal 21",
+          "teks": "Selama belum ada ketentuan yang mengatur tentang pelaksanaan pemeriksaan sebagaimana dimaksud dalam Pasal 2 ayat (1) dan (2) undang-undang ini, maka pelaksanaan pemeriksaan oleh Badan Pemeriksa Keuangan didasarkan atas peraturan perundangan yang berlaku.",
+          "rentang_sumber": [
+            1444,
+            1478
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1384",
+        "UU_5_Tahun_1973/sumber/1444"
+      ]
+    },
+    {
+      "id": "UU_5_Tahun_1973/sumber/1479",
+      "jenis": "bab",
+      "label": "BAB X",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        1479,
+        1482
+      ],
+      "anak": [
+        {
+          "id": "UU_5_Tahun_1973/sumber/1483",
+          "jenis": "pasal",
+          "label": "Pasal 22",
+          "teks": "Undang-undang ini mulai berlaku pada hari diundangkan.",
+          "rentang_sumber": [
+            1483,
+            1491
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "UU_5_Tahun_1973/sumber/1483"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/1492",
+        "jenis": "penutup",
+        "teks": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          1492,
+          1508
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/1509",
+        "jenis": "pengesahan",
+        "teks": "Disahkan di Jakarta pada tanggal 16 Juli 1973",
+        "rentang_sumber": [
+          1509,
+          1516
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/1523",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 16 Juli 1973",
+        "rentang_sumber": [
+          1523,
+          1530
+        ]
+      }
+    ]
+  },
+  "penjelasan": {
+    "isi": [
+      {
+        "id": "UU_5_Tahun_1973/sumber/1553",
+        "jenis": "penjelasan_bagian",
+        "label": "PENJELASAN UMUM :",
+        "rentang_sumber": [
+          1553,
+          1555
+        ],
+        "anak": [
+          {
+            "id": "UU_5_Tahun_1973/sumber/1556",
+            "jenis": "penjelasan_rincian",
+            "label": "1.",
+            "teks": "Dalam Pasal 10 Ketetapan Majelis Permusyawaratan Rakyat No. VI/MPR/1973 tentang Kedudukan dan Hubungan Tata Kerja Lembaga Tertinggi Negara dengan/atau antar Lembaga-lembaga Tinggi Negara antara lain telah diatur kedudukan Badan Pemeriksa Keuangan serta hubungan tata kerja antara Lembaga Tinggi Negara itu dengan Lembaga-lembaga Tinggi Negara lainnya; segala sesuatunya itu demi penghayatan dan pengamalan kehidupan kenegaraan yang demokratis konstitusionil berlandaskan Pancasila dan Undang-Undang Dasar 1945.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1556,
+              1619
+            ]
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1620",
+            "jenis": "penjelasan_rincian",
+            "label": "2.",
+            "teks": "Berhubung dengan hal-hal tersebut, maka kini dianggap perlu untuk meninjau kembali Undang-undang Nomor 17 Tahun 1965 dan mendudukkan Lembaga Tinggi Negara termaksud pada posisi dan fungsi menurut Undang-Undang Dasar 1945.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1620,
+              1650
+            ]
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1651",
+            "jenis": "penjelasan_rincian",
+            "label": "3.",
+            "teks": "Badan Pemeriksa Keuangan, yang bertugas memeriksa tanggung-jawab Pemerintah tentang Keuangan Negara, adalah suatu badan yang terlepas dari pengaruh dan kekuasaan Pemerintah dan melaksanakan pemeriksaan dari luar tubuh Pemerintah mengenai penguasaan dan pengurusan keuangan Negara dalam rangka tanggung-jawab Pemerintah terhadap Lembaga Tertinggi Negara, yaitu terhadap Majelis Permusyawaratan Rakyat.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1651,
+              1698
+            ]
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1699",
+            "jenis": "penjelasan_rincian",
+            "label": "4.",
+            "teks": "Pemeriksaan atas tanggung-jawab Pemerintah mengenai semua pelaksanaan dibidang Keuangan Negara dilakukan oleh Badan Pemeriksa Keuangan setelah pelaksanaannya baik sebagian maupun seluruhnya disusun pertanggungan-jawab oleh Pemerintah.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1699,
+              1724
+            ]
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1725",
+            "jenis": "penjelasan_rincian",
+            "label": "5.",
+            "teks": "Dalam melaksanakan tugas pemeriksaannya, Badan Pemeriksa Keuangan memperhatikan dan memanfaatkan hasil-hasil pekerjaan aparat pengawasan intern Pemerintah; untuk keperluan itu, aparat pengawasan Pemerintah wajib menyampaikan laporan tentang setiap hasil pemeriksaannya kepada Badan Pemeriksa Keuangan, sepanjang tidak bertentangan dengan Undang-undang.",
+            "tingkat": 1,
+            "rentang_sumber": [
+              1725,
+              1763
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_5_Tahun_1973/sumber/1556",
+          "UU_5_Tahun_1973/sumber/1620",
+          "UU_5_Tahun_1973/sumber/1651",
+          "UU_5_Tahun_1973/sumber/1699",
+          "UU_5_Tahun_1973/sumber/1725"
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/1764",
+        "jenis": "penjelasan_bagian",
+        "label": "PENJELASAN PASAL DEMI PASAL:",
+        "rentang_sumber": [
+          1764,
+          1767
+        ],
+        "anak": [
+          {
+            "id": "UU_5_Tahun_1973/sumber/1768",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 1",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              1768,
+              1771
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/210"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1772",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 2",
+            "rentang_sumber": [
+              1772,
+              1773
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/1774",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1), (2) dan (3)",
+                "teks": "Pemeriksaan yang dilakukan terhadap pertanggungan-jawab keuangan Negara, termasuk antara lain pelaksanaan Anggaran Pendapatan dan Belanja Negara (baik Anggaran Rutin maupun Pembangunan), Anggaran Pendapatan dan Belanja Daerah serta Anggaran Perusahaan-perusahaan milik Negara, hakekatnya seluruh kekayaan Negara, merupakan pemeriksaan terhadap hal-hal yang sudah dilakukan atau sudah terjadi dan yang telah disusun pertanggungan-jawabnya (\"post-audit\"), baik sebagian maupun seluruhnya.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  1774,
+                  1833
+                ],
+                "anak": [
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/1834",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Tugas dibidang pemeriksaan meliputi pula pengujian apakah pengeluaran uang Negara terjadi menurut ketentuan Anggaran Pendapatan dan Belanja Negara dan ketentuan-ketentuan mengenai penguasaan dan pengurusan keuangan Negara serta penilaian apakah penggunaan keuangan Negara telah dilakukan dengan cara-cara yang dapat dipertanggung-jawabkan sesuai dengan tujuan yang telah ditetapkan.",
+                    "rentang_sumber": [
+                      1834,
+                      1878
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_5_Tahun_1973/sumber/1834"
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/1879",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Sesuai dengan bunyi Pasal 23 ayat (5) Undang-Undang Dasar 1945 Badan Pemeriksa Keuangan memberitahukan hasil pemeriksaannya kepada Dewan Perwakilan Rakyat. Dalam pada itu, sebagai lazimnya cara bekerja suatu pemeriksa dimana laporan hasil pemeriksaannya diberitahukan pula kepada yang diperiksanya, maka Badan Pemeriksa Keuangan memberitahukan pula hasil pemeriksaannya kepada Pemerintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  1879,
+                  1928
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/1774",
+              "UU_5_Tahun_1973/sumber/1879"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/244"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1929",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 3",
+            "teks": "Yang dimaksud dengan Pemerintah ialah Presiden selaku Kepala Pemerintahan beserta pembantu-pembantunya. Khusus mengenai persoalan pidana pemberitahuan tersebut ditujukan kepada instansi Kepolisian dan atau Kejaksaan.",
+            "rentang_sumber": [
+              1929,
+              1954
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/299"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/1955",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 4",
+            "teks": "Dalam pelaksanaan tugasnya, wewenang yang dimiliki oleh Badan Pemeriksa Keuangan untuk meminta keterangan serta kewajiban bagi setiap orang, badan/instansi Pemerintah atau badan swasta untuk memenuhi permintaan keterangan yang diajukan oleh Badan Pemeriksa Keuangan itu, pada hakekatnya dapat meliputi semua bidang keuangan Negara, kecuali apabila ditentukan lain oleh Undang-undang.",
+            "rentang_sumber": [
+              1955,
+              2004
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/326"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2005",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 5",
+            "teks": "Karena di lbukota Republik Indonesia terpusat kegiatan mengenai keuangan Negara dan Pemerintah, maka demi effisiensi pelaksanaan tugas-tugasnya, Badan Pemeriksa Keuangan berkedudukan di Ibukota.",
+            "rentang_sumber": [
+              2005,
+              2029
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/366"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2030",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 6",
+            "teks": "Dengan berbentuk dewan, maka Badan Pemeriksa Keuangan diharapkan dapat mengambil keputusan-keputusan atas dasar musyawarah untuk mufakat.",
+            "rentang_sumber": [
+              2030,
+              2047
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/377"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2048",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 7",
+            "teks": "Presiden, selaku Kepala Negara mengangkat Ketua, Wakil Ketua dan Anggota-anggota Badan Pemeriksa Keuangan atas usul Dewan Perwakilan Rakyat.",
+            "rentang_sumber": [
+              2048,
+              2067
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/401"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2068",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 8",
+            "rentang_sumber": [
+              2068,
+              2069
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2070",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2070,
+                  2073
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2074",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Mengingat tugas dan wewenang Badan Pemeriksa Keuangan yang demikian berat, maka untuk menjamin adanya kemampuan berpikir dan bertindak pada seorang Anggota Badan Pemeriksa Keuangan, dicantumkan pula syarat usia minimum yakni 35 (tiga puluh lima) tahun serta syarat pengalaman/kecakapan dalam bidang keuangan dan administrasi Negara.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2074,
+                  2119
+                ],
+                "anak": [
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2120",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Termasuk dalam integritas ialah kewibawaan, kepribadian, sikap dan perbuatan yang baik terhadap kehidupan kemasyarakatan, bertanggung-jawab dan konsekwen.",
+                    "rentang_sumber": [
+                      2120,
+                      2136
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_5_Tahun_1973/sumber/2120"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2070",
+              "UU_5_Tahun_1973/sumber/2074"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/419"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2137",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 9",
+            "rentang_sumber": [
+              2137,
+              2138
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2139",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Dengan ketentuan ini dihindari kemungkinan Badan Pemeriksa Keuangan menjadi statis karena terlalu lama tidak ada penggantian Anggota.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2139,
+                  2157
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2158",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2158,
+                  2161
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2162",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Pengangkatan kembali Anggota-anggota dilakukan sesuai dengan ketentuan Pasal 8 Undang-undang ini.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2162,
+                  2174
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2139",
+              "UU_5_Tahun_1973/sumber/2158",
+              "UU_5_Tahun_1973/sumber/2162"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/508"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2175",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 10",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2175,
+              2178
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/607"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2179",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 11",
+            "rentang_sumber": [
+              2179,
+              2180
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2181",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Yang dimaksud dengan perjanjian dalam ayat ini adalah perjanjian tertulis ataupun tidak, sesuai dengan ketentuan peraturan perundangan yang berlaku.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2181,
+                  2201
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2202",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Yang dimaksud dengan jabatan dalam lingkungan Lembaga Tertinggi Negara ialah pimpinan Majelis Permusyawaratan Rakyat.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2202,
+                  2217
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2218",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Termasuk dalam pengertian mempunyai kepentingan tidak langsung dalam usaha perniagaan adalah antara lain menjadi Komisaris dari suatu badan usaha.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2218,
+                  2238
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2239",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (4)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2239,
+                  2242
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2181",
+              "UU_5_Tahun_1973/sumber/2202",
+              "UU_5_Tahun_1973/sumber/2218",
+              "UU_5_Tahun_1973/sumber/2239"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/730"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2243",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 12",
+            "rentang_sumber": [
+              2243,
+              2244
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2245",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Pengambilan sumpah/janji bagi Anggota Badan Pemeriksa Keuangan sebelum memangku jabatannya dilakukan oleh Ketua Mahkamah dihadapan Presiden selaku Kepala Negara.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2245,
+                  2265
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2266",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Bagi mereka yang beragama Islam sumpah tersebut didahului dengan kata-kata \"Demi Allah\".",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2266,
+                  2279
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2245",
+              "UU_5_Tahun_1973/sumber/2266"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/833"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2280",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 13",
+            "teks": "Sebelum ada Undang-undang yang dimaksudkan dalam pasal ini maka hak keuangan/administratif dan kedudukan protokoler Anggota Badan Pemeriksa Keuangan diatur sesuai dengan ketentuan-ketentuan peraturan perundangan yang berlaku.",
+            "rentang_sumber": [
+              2280,
+              2307
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/998"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2308",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 14",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2308,
+              2311
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1023"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2312",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 15",
+            "rentang_sumber": [
+              2312,
+              2313
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2314",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1) dan (2)",
+                "teks": "Sesuai dengan Pasal 14 Ketetapan Majelis Permusyawaratan Rakyat Nomor I/MPR/1973, Pasal 42 Undang-undang Nomor 16 Tahun 1969 dan Pasal 1 Undang-undang Nomor 13 Tahun 1970, yang dimaksud dengan tindakan kepolisian adalah:",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2314,
+                  2348
+                ],
+                "anak": [
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2349",
+                    "jenis": "penjelasan_rincian",
+                    "label": "a.",
+                    "teks": "pemanggilan sehubungan dengan tindak pidana,",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2349,
+                      2354
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2355",
+                    "jenis": "penjelasan_rincian",
+                    "label": "b.",
+                    "teks": "permintaan keterangan tentang tindak pidana,",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2355,
+                      2360
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2361",
+                    "jenis": "penjelasan_rincian",
+                    "label": "c.",
+                    "teks": "penangkapan,",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2361,
+                      2362
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2363",
+                    "jenis": "penjelasan_rincian",
+                    "label": "d.",
+                    "teks": "penahanan,",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2363,
+                      2364
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2365",
+                    "jenis": "penjelasan_rincian",
+                    "label": "e.",
+                    "teks": "penggeledahan, dan",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2365,
+                      2367
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2368",
+                    "jenis": "penjelasan_rincian",
+                    "label": "f.",
+                    "teks": "penyitaan.",
+                    "tingkat": 2,
+                    "rentang_sumber": [
+                      2368,
+                      2369
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2370",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Dengan pasal ini maka Anggota Badan Pemeriksa Keuangan dapat leluasa dan dengan sebaik-baiknya melakukan tugasnya, dengan mendapat jaminan hukum sebagaimana mestinya sebagai Anggota Lembaga Tinggi Negara.",
+                    "rentang_sumber": [
+                      2370,
+                      2395
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_5_Tahun_1973/sumber/2349",
+                  "UU_5_Tahun_1973/sumber/2355",
+                  "UU_5_Tahun_1973/sumber/2361",
+                  "UU_5_Tahun_1973/sumber/2363",
+                  "UU_5_Tahun_1973/sumber/2365",
+                  "UU_5_Tahun_1973/sumber/2368",
+                  "UU_5_Tahun_1973/sumber/2370"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2314"
+            ]
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2396",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 16",
+            "rentang_sumber": [
+              2396,
+              2397
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2398",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2398,
+                  2401
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2402",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (2)",
+                "teks": "Cukup jelas.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2402,
+                  2405
+                ]
+              },
+              {
+                "id": "UU_5_Tahun_1973/sumber/2406",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (3)",
+                "teks": "Pengaturan susunan organisasi Sekretariat Jenderal dilakukan setelah berkonsultasi dengan Pemerintah.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2406,
+                  2417
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2398",
+              "UU_5_Tahun_1973/sumber/2402",
+              "UU_5_Tahun_1973/sumber/2406"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1159"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2418",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 17",
+            "teks": "Terhadap Sekretaris Jenderal dan pegawai Sekretariat Jenderal lainnya berlaku peraturan-peraturan perundangan kepegawaian Negeri.",
+            "rentang_sumber": [
+              2418,
+              2432
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1201"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2433",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 18",
+            "rentang_sumber": [
+              2433,
+              2434
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2435",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1), (2) dan (3)",
+                "teks": "Mengingat pentingnya peranan Badan Pemeriksa Keuangan dalam rangka pembinaan kehidupan konstitusionil dinegara kita disamping pengsuksesan Pembangunan Nasional, maka tindakan-tindakan yang mempersulit Badan Pemeriksa Keuangan melakukan tugasnya diancam dengan hukuman yang mempunyai daya-pencegah yang efektif.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2435,
+                  2473
+                ],
+                "anak": [
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2474",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Oleh karena itu tindak pidana yang diuraikan dalam pasal ini dinyatakan sebagai kejahatan.",
+                    "rentang_sumber": [
+                      2474,
+                      2486
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2487",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Selanjutnya sanksi-sanksi hukuman yang terdapat dalam pasal ini lebih berat dari pada yang diancam oleh K.U.H.P. terhadap perbuatan-perbuatan yang serupa, tetapi tidak sedemikian beratnya seperti yang terdapat dalam Undang-undang Nomor 11/Pnps. Tahun 1963 tentang Pemberantasan Kegiatan Subversi atau Undang-undang Nomor 3 Tahun 1971, tentang Pemberantasan Tindak Pidana Korupsi.",
+                    "rentang_sumber": [
+                      2487,
+                      2534
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2535",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Namun demikian tidak ditutup kemungkinan untuk penggunaan sanksi-sanksi berat dari Undang-undang Nomor 11/Pnps. Tahun 1963 atau Undang-undang Nomor 3 Tahun 1971, jika dalam hubungan tindak pidana yang diuraikan dalam pasal ini ternyata terdapat unsur-unsur atau keadaan-keadaan yang memenuhi ketentuan-ketentuan dari kedua atau salah satu dari Undang-undang tersebut.",
+                    "rentang_sumber": [
+                      2535,
+                      2581
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_5_Tahun_1973/sumber/2474",
+                  "UU_5_Tahun_1973/sumber/2487",
+                  "UU_5_Tahun_1973/sumber/2535"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2435"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1217"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2582",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 19",
+            "rentang_sumber": [
+              2582,
+              2583
+            ],
+            "anak": [
+              {
+                "id": "UU_5_Tahun_1973/sumber/2584",
+                "jenis": "penjelasan_rincian",
+                "label": "Ayat (1) dan (2)",
+                "teks": "Ketentuan dalam pasal ini berlaku untuk seluruh Anggota Badan Pemeriksa Keuangan, Pegawai Badan Pemeriksa Keuangan dan tenaga-tenaga yang diperbantukan dalam pelaksanaan tugas Badan Pemeriksa Keuangan.",
+                "tingkat": 1,
+                "rentang_sumber": [
+                  2584,
+                  2612
+                ],
+                "anak": [
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2613",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Kata-kata \"dengan melampaui batas\" diartikan bahwa seseorang seperti tersebut diatas menggunakan keterangan-keterangan yang dimaksud untuk kepentingan-kepentingan yang merugikan kepentingan pelaksanaan tugas Badan Pemeriksa Keuangan.",
+                    "rentang_sumber": [
+                      2613,
+                      2636
+                    ]
+                  },
+                  {
+                    "id": "UU_5_Tahun_1973/sumber/2637",
+                    "jenis": "penjelasan_paragraf",
+                    "teks": "Apabila perbuatan itu mengakibatkan kerugian dibidang keuangan ataupun perekonomian Negara, maka terhadap perbuatan tersebut berlaku juga ketentuan-ketentuan dari Undang-undang Nomor 3 Tahun 1971 dan Undang-undang Nomor 11 /Pnps. Tahun 1963.",
+                    "rentang_sumber": [
+                      2637,
+                      2666
+                    ]
+                  }
+                ],
+                "urutan_anak": [
+                  "UU_5_Tahun_1973/sumber/2613",
+                  "UU_5_Tahun_1973/sumber/2637"
+                ]
+              }
+            ],
+            "urutan_anak": [
+              "UU_5_Tahun_1973/sumber/2584"
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1329"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2667",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 20",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2667,
+              2670
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1384"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2671",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 21",
+            "teks": "Yang dimaksud dengan peraturan perundangan yang berlaku ialah Undang-undang ini dan antara lain Indische Comptabiliteitswet (Stbl. 1925 No. 448) sebagaimana telah diubah dan ditambah dan Instructie voor de Algemene Rekenkamer (Stbl. 1898 No. 164 dengan perubahan-perubahannya) kecuali Pasal 43 sampai dengan Pasal 53 dari ICW. serta Pasal 2 Instructie voor de Algemene Rekenkamer yang dicabut oleh Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 jo. Undang-undang Nomor 17 Tahun 1965.",
+            "rentang_sumber": [
+              2671,
+              2742
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1444"
+          },
+          {
+            "id": "UU_5_Tahun_1973/sumber/2743",
+            "jenis": "penjelasan_pasal",
+            "label": "Pasal 22",
+            "teks": "Cukup jelas.",
+            "rentang_sumber": [
+              2743,
+              2746
+            ],
+            "rujukan": "UU_5_Tahun_1973/sumber/1483"
+          }
+        ],
+        "urutan_anak": [
+          "UU_5_Tahun_1973/sumber/1768",
+          "UU_5_Tahun_1973/sumber/1772",
+          "UU_5_Tahun_1973/sumber/1929",
+          "UU_5_Tahun_1973/sumber/1955",
+          "UU_5_Tahun_1973/sumber/2005",
+          "UU_5_Tahun_1973/sumber/2030",
+          "UU_5_Tahun_1973/sumber/2048",
+          "UU_5_Tahun_1973/sumber/2068",
+          "UU_5_Tahun_1973/sumber/2137",
+          "UU_5_Tahun_1973/sumber/2175",
+          "UU_5_Tahun_1973/sumber/2179",
+          "UU_5_Tahun_1973/sumber/2243",
+          "UU_5_Tahun_1973/sumber/2280",
+          "UU_5_Tahun_1973/sumber/2308",
+          "UU_5_Tahun_1973/sumber/2312",
+          "UU_5_Tahun_1973/sumber/2396",
+          "UU_5_Tahun_1973/sumber/2418",
+          "UU_5_Tahun_1973/sumber/2433",
+          "UU_5_Tahun_1973/sumber/2582",
+          "UU_5_Tahun_1973/sumber/2667",
+          "UU_5_Tahun_1973/sumber/2671",
+          "UU_5_Tahun_1973/sumber/2743"
+        ]
+      },
+      {
+        "id": "UU_5_Tahun_1973/sumber/2747",
+        "jenis": "penjelasan_bagian",
+        "label": "CATATAN",
+        "rentang_sumber": [
+          2747,
+          2747
+        ],
+        "anak": [
+          {
+            "id": "UU_5_Tahun_1973/sumber/2748",
+            "jenis": "penjelasan_paragraf",
+            "teks": "Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1973 YANG TELAH DICETAK ULANG",
+            "rentang_sumber": [
+              2748,
+              2760
+            ]
+          }
+        ],
+        "urutan_anak": [
+          "UU_5_Tahun_1973/sumber/2748"
+        ]
+      }
+    ],
+    "judul": "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973 TENTANG BADAN PEMERIKSA KEUANGAN",
+    "id_judul": "UU_5_Tahun_1973/sumber/1540"
+  },
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "UU_5_Tahun_1973/sumber/1",
+    "UU_5_Tahun_1973/sumber/12",
+    "UU_5_Tahun_1973/sumber/21",
+    "UU_5_Tahun_1973/sumber/22",
+    "UU_5_Tahun_1973/sumber/40",
+    "UU_5_Tahun_1973/sumber/92",
+    "UU_5_Tahun_1973/sumber/123",
+    "UU_5_Tahun_1973/sumber/124",
+    "UU_5_Tahun_1973/sumber/135",
+    "UU_5_Tahun_1973/sumber/142",
+    "UU_5_Tahun_1973/sumber/164",
+    "UU_5_Tahun_1973/sumber/165",
+    "UU_5_Tahun_1973/sumber/201",
+    "UU_5_Tahun_1973/sumber/207",
+    "UU_5_Tahun_1973/sumber/235",
+    "UU_5_Tahun_1973/sumber/356",
+    "UU_5_Tahun_1973/sumber/991",
+    "UU_5_Tahun_1973/sumber/1013",
+    "UU_5_Tahun_1973/sumber/1040",
+    "UU_5_Tahun_1973/sumber/1152",
+    "UU_5_Tahun_1973/sumber/1213",
+    "UU_5_Tahun_1973/sumber/1380",
+    "UU_5_Tahun_1973/sumber/1479",
+    "UU_5_Tahun_1973/sumber/1492",
+    "UU_5_Tahun_1973/sumber/1509",
+    "UU_5_Tahun_1973/sumber/1517",
+    "UU_5_Tahun_1973/sumber/1523",
+    "UU_5_Tahun_1973/sumber/1531",
+    "UU_5_Tahun_1973/sumber/1540",
+    "UU_5_Tahun_1973/sumber/1553",
+    "UU_5_Tahun_1973/sumber/1764",
+    "UU_5_Tahun_1973/sumber/2747"
+  ]
+}

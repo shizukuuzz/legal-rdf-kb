@@ -1,0 +1,75 @@
+{
+ "halaman": 20,
+ "dokumen": 15,
+ "unit_beranotasi": 263,
+ "status": {
+  "cocok": 263
+ },
+ "batas_akhir_salah": 0,
+ "dikoreksi_adjudikasi": {
+  "72": "label: Passal 54 -> Pasal 54",
+  "83": "label: Pasal 50 -> Pasal 60",
+  "133": "awal: pendidikan jasmani -> pendidikan jasmarii"
+ },
+ "per_jenis": {
+  "ayat": {
+   "cocok": 34
+  },
+  "bab": {
+   "cocok": 8
+  },
+  "bagian": {
+   "cocok": 4
+  },
+  "butir_dasar_hukum": {
+   "cocok": 5
+  },
+  "butir_konsiderans": {
+   "cocok": 4
+  },
+  "pasal": {
+   "cocok": 29
+  },
+  "pj_pasal": {
+   "cocok": 54
+  },
+  "pj_umum": {
+   "cocok": 1
+  },
+  "pj_unit": {
+   "cocok": 45
+  },
+  "rincian": {
+   "cocok": 79
+  }
+ },
+ "halaman_sama": 263,
+ "lanjutan": {
+  "1": [
+   "salah_tempat",
+   "Pasal Pasal 1"
+  ],
+  "103": [
+   "cocok",
+   "PenjelasanUnit Ayat (3)"
+  ]
+ },
+ "bukan_cocok": [
+  {
+   "no": "1",
+   "berkas": "PERMA_6_Tahun_2019",
+   "halaman": "7",
+   "urut": "1",
+   "jenis": "lanjutan",
+   "label": "21",
+   "awal": "Aplikasi Direktorat Jenderal Bea dan Cukai dengan portal khusus",
+   "induk": "Pasal 1",
+   "status": "salah_tempat",
+   "batas_akhir": "",
+   "label_parser": "Pasal Pasal 1",
+   "halaman_parser": "4",
+   "awal_parser": null,
+   "koreksi": ""
+  }
+ ]
+}

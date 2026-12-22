@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:odh="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-2/pasal-9a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal 9A</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1/pasal-9a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9A</odh:nomor>
+    <odh:teks xml:lang="id">Contoh penerapan ketentuan dalam pasal ini, yakni, jika dalam Undang-Undang Nomor ... Tahun ... tentang ... ternyata terdapat penulisan unsur organisasi berupa Direktorat Jenderal maka Direktorat Jenderal ini dapat diubah menjadi lembaga tersendiri atau unsur organisasi dalam kelembagaan tersendiri.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Lembaga nonstruktural dan/atau lembaga pemerintah lainnya sebagaimana dimaksud pada ayat (1) berkedudukan dan bertanggung jawab sesuai dengan yang ditentukan Presiden atau sesuai dengan ketentuan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasalDemiPasal"/>
+    <rdfs:label xml:lang="id">II. PASAL DEMI PASAL</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">a.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</odh:nomor>
+    <odh:teks xml:lang="id">bahwa Presiden selaku pemegang kekuasaan pemerintahan dibantu oleh menteri negara yang membidangi urusan tertentu di bidang pemerintahan guna mencapai tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 3</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-3"/>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Ayat (1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-1"/>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/pengundangan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan"/>
+    <rdfs:label xml:lang="id">Diundangkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PRATIKNO</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-15</odh:tanggal>
+    <odh:teks xml:lang="id">Diundangkan di Jakarta
+pada tanggal 15 Oktober 2024
+MENTERI SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+ttd.
+PRATIKNO</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang"/>
+    <rdfs:label xml:lang="id">Undang-Undang Nomor 61 Tahun 2024</rdfs:label>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:berdasarkan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penempatan/lembaran-negara"/>
+    <odh:ditempatkanDalam rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penempatan/tambahan-lembaran-negara"/>
+    <odh:idSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UU_61_Tahun_2024</odh:idSumber>
+    <odh:judul xml:lang="id">UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 61 TAHUN 2024 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA</odh:judul>
+    <odh:ketentuanPerubahan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/mulai-berlaku"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/penetapan"/>
+    <odh:memilikiPeristiwa rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/pengundangan"/>
+    <odh:mengubah rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">61</odh:nomor>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</odh:tahun>
+    <odh:tentang xml:lang="id">PERUBAHAN ATAS UNDANG-UNDANG NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA</odh:tentang>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal 25</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-1"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Lembaga pemerintah nonkementerian sebagaimana dimaksud pada ayat (1) berkedudukan di bawah Presiden dan bertanggung jawab kepada Presiden melalui menteri yang mengoordinasikan, kecuali ditentukan lain oleh Presiden.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-d">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">d.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-a"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-b"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-c"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d</odh:nomor>
+    <odh:teks xml:lang="id">bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-c">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">c.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c</odh:nomor>
+    <odh:teks xml:lang="id">bahwa Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara masih memerlukan penyempurnaan untuk dapat menampung kebutuhan dalam penyelenggaraan pemerintahan dan menindaklanjuti Putusan Mahkamah Konstitusi sehingga perlu diubah;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penutup">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25/ayat-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Ayat (2)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-2"/>
+    <odh:teks xml:lang="id">Yang dimaksud dengan “lembaga pemerintah nonkementerian” adalah lembaga pemerintah pusat yang dibentuk untuk melaksanakan tugas pemerintahan tertentu dari Presiden dengan unsur organisasi tanpa memiliki unsur pengarah atau kepemimpinan tanpa bersifat kolektif kolegial.
+Yang dimaksud dengan “kecuali ditentukan lain oleh Presiden” adalah apabila mendapat arahan tertulis dari Presiden.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/menetapkan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan"/>
+    <rdfs:label xml:lang="id">Menetapkan:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:teks xml:lang="id">UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Ayat (4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-4"/>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/dasar-hukum/butir-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-17"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-20"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-21"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pasal 4 ayat (1), Pasal 17, Pasal 20, dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang ini mulai berlaku pada tanggal diundangkan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/umum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUmum"/>
+    <rdfs:label xml:lang="id">I. UMUM</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-17"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:teks xml:lang="id">Penyelenggara negara mempunyai peran yang penting dalam mewujudkan tujuan negara sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Tujuan negara adalah untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Oleh karena itu, sejak proklamasi kemerdekaan pada tanggal 17 Agustus 1945, Pemerintah Negara Republik Indonesia bertekad menjalankan fungsi pemerintahan negara ke arah tujuan yang dicita-citakan.
+Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bahwa Presiden Republik Indonesia memegang kekuasaan pemerintahan menurut Undang-Undang Dasar. Dalam menjalankan kekuasaan pemerintahan, Presiden dibantu oleh menteri-menteri negara yang diangkat dan diberhentikan oleh Presiden.
+Menteri-menteri negara tersebut membidangi urusan tertentu dalam pemerintahan yang pembentukan, pengubahan, dan pembubaran kementeriannya diatur dalam Undang-Undang sebagaimana dimaksud dalam Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+Undang-Undang ini sama sekali tidak mengurangi apalagi menghilangkan hak Presiden dalam menyusun kementerian negara yang akan membantunya dalam menyelenggarakan urusan pemerintahan. Sebaliknya, Undang-Undang ini justru dimaksudkan untuk memudahkan Presiden dalam menyusun kementerian negara karena secara jelas dan tegas mengatur kedudukan, tugas, fungsi, dan susunan organisasi kementerian negara sesuai dengan Putusan Mahkamah Konstitusi serta kebutuhan Presiden dalam mewujudkan tata kelola pemerintahan yang baik, demokratis, dan juga efektif.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penempatan/tambahan-lembaran-negara">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#TambahanLembaranNegara"/>
+    <rdfs:label xml:lang="id">TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 6994</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6994</odh:nomorPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 5</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5"/>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(4)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan lebih lanjut mengenai lembaga pemerintah nonkementerian, lembaga nonstruktural, dan/atau lembaga pemerintah lainnya secara tersendiri diatur dengan Peraturan Presiden.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/frasa-pembuka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">DENGAN RAHMAT TUHAN YANG MAHA ESA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-4/pasal-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal 15</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-4"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4/kutipan-u1/pasal-15"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14"/>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:teks xml:lang="id">Yang dimaksud dengan “kebutuhan penyelenggaraan pemerintahan oleh Presiden” adalah bahwa setiap pembentukan Kementerian dilakukan sesuai dengan kebijakan Presiden yang memperhatikan keselarasan urusan pemerintahan antar kementerian dan mempertimbangkan ketentuan Pasal 12, Pasal 13, dan Pasal 14 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penjelasan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1/pasal-9a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 9A</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9A</odh:nomor>
+    <odh:teks xml:lang="id">Dalam hal terdapat Undang-Undang yang menuliskan, mencantumkan dan/atau mengatur unsur organisasi sebagaimana dimaksud dalam Pasal 9, Presiden dapat melakukan perubahan unsur organisasi dimaksud dalam peraturan pelaksanaan sesuai dengan kebutuhan penyelenggaraan pemerintahan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-10"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-9"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1/pasal-9a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Di antara Pasal 9 dan Pasal 10 disisipkan 1 (satu) pasal, yakni Pasal 9A sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1/kutipan-u1/pasal-6a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 6A</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-1"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-2"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-5/ayat-3"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6A</odh:nomor>
+    <odh:teks xml:lang="id">Dalam hal tertentu, pembentukan kementerian tersendiri dapat didasarkan pada suburusan pemerintahan atau perincian urusan pemerintahan sepanjang memiliki keterkaitan ruang lingkup urusan pemerintahan sebagaimana dimaksud dalam Pasal 5 ayat (1), ayat (2), dan ayat (3).</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">5.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</odh:nomor>
+    <odh:teks xml:lang="id">Judul BAB VI diubah sehingga BAB VI berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/persetujuan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Persetujuan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:teks xml:lang="id">Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+dan
+PRESIDEN REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/dasar-hukum/butir-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/dasar-hukum"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916);</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 2</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2"/>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal II</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">II</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">6.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-25"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 25 diubah sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/penetapan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan"/>
+    <rdfs:label xml:lang="id">Disahkan</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penutup"/>
+    <odh:jabatanPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PRESIDEN REPUBLIK INDONESIA</odh:jabatanPejabat>
+    <odh:namaPejabat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JOKO WIDODO</odh:namaPejabat>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-15</odh:tanggal>
+    <odh:teks xml:lang="id">Disahkan di Jakarta
+pada tanggal 15 Oktober 2024
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+JOKO WIDODO</odh:teks>
+    <odh:tempat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jakarta</odh:tempat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25/ayat-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Ayat (3)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-3"/>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-17">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 17</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-6"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-7"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1/kutipan-u1/pasal-6a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Di antara Pasal 6 dan Pasal 7 disisipkan 1 (satu) pasal, yakni Pasal 6A sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 25</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Ayat"/>
+    <rdfs:label xml:lang="id">(1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1/pasal-25"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Hubungan fungsional antara Kementerian, lembaga pemerintah nonkementerian, lembaga nonstruktural, dan/atau lembaga pemerintah lainnya dilaksanakan secara sinergis sebagai 1 (satu) sistem pemerintahan dalam Negara Kesatuan Republik Indonesia sesuai dengan ketentuan peraturan perundang-undangan.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-1/pasal-6a">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal 6A</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1/kutipan-u1/pasal-6a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6A</odh:nomor>
+    <odh:teks xml:lang="id">Cukup jelas.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 4</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/jabatan-pembentuk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:teks xml:lang="id">PRESIDEN REPUBLIK INDONESIA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii/rincian-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">1.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+    <odh:teks xml:lang="id">Pemerintah dan Dewan Perwakilan Rakyat melalui alat kelengkapan yang menangani bidang legislasi wajib melakukan pemantauan dan peninjauan terhadap pelaksanaan Undang-Undang ini paling lambat 2 (dua) tahun setelah Undang-Undang ini mulai berlaku berdasarkan mekanisme yang diatur dalam Undang-Undang mengenai Pembentukan Peraturan Perundang-undangan dan peraturan pelaksanaannya.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4/kutipan-u1/pasal-15">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal 15</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-12"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-13"/>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-14"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</odh:nomor>
+    <odh:teks xml:lang="id">Jumlah keseluruhan Kementerian yang dibentuk sebagaimana dimaksud dalam Pasal 12, Pasal 13, dan Pasal 14 ditetapkan sesuai dengan kebutuhan penyelenggaraan pemerintahan oleh Presiden.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/batang-tubuh"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:merujukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:teks xml:lang="id">Beberapa ketentuan dalam Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) diubah sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penempatan/lembaran-negara">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranNegara"/>
+    <rdfs:label xml:lang="id">LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 225</rdfs:label>
+    <odh:nomorPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#string">225</odh:nomorPenempatan>
+    <odh:tahunPenempatan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</odh:tahunPenempatan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5/kutipan-u1/bab-vi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Bab"/>
+    <rdfs:label xml:lang="id">BAB VI HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN, LEMBAGA NONSTRUKTURAL, DAN LEMBAGA PEMERINTAH LAINNYA</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5/kutipan-u1"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:judulUnit xml:lang="id">HUBUNGAN FUNGSIONAL KEMENTERIAN DAN LEMBAGA PEMERINTAH NONKEMENTERIAN, LEMBAGA NONSTRUKTURAL, DAN LEMBAGA PEMERINTAH LAINNYA</odh:judulUnit>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VI</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-5"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/judul">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JudulPenjelasan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:halamanSumber>
+    <odh:teks xml:lang="id">PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 61 TAHUN 2024 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 39 TAHUN 2008 TENTANG KEMENTERIAN NEGARA</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/memutuskan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan"/>
+    <rdfs:label xml:lang="id">MEMUTUSKAN:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:teks xml:lang="id">MEMUTUSKAN:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal"/>
+    <rdfs:label xml:lang="id">Pasal I</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</odh:nomor>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 1</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-1"/>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penutup/rumusan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:teks xml:lang="id">Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/peristiwa/mulai-berlaku">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku"/>
+    <rdfs:label xml:lang="id">Mulai berlaku</rdfs:label>
+    <odh:bersumberDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii/rincian-3"/>
+    <odh:caraMulaiBerlaku xml:lang="id">pada tanggal diundangkan</odh:caraMulaiBerlaku>
+    <odh:tanggal rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-15</odh:tanggal>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii/rincian-2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">2.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-ii"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1/pasal-9a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</odh:nomor>
+    <odh:teks xml:lang="id">Dalam hal dilakukan perubahan unsur organisasi yang melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 9A, ketentuan mengenai unsur organisasi, nomenklatur unsur organisasi, atau jabatan sebagaimana diatur dalam Undang-Undang yang mengatur mengenai unsur organisasi, nomenklatur unsur organisasi, atau jabatan dimaksud dinyatakan dicabut dan tidak berlaku.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 4</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4"/>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-b">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans"/>
+    <rdfs:label xml:lang="id">b.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans/butir-a"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b</odh:nomor>
+    <odh:teks xml:lang="id">bahwa menteri negara sebagaimana dimaksud dalam huruf a diangkat dan diberhentikan oleh Presiden untuk membantu Presiden dalam menyelenggarakan pemerintahan berdasarkan tata kelola pemerintahan yang baik dan demokratis;</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">4.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-15"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</odh:nomor>
+    <odh:teks xml:lang="id">Ketentuan Pasal 15 diubah sehingga berbunyi sebagai berikut:</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-2"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i/angka-6">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUnit"/>
+    <rdfs:label xml:lang="id">Angka 6</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penjelasan/pasal-demi-pasal/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</odh:halamanSumber>
+    <odh:menjelaskan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-6"/>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Rincian"/>
+    <rdfs:label xml:lang="id">3.</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:merujuk rdf:resource="http://www.semanticweb.org/odh/data/uu-39-2008/pasal-10"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</odh:nomor>
+    <odh:teks xml:lang="id">Penjelasan Pasal 10 dihapus.</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/dasar-hukum">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum"/>
+    <rdfs:label xml:lang="id">Mengingat:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/batang-tubuh">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-20">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 20</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-21">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">Pasal 21</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21</odh:nomor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan/konsiderans">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans"/>
+    <rdfs:label xml:lang="id">Menimbang:</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pembukaan"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar"/>
+    <rdfs:label xml:lang="id">Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</rdfs:label>
+    <odh:diLuarKorpus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:diLuarKorpus>
+    <odh:tahun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1945</odh:tahun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4/kutipan-u1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KutipanPerubahan"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/pasal-i/rincian-4"/>
+    <odh:dikutip rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</odh:dikutip>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</odh:halamanSumber>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uu-61-2024/penutup/autentikasi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Autentikasi"/>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024/penutup"/>
+    <odh:halamanSumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</odh:halamanSumber>
+    <odh:teks xml:lang="id">Salinan sesuai dengan aslinya
+KEMENTERIAN SEKRETARIAT NEGARA
+REPUBLIK INDONESIA
+Deputi Bidang Perundang-undangan
+dan Administrasi Hukum,
+Lydia Silvanna Djaman</odh:teks>
+    <odh:termasukPeraturan rdf:resource="http://www.semanticweb.org/odh/data/uu-61-2024"/>
+    <odh:urutan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</odh:urutan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/odh/data/uud-1945/pasal-4/ayat-1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan"/>
+    <rdfs:label xml:lang="id">ayat (1)</rdfs:label>
+    <odh:bagianDari rdf:resource="http://www.semanticweb.org/odh/data/uud-1945/pasal-4"/>
+    <odh:nomor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</odh:nomor>
+  </rdf:Description>
+</rdf:RDF>

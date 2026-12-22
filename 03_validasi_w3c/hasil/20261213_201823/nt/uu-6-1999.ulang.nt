@@ -1,0 +1,277 @@
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ditempatkanDalam> <http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal I"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-37> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#mencabut> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaMulaiBerlaku> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#judul> "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-37> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/tapmpr-iv-1983> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "I"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Disahkan di Jakarta\npada tanggal 23 Maret 1999\nPRESIDEN REPUBLIK INDONESIA,\nttd.\nBACHARUDDIN JUSUF HABIBIE"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dengan Persetujuan\nDEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#caraMulaiBerlaku> "pada tanggal diundangkan"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal> "1999-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/odh/data/uu-5-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Persetujuan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Konsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tempat> "Jakarta"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Undang-undang ini mulai berlaku pada tanggal diundangkan."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penutup> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tempat> "Jakarta"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#idSumber> "UU_6_Tahun_1999"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanUmum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPenetapan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#RumusanPenutup> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-37> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa> <http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1999 TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/tapmpr-iv-1983> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/tapmpr-iv-1983> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KetetapanMPR> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-37> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "37"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penutup> .
+<http://www.semanticweb.org/odh/data/tapmpr-viii-1998> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1998"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal> "1999-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#DasarHukum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-5-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1985"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa Pasal 37 Undang-Undang Dasar 1945 telah menetapkan prosedur perubahan Undang-Undang Dasar yakni perubahan dapat dilakukan oleh Majelis Permusyawaratan Rakyat dengan syarat sekurang-kurangnya 2/3 dari jumlah anggota Majelis harus hadir, dan putusan diambil dengan persetujuan sekurang-kurangnya 2/3 dari jumlah yang hadir;"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-5-1985> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "5"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945/pasal-5> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "MEMUTUSKAN:"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.w3.org/2000/01/rdf-schema#label> "Menetapkan:"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JudulPenjelasan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirDasarHukum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "d"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/tapmpr-viii-1998> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "VIII"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "ayat (1)"@id .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal I"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#BatangTubuh> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-37> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal> .
+<http://www.semanticweb.org/odh/data/uu-5-1985> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 5 Tahun 1985"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndangDasar> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "c"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-37> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 37"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Cukup jelas"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Menetapkan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#menjelaskan> <http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.w3.org/2000/01/rdf-schema#label> "2."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PeristiwaPengundangan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#LembaranNegara> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#menjelaskan> <http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, dan c, perlu membentuk Undang-undang yang mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum;"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#TambahanLembaranNegara> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.w3.org/2000/01/rdf-schema#label> "c."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.w3.org/2000/01/rdf-schema#label> "Diundangkan"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/tapmpr-viii-1998> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#JabatanPembentuk> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan tentang Referendum;"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penutup> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.w3.org/2000/01/rdf-schema#label> "Menimbang:"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasal> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Mencabut Undang-undang Nomor 5 Tahun 1985 tentang Referendum (Lembaran Negara Tahun 1985 Nomor 29, Tambahan Lembaran Negara Nomor 3288)."@id .
+<http://www.semanticweb.org/odh/data/tapmpr-iv-1983> <http://www.w3.org/2000/01/rdf-schema#label> "Ketetapan MPR Nomor IV Tahun 1983"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Penjelasan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal II"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.w3.org/2000/01/rdf-schema#label> "b."@id .
+<http://www.semanticweb.org/odh/data/tapmpr-viii-1998> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#namaPejabat> "BACHARUDDIN JUSUF HABIBIE"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#jabatanPejabat> "PRESIDEN REPUBLIK INDONESIA"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Dalam Pasal 37 Undang-Undang Dasar 1945 telah ditentukan secara jelas prosedur untuk mengubah Undang-Undang Dasar 1945, sedangkan dalam Undang-undang Nomor 5 Tahun 1985 tentang Referendum, ketentuan mengenai perubahan Undang-Undang Dasar tidak sesuai dengan jiwa dan semangat serta prinsip perwakilan sebagaimana diamanatkan Undang-Undang Dasar 1945. Selain itu hal yang sangat mendasar bahwa di dalam Undang-Undang Dasar 1945 tidak terdapat ketentuan mengenai Referendum.\nSelanjutnya, ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum.\nBerdasarkan berbagai pertimbangan tersebut, maka sebagai tindak lanjut yang konkret, Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#namaPejabat> "AKBAR TANDJUNG"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ketentuanPencabutan> <http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 tentang Pencabutan Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor IV/MPR/1983 tentang Referendum."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomorPenempatan> "3818"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "II"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 20"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Cukup jelas"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bersumberDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penutup> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/tapmpr-viii-1998> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1945"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Diundangkan di Jakarta\npada tanggal 23 Maret 1999\nMENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA,\nttd.\nAKBAR TANDJUNG"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara> <http://www.w3.org/2000/01/rdf-schema#label> "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 34"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-5-1985> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UndangUndang> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "DENGAN RAHMAT TUHAN YANG MAHA ESA"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pembukaan> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945/pasal-20> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.w3.org/2000/01/rdf-schema#label> "1."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "a"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal II"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/tapmpr-iv-1983> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "bahwa Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor VIII/MPR/1998 telah mencabut dan menyatakan tidak berlaku lagi Ketetapan Majelis Permusyawaratan Republik Indonesia Nomor IV/MPR/1983 tentang Referendum, sehingga Undang-undang Nomor 5 Tahun 1985 tentang Referendum perlu dicabut;"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "PRESIDEN REPUBLIK INDONESIA"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> <http://www.w3.org/2000/01/rdf-schema#label> "Mengingat:"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> .
+<http://www.semanticweb.org/odh/data/tapmpr-viii-1998> <http://www.w3.org/2000/01/rdf-schema#label> "Ketetapan MPR Nomor VIII Tahun 1998"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Memutuskan> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> <http://www.w3.org/2000/01/rdf-schema#label> "Pasal 5"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#jabatanPejabat> "MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/tapmpr-viii-1998> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 37 Undang-Undang Dasar 1945;"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tanggal> "1999-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "II"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/penetapan> <http://www.w3.org/2000/01/rdf-schema#label> "Disahkan"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/tapmpr-viii-1998> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.w3.org/2000/01/rdf-schema#label> "Undang-Undang Nomor 6 Tahun 1999"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup/rumusan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.w3.org/2000/01/rdf-schema#label> "II. PASAL DEMI PASAL"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/jabatan-pembentuk> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1999"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa> <http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/pengundangan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#teks> "UNDANG-UNDANG TENTANG PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.w3.org/2000/01/rdf-schema#label> "d."@id .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20/ayat-1> <http://www.w3.org/2000/01/rdf-schema#label> "ayat (1)"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#Pasal> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-5/ayat-1> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.w3.org/2000/01/rdf-schema#label> "a."@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ditempatkanDalam> <http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "b"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/judul> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum/butir-2> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/dasar-hukum> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujuk> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penutup> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#ButirKonsiderans> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahunPenempatan> "1999"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/frasa-pembuka> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#FrasaPembuka> .
+<http://www.semanticweb.org/odh/data/tapmpr-iv-1983> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tahun> "1983"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "20"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/tapmpr-iv-1983> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "IV"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#berdasarkan> <http://www.semanticweb.org/odh/data/tapmpr-iv-1983> .
+<http://www.semanticweb.org/odh/data/uud-1945> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#diLuarKorpus> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/tambahan-lembaran-negara> <http://www.w3.org/2000/01/rdf-schema#label> "TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 3818"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/persetujuan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-ii> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-37> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#UnitRujukan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.w3.org/2000/01/rdf-schema#label> "I. UMUM"@id .
+<http://www.semanticweb.org/odh/data/tapmpr-viii-1998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#KetetapanMPR> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penempatan/lembaran-negara> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomorPenempatan> "34"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/memutuskan> <http://www.w3.org/2000/01/rdf-schema#label> "MEMUTUSKAN:"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/menetapkan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#halamanSumber> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-a> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-c> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#merujukPeraturan> <http://www.semanticweb.org/odh/data/uu-5-1985> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans/butir-b> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#tentang> "PENCABUTAN UNDANG-UNDANG NOMOR 5 TAHUN 1985 TENTANG REFERENDUM"@id .
+<http://www.semanticweb.org/odh/data/uud-1945/pasal-20> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uud-1945> .
+<http://www.semanticweb.org/odh/data/uu-6-1999> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#memilikiPeristiwa> <http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/batang-tubuh> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#termasukPeraturan> <http://www.semanticweb.org/odh/data/uu-6-1999> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/umum> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan/konsiderans> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#bagianDari> <http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pasal-i> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#nomor> "I"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/peristiwa/mulai-berlaku> <http://www.w3.org/2000/01/rdf-schema#label> "Mulai berlaku"@id .
+<http://www.semanticweb.org/odh/data/uu-6-1999/penjelasan/pasal-demi-pasal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#PenjelasanPasalDemiPasal> .
+<http://www.semanticweb.org/odh/data/uu-6-1999/pembukaan> <http://www.semanticweb.org/odh/ontologi-dokumen-hukum#urutan> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .

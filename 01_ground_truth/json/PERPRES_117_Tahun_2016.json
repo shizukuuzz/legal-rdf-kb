@@ -1,0 +1,858 @@
+{
+  "id": "PERPRES_117_Tahun_2016",
+  "jenis": "PERPRES",
+  "nomor": "117",
+  "tahun": 2016,
+  "judul": "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 117 TAHUN 2016 TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG",
+  "id_judul": "PERPRES_117_Tahun_2016/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/29",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          29,
+          37
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/38",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          38,
+          38
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/39",
+        "jenis": "menimbang",
+        "label": "a.",
+        "teks": "bahwa untuk meningkatkan efektivitas koordinasi antarlembaga dalam pencegahan dan pemberantasan tindak pidana pencucian uang, perlu memperluas keanggotaan Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;",
+        "rentang_sumber": [
+          39,
+          66
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/67",
+        "jenis": "menimbang",
+        "label": "b.",
+        "teks": "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang;",
+        "rentang_sumber": [
+          67,
+          99
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/100",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          100,
+          100
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/101",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          101,
+          112
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/113",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 8 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia",
+        "rentang_sumber": [
+          113,
+          130
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/131",
+        "jenis": "mengingat",
+        "teks": "Tahun 2010 Nomor 122, Tambahan Lembaran Negara Republik Indonesia Nomor 5164);",
+        "rentang_sumber": [
+          131,
+          141
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/142",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21);",
+        "rentang_sumber": [
+          142,
+          167
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/168",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          168,
+          168
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/169",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 6 TAHUN 2012 TENTANG KOMITE KOORDINASI NASIONAL PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENCUCIAN UANG.",
+        "rentang_sumber": [
+          169,
+          191
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/656",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO",
+        "rentang_sumber": [
+          656,
+          661
+        ]
+      },
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/670",
+        "jenis": "pejabat",
+        "teks": "MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY",
+        "rentang_sumber": [
+          670,
+          681
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PERPRES_117_Tahun_2016/sumber/192",
+      "jenis": "pasal",
+      "label": "Pasal I",
+      "rentang_sumber": [
+        192,
+        193
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_117_Tahun_2016/sumber/194",
+          "jenis": "teks",
+          "teks": "Beberapa ketentuan dalam Peraturan Presiden Nomor 6 Tahun 2012 tentang Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 21), diubah sebagai berikut:",
+          "rentang_sumber": [
+            194,
+            224
+          ]
+        },
+        {
+          "id": "PERPRES_117_Tahun_2016/sumber/225",
+          "jenis": "butir_perubahan",
+          "label": "1.",
+          "teks": "Ketentuan Pasal 5 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            225,
+            233
+          ],
+          "kutipan": [
+            {
+              "id": "PERPRES_117_Tahun_2016/sumber/234",
+              "jenis": "pasal",
+              "label": "Pasal 5",
+              "teks": "Susunan keanggotaan Komite TPPU terdiri atas:",
+              "rentang_sumber": [
+                234,
+                241
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/242",
+                  "jenis": "teks",
+                  "teks": "Ketua : Menteri Koordinator Bidang Politik, Hukum, dan Keamanan;",
+                  "rentang_sumber": [
+                    242,
+                    250
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/251",
+                  "jenis": "teks",
+                  "teks": "Wakil Ketua : Menteri Koordinator Bidang Perekonomian;",
+                  "rentang_sumber": [
+                    251,
+                    257
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/258",
+                  "jenis": "teks",
+                  "teks": "Sekretaris : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;",
+                  "rentang_sumber": [
+                    258,
+                    266
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/267",
+                  "jenis": "teks",
+                  "teks": "Anggota :",
+                  "rentang_sumber": [
+                    267,
+                    268
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/269",
+                  "jenis": "rincian",
+                  "label": "1.",
+                  "teks": "Menteri Luar Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    269,
+                    272
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/273",
+                  "jenis": "rincian",
+                  "label": "2.",
+                  "teks": "Menteri Dalam Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    273,
+                    276
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/277",
+                  "jenis": "rincian",
+                  "label": "3.",
+                  "teks": "Menteri Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    277,
+                    279
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/280",
+                  "jenis": "rincian",
+                  "label": "4.",
+                  "teks": "Menteri Hukum dan Hak Asasi Manusia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    280,
+                    286
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/287",
+                  "jenis": "rincian",
+                  "label": "5.",
+                  "teks": "Menteri Perdagangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    287,
+                    289
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/290",
+                  "jenis": "rincian",
+                  "label": "6.",
+                  "teks": "Menteri Koperasi dan Usaha Kecil dan Menengah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    290,
+                    297
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/298",
+                  "jenis": "rincian",
+                  "label": "7.",
+                  "teks": "Gubernur Bank Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    298,
+                    301
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/302",
+                  "jenis": "rincian",
+                  "label": "8.",
+                  "teks": "Ketua Dewan Komisioner Otoritas Jasa Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    302,
+                    308
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/309",
+                  "jenis": "rincian",
+                  "label": "9.",
+                  "teks": "Jaksa Agung;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    309,
+                    311
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/312",
+                  "jenis": "rincian",
+                  "label": "10.",
+                  "teks": "Kepala Kepolisian Negara Republik Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    312,
+                    317
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/318",
+                  "jenis": "rincian",
+                  "label": "11.",
+                  "teks": "Kepala Badan Intelijen Negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    318,
+                    322
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/323",
+                  "jenis": "rincian",
+                  "label": "12.",
+                  "teks": "Kepala Badan Nasional Penanggulangan Terorisme; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    323,
+                    329
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/330",
+                  "jenis": "rincian",
+                  "label": "13.",
+                  "teks": "Kepala Badan Narkotika Nasional.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    330,
+                    334
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_117_Tahun_2016/sumber/242",
+                "PERPRES_117_Tahun_2016/sumber/251",
+                "PERPRES_117_Tahun_2016/sumber/258",
+                "PERPRES_117_Tahun_2016/sumber/267",
+                "PERPRES_117_Tahun_2016/sumber/269",
+                "PERPRES_117_Tahun_2016/sumber/273",
+                "PERPRES_117_Tahun_2016/sumber/277",
+                "PERPRES_117_Tahun_2016/sumber/280",
+                "PERPRES_117_Tahun_2016/sumber/287",
+                "PERPRES_117_Tahun_2016/sumber/290",
+                "PERPRES_117_Tahun_2016/sumber/298",
+                "PERPRES_117_Tahun_2016/sumber/302",
+                "PERPRES_117_Tahun_2016/sumber/309",
+                "PERPRES_117_Tahun_2016/sumber/312",
+                "PERPRES_117_Tahun_2016/sumber/318",
+                "PERPRES_117_Tahun_2016/sumber/323",
+                "PERPRES_117_Tahun_2016/sumber/330"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_117_Tahun_2016/sumber/234"
+          ]
+        },
+        {
+          "id": "PERPRES_117_Tahun_2016/sumber/335",
+          "jenis": "butir_perubahan",
+          "label": "2.",
+          "teks": "Ketentuan Pasal 8 diubah sehingga berbunyi sebagai berikut:",
+          "rentang_sumber": [
+            335,
+            343
+          ],
+          "kutipan": [
+            {
+              "id": "PERPRES_117_Tahun_2016/sumber/344",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "teks": "Dalam melaksanakan tugas dan fungsinya, Komite TPPU dibantu oleh Tim Pelaksana dengan susunan keanggotaan sebagai berikut:",
+              "rentang_sumber": [
+                344,
+                361
+              ],
+              "dikutip": true,
+              "anak": [
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/362",
+                  "jenis": "teks",
+                  "teks": "Ketua : Kepala Pusat Pelaporan dan Analisis Transaksi Keuangan;",
+                  "rentang_sumber": [
+                    362,
+                    370
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/371",
+                  "jenis": "teks",
+                  "teks": "Wakil Ketua : Deputi Bidang Koordinasi Keamanan dan Ketertiban Masyarakat, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;",
+                  "rentang_sumber": [
+                    371,
+                    387
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/388",
+                  "jenis": "teks",
+                  "teks": "Anggota :",
+                  "rentang_sumber": [
+                    388,
+                    389
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/390",
+                  "jenis": "rincian",
+                  "label": "1.",
+                  "teks": "Deputi Bidang Koordinasi Hukum dan Hak Asasi Manusia, Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    390,
+                    405
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/406",
+                  "jenis": "rincian",
+                  "label": "2.",
+                  "teks": "Deputi Bidang Koordinasi Kerja Sama Ekonomi Internasional, Kementerian Koordinator Bidang Perekonomian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    406,
+                    417
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/418",
+                  "jenis": "rincian",
+                  "label": "3.",
+                  "teks": "Deputi Gubernur Bank Indonesia Bidang Sistem Pembayaran dan Pengelolaan Uang Rupiah, Bank Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    418,
+                    431
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/432",
+                  "jenis": "rincian",
+                  "label": "4.",
+                  "teks": "Kepala Badan Pengawas Perdagangan Berjangka Komoditi, Kementerian Perdagangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    432,
+                    440
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/441",
+                  "jenis": "rincian",
+                  "label": "5.",
+                  "teks": "Deputi Bidang Pembiayaan, Kementerian Koperasi dan Usaha Kecil dan Menengah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    441,
+                    451
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/452",
+                  "jenis": "rincian",
+                  "label": "6.",
+                  "teks": "Deputi Bidang Pengawasan, Kementerian Koperasi, dan Usaha Kecil dan Menengah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    452,
+                    462
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/463",
+                  "jenis": "rincian",
+                  "label": "7.",
+                  "teks": "Kepala Eksekutif Pengawas Perbankan, Otoritas Jasa Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    463,
+                    470
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/471",
+                  "jenis": "rincian",
+                  "label": "8.",
+                  "teks": "Direktur Jenderal Bea dan Cukai, Kementerian Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    471,
+                    478
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/479",
+                  "jenis": "rincian",
+                  "label": "9.",
+                  "teks": "Direktur Jenderal Pajak, Kementerian Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    479,
+                    484
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/485",
+                  "jenis": "rincian",
+                  "label": "10.",
+                  "teks": "Direktur Jenderal Kekayaan Negara, Kementerian Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    485,
+                    491
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/492",
+                  "jenis": "rincian",
+                  "label": "11.",
+                  "teks": "Sekretaris Jenderal, Kementerian Keuangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    492,
+                    496
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/497",
+                  "jenis": "rincian",
+                  "label": "12.",
+                  "teks": "Direktur Jenderal Kerja Sama Multilateral, Kementerian Luar Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    497,
+                    505
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/506",
+                  "jenis": "rincian",
+                  "label": "13.",
+                  "teks": "Direktur Jenderal Hukum dan Perjanjian Internasional, Kementerian Luar Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    506,
+                    515
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/516",
+                  "jenis": "rincian",
+                  "label": "14.",
+                  "teks": "Direktur Jenderal Administrasi Hukum Umum, Kementerian Hukum dan Hak Asasi Manusia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    516,
+                    527
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/528",
+                  "jenis": "rincian",
+                  "label": "15.",
+                  "teks": "Direktur Jenderal Imigrasi, Kementerian Hukum dan Hak Asasi Manusia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    528,
+                    537
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/538",
+                  "jenis": "rincian",
+                  "label": "16.",
+                  "teks": "Direktur Jenderal Politik dan Pemerintahan Umum, Kementerian Dalam Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    538,
+                    547
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/548",
+                  "jenis": "rincian",
+                  "label": "17.",
+                  "teks": "Direktur Jenderal Kependudukan dan Pencatatan Sipil, Kementerian Dalam Negeri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    548,
+                    557
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/558",
+                  "jenis": "rincian",
+                  "label": "18.",
+                  "teks": "Jaksa Agung Muda Tindak Pidana Umum, Kejaksaan Agung;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    558,
+                    566
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/567",
+                  "jenis": "rincian",
+                  "label": "19.",
+                  "teks": "Jaksa Agung Muda Tindak Pidana Khusus, Kejaksaan Agung;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    567,
+                    575
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/576",
+                  "jenis": "rincian",
+                  "label": "20.",
+                  "teks": "Kepala Badan Reserse Kriminal, Kepolisian Negara Republik Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    576,
+                    584
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/585",
+                  "jenis": "rincian",
+                  "label": "21.",
+                  "teks": "Kepala Densus 88 Anti Teror, Kepolisian Negara Republik Indonesia;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    585,
+                    594
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/595",
+                  "jenis": "rincian",
+                  "label": "22.",
+                  "teks": "Deputi III Bidang Kontra Intelijen, Badan Intelijen Negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    595,
+                    603
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/604",
+                  "jenis": "rincian",
+                  "label": "23.",
+                  "teks": "Deputi Penindakan dan Pembinaan Kemampuan, Badan Nasional Penanggulangan Terorisme; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    604,
+                    614
+                  ],
+                  "dikutip": true
+                },
+                {
+                  "id": "PERPRES_117_Tahun_2016/sumber/615",
+                  "jenis": "rincian",
+                  "label": "24.",
+                  "teks": "Deputi Bidang Pemberantasan, Badan Narkotika Nasional.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    615,
+                    621
+                  ],
+                  "dikutip": true
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_117_Tahun_2016/sumber/362",
+                "PERPRES_117_Tahun_2016/sumber/371",
+                "PERPRES_117_Tahun_2016/sumber/388",
+                "PERPRES_117_Tahun_2016/sumber/390",
+                "PERPRES_117_Tahun_2016/sumber/406",
+                "PERPRES_117_Tahun_2016/sumber/418",
+                "PERPRES_117_Tahun_2016/sumber/432",
+                "PERPRES_117_Tahun_2016/sumber/441",
+                "PERPRES_117_Tahun_2016/sumber/452",
+                "PERPRES_117_Tahun_2016/sumber/463",
+                "PERPRES_117_Tahun_2016/sumber/471",
+                "PERPRES_117_Tahun_2016/sumber/479",
+                "PERPRES_117_Tahun_2016/sumber/485",
+                "PERPRES_117_Tahun_2016/sumber/492",
+                "PERPRES_117_Tahun_2016/sumber/497",
+                "PERPRES_117_Tahun_2016/sumber/506",
+                "PERPRES_117_Tahun_2016/sumber/516",
+                "PERPRES_117_Tahun_2016/sumber/528",
+                "PERPRES_117_Tahun_2016/sumber/538",
+                "PERPRES_117_Tahun_2016/sumber/548",
+                "PERPRES_117_Tahun_2016/sumber/558",
+                "PERPRES_117_Tahun_2016/sumber/567",
+                "PERPRES_117_Tahun_2016/sumber/576",
+                "PERPRES_117_Tahun_2016/sumber/585",
+                "PERPRES_117_Tahun_2016/sumber/595",
+                "PERPRES_117_Tahun_2016/sumber/604",
+                "PERPRES_117_Tahun_2016/sumber/615"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_117_Tahun_2016/sumber/344"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_117_Tahun_2016/sumber/194",
+        "PERPRES_117_Tahun_2016/sumber/225",
+        "PERPRES_117_Tahun_2016/sumber/335"
+      ]
+    },
+    {
+      "id": "PERPRES_117_Tahun_2016/sumber/622",
+      "jenis": "pasal",
+      "label": "Pasal II",
+      "teks": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.",
+      "rentang_sumber": [
+        622,
+        631
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/632",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          632,
+          647
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/648",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di Jakarta pada tanggal 30 Desember 2016",
+        "rentang_sumber": [
+          648,
+          655
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "PERPRES_117_Tahun_2016/sumber/662",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 30 Desember 2016",
+        "rentang_sumber": [
+          662,
+          669
+        ]
+      }
+    ]
+  },
+  "penjelasan": null,
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PERPRES_117_Tahun_2016/sumber/1",
+    "PERPRES_117_Tahun_2016/sumber/29",
+    "PERPRES_117_Tahun_2016/sumber/38",
+    "PERPRES_117_Tahun_2016/sumber/39",
+    "PERPRES_117_Tahun_2016/sumber/67",
+    "PERPRES_117_Tahun_2016/sumber/100",
+    "PERPRES_117_Tahun_2016/sumber/101",
+    "PERPRES_117_Tahun_2016/sumber/113",
+    "PERPRES_117_Tahun_2016/sumber/131",
+    "PERPRES_117_Tahun_2016/sumber/142",
+    "PERPRES_117_Tahun_2016/sumber/168",
+    "PERPRES_117_Tahun_2016/sumber/169",
+    "PERPRES_117_Tahun_2016/sumber/192",
+    "PERPRES_117_Tahun_2016/sumber/622",
+    "PERPRES_117_Tahun_2016/sumber/632",
+    "PERPRES_117_Tahun_2016/sumber/648",
+    "PERPRES_117_Tahun_2016/sumber/656",
+    "PERPRES_117_Tahun_2016/sumber/662",
+    "PERPRES_117_Tahun_2016/sumber/670"
+  ]
+}

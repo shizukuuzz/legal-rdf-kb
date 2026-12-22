@@ -1,0 +1,2353 @@
+{
+  "id": "PERPRES_178_Tahun_2024",
+  "jenis": "PERPRES",
+  "nomor": "178",
+  "tahun": 2024,
+  "judul": "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 178 TAHUN 2024 TENTANG KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI",
+  "id_judul": "PERPRES_178_Tahun_2024/sumber/1",
+  "pembukaan": {
+    "frasa_pembuka": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/17",
+        "jenis": "frasa_pembuka",
+        "teks": "DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+        "rentang_sumber": [
+          17,
+          25
+        ]
+      }
+    ],
+    "konsiderans": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/26",
+        "jenis": "menimbang",
+        "judul": "Menimbang:",
+        "rentang_sumber": [
+          26,
+          26
+        ]
+      },
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/27",
+        "jenis": "menimbang",
+        "teks": "bahwa untuk melaksanakan ketentuan Pasal 11 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, perlu menetapkan Peraturan Presiden tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;",
+        "rentang_sumber": [
+          27,
+          72
+        ]
+      }
+    ],
+    "dasar_hukum": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/73",
+        "jenis": "mengingat",
+        "judul": "Mengingat:",
+        "rentang_sumber": [
+          73,
+          73
+        ]
+      },
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/74",
+        "jenis": "mengingat",
+        "label": "1.",
+        "teks": "Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+        "rentang_sumber": [
+          74,
+          88
+        ]
+      },
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/89",
+        "jenis": "mengingat",
+        "label": "2.",
+        "teks": "Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 6994);",
+        "rentang_sumber": [
+          89,
+          147
+        ]
+      },
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/148",
+        "jenis": "mengingat",
+        "label": "3.",
+        "teks": "Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 250);",
+        "rentang_sumber": [
+          148,
+          166
+        ]
+      }
+    ],
+    "memutuskan": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/167",
+        "jenis": "memutuskan",
+        "teks": "MEMUTUSKAN:",
+        "rentang_sumber": [
+          167,
+          167
+        ]
+      }
+    ],
+    "menetapkan": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/168",
+        "jenis": "menetapkan",
+        "teks": "Menetapkan: PERATURAN PRESIDEN TENTANG KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI.",
+        "rentang_sumber": [
+          168,
+          178
+        ]
+      }
+    ],
+    "pejabat": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2564",
+        "jenis": "pejabat",
+        "teks": "PRESIDEN REPUBLIK INDONESIA, ttd. PRABOWO SUBIANTO",
+        "rentang_sumber": [
+          2564,
+          2569
+        ]
+      },
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2578",
+        "jenis": "pejabat",
+        "teks": "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI",
+        "rentang_sumber": [
+          2578,
+          2585
+        ]
+      }
+    ]
+  },
+  "batang_tubuh": [
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/179",
+      "jenis": "bab",
+      "label": "BAB I",
+      "judul": "KETENTUAN UMUM",
+      "rentang_sumber": [
+        179,
+        182
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/183",
+          "jenis": "pasal",
+          "label": "Pasal 1",
+          "teks": "Dalam Peraturan Presiden ini yang dimaksud dengan:",
+          "rentang_sumber": [
+            183,
+            191
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/192",
+              "jenis": "rincian",
+              "label": "1.",
+              "teks": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi yang selanjutnya disebut Kementerian adalah kementerian yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                192,
+                227
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/228",
+              "jenis": "rincian",
+              "label": "2.",
+              "teks": "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                228,
+                253
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/192",
+            "PERPRES_178_Tahun_2024/sumber/228"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/183"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/254",
+      "jenis": "bab",
+      "label": "BAB II",
+      "judul": "KEDUDUKAN, TUGAS, DAN FUNGSI",
+      "rentang_sumber": [
+        254,
+        259
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/260",
+          "jenis": "pasal",
+          "label": "Pasal 2",
+          "rentang_sumber": [
+            260,
+            261
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/262",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Kementerian berada di bawah dan bertanggung jawab kepada Presiden.",
+              "rentang_sumber": [
+                262,
+                271
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/272",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Kementerian dipimpin oleh Menteri.",
+              "rentang_sumber": [
+                272,
+                276
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/262",
+            "PERPRES_178_Tahun_2024/sumber/272"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/277",
+          "jenis": "pasal",
+          "label": "Pasal 3",
+          "rentang_sumber": [
+            277,
+            278
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/279",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dalam memimpin Kementerian, Menteri dapat dibantu oleh wakil menteri sesuai dengan penunjukan Presiden.",
+              "rentang_sumber": [
+                279,
+                292
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/293",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Wakil menteri diangkat dan diberhentikan oleh Presiden.",
+              "rentang_sumber": [
+                293,
+                300
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/301",
+              "jenis": "ayat",
+              "label": "(3)",
+              "teks": "Wakil menteri berada di bawah dan bertanggung jawab kepada Menteri.",
+              "rentang_sumber": [
+                301,
+                311
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/312",
+              "jenis": "ayat",
+              "label": "(4)",
+              "teks": "Wakil menteri mempunyai tugas membantu Menteri dalam memimpin pelaksanaan tugas Kementerian.",
+              "rentang_sumber": [
+                312,
+                323
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/324",
+              "jenis": "ayat",
+              "label": "(5)",
+              "teks": "Ruang lingkup bidang tugas wakil menteri sebagaimana dimaksud pada ayat (4), meliputi:",
+              "rentang_sumber": [
+                324,
+                336
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/337",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "membantu Menteri dalam perumusan dan/atau pelaksanaan kebijakan Kementerian; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    337,
+                    346
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/347",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "membantu Menteri dalam mengoordinasikan pencapaian kebijakan strategis lintas unit organisasi jabatan pimpinan tinggi madya atau jabatan struktural eselon I di lingkungan Kementerian.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    347,
+                    369
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/337",
+                "PERPRES_178_Tahun_2024/sumber/347"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/279",
+            "PERPRES_178_Tahun_2024/sumber/293",
+            "PERPRES_178_Tahun_2024/sumber/301",
+            "PERPRES_178_Tahun_2024/sumber/312",
+            "PERPRES_178_Tahun_2024/sumber/324"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/370",
+          "jenis": "pasal",
+          "label": "Pasal 4",
+          "teks": "Menteri dan wakil menteri merupakan satu kesatuan unsur pemimpin dalam Kementerian.",
+          "rentang_sumber": [
+            370,
+            382
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/383",
+          "jenis": "pasal",
+          "label": "Pasal 5",
+          "teks": "Kementerian mempunyai tugas menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara untuk membantu Presiden dalam menyelenggarakan pemerintahan negara.",
+          "rentang_sumber": [
+            383,
+            415
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/416",
+          "jenis": "pasal",
+          "label": "Pasal 6",
+          "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 5, Kementerian menyelenggarakan fungsi:",
+          "rentang_sumber": [
+            416,
+            428
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/429",
+              "jenis": "rincian",
+              "label": "a.",
+              "teks": "perumusan dan penetapan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur dan pengawasan, kelembagaan dan tata laksana, sumber daya manusia aparatur, pelayanan publik, dan transformasi digital pemerintah;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                429,
+                455
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/456",
+              "jenis": "rincian",
+              "label": "b.",
+              "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur dan pengawasan, kelembagaan dan tata laksana, sumber daya manusia aparatur, pelayanan publik, dan transformasi digital pemerintah;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                456,
+                483
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/484",
+              "jenis": "rincian",
+              "label": "c.",
+              "teks": "koordinasi pelaksanaan supervisi dan pengawasan penyelenggaraan administrasi pemerintahan;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                484,
+                492
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/493",
+              "jenis": "rincian",
+              "label": "d.",
+              "teks": "koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unsur organisasi di lingkungan Kementerian;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                493,
+                508
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/509",
+              "jenis": "rincian",
+              "label": "e.",
+              "teks": "pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawab Kementerian;",
+              "tingkat": 1,
+              "rentang_sumber": [
+                509,
+                518
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/519",
+              "jenis": "rincian",
+              "label": "f.",
+              "teks": "pengawasan atas pelaksanaan tugas di lingkungan Kementerian; dan",
+              "tingkat": 1,
+              "rentang_sumber": [
+                519,
+                527
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/528",
+              "jenis": "rincian",
+              "label": "g.",
+              "teks": "pelaksanaan fungsi lain yang diberikan oleh Presiden.",
+              "tingkat": 1,
+              "rentang_sumber": [
+                528,
+                535
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/429",
+            "PERPRES_178_Tahun_2024/sumber/456",
+            "PERPRES_178_Tahun_2024/sumber/484",
+            "PERPRES_178_Tahun_2024/sumber/493",
+            "PERPRES_178_Tahun_2024/sumber/509",
+            "PERPRES_178_Tahun_2024/sumber/519",
+            "PERPRES_178_Tahun_2024/sumber/528"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/260",
+        "PERPRES_178_Tahun_2024/sumber/277",
+        "PERPRES_178_Tahun_2024/sumber/370",
+        "PERPRES_178_Tahun_2024/sumber/383",
+        "PERPRES_178_Tahun_2024/sumber/416"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/536",
+      "jenis": "bab",
+      "label": "BAB III",
+      "judul": "ORGANISASI",
+      "rentang_sumber": [
+        536,
+        538
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/539",
+          "jenis": "bagian",
+          "label": "Bagian Kesatu",
+          "judul": "Susunan Organisasi",
+          "rentang_sumber": [
+            539,
+            542
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/543",
+              "jenis": "pasal",
+              "label": "Pasal 7",
+              "teks": "Susunan organisasi Kementerian terdiri atas:",
+              "rentang_sumber": [
+                543,
+                549
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/550",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Sekretariat Kementerian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    550,
+                    552
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/553",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    553,
+                    561
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/562",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "Deputi Bidang Kelembagaan dan Tata Laksana;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    562,
+                    568
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/569",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "Deputi Bidang Sumber Daya Manusia Aparatur;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    569,
+                    575
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/576",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "Deputi Bidang Pelayanan Publik;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    576,
+                    580
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/581",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "Deputi Bidang Transformasi Digital Pemerintah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    581,
+                    586
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/587",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "Staf Ahli Bidang Politik dan Hukum;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    587,
+                    593
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/594",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "Staf Ahli Bidang Pemerintahan dan Otonomi Daerah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    594,
+                    601
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/602",
+                  "jenis": "rincian",
+                  "label": "i.",
+                  "teks": "Staf Ahli Bidang Administrasi Negara; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    602,
+                    608
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/609",
+                  "jenis": "rincian",
+                  "label": "j.",
+                  "teks": "Staf Ahli Bidang Budaya Kerja.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    609,
+                    614
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/550",
+                "PERPRES_178_Tahun_2024/sumber/553",
+                "PERPRES_178_Tahun_2024/sumber/562",
+                "PERPRES_178_Tahun_2024/sumber/569",
+                "PERPRES_178_Tahun_2024/sumber/576",
+                "PERPRES_178_Tahun_2024/sumber/581",
+                "PERPRES_178_Tahun_2024/sumber/587",
+                "PERPRES_178_Tahun_2024/sumber/594",
+                "PERPRES_178_Tahun_2024/sumber/602",
+                "PERPRES_178_Tahun_2024/sumber/609"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/543"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/615",
+          "jenis": "bagian",
+          "label": "Bagian Kedua",
+          "judul": "Sekretariat Kementerian",
+          "rentang_sumber": [
+            615,
+            618
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/619",
+              "jenis": "pasal",
+              "label": "Pasal 8",
+              "rentang_sumber": [
+                619,
+                620
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/621",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Sekretariat Kementerian berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    621,
+                    631
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/632",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Sekretariat Kementerian dipimpin oleh Sekretaris Kementerian.",
+                  "rentang_sumber": [
+                    632,
+                    638
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/621",
+                "PERPRES_178_Tahun_2024/sumber/632"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/639",
+              "jenis": "pasal",
+              "label": "Pasal 9",
+              "teks": "Sekretariat Kementerian mempunyai tugas menyelenggarakan koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unsur organisasi di lingkungan Kementerian.",
+              "rentang_sumber": [
+                639,
+                660
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/661",
+              "jenis": "pasal",
+              "label": "Pasal 10",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 9, Sekretariat Kementerian menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                661,
+                674
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/675",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "koordinasi kegiatan Kementerian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    675,
+                    678
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/679",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan penyusunan rencana, program, dan anggaran Kementerian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    679,
+                    687
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/688",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pembinaan dan pemberian dukungan administrasi yang meliputi ketatausahaan, sumber daya manusia, keuangan, kerumahtanggaan, kerja sama, hubungan masyarakat, arsip, dan dokumentasi;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    688,
+                    708
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/709",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pembinaan dan penataan organisasi dan tata laksana;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    709,
+                    716
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/717",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "koordinasi dan penyusunan peraturan perundang-undangan serta pelaksanaan advokasi hukum;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    717,
+                    726
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/727",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "koordinasi dan penyelenggaraan pengelolaan barang milik/kekayaan negara dan pengelolaan pengadaan barang/jasa;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    727,
+                    738
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/739",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "pengelolaan data dan informasi; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    739,
+                    744
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/745",
+                  "jenis": "rincian",
+                  "label": "h.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    745,
+                    752
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/675",
+                "PERPRES_178_Tahun_2024/sumber/679",
+                "PERPRES_178_Tahun_2024/sumber/688",
+                "PERPRES_178_Tahun_2024/sumber/709",
+                "PERPRES_178_Tahun_2024/sumber/717",
+                "PERPRES_178_Tahun_2024/sumber/727",
+                "PERPRES_178_Tahun_2024/sumber/739",
+                "PERPRES_178_Tahun_2024/sumber/745"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/619",
+            "PERPRES_178_Tahun_2024/sumber/639",
+            "PERPRES_178_Tahun_2024/sumber/661"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/753",
+          "jenis": "bagian",
+          "label": "Bagian Ketiga",
+          "judul": "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan",
+          "rentang_sumber": [
+            753,
+            762
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/763",
+              "jenis": "pasal",
+              "label": "Pasal 11",
+              "rentang_sumber": [
+                763,
+                764
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/765",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    765,
+                    781
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/782",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan dipimpin oleh Deputi.",
+                  "rentang_sumber": [
+                    782,
+                    793
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/765",
+                "PERPRES_178_Tahun_2024/sumber/782"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/794",
+              "jenis": "pasal",
+              "label": "Pasal 12",
+              "teks": "Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, dan pengawasan.",
+              "rentang_sumber": [
+                794,
+                822
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/823",
+              "jenis": "pasal",
+              "label": "Pasal 13",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 12, Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                823,
+                842
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/843",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "perumusan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, dan sistem pengawasan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    843,
+                    854
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/855",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang reformasi birokrasi, akuntabilitas aparatur, sistem pengawasan, pengawasan penerapan sistem integritas, pengawasan penerapan kebijakan aparatur sipil negara, dan pengawasan penyelenggaraan administrasi pemerintahan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    855,
+                    883
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/884",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang reformasi birokrasi, akuntabilitas aparatur, sistem pengawasan, pengawasan penerapan sistem integritas, pengawasan penerapan kebijakan aparatur sipil negara, dan pengawasan penyelenggaraan administrasi pemerintahan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    884,
+                    913
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/914",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pengelolaan reformasi birokrasi nasional;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    914,
+                    918
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/919",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pelaksanaan administrasi Deputi Bidang Reformasi Birokrasi, Akuntabilitas Aparatur, dan Pengawasan; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    919,
+                    930
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/931",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    931,
+                    938
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/843",
+                "PERPRES_178_Tahun_2024/sumber/855",
+                "PERPRES_178_Tahun_2024/sumber/884",
+                "PERPRES_178_Tahun_2024/sumber/914",
+                "PERPRES_178_Tahun_2024/sumber/919",
+                "PERPRES_178_Tahun_2024/sumber/931"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/763",
+            "PERPRES_178_Tahun_2024/sumber/794",
+            "PERPRES_178_Tahun_2024/sumber/823"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/939",
+          "jenis": "bagian",
+          "label": "Bagian Keempat",
+          "judul": "Deputi Bidang Kelembagaan dan Tata Laksana",
+          "rentang_sumber": [
+            939,
+            946
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/947",
+              "jenis": "pasal",
+              "label": "Pasal 14",
+              "rentang_sumber": [
+                947,
+                948
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/949",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Deputi Bidang Kelembagaan dan Tata Laksana berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    949,
+                    963
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/964",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Deputi Bidang Kelembagaan dan Tata Laksana dipimpin oleh Deputi.",
+                  "rentang_sumber": [
+                    964,
+                    973
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/949",
+                "PERPRES_178_Tahun_2024/sumber/964"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/974",
+              "jenis": "pasal",
+              "label": "Pasal 15",
+              "teks": "Deputi Bidang Kelembagaan dan Tata Laksana mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang kelembagaan dan ketatalaksanaan pemerintahan.",
+              "rentang_sumber": [
+                974,
+                998
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/999",
+              "jenis": "pasal",
+              "label": "Pasal 16",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 15, Deputi Bidang Kelembagaan dan Tata Laksana menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                999,
+                1016
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1017",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "perumusan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1017,
+                    1028
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1029",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1029,
+                    1043
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1044",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang kelembagaan, ketatalaksanaan pemerintahan, dan penyelenggaraan administrasi pemerintahan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1044,
+                    1059
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1060",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pelaksanaan administrasi Deputi Bidang Kelembagaan dan Tata Laksana; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1060,
+                    1069
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1070",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1070,
+                    1077
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1017",
+                "PERPRES_178_Tahun_2024/sumber/1029",
+                "PERPRES_178_Tahun_2024/sumber/1044",
+                "PERPRES_178_Tahun_2024/sumber/1060",
+                "PERPRES_178_Tahun_2024/sumber/1070"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/947",
+            "PERPRES_178_Tahun_2024/sumber/974",
+            "PERPRES_178_Tahun_2024/sumber/999"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1078",
+          "jenis": "bagian",
+          "label": "Bagian Kelima",
+          "judul": "Deputi Bidang Sumber Daya Manusia Aparatur",
+          "rentang_sumber": [
+            1078,
+            1085
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1086",
+              "jenis": "pasal",
+              "label": "Pasal 17",
+              "rentang_sumber": [
+                1086,
+                1087
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1088",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Deputi Bidang Sumber Daya Manusia Aparatur berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    1088,
+                    1102
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1103",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Deputi Bidang Sumber Daya Manusia Aparatur dipimpin oleh Deputi.",
+                  "rentang_sumber": [
+                    1103,
+                    1112
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1088",
+                "PERPRES_178_Tahun_2024/sumber/1103"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1113",
+              "jenis": "pasal",
+              "label": "Pasal 18",
+              "teks": "Deputi Bidang Sumber Daya Manusia Aparatur mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang sumber daya manusia aparatur.",
+              "rentang_sumber": [
+                1113,
+                1137
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1138",
+              "jenis": "pasal",
+              "label": "Pasal 19",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 18, Deputi Bidang Sumber Daya Manusia Aparatur menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                1138,
+                1155
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1156",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "perumusan kebijakan di bidang sumber daya manusia aparatur, manajemen aparatur sipil negara, dan pengawasan penerapan sistem merit;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1156,
+                    1173
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1174",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang sumber daya manusia aparatur dan manajemen aparatur sipil negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1174,
+                    1190
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1191",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang sumber daya manusia aparatur dan manajemen aparatur sipil negara, kebijakan pengawasan penerapan sistem merit, serta pelaksanaan kebijakan aparatur sipil negara;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1191,
+                    1219
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1220",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pelaksanaan administrasi Deputi Bidang Sumber Daya Manusia Aparatur; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1220,
+                    1229
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1230",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1230,
+                    1237
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1156",
+                "PERPRES_178_Tahun_2024/sumber/1174",
+                "PERPRES_178_Tahun_2024/sumber/1191",
+                "PERPRES_178_Tahun_2024/sumber/1220",
+                "PERPRES_178_Tahun_2024/sumber/1230"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1086",
+            "PERPRES_178_Tahun_2024/sumber/1113",
+            "PERPRES_178_Tahun_2024/sumber/1138"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1238",
+          "jenis": "bagian",
+          "label": "Bagian Keenam",
+          "judul": "Deputi Bidang Pelayanan Publik",
+          "rentang_sumber": [
+            1238,
+            1243
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1244",
+              "jenis": "pasal",
+              "label": "Pasal 20",
+              "rentang_sumber": [
+                1244,
+                1245
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1246",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Deputi Bidang Pelayanan Publik berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    1246,
+                    1258
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1259",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Deputi Bidang Pelayanan Publik dipimpin oleh Deputi.",
+                  "rentang_sumber": [
+                    1259,
+                    1266
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1246",
+                "PERPRES_178_Tahun_2024/sumber/1259"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1267",
+              "jenis": "pasal",
+              "label": "Pasal 21",
+              "teks": "Deputi Bidang Pelayanan Publik mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pelayanan publik.",
+              "rentang_sumber": [
+                1267,
+                1287
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1288",
+              "jenis": "pasal",
+              "label": "Pasal 22",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 21, Deputi Bidang Pelayanan Publik menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                1288,
+                1303
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1304",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "perumusan kebijakan di bidang pelayanan publik;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1304,
+                    1310
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1311",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pelayanan publik;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1311,
+                    1320
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1321",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang pelayanan publik;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1321,
+                    1331
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1332",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "penyusunan pemeringkatan kinerja penyelenggaraan pelayanan publik dan pemberian penghargaan kepada penyelenggara pelayanan publik sesuai dengan ketentuan peraturan perundang-undangan;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1332,
+                    1350
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1351",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "koordinasi pengelolaan pengaduan secara nasional;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1351,
+                    1356
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1357",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "pelaksanaan administrasi Deputi Bidang Pelayanan Publik; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1357,
+                    1364
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1365",
+                  "jenis": "rincian",
+                  "label": "g.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1365,
+                    1372
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1304",
+                "PERPRES_178_Tahun_2024/sumber/1311",
+                "PERPRES_178_Tahun_2024/sumber/1321",
+                "PERPRES_178_Tahun_2024/sumber/1332",
+                "PERPRES_178_Tahun_2024/sumber/1351",
+                "PERPRES_178_Tahun_2024/sumber/1357",
+                "PERPRES_178_Tahun_2024/sumber/1365"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1244",
+            "PERPRES_178_Tahun_2024/sumber/1267",
+            "PERPRES_178_Tahun_2024/sumber/1288"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1373",
+          "jenis": "bagian",
+          "label": "Bagian Ketujuh",
+          "judul": "Deputi Bidang Transformasi Digital Pemerintah",
+          "rentang_sumber": [
+            1373,
+            1379
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1380",
+              "jenis": "pasal",
+              "label": "Pasal 23",
+              "rentang_sumber": [
+                1380,
+                1381
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1382",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Deputi Bidang Transformasi Digital Pemerintah berada di bawah dan bertanggung jawab kepada Menteri.",
+                  "rentang_sumber": [
+                    1382,
+                    1395
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1396",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Deputi Bidang Transformasi Digital Pemerintah dipimpin oleh Deputi.",
+                  "rentang_sumber": [
+                    1396,
+                    1404
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1382",
+                "PERPRES_178_Tahun_2024/sumber/1396"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1405",
+              "jenis": "pasal",
+              "label": "Pasal 24",
+              "teks": "Deputi Bidang Transformasi Digital Pemerintah mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang transformasi digital pemerintah.",
+              "rentang_sumber": [
+                1405,
+                1427
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1428",
+              "jenis": "pasal",
+              "label": "Pasal 25",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 24, Deputi Bidang Transformasi Digital Pemerintah menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                1428,
+                1444
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1445",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "perumusan kebijakan di bidang transformasi digital pemerintah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1445,
+                    1452
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1453",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang transformasi digital pemerintah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1453,
+                    1463
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1464",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang transformasi digital pemerintah;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1464,
+                    1475
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1476",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "pelaksanaan administrasi Deputi Bidang Transformasi Digital Pemerintah; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1476,
+                    1484
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1485",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1485,
+                    1492
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1445",
+                "PERPRES_178_Tahun_2024/sumber/1453",
+                "PERPRES_178_Tahun_2024/sumber/1464",
+                "PERPRES_178_Tahun_2024/sumber/1476",
+                "PERPRES_178_Tahun_2024/sumber/1485"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1380",
+            "PERPRES_178_Tahun_2024/sumber/1405",
+            "PERPRES_178_Tahun_2024/sumber/1428"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1493",
+          "jenis": "bagian",
+          "label": "Bagian Kedelapan",
+          "judul": "Staf Ahli",
+          "rentang_sumber": [
+            1493,
+            1496
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1497",
+              "jenis": "pasal",
+              "label": "Pasal 26",
+              "teks": "Staf ahli berada di bawah dan bertanggung jawab kepada Menteri dan secara administratif dikoordinasikan oleh Sekretaris Kementerian.",
+              "rentang_sumber": [
+                1497,
+                1515
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1516",
+              "jenis": "pasal",
+              "label": "Pasal 27",
+              "rentang_sumber": [
+                1516,
+                1517
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1518",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Staf Ahli Bidang Politik dan Hukum mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang politik dan hukum.",
+                  "rentang_sumber": [
+                    1518,
+                    1539
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1540",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Staf Ahli Bidang Pemerintahan dan Otonomi Daerah mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang pemerintahan dan otonomi daerah.",
+                  "rentang_sumber": [
+                    1540,
+                    1563
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1564",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Staf Ahli Bidang Administrasi Negara mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang administrasi negara dan kebijakan publik.",
+                  "rentang_sumber": [
+                    1564,
+                    1586
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1587",
+                  "jenis": "ayat",
+                  "label": "(4)",
+                  "teks": "Staf Ahli Bidang Budaya Kerja mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang budaya kerja dan revolusi mental.",
+                  "rentang_sumber": [
+                    1587,
+                    1609
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1518",
+                "PERPRES_178_Tahun_2024/sumber/1540",
+                "PERPRES_178_Tahun_2024/sumber/1564",
+                "PERPRES_178_Tahun_2024/sumber/1587"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1497",
+            "PERPRES_178_Tahun_2024/sumber/1516"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1610",
+          "jenis": "bagian",
+          "label": "Bagian Kesembilan",
+          "judul": "Inspektorat",
+          "rentang_sumber": [
+            1610,
+            1612
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1613",
+              "jenis": "pasal",
+              "label": "Pasal 28",
+              "rentang_sumber": [
+                1613,
+                1614
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1615",
+                  "jenis": "ayat",
+                  "label": "(1)",
+                  "teks": "Di lingkungan Kementerian dibentuk Inspektorat sebagai unsur pengawas.",
+                  "rentang_sumber": [
+                    1615,
+                    1623
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1624",
+                  "jenis": "ayat",
+                  "label": "(2)",
+                  "teks": "Inspektorat berada di bawah dan bertanggung jawab kepada Menteri melalui Sekretaris Kementerian.",
+                  "rentang_sumber": [
+                    1624,
+                    1636
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1637",
+                  "jenis": "ayat",
+                  "label": "(3)",
+                  "teks": "Inspektorat dipimpin oleh Inspektur.",
+                  "rentang_sumber": [
+                    1637,
+                    1641
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1615",
+                "PERPRES_178_Tahun_2024/sumber/1624",
+                "PERPRES_178_Tahun_2024/sumber/1637"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1642",
+              "jenis": "pasal",
+              "label": "Pasal 29",
+              "teks": "Inspektorat mempunyai tugas melaksanakan pengawasan intern di lingkungan Kementerian.",
+              "rentang_sumber": [
+                1642,
+                1652
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1653",
+              "jenis": "pasal",
+              "label": "Pasal 30",
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29, Inspektorat menyelenggarakan fungsi:",
+              "rentang_sumber": [
+                1653,
+                1665
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1666",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "penyusunan kebijakan teknis pengawasan intern;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1666,
+                    1671
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1672",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "pelaksanaan pengawasan intern terhadap kinerja dan keuangan melalui audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1672,
+                    1688
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1689",
+                  "jenis": "rincian",
+                  "label": "c.",
+                  "teks": "pelaksanaan pengawasan untuk tujuan tertentu atas penugasan Menteri;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1689,
+                    1697
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1698",
+                  "jenis": "rincian",
+                  "label": "d.",
+                  "teks": "penyusunan laporan hasil pengawasan Kementerian;",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1698,
+                    1703
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1704",
+                  "jenis": "rincian",
+                  "label": "e.",
+                  "teks": "pelaksanaan administrasi Inspektorat; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1704,
+                    1708
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1709",
+                  "jenis": "rincian",
+                  "label": "f.",
+                  "teks": "pelaksanaan fungsi lain yang diberikan oleh Menteri.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1709,
+                    1716
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1666",
+                "PERPRES_178_Tahun_2024/sumber/1672",
+                "PERPRES_178_Tahun_2024/sumber/1689",
+                "PERPRES_178_Tahun_2024/sumber/1698",
+                "PERPRES_178_Tahun_2024/sumber/1704",
+                "PERPRES_178_Tahun_2024/sumber/1709"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1613",
+            "PERPRES_178_Tahun_2024/sumber/1642",
+            "PERPRES_178_Tahun_2024/sumber/1653"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1717",
+          "jenis": "bagian",
+          "label": "Bagian Kesepuluh",
+          "judul": "Jabatan Fungsional dan Jabatan Pelaksana",
+          "rentang_sumber": [
+            1717,
+            1723
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1724",
+              "jenis": "pasal",
+              "label": "Pasal 31",
+              "teks": "Jabatan fungsional dan jabatan pelaksana dapat ditetapkan di lingkungan Kementerian sesuai dengan kebutuhan, yang pelaksanaannya sesuai dengan ketentuan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                1724,
+                1745
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1724"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/539",
+        "PERPRES_178_Tahun_2024/sumber/615",
+        "PERPRES_178_Tahun_2024/sumber/753",
+        "PERPRES_178_Tahun_2024/sumber/939",
+        "PERPRES_178_Tahun_2024/sumber/1078",
+        "PERPRES_178_Tahun_2024/sumber/1238",
+        "PERPRES_178_Tahun_2024/sumber/1373",
+        "PERPRES_178_Tahun_2024/sumber/1493",
+        "PERPRES_178_Tahun_2024/sumber/1610",
+        "PERPRES_178_Tahun_2024/sumber/1717"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/1746",
+      "jenis": "bab",
+      "label": "BAB IV",
+      "judul": "TATA KERJA",
+      "rentang_sumber": [
+        1746,
+        1749
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1750",
+          "jenis": "pasal",
+          "label": "Pasal 32",
+          "teks": "Menteri dalam melaksanakan tugas dan fungsinya menerapkan sistem akuntabilitas kinerja pemerintah, manajemen risiko pembangunan nasional, dan transformasi digital nasional.",
+          "rentang_sumber": [
+            1750,
+            1770
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1771",
+          "jenis": "pasal",
+          "label": "Pasal 33",
+          "rentang_sumber": [
+            1771,
+            1772
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1773",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dalam penyelenggaraan manajemen aparatur sipil negara, Kementerian melaksanakan:",
+              "rentang_sumber": [
+                1773,
+                1781
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1782",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "koordinasi rencana kerja terkait dengan penyelenggaraan manajemen aparatur sipil negara; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1782,
+                    1793
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1794",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "sinkronisasi dan pengendalian terhadap pelaksanaan tugas dan fungsi di bidang manajemen aparatur sipil negara.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1794,
+                    1808
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1782",
+                "PERPRES_178_Tahun_2024/sumber/1794"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1809",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) huruf a dan sinkronisasi dan pengendalian sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan terhadap:",
+              "rentang_sumber": [
+                1809,
+                1830
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1831",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis dan pembinaan, penyelenggaraan, dan pengendalian atas pelaksanaan kebijakan teknis pengembangan kapasitas dan pembelajaran aparatur sipil negara; dan",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1831,
+                    1859
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/1860",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, pengendalian atas pelaksanaan kebijakan teknis manajemen aparatur sipil negara, dan pelaksanaan pengawasan penerapan sistem merit.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    1860,
+                    1889
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/1831",
+                "PERPRES_178_Tahun_2024/sumber/1860"
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1773",
+            "PERPRES_178_Tahun_2024/sumber/1809"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1890",
+          "jenis": "pasal",
+          "label": "Pasal 34",
+          "rentang_sumber": [
+            1890,
+            1891
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1892",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Dalam mendukung optimalisasi pelaksanaan tugas dan fungsi secara terpadu antar unit organisasi di lingkungan Kementerian perlu didasarkan pada proses bisnis yang menggambarkan tata hubungan kerja yang efektif dan efisien dengan menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi antar unit organisasi di lingkungan Kementerian.",
+              "rentang_sumber": [
+                1892,
+                1935
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/1936",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Proses bisnis antar unit organisasi di Kementerian sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri.",
+              "rentang_sumber": [
+                1936,
+                1951
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/1892",
+            "PERPRES_178_Tahun_2024/sumber/1936"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1952",
+          "jenis": "pasal",
+          "label": "Pasal 35",
+          "teks": "Menteri menyampaikan laporan kepada Presiden mengenai hasil pelaksanaan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi secara berkala atau sewaktu-waktu sesuai kebutuhan.",
+          "rentang_sumber": [
+            1952,
+            1978
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1979",
+          "jenis": "pasal",
+          "label": "Pasal 36",
+          "teks": "Kementerian menyusun analisis jabatan, peta jabatan, analisis beban kerja, dan uraian tugas terhadap seluruh jabatan di lingkungan Kementerian.",
+          "rentang_sumber": [
+            1979,
+            1998
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/1999",
+          "jenis": "pasal",
+          "label": "Pasal 37",
+          "rentang_sumber": [
+            1999,
+            2000
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2001",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Setiap unsur di lingkungan Kementerian dalam melaksanakan tugas dan fungsi, menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi baik dalam lingkungan Kementerian sendiri, maupun dalam hubungan antarinstansi pemerintah, dan dengan lembaga lain yang terkait.",
+              "rentang_sumber": [
+                2001,
+                2034
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2035",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi sebagaimana dimaksud pada ayat (1) dilakukan dengan interoperabilitas data dan informasi.",
+              "rentang_sumber": [
+                2035,
+                2052
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/2001",
+            "PERPRES_178_Tahun_2024/sumber/2035"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2053",
+          "jenis": "pasal",
+          "label": "Pasal 38",
+          "teks": "Semua unsur di lingkungan Kementerian menerapkan sistem pengendalian intern pemerintah sesuai dengan ketentuan peraturan perundang-undangan.",
+          "rentang_sumber": [
+            2053,
+            2069
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2070",
+          "jenis": "pasal",
+          "label": "Pasal 39",
+          "rentang_sumber": [
+            2070,
+            2071
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2072",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Setiap pimpinan unit organisasi bertanggung jawab memimpin dan mengoordinasikan bawahan dan memberikan pengarahan serta petunjuk bagi pelaksanaan tugas sesuai dengan uraian tugas yang telah ditetapkan.",
+              "rentang_sumber": [
+                2072,
+                2097
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2098",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Pengarahan dan petunjuk sebagaimana dimaksud pada ayat (1) diikuti dan dipatuhi oleh bawahan secara bertanggung jawab serta dilaporkan secara berkala sesuai dengan ketentuan peraturan perundang-undangan.",
+              "rentang_sumber": [
+                2098,
+                2123
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/2072",
+            "PERPRES_178_Tahun_2024/sumber/2098"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2124",
+          "jenis": "pasal",
+          "label": "Pasal 40",
+          "teks": "Dalam melaksanakan tugas, setiap pimpinan unit organisasi melakukan pembinaan dan pengawasan terhadap unit organisasi di bawahnya.",
+          "rentang_sumber": [
+            2124,
+            2141
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/1750",
+        "PERPRES_178_Tahun_2024/sumber/1771",
+        "PERPRES_178_Tahun_2024/sumber/1890",
+        "PERPRES_178_Tahun_2024/sumber/1952",
+        "PERPRES_178_Tahun_2024/sumber/1979",
+        "PERPRES_178_Tahun_2024/sumber/1999",
+        "PERPRES_178_Tahun_2024/sumber/2053",
+        "PERPRES_178_Tahun_2024/sumber/2070",
+        "PERPRES_178_Tahun_2024/sumber/2124"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/2142",
+      "jenis": "bab",
+      "label": "BAB V",
+      "judul": "PENGELOLAAN SUMBER DAYA ADMINISTRASI DAN PENDANAAN",
+      "rentang_sumber": [
+        2142,
+        2149
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2150",
+          "jenis": "pasal",
+          "label": "Pasal 41",
+          "teks": "Pembinaan dan pengelolaan sumber daya manusia, keuangan, perlengkapan, kearsipan, dokumentasi, dan persandian diselenggarakan oleh Kementerian dengan menerapkan sistem pemerintahan berbasis elektronik dalam rangka mendukung transformasi digital.",
+          "rentang_sumber": [
+            2150,
+            2177
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2178",
+          "jenis": "pasal",
+          "label": "Pasal 42",
+          "teks": "Pendanaan dalam pelaksanaan tugas dan fungsi Kementerian bersumber dari Anggaran Pendapatan dan Belanja Negara.",
+          "rentang_sumber": [
+            2178,
+            2193
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/2150",
+        "PERPRES_178_Tahun_2024/sumber/2178"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/2194",
+      "jenis": "bab",
+      "label": "BAB VI",
+      "judul": "PENATAAN ORGANISASI",
+      "rentang_sumber": [
+        2194,
+        2197
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2198",
+          "jenis": "pasal",
+          "label": "Pasal 43",
+          "rentang_sumber": [
+            2198,
+            2199
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2200",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Penataan organisasi Kementerian ditetapkan dengan:",
+              "rentang_sumber": [
+                2200,
+                2205
+              ],
+              "anak": [
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/2206",
+                  "jenis": "rincian",
+                  "label": "a.",
+                  "teks": "Peraturan Presiden atas usul menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara untuk jabatan pimpinan tinggi madya atau jabatan struktural eselon I.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2206,
+                    2229
+                  ]
+                },
+                {
+                  "id": "PERPRES_178_Tahun_2024/sumber/2230",
+                  "jenis": "rincian",
+                  "label": "b.",
+                  "teks": "Peraturan Menteri setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara, untuk jabatan pimpinan tinggi pratama atau jabatan struktural eselon II ke bawah.",
+                  "tingkat": 1,
+                  "rentang_sumber": [
+                    2230,
+                    2258
+                  ]
+                }
+              ],
+              "urutan_anak": [
+                "PERPRES_178_Tahun_2024/sumber/2206",
+                "PERPRES_178_Tahun_2024/sumber/2230"
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2259",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Penataan organisasi sebagaimana dimaksud pada ayat (1) dilakukan dengan mengacu pada sistem akuntabilitas kinerja pemerintah sesuai dengan ketentuan peraturan perundangan-undangan, dan proses bisnis antarunit organisasi di lingkungan Kementerian.",
+              "rentang_sumber": [
+                2259,
+                2287
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/2200",
+            "PERPRES_178_Tahun_2024/sumber/2259"
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2288",
+          "jenis": "pasal",
+          "label": "Pasal 44",
+          "rentang_sumber": [
+            2288,
+            2289
+          ],
+          "anak": [
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2290",
+              "jenis": "ayat",
+              "label": "(1)",
+              "teks": "Besaran organisasi Kementerian ditentukan berdasarkan karakteristik tugas dan fungsi serta beban kerja.",
+              "rentang_sumber": [
+                2290,
+                2302
+              ]
+            },
+            {
+              "id": "PERPRES_178_Tahun_2024/sumber/2303",
+              "jenis": "ayat",
+              "label": "(2)",
+              "teks": "Besaran organisasi sebagaimana dimaksud pada ayat (1) juga mempertimbangkan mandat konstitusi, visi dan misi Presiden, tantangan utama bangsa, keterkaitan dengan agenda prioritas nasional, asas desentralisasi, dan peran pemerintah.",
+              "rentang_sumber": [
+                2303,
+                2331
+              ]
+            }
+          ],
+          "urutan_anak": [
+            "PERPRES_178_Tahun_2024/sumber/2290",
+            "PERPRES_178_Tahun_2024/sumber/2303"
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/2198",
+        "PERPRES_178_Tahun_2024/sumber/2288"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/2332",
+      "jenis": "bab",
+      "label": "BAB VII",
+      "judul": "KETENTUAN PERALIHAN",
+      "rentang_sumber": [
+        2332,
+        2335
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2336",
+          "jenis": "pasal",
+          "label": "Pasal 45",
+          "teks": "Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian, tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.",
+          "rentang_sumber": [
+            2336,
+            2367
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/2336"
+      ]
+    },
+    {
+      "id": "PERPRES_178_Tahun_2024/sumber/2368",
+      "jenis": "bab",
+      "label": "BAB VIII",
+      "judul": "KETENTUAN PENUTUP",
+      "rentang_sumber": [
+        2368,
+        2371
+      ],
+      "anak": [
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2372",
+          "jenis": "pasal",
+          "label": "Pasal 46",
+          "teks": "Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 126) sebagaimana telah diubah dengan Peraturan Presiden Nomor 91 Tahun 2024 tentang Perubahan atas Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 182), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.",
+          "rentang_sumber": [
+            2372,
+            2458
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2459",
+          "jenis": "pasal",
+          "label": "Pasal 47",
+          "teks": "Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 126) sebagaimana telah diubah dengan Peraturan Presiden Nomor 91 Tahun 2024 tentang Perubahan atas Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 182), dicabut dan dinyatakan tidak berlaku.",
+          "rentang_sumber": [
+            2459,
+            2529
+          ]
+        },
+        {
+          "id": "PERPRES_178_Tahun_2024/sumber/2530",
+          "jenis": "pasal",
+          "label": "Pasal 48",
+          "teks": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.",
+          "rentang_sumber": [
+            2530,
+            2539
+          ]
+        }
+      ],
+      "urutan_anak": [
+        "PERPRES_178_Tahun_2024/sumber/2372",
+        "PERPRES_178_Tahun_2024/sumber/2459",
+        "PERPRES_178_Tahun_2024/sumber/2530"
+      ]
+    }
+  ],
+  "penutup": {
+    "penutup": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2540",
+        "jenis": "penutup",
+        "teks": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+        "rentang_sumber": [
+          2540,
+          2555
+        ]
+      }
+    ],
+    "pengesahan": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2556",
+        "jenis": "pengesahan",
+        "teks": "Ditetapkan di Jakarta pada tanggal 5 November 2024",
+        "rentang_sumber": [
+          2556,
+          2563
+        ]
+      }
+    ],
+    "pengundangan": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2570",
+        "jenis": "pengundangan",
+        "teks": "Diundangkan di Jakarta pada tanggal 5 November 2024",
+        "rentang_sumber": [
+          2570,
+          2577
+        ]
+      }
+    ],
+    "lembaran": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2586",
+        "jenis": "lembaran",
+        "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 374",
+        "rentang_sumber": [
+          2586,
+          2593
+        ]
+      }
+    ],
+    "autentikasi": [
+      {
+        "id": "PERPRES_178_Tahun_2024/sumber/2594",
+        "jenis": "autentikasi",
+        "teks": "Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Deputi Bidang Perundang-undangan dan Administrasi Hukum, Lydia Silvanna Djaman",
+        "rentang_sumber": [
+          2594,
+          2611
+        ]
+      }
+    ]
+  },
+  "penjelasan": null,
+  "lampiran": [],
+  "lain": [],
+  "urutan_akar": [
+    "PERPRES_178_Tahun_2024/sumber/1",
+    "PERPRES_178_Tahun_2024/sumber/17",
+    "PERPRES_178_Tahun_2024/sumber/26",
+    "PERPRES_178_Tahun_2024/sumber/27",
+    "PERPRES_178_Tahun_2024/sumber/73",
+    "PERPRES_178_Tahun_2024/sumber/74",
+    "PERPRES_178_Tahun_2024/sumber/89",
+    "PERPRES_178_Tahun_2024/sumber/148",
+    "PERPRES_178_Tahun_2024/sumber/167",
+    "PERPRES_178_Tahun_2024/sumber/168",
+    "PERPRES_178_Tahun_2024/sumber/179",
+    "PERPRES_178_Tahun_2024/sumber/254",
+    "PERPRES_178_Tahun_2024/sumber/536",
+    "PERPRES_178_Tahun_2024/sumber/1746",
+    "PERPRES_178_Tahun_2024/sumber/2142",
+    "PERPRES_178_Tahun_2024/sumber/2194",
+    "PERPRES_178_Tahun_2024/sumber/2332",
+    "PERPRES_178_Tahun_2024/sumber/2368",
+    "PERPRES_178_Tahun_2024/sumber/2540",
+    "PERPRES_178_Tahun_2024/sumber/2556",
+    "PERPRES_178_Tahun_2024/sumber/2564",
+    "PERPRES_178_Tahun_2024/sumber/2570",
+    "PERPRES_178_Tahun_2024/sumber/2578",
+    "PERPRES_178_Tahun_2024/sumber/2586",
+    "PERPRES_178_Tahun_2024/sumber/2594"
+  ]
+}

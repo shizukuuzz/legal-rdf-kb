@@ -1,0 +1,2347 @@
+{
+ "id": "PP_135_Tahun_2000",
+ "meta": {
+  "id": "PP_135_Tahun_2000",
+  "jenis": "PP",
+  "nomor": "135",
+  "tahun": "2000",
+  "jumlah_halaman": "12",
+  "metode": "converted to Markdown and corrected manually against the PDF",
+  "tanggal_gabung": "2026-11-10"
+ },
+ "judul": "PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 135 TAHUN 2000 TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA",
+ "identitas": {
+  "kode": "pp",
+  "kelas": "PeraturanPemerintah",
+  "daerah": null,
+  "nomor": "135",
+  "tahun": 2000,
+  "tentang": "TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA"
+ },
+ "pembukaan": {
+  "jenis": "Pembukaan",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "JabatanPembentuk",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "PRESIDEN REPUBLIK INDONESIA"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/jabatan-pembentuk",
+    "urutan": 1
+   },
+   {
+    "jenis": "Konsiderans",
+    "nomor": null,
+    "label": "Menimbang:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirKonsiderans",
+      "nomor": null,
+      "label": null,
+      "judul": null,
+      "teks": [
+       "bahwa dalam rangka melaksanakan ketentuan Pasal 24 Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, perlu menetapkan Peraturan Pemerintah tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/konsiderans/butir-u1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/konsiderans",
+    "urutan": 2
+   },
+   {
+    "jenis": "DasarHukum",
+    "nomor": null,
+    "label": "Mengingat:",
+    "judul": null,
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "1",
+      "label": "1.",
+      "judul": null,
+      "teks": [
+       "Pasal 5 ayat (1) dan Pasal 20 ayat (2) Undang Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum/butir-1",
+      "urutan": 1
+     },
+     {
+      "jenis": "ButirDasarHukum",
+      "nomor": "2",
+      "label": "2.",
+      "judul": null,
+      "teks": [
+       "Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 42, Tambahan Lembaran Negara Nomor 3686) sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 129, Tambahan Lembaran Negara Nomor 3987);"
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum/butir-2",
+      "urutan": 2
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/dasar-hukum",
+    "urutan": 3
+   },
+   {
+    "jenis": "Memutuskan",
+    "nomor": null,
+    "label": "MEMUTUSKAN:",
+    "judul": null,
+    "teks": [
+     "MEMUTUSKAN:"
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/memutuskan",
+    "urutan": 4
+   },
+   {
+    "jenis": "Menetapkan",
+    "nomor": null,
+    "label": "Menetapkan:",
+    "judul": null,
+    "teks": [
+     "PERATURAN PEMERINTAH TENTANG TATA CARA PENYITAAN DALAM RANGKA PENAGIHAN PAJAK DENGAN SURAT PAKSA."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan/menetapkan",
+    "urutan": 5
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pembukaan",
+  "urutan": 1
+ },
+ "batang": {
+  "jenis": "BatangTubuh",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "Bab",
+    "nomor": "I",
+    "label": "BAB I KETENTUAN UMUM",
+    "judul": "KETENTUAN UMUM",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "1",
+      "label": "Pasal 1",
+      "judul": null,
+      "teks": [
+       "Dalam Peraturan Pemerintah ini yang dimaksud dengan:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "1",
+        "label": "1.",
+        "judul": null,
+        "teks": [
+         "Penanggung Pajak adalah orang pribadi atau badan yang bertanggung jawab atas pembayaran pajak, termasuk wakil yang menjalankan hak dan memenuhi kewajiban Wajib Pajak menurut ketentuan peraturan perundang-undangan perpajakan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 1,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "2",
+        "label": "2.",
+        "judul": null,
+        "teks": [
+         "Pejabat adalah pejabat yang berwenang mengangkat dan memberhentikan Jurusita Pajak, menerbitkan Surat Perintah Penagihan Seketika dan Sekaligus, Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Surat Pencabutan Sita, Pengumuman Lelang, Surat Penentuan Harga Limit, Pembatalan Lelang, Surat Perintah Penyanderaan dan surat lain yang diperlukan untuk penagihan pajak sehubungan dengan Penanggung Pajak tidak melunasi sebagian atau seluruh utang pajak menurut undang-undang dan peraturan daerah."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "3",
+        "label": "3.",
+        "judul": null,
+        "teks": [
+         "Jurusita Pajak adalah pelaksana tindakan penagihan pajak yang meliputi penagihan seketika dan sekaligus, pemberitahuan Surat Paksa, penyitaan dan penyanderaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "4",
+        "label": "4.",
+        "judul": null,
+        "teks": [
+         "Penagihan Pajak adalah serangkaian tindakan agar Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak dengan menegur atau memperingatkan, melaksanakan penagihan seketika dan sekaligus, memberitahukan Surat Paksa, mengusulkan pencegahan, melaksanakan penyitaan, melaksanakan penyanderaan, menjual barang yang telah disita."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "5",
+        "label": "5.",
+        "judul": null,
+        "teks": [
+         "Utang Pajak adalah pajak yang masih harus dibayar termasuk sanksi administrasi berupa bunga, denda atau kenaikan yang tercantum dalam surat ketetapan pajak atau surat sejenisnya berdasarkan ketentuan peraturan perundang-undangan perpajakan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "6",
+        "label": "6.",
+        "judul": null,
+        "teks": [
+         "Biaya Penagihan Pajak adalah biaya pelaksanaan Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Pengumuman Lelang, Pembatalan Lelang, Jasa Penilai dan biaya lainnya sehubungan dengan penagihan pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "7",
+        "label": "7.",
+        "judul": null,
+        "teks": [
+         "Surat Paksa adalah surat perintah membayar utang pajak dan Biaya Penagihan Pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "8",
+        "label": "8.",
+        "judul": null,
+        "teks": [
+         "Surat Perintah Melaksanakan Penyitaan adalah surat perintah yang diterbitkan oleh Pejabat untuk melaksanakan penyitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-8",
+        "urutan": 8
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "9",
+        "label": "9.",
+        "judul": null,
+        "teks": [
+         "Objek Sita adalah barang Penanggung Pajak yang dapat dijadikan jaminan utang pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-9",
+        "urutan": 9
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "10",
+        "label": "10.",
+        "judul": null,
+        "teks": [
+         "Barang adalah tiap benda atau hak yang dapat dijadikan objek sita."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-10",
+        "urutan": 10
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "11",
+        "label": "11.",
+        "judul": null,
+        "teks": [
+         "Pemblokiran adalah tindakan pengamanan harta kekayaan milik Penanggung Pajak yang tersimpan pada bank dengan tujuan agar terhadap harta kekayaan dimaksud tidak terdapat perubahan apapun, selain penambahan jumlah atau nilai."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-11",
+        "urutan": 11
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "12",
+        "label": "12.",
+        "judul": null,
+        "teks": [
+         "Penyitaan adalah tindakan Jurusita Pajak untuk menguasai barang Penanggung Pajak, guna dijadikan jaminan untuk melunasi Utang pajak menurut peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-12",
+        "urutan": 12
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "13",
+        "label": "13.",
+        "judul": null,
+        "teks": [
+         "Hari adalah hari kalender."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 2,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1/rincian-13",
+        "urutan": 13
+       }
+      ],
+      "dikutip": false,
+      "halaman": 1,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-1",
+      "urutan": 1
+     }
+    ],
+    "dikutip": false,
+    "halaman": 1,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/bab-i",
+    "urutan": 1
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "II",
+    "label": "BAB II PELAKSANAAN PENYITAAN",
+    "judul": "PELAKSANAAN PENYITAAN",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "2",
+      "label": "Pasal 2",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan oleh Jurusita Pajak berdasarkan Surat Perintah Melaksanakan Penyitaan yang diterbitkan oleh Pejabat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penyitaan dilaksanakan apabila utang pajak tidak dilunasi dalam jangka waktu 2 (dua) kali 24 (dua puluh empat) jam terhitung sejak tanggal Surat Paksa diberitahukan kepada Penanggung Pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-2",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "3",
+      "label": "Pasal 3",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Barang milik Penanggung Pajak yang dapat disita adalah barang yang berada di tempat tinggal, tempat usaha, tempat kedudukan, atau di tempat lain termasuk yang penguasaannya berada di tangan pihak lain atau yang dijaminkan sebagai pelunasan utang tertentu yang dapat berupa:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "barang bergerak termasuk mobil, perhiasan, uang tunai, dan deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu, obligasi, saham, atau surat berharga lainnya, piutang, dan penyertaan modal pada perusahaan lain; dan atau"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "barang tidak bergerak termasuk tanah, bangunan, dan kapal dengan isi kotor tertentu."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 3,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Terhadap Penanggung Pajak Orang Pribadi penyitaan dapat dilaksanakan atas barang milik pribadi yang bersangkutan, isteri, dan anak yang masih dalam tanggungan, kecuali dikehendaki secara tertulis oleh suami atau isteri berdasarkan perjanjian pemisahan harta dan penghasilan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Terhadap Penanggung Pajak Badan penyitaan dapat dilaksanakan atas barang milik perusahaan, pengurus, kepala perwakilan, kepala cabang, penanggung jawab, pemilik modal, baik di tempat kedudukan yang bersangkutan, di tempat tinggal mereka maupun di tempat lain."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Penyitaan dilaksanakan dengan mendahulukan barang bergerak kecuali dalam keadaan tertentu dapat dilaksanakan langsung terhadap barang tidak bergerak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Urutan barang bergerak dan atau barang tidak bergerak yang disita ditentukan oleh Jurusita Pajak dengan memperhatikan jumlah utang pajak dan biaya penagihan pajak, kemudahan penjualan atau pencairannya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 3,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3/ayat-5",
+        "urutan": 5
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-3",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "4",
+      "label": "Pasal 4",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Penyitaan dilaksanakan oleh Jurusita Pajak dengan disaksikan oleh sekurang-kurangnya 2 (dua) orang yang telah dewasa, penduduk Indonesia, dikenal oleh Jurusita Pajak dan dapat dipercaya."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Dalam melaksanakan penyitaan, Jurusita Pajak harus:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "memperlihatkan kartu tanda pengenal Jurusita Pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "memperlihatkan Surat Perintah Melaksanakan Penyitaan; dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "memberitahukan tentang maksud dan tujuan penyitaan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Setiap melaksanakan penyitaan Jurusita Pajak harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Dalam hal Penanggung Pajak menolak untuk menandatangani Berita Acara Pelaksanaan Sita, Jurusita Pajak harus mencantumkan penolakan tersebut dalam Berita Acara Pelaksanaan Sita, dan Berita Acara Pelaksanaan Sita tersebut ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Penyitaan tetap dapat dilaksanakan walaupun Penanggung Pajak tidak hadir, sepanjang salah seorang saksi sebagaimana dimaksud dalam ayat (1) berasal dari Pemerintah Daerah setempat, sekurang-kurangnya setingkat Sekretaris Kelurahan atau Sekretaris Desa."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "6",
+        "label": "(6)",
+        "judul": null,
+        "teks": [
+         "Dalam hal pelaksanaan penyitaan tidak dihadiri oleh Penanggung Pajak, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi, dan Berita Acara Pelaksanaan Sita tersebut tetap sah dan mempunyai kekuatan mengikat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "7",
+        "label": "(7)",
+        "judul": null,
+        "teks": [
+         "Salinan Berita Acara Pelaksanaan Sita dapat ditempelkan pada barang bergerak dan atau barang tidak bergerak yang disita, atau di tempat barang bergerak dan atau barang tidak bergerak yang disita berada, atau di tempat-tempat umum."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "8",
+        "label": "(8)",
+        "judul": null,
+        "teks": [
+         "Salinan Berita Acara Pelaksanaan Sita disampaikan kepada:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Penanggung Pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "Kepolisian untuk barang bergerak yang kepemilikannya terdaftar;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "Badan Pertanahan Nasional, untuk tanah yang kepemilikannya sudah terdaftar;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "Pemerintah Daerah dan Pengadilan Negeri setempat, untuk tanah yang kepemilikannya belum terdaftar;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "Direktorat Jenderal Perhubungan Laut, untuk kapal."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8/rincian-e",
+          "urutan": 5
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4/ayat-8",
+        "urutan": 8
+       }
+      ],
+      "dikutip": false,
+      "halaman": 3,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-4",
+      "urutan": 3
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "5",
+      "label": "Pasal 5",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap perhiasan emas, permata dan sejenisnya dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "membuat rincian tentang jenis, jumlah dan harga perhiasan yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 4,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pelaksanaan Sita."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 4,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap uang tunai termasuk mata uang asing dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "menghitung terlebih dahulu uang tunai yang disita dan membuat rinciannya dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "menyimpan uang tunai yang telah disita dalam tempat penyimpanan yang selanjutnya ditempeli dengan segel sita dan kemudian menitipkannya pada Penanggung Pajak atau menitipkannya pada bank."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap kekayaan Penanggung Pajak yang disimpan di bank berupa deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Pejabat mengajukan permintaan pemblokiran kepada bank disertai dengan penyampaian Salinan Surat Paksa dan Surat Perintah Melaksanakan Penyitaan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "bank wajib memblokir seketika setelah menerima permintaan pemblokiran dari Pejabat dan membuat berita acara pemblokiran serta menyampaikan salinannya kepada Pejabat dan Penanggung Pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "Jurusita Pajak setelah menerima berita acara pemblokiran dari bank memerintahkan Penanggung Pajak untuk memberi kuasa kepada bank agar memberitahukan saldo kekayaannya yang tersimpan pada bank tersebut kepada Jurusita Pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "dalam hal Penanggung Pajak tidak memberikan kuasa kepada bank sebagaimana dimaksud dalam huruf c, Pejabat meminta Bank Indonesia melalui Menteri Keuangan untuk memerintahkan bank untuk memberitahukan saldo kekayaan Penanggung Pajak yang tersimpan pada bank yang dimaksud;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "setelah saldo kekayaan yang tersimpan pada bank diketahui, Jurusita Pajak melaksanakan penyitaan dan membuat Berita Acara Pelaksanaan Sita, dan menyampaikan salinan Berita Acara Pelaksanaan Sita kepada Penanggung Pajak dan bank yang bersangkutan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "Pejabat mengajukan permintaan pencabutan pemblokiran kepada bank setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "g",
+          "label": "g.",
+          "judul": null,
+          "teks": [
+           "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap kekayaan Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3/rincian-g",
+          "urutan": 7
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang diperdagangkan di bursa efek dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [
+         "Modal dengan menyebutkan nama Pemegang Rekening atau nomor Pemegang Rekening sebagai Penanggung Pajak, sebab dan alasan perlunya pemblokiran tersebut dilakukan;",
+         "Biaya Penagihan Pajak tidak dilunasi oleh Penanggung Pajak sekalipun telah dilakukan pemblokiran;"
+        ],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "Pemblokiran Rekening Efek pada Kustodian dilakukan berdasarkan permintaan tertulis dari Direktur Jenderal Pajak atau Pejabat yang ditunjuknya kepada Ketua Badan Pengawas Pasar"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 5,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "Berdasarkan permintaan Direktur Jenderal Pajak atau Pejabat yang ditunjuknya sebagaimana dimaksud pada huruf a, Ketua Badan Pengawas Pasar Modal dapat menyampaikan perintah tertulis kepada Kustodian untuk melakukan pemblokiran terhadap Rekening Efek Penanggung Pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "Berdasarkan perintah tertulis dari Ketua Badan Pengawas Pasar Modal sebagaimana dimaksud pada huruf b, Kustodian melakukan pemblokiran;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "Dalam hal permintaan pemblokiran tersebut disertai dengan permintaan keterangan tentang Rekening Efek pada Kustodian, maka permintaan tertulis dari Direktur Jenderal Pajak harus memuat nama Pejabat yang berwenang mendapat keterangan tersebut;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-d",
+          "urutan": 4
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "e",
+          "label": "e.",
+          "judul": null,
+          "teks": [
+           "Kustodian yang melakukan pemblokiran dan memberikan keterangan tentang Rekening Efek Pemegang Rekening membuat Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-e",
+          "urutan": 5
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "f",
+          "label": "f.",
+          "judul": null,
+          "teks": [
+           "Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan tersebut disampaikan kepada Direktur Jenderal Pajak dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Pemegang Rekening sebagai Penanggung Pajak, selambat-lambatnya 2 (dua) hari kerja setelah pemblokiran dan pemberian keterangan tersebut dilakukan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-f",
+          "urutan": 6
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "g",
+          "label": "g.",
+          "judul": null,
+          "teks": [
+           "Jurusita Pajak melaksanakan penyitaan atas Efek dan atau dana dalam Rekening Efek pada Kustodian segera setelah menerima Berita Acara Pemblokiran dan Berita Acara Pemberian Keterangan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-g",
+          "urutan": 7
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "h",
+          "label": "h.",
+          "judul": null,
+          "teks": [
+           "Jurusita Pajak yang melakukan penyitaan harus membuat Berita Acara Pelaksanaan Sita yang ditandatangani oleh Jurusita Pajak, Penanggung Pajak dan saksi-saksi;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-h",
+          "urutan": 8
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "i",
+          "label": "i.",
+          "judul": null,
+          "teks": [
+           "Dalam hal Penanggung Pajak tidak hadir, Berita Acara Pelaksanaan Sita ditandatangani oleh Jurusita Pajak dan saksi-saksi;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-i",
+          "urutan": 9
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "j",
+          "label": "j.",
+          "judul": null,
+          "teks": [
+           "Berita Acara Pelaksanaan Sita disampaikan kepada Penanggung Pajak, dan salinannya disampaikan kepada Ketua Badan Pengawas Pasar Modal dan Kustodian;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-j",
+          "urutan": 10
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "k",
+          "label": "k.",
+          "judul": null,
+          "teks": [
+           "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak kepada Kustodian, setelah Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-k",
+          "urutan": 11
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "l",
+          "label": "l.",
+          "judul": null,
+          "teks": [
+           "Pejabat mengajukan permintaan pencabutan pemblokiran terhadap Rekening Efek Penanggung Pajak setelah dikurangi dengan jumlah yang disita apabila utang pajak dan"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 6,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-l",
+          "urutan": 12
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "m",
+          "label": "m.",
+          "judul": null,
+          "teks": [
+           "Efek yang diperdagangkan di bursa yang telah disita, dijual di bursa melalui Perantara Pedagang Efek Anggota Bursa atas permintaan Pejabat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4/rincian-m",
+          "urutan": 13
+         }
+        ],
+        "dikutip": false,
+        "halaman": 5,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-4",
+        "urutan": 4
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "5",
+        "label": "(5)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap surat berharga berupa obligasi, saham, dan sejenisnya yang tidak diperdagangkan di bursa efek dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "melakukan inventarisasi dan membuat rincian tentang jenis, jumlah dan nilai nominal atau perkiraan nilai lainnya dari surat berharga yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pengalihan Hak Surat Berharga atas nama dari Penanggung Pajak kepada Pejabat."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-5",
+        "urutan": 5
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "6",
+        "label": "(6)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap piutang dilaksanakan sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "melakukan inventarisasi dan membuat rincian tentang jenis dan jumlah piutang yang disita dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Persetujuan Pengalihan Hak Menagih Piutang dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada Penanggung Pajak dan pihak yang berkewajiban membayar utang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-6",
+        "urutan": 6
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "7",
+        "label": "(7)",
+        "judul": null,
+        "teks": [
+         "Penyitaan terhadap penyertaan modal pada perusahaan lain yang tidak ada surat sahamnya dilaksanakan sebagi berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "melakukan inventarisasi dan membuat rincian tentang jumlah penyertaan modal pada perusahaan lain dalam suatu daftar yang merupakan lampiran Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "membuat Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "membuat Akte Persetujuan Pengalihan Hak Penyertaan Modal pada perusahaan lain dari Penanggung Pajak kepada Pejabat, dan salinannya disampaikan kepada perusahaan tempat penyertaan modal."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 7,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-7",
+        "urutan": 7
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "8",
+        "label": "(8)",
+        "judul": null,
+        "teks": [
+         "Tata cara pemblokiran diatur dengan Keputusan Menteri Keuangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 7,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5/ayat-8",
+        "urutan": 8
+       }
+      ],
+      "dikutip": false,
+      "halaman": 4,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-5",
+      "urutan": 4
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "6",
+      "label": "Pasal 6",
+      "judul": null,
+      "teks": [
+       "Penyitaan terhadap barang yang telah disita oleh Kejaksaan atau Kepolisian sebagai barang bukti dalam",
+       "kasus pidana, baru dapat dilaksanakan setelah barang bukti tersebut dikembalikan kepada Penanggung Pajak."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 7,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-6",
+      "urutan": 5
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "7",
+      "label": "Pasal 7",
+      "judul": null,
+      "teks": [
+       "Penyitaan terhadap barang milik Penanggung Pajak dilaksanakan sampai dengan jumlah nilai barang yang disita diperkirakan cukup untuk melunasi utang pajak dan biaya penagihan pajak."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-7",
+      "urutan": 6
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "8",
+      "label": "Pasal 8",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Barang yang telah disita dititipkan kepada Penanggung Pajak, kecuali apabila menurut pertimbangan Jurusita Pajak barang sitaan tersebut perlu disimpan di kantor Pejabat atau di tempat lain."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Dalam hal penyitaan tidak dihadiri oleh Penanggung Pajak:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "barang bergerak yang telah disita dapat dititipkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "barang tidak bergerak pengawasannya diserahkan kepada aparat Pemerintah Daerah setempat yang menjadi saksi dalam pelaksanaan sita tersebut."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 8,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Tempat lain yang dapat digunakan sebagai tempat penitipan barang yang telah disita sebagaimana dimaksud dalam ayat (1) adalah Kantor Pegadaian, bank, Kantor Pos atau tempat lain yang ditetapkan oleh Menteri Keuangan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-8",
+      "urutan": 7
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "9",
+      "label": "Pasal 9",
+      "judul": null,
+      "teks": [
+       "Penyitaan tambahan dapat dilaksanakan apabila:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "nilai barang yang disita nilainya tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak; atau"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "hasil lelang barang yang telah disita tidak cukup untuk melunasi biaya penagihan pajak dan utang pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9/rincian-b",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-9",
+      "urutan": 8
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "10",
+      "label": "Pasal 10",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Atas barang yang disita dapat ditempeli atau diberi segel sita."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penempelan segel sita dilaksanakan dengan memperhatikan jenis, sifat dan bentuk barang sitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Segel sita sebagaimana dimaksud dalam ayat (1) memuat sekurang-kurangnya:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "kata \" DISITA\";"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "nomor dan tanggal Berita Acara Pelaksanaan Sita;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "larangan untuk memindahtangankan, memindahkan hak, meminjamkan, merusak barang yang disita."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3/rincian-c",
+          "urutan": 3
+         }
+        ],
+        "dikutip": false,
+        "halaman": 8,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10/ayat-3",
+        "urutan": 3
+       }
+      ],
+      "dikutip": false,
+      "halaman": 8,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-10",
+      "urutan": 9
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "11",
+      "label": "Pasal 11",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pencabutan sita dilaksanakan apabila Penanggung Pajak telah melunasi biaya penagihan pajak dan utang pajak atau berdasarkan putusan pengadilan atau berdasarkan putusan badan peradilan pajak atau ditetapkan lain oleh Menteri Keuangan atau Gubernur atau Bupati/Walikota."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Pencabutan sita sebagaimana dimaksud dalam ayat (1) dilaksanakan berdasarkan Surat Pencabutan Sita yang diterbitkan oleh Pejabat."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Surat Pencabutan Sita sekaligus berfungsi sebagai pencabutan Berita Acara Pelaksanaan Sita disampaikan oleh Jurusita Pajak kepada Penanggung Pajak dan instansi yang terkait, diikuti dengan pengembalian penguasaan barang yang disita kepada Penanggung Pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Pencabutan sita terhadap :"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "deposito berjangka, tabungan, saldo rekening koran, giro atau yang dipersamakan dengan itu dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada bank yang bersangkutan;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "surat berharga berupa obligasi, saham atau sejenisnya baik yang diperdagangkan maupun yang tidak diperdagangkan di bursa efek dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait yang sekaligus berfungsi sebagai pembatalan Berita Acara Pengalihan Hak Atas Surat Berharga tersebut;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-b",
+          "urutan": 2
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "c",
+          "label": "c.",
+          "judul": null,
+          "teks": [
+           "piutang dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak yang berutang yang sekaligus berfungsi sebagai pembatalan Berita Acara Persetujuan Pengalihan Hak Menagih Piutang;"
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-c",
+          "urutan": 3
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "d",
+          "label": "d.",
+          "judul": null,
+          "teks": [
+           "penyertaan modal pada perusahaan lain dilaksanakan dengan menyampaikan Surat Pencabutan Sita kepada Penanggung Pajak dan tembusannya disampaikan kepada pihak terkait serta membuat Akte Pembatalan Pengalihan Hak."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 9,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4/rincian-d",
+          "urutan": 4
+         }
+        ],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-11",
+      "urutan": 10
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "12",
+      "label": "Pasal 12",
+      "judul": null,
+      "teks": [
+       "Penanggung Pajak dilarang:"
+      ],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Rincian",
+        "nomor": "a",
+        "label": "a.",
+        "judul": null,
+        "teks": [
+         "memindahkan hak, memindahtangankan, menyewakan, meminjamkan, menyembunyikan, menghilangkan, atau merusak barang yang telah disita;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 9,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-a",
+        "urutan": 1
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "b",
+        "label": "b.",
+        "judul": null,
+        "teks": [
+         "membebani barang tidak bergerak yang telah disita dengan hak tanggungan untuk pelunasan utang tertentu;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-b",
+        "urutan": 2
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "c",
+        "label": "c.",
+        "judul": null,
+        "teks": [
+         "membebani barang bergerak yang telah disita dengan fidusia atau diagunkan untuk pelunasan utang tertentu; dan atau"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-c",
+        "urutan": 3
+       },
+       {
+        "jenis": "Rincian",
+        "nomor": "d",
+        "label": "d.",
+        "judul": null,
+        "teks": [
+         "merusak, mencabut, atau menghilangkan segel sita atau salinan Berita Acara Pelaksanaan Sita yang telah ditempel pada barang sitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12/rincian-d",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 9,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-12",
+      "urutan": 11
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "13",
+      "label": "Pasal 13",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Pihak-pihak yang terkait dengan pelaksanaan penyitaan atas barang-barang sebagaimana dimaksud dalam Pasal 25 ayat (3) huruf b, huruf c, huruf d, huruf e dan huruf f Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, wajib membantu pelaksanaan penyitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Setiap orang dilarang dengan sengaja untuk tidak menuruti perintah atau permintaan yang dilakukan menurut undang-undang, atau dengan sengaja mencegah, menghalang-halangi atau menggagalkan tindakan penagihan pajak yang dilakukan oleh Juru Sita Pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13/ayat-2",
+        "urutan": 2
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-13",
+      "urutan": 12
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "14",
+      "label": "Pasal 14",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Apabila utang pajak dan atau biaya penagihan pajak tidak dilunasi setelah dilaksanakan penyitaan, Pejabat berwenang melaksanakan penjualan secara lelang atau tidak secara lelang, maupun menggunakan atau memindahbukukan barang yang disita untuk pelunasan utang pajak dan atau biaya penagihan pajak dimaksud."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Penjualan secara lelang dilakukan melalui Kantor Lelang dan dilaksanakan paling cepat setelah jangka waktu 14 (empat belas) hari terhitung sejak Pengumuman Lelang;"
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Pengumuman Lelang sebagaimana dimaksud dalam ayat (2), dilaksanakan paling cepat setelah lewat jangka waktu 14 (empat belas) hari terhitung sejak penyitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Apabila hasil lelang sudah mencapai jumlah yang cukup untuk melunasi biaya penagihan pajak dan utang pajak, maka pelaksanaan lelang dihentikan dan sisa barang serta kelebihan uang hasil lelang dikembalikan oleh Pejabat kepada Penanggung Pajak paling lambat 3 (tiga) hari setelah pelaksanaan lelang."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 10,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 10,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-14",
+      "urutan": 13
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "15",
+      "label": "Pasal 15",
+      "judul": null,
+      "teks": [
+       "Penanggung Pajak dapat melunasi utang pajak dan biaya yang timbul dalam rangka penagihan pajak selama barang yang telah disita belum dijual, digunakan atau dipindahbukukan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-15",
+      "urutan": 14
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "16",
+      "label": "Pasal 16",
+      "judul": null,
+      "teks": [],
+      "teks_penutup": [],
+      "anak": [
+       {
+        "jenis": "Ayat",
+        "nomor": "1",
+        "label": "(1)",
+        "judul": null,
+        "teks": [
+         "Besarnya biaya penagihan pajak adalah Rp.50.000,00 (lima puluh ribu rupiah) untuk setiap pemberitahuan Surat Paksa dan Rp100.000,00 (seratus ribu rupiah) untuk setiap pelaksanaan Surat Perintah Melaksanakan Penyitaan."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-1",
+        "urutan": 1
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "2",
+        "label": "(2)",
+        "judul": null,
+        "teks": [
+         "Besarnya tambahan biaya penagihan pajak yang dibayar oleh Penanggung Pajak dalam hal barang yang telah disita dijual adalah sebagai berikut:"
+        ],
+        "teks_penutup": [],
+        "anak": [
+         {
+          "jenis": "Rincian",
+          "nomor": "a",
+          "label": "a.",
+          "judul": null,
+          "teks": [
+           "secara lelang, 1% (satu persen) dari pokok lelang."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2/rincian-a",
+          "urutan": 1
+         },
+         {
+          "jenis": "Rincian",
+          "nomor": "b",
+          "label": "b.",
+          "judul": null,
+          "teks": [
+           "tidak secara lelang, 1% (satu persen) dari hasil penjualan."
+          ],
+          "teks_penutup": [],
+          "anak": [],
+          "dikutip": false,
+          "halaman": 11,
+          "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2/rincian-b",
+          "urutan": 2
+         }
+        ],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-2",
+        "urutan": 2
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "3",
+        "label": "(3)",
+        "judul": null,
+        "teks": [
+         "Biaya penagihan pajak sebagaimana dimaksud dalam ayat (1) dan tambahan biaya penagihan pajak sebagaimana dimaksud dalam ayat (2) merupakan Penerimaan Negara Bukan Pajak."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-3",
+        "urutan": 3
+       },
+       {
+        "jenis": "Ayat",
+        "nomor": "4",
+        "label": "(4)",
+        "judul": null,
+        "teks": [
+         "Tata cara pengelolaan dan penggunaan biaya penagihan pajak dan tambahan biaya penagihan pajak diatur sesuai dengan peraturan perundang-undangan yang berlaku."
+        ],
+        "teks_penutup": [],
+        "anak": [],
+        "dikutip": false,
+        "halaman": 11,
+        "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16/ayat-4",
+        "urutan": 4
+       }
+      ],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-16",
+      "urutan": 15
+     }
+    ],
+    "dikutip": false,
+    "halaman": 3,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/bab-ii",
+    "urutan": 2
+   },
+   {
+    "jenis": "Bab",
+    "nomor": "III",
+    "label": "BAB III KETENTUAN PENUTUP",
+    "judul": "KETENTUAN PENUTUP",
+    "teks": [],
+    "teks_penutup": [],
+    "anak": [
+     {
+      "jenis": "Pasal",
+      "nomor": "17",
+      "label": "Pasal 17",
+      "judul": null,
+      "teks": [
+       "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur dengan Keputusan Menteri Keuangan."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-17",
+      "urutan": 1
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "18",
+      "label": "Pasal 18",
+      "judul": null,
+      "teks": [
+       "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 3 Tahun 1998 tentang Tata Cara Penyitaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa (lembaran Negara Republik Indonesia Tahun 1998 Nomor 5, Tambahan Lembaran Negara Nomor 3725) dinyatakan tidak berlaku."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 11,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-18",
+      "urutan": 2
+     },
+     {
+      "jenis": "Pasal",
+      "nomor": "19",
+      "label": "Pasal 19",
+      "judul": null,
+      "teks": [
+       "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Januari 2001."
+      ],
+      "teks_penutup": [],
+      "anak": [],
+      "dikutip": false,
+      "halaman": 12,
+      "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/pasal-19",
+      "urutan": 3
+     }
+    ],
+    "dikutip": false,
+    "halaman": 11,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/bab-iii",
+    "urutan": 3
+   }
+  ],
+  "dikutip": false,
+  "halaman": 1,
+  "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/batang-tubuh",
+  "urutan": 2
+ },
+ "penutup": {
+  "jenis": "Penutup",
+  "nomor": null,
+  "label": null,
+  "judul": null,
+  "teks": [],
+  "teks_penutup": [],
+  "anak": [
+   {
+    "jenis": "RumusanPenutup",
+    "nomor": null,
+    "label": null,
+    "judul": null,
+    "teks": [
+     "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia."
+    ],
+    "teks_penutup": [],
+    "anak": [],
+    "dikutip": false,
+    "halaman": 12,
+    "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/penutup/rumusan",
+    "urutan": 1
+   }
+  ],
+  "dikutip": false,
+  "halaman": 12,
+  "iri": "http://www.semanticweb.org/odh/data/pp-135-2000/penutup",
+  "urutan": 3
+ },
+ "penjelasan": null,
+ "lampiran": null,
+ "peristiwa": [
+  {
+   "jenis": "Ditetapkan",
+   "baris": [
+    "Ditetapkan di Jakarta",
+    "pada tanggal 2000",
+    "PRESIDEN REPUBLIK INDONESIA,",
+    "ttd.",
+    "ABDURRAHMAN WAHID"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": null,
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "ABDURRAHMAN WAHID"
+  },
+  {
+   "jenis": "Diundangkan",
+   "baris": [
+    "Diundangkan di Jakarta",
+    "pada tanggal",
+    "SEKRETARIS NEGARA REPUBLIK INDONESIA,",
+    "ttd.",
+    "DJOHAN EFFENDI"
+   ],
+   "halaman": 12,
+   "tempat": "Jakarta",
+   "tanggal": null,
+   "jabatan": "SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "DJOHAN EFFENDI"
+  }
+ ],
+ "penempatan": [
+  {
+   "kelas": "LembaranNegara",
+   "slug": "lembaran-negara",
+   "tahun": 2000,
+   "nomor": "247",
+   "teks": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 247",
+   "halaman": 12
+  }
+ ],
+ "register": [],
+ "zona_baris": {
+  "judul": 15,
+  "batang": 32,
+  "penutup": 288,
+  "penjelasan": null,
+  "lampiran": null,
+  "akhir": null
+ },
+ "tanggal_era": "2000-01-01",
+ "ragam_lama_aktif": true,
+ "slug": "pp-135-2000",
+ "iri": "http://www.semanticweb.org/odh/data/pp-135-2000",
+ "catatan": []
+}
