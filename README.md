@@ -41,13 +41,13 @@ Article I as the source provision, as in Figure 4 of the manuscript.
 |---|---|
 | `00_masukan/pdf`, `00_masukan/md` | Source PDF files and the Markdown documents of the 20 sample regulations, converted from the PDF files and corrected manually against them; `manifest_masukan.csv` lists each file with its SHA-256 hash |
 | `01_ground_truth/json` | Structure trees of the 20 sample regulations (units, labels, parents, text) |
-| `01_ground_truth/fakta` | Fact tables annotated manually for the sample: `relasi.csv` (relations between regulations), `peristiwa.csv` (events), `penempatan.csv` (placement in the gazette); each row has its source line and quotation |
+| `01_ground_truth/fakta` | Fact tables annotated manually for the sample: `relasi.csv` (relations between regulations), `peristiwa.csv` (events), `penempatan.csv` (placement in the gazette); each row has its source line and quotation; `ANNOTATION_RULES.md` gives the annotation rules |
 | `01_kosakata` | The `odh:` RDFS vocabulary (`kosakata_odh.ttl`) |
 | `02_ekstraksi` | Rule base and program (Markdown to RDF): `parser_md.py`, `pola.py`, `ragam.py`, `rujukan.py`, `penanda_struktur.py`, `ekstrak_rdf.py`; ablation script `ablasi_ragam.py`; outputs in `hasil/` |
 | `03_validasi_w3c` | Local checks V1–V6 (`validasi_w3c.py`) and the negative test of V2 (`uji_negatif_v2.py`), with outputs |
 | `04_chatbot` | SPARQL query interface: `chatbot.py` (question templates), `kueri_cq_pilih_v2.py` (CQ selection pages), `siapkan_antarmuka.py` (graph and question list of the interface) |
 | `07_evaluasi_cq` | Answer-key builder (`buat_kunci.py`), scorer (`nilai_cq.py`), keys (`kunci/`), and scores (`hasil/`) |
-| `08_validasi_w3c_online` | Submission to the online W3C RDF Validator, response pages of the sample regulations, and logs |
+| `08_validasi_w3c_online` | Submission to the online W3C RDF Validator: results and logs of all 51 files (`per_berkas.csv`, `log_*.txt`) and the response pages of the sample regulations |
 | `09_ekspresivitas` | DL expressivity check with the OWL API |
 | `10_uji_reviewer` | Check of unit boundaries against the PDF files (`r15_batas`), per-question comparison of the two rule configurations (`r21_ablasi`), and Markdown marker statistics (`r10_penanda`) |
 | `00_dataset_uji` | Test on five regulations outside the development corpus: PDF, Markdown, facts, frozen-code hashes (`BEKU_KODE.txt`), outputs, and the runner `ulang_uji.py` |
